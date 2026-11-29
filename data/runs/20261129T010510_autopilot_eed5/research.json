@@ -1,0 +1,89 @@
+{
+  "run_id": "20261129T010510_autopilot_eed5",
+  "topic": "como-escolher-colchao-de-espuma",
+  "accepted": [
+    {
+      "claim_id": "clm_612b489ace21",
+      "question_id": "q_peso_densidade",
+      "source_id": "src_43ce815508c9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_5b77a6457b9d",
+      "question_id": "q_peso_densidade",
+      "source_id": "src_43ce815508c9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_787cec50cc50",
+      "question_id": "q_firmeza_sustentacao",
+      "source_id": "src_43ce815508c9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f4a5ac9b65e7",
+      "question_id": "q_firmeza_sustentacao",
+      "source_id": "src_43ce815508c9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_9b47ee37112f",
+      "question_id": "q_firmeza_sustentacao",
+      "source_id": "src_43ce815508c9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f8b297e50223",
+      "question_id": "q_odor_ventilacao",
+      "source_id": "src_43ce815508c9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_72e5b1c0bb45",
+      "question_id": "q_cuidado_capa",
+      "source_id": "src_43ce815508c9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_401b27d1d9db",
+      "question_id": "q_altura_declarada",
+      "source_id": "src_43ce815508c9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_7ba19d3de608",
+      "question_id": "q_etiqueta_inmetro",
+      "source_id": "src_43ce815508c9",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_peso_densidade": 2,
+    "q_firmeza_sustentacao": 3,
+    "q_odor_ventilacao": 1,
+    "q_etiqueta_inmetro": 1,
+    "q_cuidado_capa": 1,
+    "q_altura_declarada": 1,
+    "q_norma_abnt_requisitos": 0
+  },
+  "unanswered": [
+    "q_norma_abnt_requisitos"
+  ],
+  "usage": {
+    "input_tokens": 2446,
+    "output_tokens": 944,
+    "calls": 1
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_43ce815508c9",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    }
+  ],
+  "credits": 3.88509576
+}
