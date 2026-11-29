@@ -1,0 +1,27 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "densidade-espuma#0",
+      "problem": "O título promete ensinar a escolher a densidade pelo peso, mas os blocos não relacionam faixas de densidade a pesos específicos.",
+      "fix": "Mudar o título para algo como “Densidade da espuma: faixas e requisitos do Inmetro”, sem prometer uma escolha baseada no peso."
+    },
+    {
+      "check": "caso_sem_orientacao",
+      "ref": "como-decidir#1",
+      "problem": "Para quem busca uma densidade adequada ao biotipo, o texto apenas informa que a Castor oferece D20 a D45, sem dizer qual faixa escolher ou o que conferir para decidir.",
+      "fix": "Reescrever para orientar o leitor sobre o que conferir na etiqueta ou retirar a condição sobre densidade adequada ao biotipo."
+    },
+    {
+      "check": "resposta_abre_pela_fonte",
+      "ref": "verdict",
+      "problem": "a resposta curta abre creditando a fonte (marca ou fabricante) em vez de responder a dúvida do leitor",
+      "fix": "comece pela resposta prática para quem vai comprar (o que escolher em cada caso), usando só o que os trechos sustentam; a atribuição à fonte vem depois, na mesma frase ou na seguinte"
+    }
+  ],
+  "usage": {
+    "input_tokens": 38856,
+    "output_tokens": 5307,
+    "calls": 3
+  }
+}

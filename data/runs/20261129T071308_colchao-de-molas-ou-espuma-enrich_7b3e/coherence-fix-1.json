@@ -1,0 +1,40 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Para casais, colchões de molas ensacadas individualmente evitam que os movimentos de uma pessoa interfiram no sono da outra, segundo a Ortobom e a Simmons. Para quem quer escolher a densidade da espuma conforme seu corpo, confira na etiqueta se ela corresponde à que o Inmetro exige para seu tipo de colchão.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_0522b96db922",
+        "clm_2bfe0b0f071c",
+        "clm_0b73d73fc633"
+      ]
+    },
+    {
+      "ref": "como-decidir#1",
+      "action": "replace",
+      "text": "Se você busca uma densidade adequada ao seu biotipo, confira na etiqueta do colchão de espuma se ela atende aos mínimos do Inmetro: 20 kg/m³ para colchões tradicionais, 28 kg/m³ para colchões mistos, e 18 kg/m³ para infantis. A etiqueta deve informar a densidade nominal em kg/m³ e ela deve corresponder à densidade real do produto.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_a85a0cccebe4",
+        "clm_0b73d73fc633",
+        "clm_29c33cfe9a2e"
+      ]
+    }
+  ],
+  "kept": false,
+  "audited": [
+    "verdict",
+    "como-decidir#0",
+    "como-decidir#1",
+    "como-decidir#2",
+    "como-decidir#3",
+    "como-decidir#4",
+    "como-decidir#5"
+  ],
+  "still": [
+    "verdict: MISATTRIBUTED",
+    "como-decidir#1: UNSUPPORTED"
+  ]
+}

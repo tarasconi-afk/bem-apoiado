@@ -1,0 +1,36 @@
+{
+  "rules": [
+    {
+      "rule": "Se você precisa levar a cama por escadas, portas estreitas ou instalar uma cama grande, prefira a opção bipartida e confirme na ficha que ela vem em dois volumes; a Probel informa que esse formato facilita o transporte e a instalação.",
+      "claim_ids": [
+        "clm_e3014f462eb6",
+        "clm_585fdfd5899b",
+        "clm_8d1d3308ffb1"
+      ]
+    },
+    {
+      "rule": "Se você vai comprar uma base para colchão casal ou menor e prefere uma peça única, confira se a opção chamada de conjugada é descrita na ficha como inteiriça, de um volume; a Ortobom indica um módulo para bases casal ou menores.",
+      "claim_ids": [
+        "clm_215efc23d4aa",
+        "clm_4822bf8567fd"
+      ]
+    },
+    {
+      "rule": "Se o colchão for Queen, King ou Superking, confira se a base bipartida é compatível com a largura do colchão e se os dois módulos incluem a chapa de união e os parafusos previstos pelo fabricante.",
+      "claim_ids": [
+        "clm_93179d5f7deb",
+        "clm_a6e68c0ae0ec",
+        "clm_ba9ee6ae1bb9"
+      ]
+    }
+  ],
+  "ready": false,
+  "missing": [
+    "Fonte primária que defina claramente o que o fabricante chama de cama box conjugada e informe se, nesse produto, colchão e base são uma peça única ou apenas uma base inteiriça de um volume."
+  ],
+  "queries": [
+    "site:*.com.br fabricante \"cama box conjugada\" \"bipartida\" diferença",
+    "site:*.com.br fabricante \"cama conjugada\" colchão base inteiriça",
+    "site:*.com.br \"cama box conjugada\" ficha técnica colchão base"
+  ]
+}

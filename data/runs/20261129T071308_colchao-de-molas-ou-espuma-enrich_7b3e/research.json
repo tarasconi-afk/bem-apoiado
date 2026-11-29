@@ -1,0 +1,130 @@
+{
+  "run_id": "20261129T071308_colchao-de-molas-ou-espuma-enrich_7b3e",
+  "topic": "colchao-de-molas-ou-espuma",
+  "accepted": [
+    {
+      "claim_id": "clm_ed5604e476fb",
+      "question_id": "q_tipos",
+      "source_id": "src_3b11e0f1dbb8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_e7f625d35a01",
+      "question_id": "q_densidade",
+      "source_id": "src_3b11e0f1dbb8",
+      "new": false
+    },
+    {
+      "claim_id": "clm_4d7bc7b90634",
+      "question_id": "q_durabilidade",
+      "source_id": "src_3b11e0f1dbb8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_224273ede597",
+      "question_id": "q_densidade",
+      "source_id": "src_3b11e0f1dbb8",
+      "new": false
+    },
+    {
+      "claim_id": "clm_8f4de298503a",
+      "question_id": "q_densidade",
+      "source_id": "src_3b11e0f1dbb8",
+      "new": false
+    },
+    {
+      "claim_id": "clm_ae198c086d4f",
+      "question_id": "q_densidade",
+      "source_id": "src_3b11e0f1dbb8",
+      "new": false
+    },
+    {
+      "claim_id": "clm_0946ca5748c2",
+      "question_id": "q_densidade",
+      "source_id": "src_3b11e0f1dbb8",
+      "new": false
+    },
+    {
+      "claim_id": "clm_9ccee54d2103",
+      "question_id": "q_densidade",
+      "source_id": "src_3b11e0f1dbb8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_cc439660a9b7",
+      "question_id": "q_firmeza",
+      "source_id": "src_3b11e0f1dbb8",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_3b11e0f1dbb8",
+      "question_id": "q_densidade",
+      "reason": "CLAIM_SOURCE_CLASS_NOT_ALLOWED",
+      "quote": "Não há garantia quando o colchão for utilizado por pessoas fora do biotipo estipulado."
+    },
+    {
+      "source_id": "src_3b11e0f1dbb8",
+      "question_id": "q_etiqueta",
+      "reason": "CLAIM_SOURCE_CLASS_NOT_ALLOWED",
+      "quote": "Mantenha a etiqueta do seu produto fixada a ele. A remoção desta etiqueta invalida a garantia de fábrica."
+    },
+    {
+      "source_id": "src_3b11e0f1dbb8",
+      "question_id": "q_durabilidade",
+      "reason": "CLAIM_SOURCE_CLASS_NOT_ALLOWED",
+      "quote": "De acordo com a norma ABNT NBR 15413 - 1/2, durante o período de garantia, é aceitável uma variação de até 10% na espessura total do colchão."
+    },
+    {
+      "source_id": "src_3b11e0f1dbb8",
+      "question_id": "q_etiqueta",
+      "reason": "CLAIM_SOURCE_CLASS_NOT_ALLOWED",
+      "quote": "Não há garantia quando o produto estiver sem a etiqueta de identificação."
+    },
+    {
+      "source_id": "src_3b11e0f1dbb8",
+      "question_id": "q_densidade",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Espuma visco elástica Densidade=30kg/m³"
+    }
+  ],
+  "coverage": {
+    "q_tipos": 1,
+    "q_movimento": 0,
+    "q_densidade": 6,
+    "q_firmeza": 1,
+    "q_durabilidade": 1,
+    "q_certificacao": 0,
+    "q_etiqueta": 0,
+    "q_terapeutico": 0
+  },
+  "unanswered": [
+    "q_movimento",
+    "q_certificacao",
+    "q_etiqueta",
+    "q_terapeutico"
+  ],
+  "usage": {
+    "input_tokens": 6,
+    "output_tokens": 1661,
+    "calls": 2
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_3b11e0f1dbb8",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.97
+    },
+    {
+      "source_id": "src_3b11e0f1dbb8",
+      "chunk": 1,
+      "keep": true,
+      "p_useful": 0.97
+    }
+  ],
+  "credits": 8.246992199999998
+}
