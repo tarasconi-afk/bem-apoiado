@@ -1,0 +1,74 @@
+{
+  "run_id": "20261130T190613_autopilot_1f19",
+  "topic": "como-escolher-edredom-para-o-frio",
+  "accepted": [
+    {
+      "claim_id": "clm_d9f593e3dd9e",
+      "question_id": "q_gramatura_estacao",
+      "source_id": "src_7d90687cf312",
+      "new": true
+    },
+    {
+      "claim_id": "clm_1269e4aba936",
+      "question_id": "q_composicao_fibras",
+      "source_id": "src_7d90687cf312",
+      "new": true
+    },
+    {
+      "claim_id": "clm_5369f8c62121",
+      "question_id": "q_gramatura_estacao",
+      "source_id": "src_194c3ccf03bf",
+      "new": true
+    },
+    {
+      "claim_id": "clm_13527fad7909",
+      "question_id": "q_tamanho_cama",
+      "source_id": "src_194c3ccf03bf",
+      "new": true
+    },
+    {
+      "claim_id": "clm_9b17c0935f26",
+      "question_id": "q_composicao_fibras",
+      "source_id": "src_194c3ccf03bf",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_gramatura_estacao": 2,
+    "q_pluma_sintetico_calor": 0,
+    "q_declaracao_antialergico": 0,
+    "q_cuidado_lavagem": 0,
+    "q_composicao_fibras": 2,
+    "q_tamanho_cama": 1,
+    "q_uso_leitor": 0
+  },
+  "unanswered": [
+    "q_pluma_sintetico_calor",
+    "q_declaracao_antialergico",
+    "q_cuidado_lavagem",
+    "q_uso_leitor"
+  ],
+  "usage": {
+    "input_tokens": 2712,
+    "output_tokens": 523,
+    "calls": 2
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_7d90687cf312",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.95
+    },
+    {
+      "source_id": "src_194c3ccf03bf",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.96
+    }
+  ],
+  "credits": 4.37250132
+}
