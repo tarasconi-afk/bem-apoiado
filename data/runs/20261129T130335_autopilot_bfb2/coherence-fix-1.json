@@ -1,0 +1,52 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "A vida útil do colchão depende da densidade da espuma e dos cuidados com manutenção. A Luuna informa que, em condições normais de uso e com os cuidados recomendados, a vida útil média pode chegar a 10 anos. No colchão Probel Excede Premium, a garantia é de 12 meses para mola e espuma e 3 meses para o tecido.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_35b751d566cb",
+        "clm_07658b32a1fe"
+      ]
+    },
+    {
+      "ref": "densidade-e-durabilidade-espuma#0",
+      "action": "replace",
+      "text": "No colchão Black & White Air D45 One Face, a Castor afirma que densidade mais alta oferece maior durabilidade e resistência ao desgaste, contribuindo para uma vida útil mais longa.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0dc09173d32f"
+      ]
+    },
+    {
+      "ref": "como-decidir#0",
+      "action": "replace",
+      "text": "Se você compra um colchão de espuma, use a tabela de densidade por peso abaixo, segundo a Castor, para escolher a densidade adequada ao seu peso.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_1205fed30228"
+      ]
+    }
+  ],
+  "kept": false,
+  "audited": [
+    "verdict",
+    "densidade-e-durabilidade-espuma#0",
+    "densidade-e-durabilidade-espuma#1",
+    "como-decidir#0",
+    "como-decidir#1.r0",
+    "como-decidir#1.r1",
+    "como-decidir#1.r2",
+    "como-decidir#1.r3",
+    "como-decidir#1.r4",
+    "como-decidir#1.r5",
+    "como-decidir#2",
+    "como-decidir#3",
+    "como-decidir#4"
+  ],
+  "still": [
+    "verdict: MISATTRIBUTED",
+    "como-decidir#0: UNSUPPORTED"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "findings": [
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "verdict",
+      "problem": "A afirmação de que maior densidade oferece maior durabilidade aparece como regra geral, mas o trecho da Castor descreve essa característica do modelo Black & White Air D45 One Face.",
+      "fix": "Reescrever para atribuir a informação ao modelo citado: “No Black & White Air D45 One Face, a Castor afirma que a densidade mais alta oferece maior durabilidade e resistência ao desgaste.”"
+    },
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "densidade-e-durabilidade-espuma#0",
+      "problem": "A seção apresenta como válida para colchões de espuma em geral uma afirmação que o trecho sustenta apenas para o modelo Black & White Air D45 One Face.",
+      "fix": "Mudar o título e o texto para deixar claro que o exemplo é do modelo Black & White Air D45 One Face, ou retirar a generalização para colchões de espuma."
+    },
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "como-decidir#0",
+      "problem": "A orientação trata a maior durabilidade associada à densidade mais alta como regra geral para colchões de espuma, embora o trecho citado seja da ficha de um modelo específico.",
+      "fix": "Reescrever a orientação para dizer que essa é uma característica declarada pela Castor para o Black & White Air D45 One Face, sem apresentá-la como regra para toda a categoria."
+    }
+  ],
+  "usage": {
+    "input_tokens": 33148,
+    "output_tokens": 5265,
+    "calls": 3
+  }
+}
