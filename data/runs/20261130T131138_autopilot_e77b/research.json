@@ -1,0 +1,104 @@
+{
+  "run_id": "20261130T131138_autopilot_e77b",
+  "topic": "euro-pillow-e-pillow-top-diferenca",
+  "accepted": [
+    {
+      "claim_id": "clm_a8c9035b726d",
+      "question_id": "q_opcao_pillow_top",
+      "source_id": "src_abc8f458df6d",
+      "new": true
+    },
+    {
+      "claim_id": "clm_37f1ff795893",
+      "question_id": "q_opcao_pillow_top",
+      "source_id": "src_abc8f458df6d",
+      "new": true
+    },
+    {
+      "claim_id": "clm_51524f802613",
+      "question_id": "q_sensacao_firmeza",
+      "source_id": "src_abc8f458df6d",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ea11a8f99029",
+      "question_id": "q_sensacao_firmeza",
+      "source_id": "src_abc8f458df6d",
+      "new": true
+    },
+    {
+      "claim_id": "clm_31f675638dd8",
+      "question_id": "q_cuidado_capa",
+      "source_id": "src_abc8f458df6d",
+      "new": true
+    },
+    {
+      "claim_id": "clm_7af667b66a1e",
+      "question_id": "q_opcao_pillow_top",
+      "source_id": "src_ae2c5ae32934",
+      "new": true
+    },
+    {
+      "claim_id": "clm_bd22a0914293",
+      "question_id": "q_opcao_pillow_top",
+      "source_id": "src_ae2c5ae32934",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ac173a154c19",
+      "question_id": "q_sensacao_firmeza",
+      "source_id": "src_ae2c5ae32934",
+      "new": true
+    },
+    {
+      "claim_id": "clm_b2e26d879d32",
+      "question_id": "q_sensacao_firmeza",
+      "source_id": "src_ae2c5ae32934",
+      "new": true
+    },
+    {
+      "claim_id": "clm_6c9ea9b36f42",
+      "question_id": "q_cuidado_capa",
+      "source_id": "src_ae2c5ae32934",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_construcao_altura": 0,
+    "q_opcao_pillow_top": 4,
+    "q_opcao_euro_pillow": 0,
+    "q_sensacao_firmeza": 4,
+    "q_propriedade_declarada": 0,
+    "q_cuidado_capa": 2,
+    "q_restricao_leitor": 0
+  },
+  "unanswered": [
+    "q_construcao_altura",
+    "q_opcao_euro_pillow",
+    "q_propriedade_declarada",
+    "q_restricao_leitor"
+  ],
+  "usage": {
+    "input_tokens": 4838,
+    "output_tokens": 1304,
+    "calls": 2
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_abc8f458df6d",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    },
+    {
+      "source_id": "src_ae2c5ae32934",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    }
+  ],
+  "credits": 3.6135959999999994
+}
