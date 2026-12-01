@@ -1,0 +1,59 @@
+{
+  "run_id": "20261201T131350_autopilot_0751",
+  "topic": "altura-ideal-de-colchao-de-espuma",
+  "accepted": [
+    {
+      "claim_id": "clm_4d4255cf987a",
+      "question_id": "q_peso_altura",
+      "source_id": "src_04265bbd3365",
+      "new": true
+    },
+    {
+      "claim_id": "clm_c1acb82480ca",
+      "question_id": "q_altura_firmeza",
+      "source_id": "src_04265bbd3365",
+      "new": true
+    },
+    {
+      "claim_id": "clm_94c1948a2595",
+      "question_id": "q_altura_densidade",
+      "source_id": "src_04265bbd3365",
+      "new": true
+    },
+    {
+      "claim_id": "clm_c40e4af6d561",
+      "question_id": "q_etiqueta_altura",
+      "source_id": "src_04265bbd3365",
+      "new": false
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_peso_altura": 1,
+    "q_altura_firmeza": 1,
+    "q_altura_densidade": 1,
+    "q_restricao_base": 0,
+    "q_etiqueta_altura": 1,
+    "q_cuidado_conservacao": 0
+  },
+  "unanswered": [
+    "q_restricao_base",
+    "q_cuidado_conservacao"
+  ],
+  "usage": {
+    "input_tokens": 2312,
+    "output_tokens": 489,
+    "calls": 1
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_04265bbd3365",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.74
+    }
+  ],
+  "credits": 3.1779967200000003
+}
