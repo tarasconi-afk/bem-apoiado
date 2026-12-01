@@ -1,0 +1,65 @@
+{
+  "run_id": "20261201T191411_autopilot_6cfc",
+  "topic": "cobertor-tamanho-king-ou-queen-qual-e-maior",
+  "accepted": [
+    {
+      "claim_id": "clm_09457a019626",
+      "question_id": "q_medida_queen",
+      "source_id": "src_444b06223943",
+      "new": true
+    },
+    {
+      "claim_id": "clm_e406ae477c35",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_444b06223943",
+      "new": true
+    },
+    {
+      "claim_id": "clm_d55f06f5e6f0",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_444b06223943",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_medidas_king_queen": 0,
+    "q_medida_king": 0,
+    "q_medida_queen": 1,
+    "q_indicacao_cama": 0,
+    "q_composicao_fibra": 2,
+    "q_uso_leitor": 0,
+    "q_restricao_leitor": 0
+  },
+  "unanswered": [
+    "q_medidas_king_queen",
+    "q_medida_king",
+    "q_indicacao_cama",
+    "q_uso_leitor",
+    "q_restricao_leitor"
+  ],
+  "usage": {
+    "input_tokens": 1347,
+    "output_tokens": 292,
+    "calls": 1
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_985345feb068"
+  ],
+  "triage": [
+    {
+      "source_id": "src_444b06223943",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.78
+    },
+    {
+      "source_id": "src_985345feb068",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.12
+    }
+  ],
+  "credits": 3.5424420000000003
+}

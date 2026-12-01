@@ -1,0 +1,420 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Os travesseiros de pluma de ganso citados não devem ser lavados com água e permitem limpeza a seco, enquanto o modelo Hug citado permite lavagem suave a até 40 °C. Escolha pela forma como você quer limpar o travesseiro e confira na etiqueta a composição do enchimento e seus percentuais.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_439eebde3cf1",
+        "clm_444f49032317",
+        "clm_3fb7b71e5656",
+        "clm_f320e9d0a6af"
+      ]
+    },
+    {
+      "ref": "composicao-enchimento#0",
+      "action": "replace",
+      "text": "A Ortobom informa que o enchimento do Travesseiro Pluma de Ganso é 100% plumas de ganso; a Plumasul informa que o enchimento do Kit com 2 Travesseiros 100 Penas de Ganso é 100% penas de ganso.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_9ba2684f8015",
+        "clm_e6cff81946e9"
+      ]
+    },
+    {
+      "ref": "composicao-enchimento#1",
+      "action": "replace",
+      "text": "A Ortobom informa que o enchimento do Travesseiro Hug é fibra siliconada 100% poliéster; no Probel Conect Comfort, a fonte informa apenas enchimento de fibra siliconada.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_3bd128d38af6",
+        "clm_1054bc9ab913"
+      ]
+    },
+    {
+      "ref": "etiqueta-inmetro#0",
+      "action": "replace",
+      "text": "O travesseiro é classificado como produto têxtil e deve atender às exigências do regulamento do Inmetro. A composição deve indicar os nomes genéricos das fibras ou filamentos e seus percentuais, em ordem decrescente e com igual destaque.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_abc7525d8d39",
+        "clm_f320e9d0a6af",
+        "clm_d7f8e50c91f7"
+      ]
+    },
+    {
+      "ref": "etiqueta-inmetro#1",
+      "action": "replace",
+      "text": "O produto têxtil deve informar os cuidados de conservação relativos a lavagem, alvejamento à base de cloro, secagem, passadoria a ferro e limpeza a seco, por meio de símbolos e/ou textos.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_1ed51f1b07b3"
+      ]
+    },
+    {
+      "ref": "cuidados-lavagem-pena-ganso#0",
+      "action": "replace",
+      "text": "O travesseiro de pluma de ganso da Ortobom proíbe lavagem, alvejamento e secagem em tambor. As instruções permitem secagem na horizontal à sombra e limpeza a seco, e proíbem passar.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_439eebde3cf1"
+      ]
+    },
+    {
+      "ref": "cuidados-lavagem-fibra#0",
+      "action": "replace",
+      "text": "O travesseiro Hug permite lavagem a 40 °C em processo suave, secagem em tambor a até 60 °C, passadoria a até 110 °C sem vapor e não permite limpeza a seco, conforme as instruções da Ortobom.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_3fb7b71e5656"
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "action": "replace",
+      "text": "",
+      "basis": "reasoning",
+      "claim_ids": [],
+      "cells": [
+        {
+          "text": "Pluma de ganso (Ortobom) | 100% plumas de ganso | Proibida lavagem, alvejamento e secagem em tambor; permitida secagem na horizontal à sombra e limpeza a seco | 90 × 50 cm",
+          "claim_ids": [
+            "clm_9ba2684f8015",
+            "clm_439eebde3cf1",
+            "clm_37ec0321ee56"
+          ]
+        },
+        {
+          "text": "Pluma de ganso (Plumasul) | 100% penas de ganso | Temperatura máxima 40 °C, processo normal, lavar a seco, não alvejar, secar em tambor em temperatura normal, não passar | 50 × 70 cm",
+          "claim_ids": [
+            "clm_e6cff81946e9",
+            "clm_b04b84e830d4",
+            "clm_45f8537bbc4a"
+          ]
+        },
+        {
+          "text": "Fibra siliconada (Ortobom Hug) | 100% poliéster (fibra siliconada) | Permitida lavagem até 40 °C em processo suave; permitida secagem em tambor até 60 °C e passadoria até 110 °C sem vapor; proibida limpeza a seco | 140 × 50 cm",
+          "claim_ids": [
+            "clm_3bd128d38af6",
+            "clm_3fb7b71e5656",
+            "clm_b3a4f0e241fb"
+          ]
+        },
+        {
+          "text": "Fibra siliconada (Probel Conect Comfort) | Fibra siliconada | Não informado nas fontes consultadas | 40 × 60 cm",
+          "claim_ids": [
+            "clm_1054bc9ab913",
+            "clm_1cea45ecc3aa"
+          ]
+        }
+      ],
+      "caption": "Composição do enchimento e instruções de lavagem dos modelos citados",
+      "columns": [
+        "Tipo",
+        "Composição do enchimento",
+        "Instruções de lavagem",
+        "Dimensões do produto"
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "action": "remove"
+    },
+    {
+      "ref": "como-decidir#1",
+      "action": "replace",
+      "text": "Se você lava o travesseiro em casa, o Hug da Ortobom permite lavagem em processo suave até 40 °C. Nos modelos de pluma de ganso citados, a lavagem à água é proibida; a Ortobom permite limpeza a seco e a Simmons orienta lavar a seco.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_3fb7b71e5656",
+        "clm_439eebde3cf1",
+        "clm_444f49032317"
+      ]
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "replace",
+      "text": "Se você aceita levar o travesseiro para limpeza a seco, pode considerar os modelos de pluma de ganso da Ortobom e da Simmons citados. No modelo Hug da Ortobom, a instrução permite lavagem em processo suave até 40 °C.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_439eebde3cf1",
+        "clm_444f49032317",
+        "clm_3fb7b71e5656"
+      ]
+    },
+    {
+      "ref": "como-decidir#3",
+      "action": "replace",
+      "text": "O Inmetro exige a indicação do nome das fibras e da composição em percentual. Nas páginas dos fabricantes citadas, o Hug aparece com enchimento de fibra siliconada 100% poliéster e o modelo de pluma de ganso com 100% plumas de ganso.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_f320e9d0a6af",
+        "clm_3bd128d38af6",
+        "clm_9ba2684f8015"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Travesseiro de pena de ganso ou de fibra: qual escolher",
+    "description": "Compare pena de ganso e fibra por lavagem, composição, dimensões e conforto.",
+    "verdict": {
+      "text": "Os travesseiros de pluma de ganso citados não devem ser lavados com água e permitem limpeza a seco, enquanto o modelo Hug citado permite lavagem suave a até 40 °C, segundo a Ortobom e a Simmons. Escolha pela forma como você quer limpar o travesseiro e confira na etiqueta a composição do enchimento e seus percentuais.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_439eebde3cf1",
+        "clm_444f49032317",
+        "clm_3fb7b71e5656",
+        "clm_f320e9d0a6af"
+      ]
+    },
+    "sections": [
+      {
+        "id": "composicao-enchimento",
+        "heading": "Composição do enchimento: o que os fabricantes declaram",
+        "blocks": [
+          {
+            "text": "A Ortobom informa que o enchimento do Travesseiro Pluma de Ganso é 100% plumas de ganso; a Plumasul informa que o enchimento do Kit com 2 Travesseiros 100 Penas de Ganso é 100% penas de ganso.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_9ba2684f8015",
+              "clm_e6cff81946e9"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Ortobom informa que o enchimento do Travesseiro Hug é fibra siliconada 100% poliéster; no Probel Conect Comfort, a fonte informa apenas enchimento de fibra siliconada.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3bd128d38af6",
+              "clm_1054bc9ab913"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "etiqueta-inmetro",
+        "heading": "O que a etiqueta têxtil deve informar",
+        "blocks": [
+          {
+            "text": "O travesseiro é classificado como produto têxtil e deve atender às exigências do regulamento do Inmetro. A composição deve indicar os nomes genéricos das fibras ou filamentos e seus percentuais, em ordem decrescente e com igual destaque.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_abc7525d8d39",
+              "clm_f320e9d0a6af",
+              "clm_d7f8e50c91f7"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O produto têxtil deve informar os cuidados de conservação relativos a lavagem, alvejamento à base de cloro, secagem, passadoria a ferro e limpeza a seco, por meio de símbolos e/ou textos.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1ed51f1b07b3"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "cuidados-lavagem-pena-ganso",
+        "heading": "Cuidados de lavagem: pena de ganso",
+        "blocks": [
+          {
+            "text": "O travesseiro de pluma de ganso da Ortobom proíbe lavagem, alvejamento e secagem em tambor. As instruções permitem secagem na horizontal à sombra e limpeza a seco, e proíbem passar.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_439eebde3cf1"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O travesseiro 100% pena de ganso da Simmons também proíbe lavagem à água, alvejamento e secagem em tambor. A orientação é lavar a seco e secar naturalmente no varal.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_444f49032317"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "cuidados-lavagem-fibra",
+        "heading": "Cuidados de lavagem: fibra siliconada",
+        "blocks": [
+          {
+            "text": "O travesseiro Hug permite lavagem a 40 °C em processo suave, secagem em tambor a até 60 °C, passadoria a até 110 °C sem vapor e não permite limpeza a seco, conforme as instruções da Ortobom.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3fb7b71e5656"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "dimensoes",
+        "heading": "Dimensões informadas pelos fabricantes",
+        "blocks": [
+          {
+            "text": "Modelos de pena de ganso variam em tamanho, segundo a Plumasul e a Ortobom. O travesseiro de pena de ganso da Plumasul mede 50 × 70 cm, enquanto o modelo Pluma de Ganso Plus da Ortobom mede 90 × 50 cm.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_45f8537bbc4a",
+              "clm_37ec0321ee56"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Modelos de fibra siliconada também apresentam tamanhos variados, segundo a Probel e a Ortobom. O Probel Conect Comfort mede 40 × 60 cm, adequado para fronhas de 50 × 70 cm, e o travesseiro Hug da Ortobom mede 140 × 50 cm.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1cea45ecc3aa",
+              "clm_b3a4f0e241fb"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Composição do enchimento e instruções de lavagem dos modelos citados",
+            "columns": [
+              "Tipo",
+              "Composição do enchimento",
+              "Instruções de lavagem",
+              "Dimensões do produto"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Pluma de ganso (Ortobom) | 100% plumas de ganso | Proibida lavagem, alvejamento e secagem em tambor; permitida secagem na horizontal à sombra e limpeza a seco | 90 × 50 cm",
+                    "claim_ids": [
+                      "clm_9ba2684f8015",
+                      "clm_439eebde3cf1",
+                      "clm_37ec0321ee56"
+                    ]
+                  },
+                  {
+                    "text": "Pluma de ganso (Plumasul) | 100% penas de ganso | Temperatura máxima 40 °C, processo normal, lavar a seco, não alvejar, secar em tambor em temperatura normal, não passar | 50 × 70 cm",
+                    "claim_ids": [
+                      "clm_e6cff81946e9",
+                      "clm_b04b84e830d4",
+                      "clm_45f8537bbc4a"
+                    ]
+                  },
+                  {
+                    "text": "Fibra siliconada (Ortobom Hug) | 100% poliéster (fibra siliconada) | Permitida lavagem até 40 °C em processo suave; permitida secagem em tambor até 60 °C e passadoria até 110 °C sem vapor; proibida limpeza a seco | 140 × 50 cm",
+                    "claim_ids": [
+                      "clm_3bd128d38af6",
+                      "clm_3fb7b71e5656",
+                      "clm_b3a4f0e241fb"
+                    ]
+                  },
+                  {
+                    "text": "Fibra siliconada (Probel Conect Comfort) | Fibra siliconada | Não informado nas fontes consultadas | 40 × 60 cm",
+                    "claim_ids": [
+                      "clm_1054bc9ab913",
+                      "clm_1cea45ecc3aa"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Se você lava o travesseiro em casa, o Hug da Ortobom permite lavagem em processo suave até 40 °C. Nos modelos de pluma de ganso citados, a lavagem à água é proibida; a Ortobom permite limpeza a seco e a Simmons orienta lavar a seco.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_3fb7b71e5656",
+              "clm_439eebde3cf1",
+              "clm_444f49032317"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você aceita levar o travesseiro para limpeza a seco, pode considerar os modelos de pluma de ganso da Ortobom e da Simmons citados. No modelo Hug da Ortobom, a instrução permite lavagem em processo suave até 40 °C.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_439eebde3cf1",
+              "clm_444f49032317",
+              "clm_3fb7b71e5656"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O Inmetro exige a indicação do nome das fibras e da composição em percentual. Nas páginas dos fabricantes citadas, o Hug aparece com enchimento de fibra siliconada 100% poliéster e o modelo de pluma de ganso com 100% plumas de ganso, segundo a Ortobom.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_f320e9d0a6af",
+              "clm_3bd128d38af6",
+              "clm_9ba2684f8015"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "UNSUPPORTED. Os trechos sustentam que os modelos de pluma de ganso citados não devem ser lavados com água e permitem limpeza a seco, e que o modelo Hug permite lavagem suave a até 40 °C. Porém, nenhum trecho identifica o Hug como modelo de fibra siliconada; portanto, a afirmação sobre modelos de fibra siliconada não está sustentada. A orientação para conferir a composição e os percentuais é compatível com o trecho do Inmetro. Versão sustentável: Os travesseiros de pluma de ganso citados não devem ser lavados com água e permitem limpeza a seco, enquanto o modelo Hug citado permite lavagem suave a até 40 °C. Escolha pela forma como você quer limpar o travesseiro e confira na etiqueta a composição do enchimento e seus percentuais."
+    },
+    {
+      "ref": "composicao-enchimento#0",
+      "msg": "OVERSTATED. Os trechos sustentam um produto da Ortobom com enchimento de 100% plumas de ganso e um produto da Plumasul com 100% penas de ganso, mas não sustentam a generalização para “modelos” da Plumasul nem mostram que todos ou vários modelos tenham essa composição. Versão sustentável: A Ortobom informa que o enchimento do Travesseiro Pluma de Ganso é 100% plumas de ganso; a Plumasul informa que o enchimento do Kit com 2 Travesseiros 100 Penas de Ganso é 100% penas de ganso."
+    },
+    {
+      "ref": "composicao-enchimento#1",
+      "msg": "MISATTRIBUTED. O trecho da Ortobom sustenta fibra siliconada 100% poliéster, mas o trecho da Probel informa apenas “Fibra Siliconada” e não diz que o enchimento é 100% poliéster. Portanto, a afirmação de 100% poliéster não pode ser atribuída à Probel. Versão sustentável: A Ortobom informa que o enchimento do Travesseiro Hug é fibra siliconada 100% poliéster; no Probel Conect Comfort, a fonte informa apenas enchimento de fibra siliconada."
+    },
+    {
+      "ref": "etiqueta-inmetro#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam que o travesseiro é classificado como produto têxtil, que deve atender ao regulamento do Inmetro e que a composição deve ser informada com nomes, percentuais, ordem decrescente e igual destaque. Porém, não dizem expressamente que o produto deve conter uma etiqueta. Versão sustentável: O travesseiro é classificado como produto têxtil e deve atender às exigências do regulamento do Inmetro. A composição deve indicar os nomes genéricos das fibras ou filamentos e seus percentuais, em ordem decrescente e com igual destaque."
+    },
+    {
+      "ref": "etiqueta-inmetro#1",
+      "msg": "UNSUPPORTED. Os trechos sustentam a obrigatoriedade dos cinco tratamentos de conservação e que as informações podem ser apresentadas por símbolos ou textos, mas não afirmam expressamente que essas informações devem estar em uma etiqueta. Versão sustentável: O produto têxtil deve informar os cuidados de conservação relativos a lavagem, alvejamento à base de cloro, secagem, passadoria a ferro e limpeza a seco, por meio de símbolos e/ou textos."
+    },
+    {
+      "ref": "cuidados-lavagem-pena-ganso#0",
+      "msg": "OVERSTATED. O trecho cita instruções de um travesseiro específico da Ortobom, mas o bloco generaliza para “modelos” de pena de ganso da marca. Além disso, “apenas” pode sugerir que não há outras instruções, embora o trecho também mencione a proibição de passar. Versão sustentável: O travesseiro de pluma de ganso da Ortobom proíbe lavagem, alvejamento e secagem em tambor. As instruções permitem secagem na horizontal à sombra e limpeza a seco, e proíbem passar."
+    },
+    {
+      "ref": "cuidados-lavagem-fibra#0",
+      "msg": "UNSUPPORTED. O trecho citado sustenta as instruções de lavagem, secagem, passadoria e proibição de limpeza a seco, mas não informa que o travesseiro tem fibra siliconada 100% poliéster nem qualifica a lavagem como doméstica. Versão sustentável: O travesseiro Hug permite lavagem a 40 °C em processo suave, secagem em tambor a até 60 °C, passadoria a até 110 °C sem vapor e não permite limpeza a seco, conforme as instruções da Ortobom."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "OVERSTATED. Os trechos mostram as dimensões de produtos específicos, mas não sustentam que 50 × 70 cm e 90 × 50 cm sejam dimensões comuns de travesseiros de pena de ganso. Versão sustentável: Dimensões nos produtos citados: 50 × 70 cm no modelo da Plumasul e 90 × 50 cm no modelo da Ortobom."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "OVERSTATED. Os trechos mostram as medidas de produtos específicos, mas não sustentam que 40 × 60 cm e 140 × 50 cm sejam dimensões comuns de travesseiros de fibra siliconada. Versão sustentável: Dimensões nos produtos citados: 40 × 60 cm no modelo da Probel e 140 × 50 cm no modelo da Ortobom."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "OVERSTATED. Para o modelo da Ortobom, o trecho diz que a limpeza a seco é permitida, não que seja exigida. Além disso, os trechos citam um modelo de cada fabricante, não necessariamente todos os modelos de pena de ganso dessas marcas. Versão sustentável: Se você lava o travesseiro em casa, o Hug da Ortobom permite lavagem em processo suave até 40 °C. Nos modelos de pena de ganso citados, a lavagem à água é proibida; a Ortobom permite limpeza a seco e a Simmons orienta lavar a seco."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "OVERSTATED. Os trechos sustentam essa orientação para os modelos específicos citados da Ortobom e da Simmons, mas não para todos os modelos de pena de ganso. Também mostram a lavagem doméstica para o modelo Hug, não para toda fibra siliconada. Versão sustentável: Se você aceita levar o travesseiro para limpeza a seco, pode considerar os modelos de pena de ganso da Ortobom e da Simmons citados. No modelo Hug da Ortobom, a instrução permite lavagem em processo suave até 40 °C."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "MISATTRIBUTED. O trecho da Ortobom informa a composição dos produtos, mas não diz para conferir uma etiqueta têxtil. O trecho do Inmetro prevê a indicação do nome das fibras e da composição percentual, mas não mostra, neste recorte, que essa indicação esteja especificamente na etiqueta nem atribui essa orientação à Ortobom. Versão sustentável: O trecho citado do Inmetro prevê a indicação do nome das fibras e da composição em percentual. Nas páginas da Ortobom citadas, o Hug aparece com enchimento de fibra siliconada 100% poliéster e o modelo de pluma com 100% plumas de ganso."
+    }
+  ],
+  "usage": {
+    "input_tokens": 6,
+    "output_tokens": 4476
+  }
+}
