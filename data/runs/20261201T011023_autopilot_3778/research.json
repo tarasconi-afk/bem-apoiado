@@ -1,0 +1,58 @@
+{
+  "run_id": "20261201T011023_autopilot_3778",
+  "topic": "colchao-de-espuma-para-acampamento-qual-escolher",
+  "accepted": [
+    {
+      "claim_id": "clm_9712e5bcd699",
+      "question_id": "q_peso_densidade",
+      "source_id": "src_a9bb67cb8309",
+      "new": true
+    },
+    {
+      "claim_id": "clm_d08931be4164",
+      "question_id": "q_seguranca_material",
+      "source_id": "src_a9bb67cb8309",
+      "new": true
+    },
+    {
+      "claim_id": "clm_d08931be4164",
+      "question_id": "q_cuidado_capa",
+      "source_id": "src_a9bb67cb8309",
+      "new": false
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_peso_densidade": 1,
+    "q_etiqueta_inmetro": 0,
+    "q_firmeza_espessura": 0,
+    "q_seguranca_material": 1,
+    "q_cuidado_capa": 1,
+    "q_peso_medidas_transporte": 0,
+    "q_tipo_dobravel_enrolavel": 0
+  },
+  "unanswered": [
+    "q_etiqueta_inmetro",
+    "q_firmeza_espessura",
+    "q_peso_medidas_transporte",
+    "q_tipo_dobravel_enrolavel"
+  ],
+  "usage": {
+    "input_tokens": 2144,
+    "output_tokens": 491,
+    "calls": 1
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_9c321726a870"
+  ],
+  "triage": [
+    {
+      "source_id": "src_a9bb67cb8309",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.82
+    }
+  ],
+  "credits": 3.3802613999999993
+}
