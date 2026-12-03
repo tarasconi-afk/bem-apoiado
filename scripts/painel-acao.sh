@@ -13,6 +13,7 @@
 #   painel-acao.sh produto-ler <link> | produto-adicionar <link> <tipo> <marca> <nome> | produto-reconferir <ASIN> | produto-remover <ASIN>
 #   painel-acao.sh dominio-aprovar <host> <classe> <publicador> | dominio-bloquear <host>
 #   painel-acao.sh mesclar <ramo pagina/...> [ids]  # aceita o resultado; ids = itens desmarcados (não entram)
+#   painel-acao.sh mesclar-lote <ramo>[=ids] ...   # vários resultados com um gate só (mesma regra do mesclar)
 #   painel-acao.sh descartar <ramo pagina/...> # apaga o ramo; a pauta volta para a fila
 set -euo pipefail
 # Sempre a cópia de trabalho: o painel roda com BEM_ROOT apontando para a cópia só de leitura.
@@ -163,6 +164,55 @@ merge_branch() {
   fi
   git push -q origin --delete "$ramo" || true
   echo "mesclado: $ramo"
+}
+
+# Vários resultados de uma vez (PM, 03/12). Cada `mesclar` roda testes, typecheck e dois builds (~6,5 min): 14
+# cartões levavam ~1h30 com o motor travado. Aqui o gate roda uma vez por grupo, com a mesma regra do um a um:
+#  - ramo com itens recusados entra sempre sobre o main do GitHub (o grupo anterior é enviado antes), porque
+#    applyExclusions devolve os arquivos recusados à versão de origin/main e desfaria um ramo anterior do grupo;
+#  - conflito num ramo: só ele fica de fora (o grupo volta ao ponto anterior a ele);
+#  - gate do grupo falhou: cada ramo do grupo é refeito pelo caminho de sempre (merge_branch), um a um.
+GRUPO=(); declare -A EXCL=(); FALHAS=0
+batch_add() {
+  local ramo=$1 excl=$2 antes out; antes=$(git rev-parse HEAD)
+  if ! git "${GIT_ID[@]}" merge -q --no-ff -X theirs -m "Painel: mescla $ramo" "origin/$ramo"; then
+    git merge --abort 2>/dev/null || true; git reset -q --hard "$antes"; git clean -qfd data site/src/assets/generated
+    echo "conflito que não dá para resolver sozinho em $ramo; fica de fora" >&2; FALHAS=$((FALHAS+1)); return 0
+  fi
+  if grep -rlq '^<<<<<<< ' data; then
+    git reset -q --hard "$antes"; git clean -qfd data site/src/assets/generated
+    echo "marcador de conflito em data/ ($ramo); fica de fora" >&2; FALHAS=$((FALHAS+1)); return 0
+  fi
+  if [ -n "$excl" ]; then
+    if ! out=$(npm run -s engine -- changes-exclude "origin/$ramo" "$excl"); then
+      git reset -q --hard "$antes"; git clean -qfd data site/src/assets/generated
+      echo "não deu para separar os itens de $ramo; fica de fora" >&2; FALHAS=$((FALHAS+1)); return 0
+    fi
+    echo "$out"
+    git add -A data site/src/assets/generated
+    git diff --cached --quiet || git "${GIT_ID[@]}" commit -q -m "Painel: itens recusados de $ramo"$'\n\n'"$out"
+  fi
+  GRUPO+=("$ramo")
+}
+batch_flush() {
+  [ ${#GRUPO[@]} -eq 0 ] && return 0
+  local ok=1 r
+  npm test >/tmp/painel-test.log 2>&1 || { tail -30 /tmp/painel-test.log; ok=0; }
+  [ $ok = 1 ] && { npm run -s typecheck || ok=0; }
+  [ $ok = 1 ] && { npm run -s build >/dev/null || ok=0; }
+  if [ $ok = 1 ] && ! git push -q origin HEAD:main; then
+    { git fetch -q origin main && git rebase -q origin/main && npm run -s engine -- validate >/dev/null && git push -q origin HEAD:main; } \
+      || { git rebase --abort 2>/dev/null || true; ok=0; }
+  fi
+  if [ $ok = 1 ]; then
+    for r in "${GRUPO[@]}"; do git push -q origin --delete "$r" || true; echo "mesclado: $r"; done
+    GRUPO=(); fresh
+  else
+    echo "gate do grupo falhou; refazendo um a um: ${GRUPO[*]}" >&2
+    local refazer=("${GRUPO[@]}"); GRUPO=()
+    for r in "${refazer[@]}"; do merge_branch "$r" "${EXCL[$r]:-}" || FALHAS=$((FALHAS+1)); done
+    fresh
+  fi
 }
 
 # Resultado que só traz aprendizado (nada que o leitor veja) entra sozinho, pelo mesmo gate. Falhou o
@@ -390,6 +440,20 @@ case "$action" in
   mesclar)
     merge_branch "$2" "${3:-}"
     preview
+    ;;
+  mesclar-lote)
+    shift
+    fresh
+    for arg in "$@"; do
+      r=${arg%%=*}; e=""; [[ "$arg" == *=* ]] && e=${arg#*=}
+      case "$r" in pagina/*) ;; *) echo "ramo inválido: $r" >&2; FALHAS=$((FALHAS+1)); continue ;; esac
+      EXCL[$r]=$e
+      [ -n "$e" ] && batch_flush
+      batch_add "$r" "$e"
+    done
+    batch_flush
+    preview
+    [ "$FALHAS" -eq 0 ] || { echo "$FALHAS ramo(s) não entraram (veja acima)" >&2; exit 3; }
     ;;
   descartar)
     fresh
