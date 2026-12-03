@@ -1,0 +1,69 @@
+{
+  "score_before": 0.5,
+  "score_after": 2.5,
+  "kept": true,
+  "before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": false,
+    "purchase_path": false,
+    "reader_problems": [
+      "A resposta não explica claramente a diferença prática entre malha e algodão: a própria malha citada é 100% algodão.",
+      "Termos como fio penteado, percal, cetim, contagem de fios e pré-encolhimento aparecem sem explicação para leigos.",
+      "O leitor confere composição, medidas e encolhimento, mas não descobre qual opção escolher para seu uso."
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolher lençol de malha fio penteado 100% algodão quando essa composição clara for a prioridade.",
+      "Conferir a composição e a contagem de fios na ficha: há exemplos de percal 200 fios, percal 300 fios e cetim 400 fios, com diferentes proporções de algodão e poliéster.",
+      "Medir a altura do colchão e comparar com a altura declarada do lençol; no exemplo Queen, a malha tem abas de 40 cm e os modelos de algodão podem ter 30 cm ou 40 cm.",
+      "Conferir largura, comprimento e altura das abas na ficha do produto, porque a compatibilidade varia conforme o modelo.",
+      "Verificar se houve pré-encolhimento e considerar redução de cerca de 3% na primeira lavagem no modelo consultado da Appel.",
+      "Consultar as instruções de lavagem, secagem e passagem indicadas para o produto específico."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Para o leitor leigo: A resposta não explica claramente a diferença prática entre malha e algodão: a própria malha citada é 100% algodão.",
+      "Para o leitor leigo: Termos como fio penteado, percal, cetim, contagem de fios e pré-encolhimento aparecem sem explicação para leigos.",
+      "Para o leitor leigo: O leitor confere composição, medidas e encolhimento, mas não descobre qual opção escolher para seu uso.",
+      "Uma regra direta relacionando malha ou algodão ao uso do leitor, como sensação ao toque, ajuste, facilidade de manutenção ou preferência por tecido mais encorpado ou elástico.",
+      "Explicação simples de que malha é a construção do tecido e pode ser feita de algodão, enquanto percal e cetim são tipos de tecido; sem isso, a comparação fica confusa.",
+      "Tabela completa, por tamanho de cama, com largura, comprimento e altura das abas dos modelos de malha e algodão dos fabricantes consultados.",
+      "Informação primária sobre gramatura da malha e sobre cuidados específicos para lençol de malha.",
+      "Dados de encolhimento comparáveis para malha e para os diferentes modelos de algodão."
+    ],
+    "publishable": false,
+    "summary": "A página traz critérios úteis para conferir composição, contagem de fios, medidas, altura das abas e possível encolhimento, mas não responde bem à escolha entre malha e algodão. Como a malha citada também é 100% algodão, a resposta curta fica confusa e não informa qual opção serve para cada necessidade; além disso, usa termos técnicos sem explicá-los. Deve ser revisada antes da publicação.",
+    "filler_ratio": 0,
+    "model_opinion": false
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para encontrar malha com composição clara, confira se a ficha informa malha fio penteado 100% algodão.",
+      "Para comparar opções de algodão, confira na ficha o tipo de tecido, a composição e a contagem de fios; há exemplos de percal de 200 ou 300 fios e cetim de 400 fios.",
+      "Meça a altura do colchão e compare com a altura declarada do lençol com elástico; o modelo Queen de malha citado tem abas de 40 cm, enquanto modelos de algodão citados têm 30 cm ou 40 cm.",
+      "Confira se o produto foi pré-encolhido e considere uma redução de cerca de 3% na primeira lavagem no modelo da Appel."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Uma regra direta relacionando a escolha entre malha e algodão ao uso ou à preferência do comprador, como elasticidade, toque, facilidade de ajuste e aparência.",
+      "Informações de cuidados específicas para lençol de malha, separadas das orientações gerais para algodão.",
+      "Declaração de encolhimento para os dois tipos de lençol, não apenas para um modelo de algodão da Appel.",
+      "Tabela completa de medidas e alturas para malha e algodão nos mesmos tamanhos de cama, baseada nas fichas dos fabricantes.",
+      "Explicação simples de que malha e algodão não são categorias opostas: a malha também pode ser 100% algodão."
+    ],
+    "publishable": false,
+    "summary": "A página traz dados úteis para conferir composição, contagem de fios, altura das abas e possível encolhimento, mas não decide de forma clara quando escolher malha ou algodão. A resposta curta apenas apresenta exemplos e manda conferir a ficha, sem uma regra de escolha baseada no uso ou na preferência do leitor; por isso, deve ser revisada antes da publicação.",
+    "filler_ratio": 0,
+    "model_opinion": false
+  }
+}
