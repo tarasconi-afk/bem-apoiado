@@ -1,0 +1,27 @@
+{
+  "findings": [
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "medidas-e-compatibilidade#0",
+      "problem": "O leitor pode entender que todo box baú tem compartimento com largura e comprimento 10 cm menores que as medidas externas e profundidade de 25 cm, mas esses números vêm da ficha do Box Baú Original da Castor.",
+      "fix": "Dizer que, no Box Baú Original da Castor, o compartimento tem largura e comprimento 10 cm menores que as medidas externas e profundidade de 25 cm; para outros modelos, orientar a conferir a ficha técnica."
+    },
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "como-decidir#0",
+      "problem": "O leitor pode entender que as medidas internas são uma regra para qualquer base box baú, embora os 10 cm e os 25 cm sejam dados do modelo Box Baú Original da Castor.",
+      "fix": "Reescrever para: \"Se você precisa guardar objetos sob a cama, escolha uma base box baú e confira as medidas internas na ficha do modelo. No Box Baú Original da Castor, o compartimento tem largura e comprimento 10 cm menores que as medidas externas e profundidade de 25 cm.\""
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "materiais-estrado-revestimento#0",
+      "problem": "A seção promete informar materiais do estrado e do revestimento, mas o bloco só traz dados dos revestimentos.",
+      "fix": "Mudar o título da seção para “Materiais do revestimento”."
+    }
+  ],
+  "usage": {
+    "input_tokens": 16851,
+    "output_tokens": 3230,
+    "calls": 3
+  }
+}
