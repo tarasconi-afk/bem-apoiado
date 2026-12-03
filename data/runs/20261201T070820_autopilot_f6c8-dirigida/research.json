@@ -1,0 +1,163 @@
+{
+  "run_id": "20261201T070820_autopilot_f6c8-dirigida",
+  "topic": "quando-trocar-a-toalha-de-banho",
+  "accepted": [
+    {
+      "claim_id": "clm_fd4929a0e6b5",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_789b0c524979",
+      "new": true
+    },
+    {
+      "claim_id": "clm_42e2097a1993",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_789b0c524979",
+      "new": true
+    },
+    {
+      "claim_id": "clm_5047513d24de",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_789b0c524979",
+      "new": true
+    },
+    {
+      "claim_id": "clm_403c4bced489",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_789b0c524979",
+      "new": true
+    },
+    {
+      "claim_id": "clm_4cf006a977b9",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_789b0c524979",
+      "new": true
+    },
+    {
+      "claim_id": "clm_29b1f0f6c06d",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_b17680c9601a",
+      "new": true
+    },
+    {
+      "claim_id": "clm_62b7afa686bb",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_b17680c9601a",
+      "new": true
+    },
+    {
+      "claim_id": "clm_d29f1dfea6a1",
+      "question_id": "q_sinal_gramatura",
+      "source_id": "src_85edf4dc8a71",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f223fdff7c12",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_85edf4dc8a71",
+      "new": true
+    },
+    {
+      "claim_id": "clm_d0755fe7634e",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_85edf4dc8a71",
+      "new": true
+    },
+    {
+      "claim_id": "clm_b4c63f0b9c91",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_85edf4dc8a71",
+      "new": true
+    },
+    {
+      "claim_id": "clm_b9a2cba5a709",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_c2a370f3dff8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_cde3cf0d7560",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_c2a370f3dff8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ee29f0fcbf43",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_c2a370f3dff8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_6e8800777f75",
+      "question_id": "q_sinal_gramatura",
+      "source_id": "src_c2a370f3dff8",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_b17680c9601a",
+      "question_id": "q_composicao_fibra",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Composição: 100% Algodão"
+    },
+    {
+      "source_id": "src_b17680c9601a",
+      "question_id": "q_cuidado_lavagem",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Instruções de Lavagem: Lavação a 60ºC; Proibido alvejar; Secar em tambor com temperatura máxima de 60ºC; Ferro de passar com temperatura máxima de 150ºC; Proibido lavar a seco"
+    },
+    {
+      "source_id": "src_c2a370f3dff8",
+      "question_id": "q_composicao_fibra",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Toalhas de banho e rosto com 500 g/m². Toalha de piso com 700 g/m²."
+    }
+  ],
+  "coverage": {
+    "q_sinal_gramatura": 2,
+    "q_etiqueta_inmetro": 0,
+    "q_cuidado_lavagem": 7,
+    "q_uso_absorcao": 0,
+    "q_restricao_odor_textura": 0,
+    "q_composicao_fibra": 6
+  },
+  "unanswered": [
+    "q_etiqueta_inmetro",
+    "q_uso_absorcao",
+    "q_restricao_odor_textura"
+  ],
+  "usage": {
+    "input_tokens": 9151,
+    "output_tokens": 2480,
+    "calls": 4
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_789b0c524979",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.89
+    },
+    {
+      "source_id": "src_b17680c9601a",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.74
+    },
+    {
+      "source_id": "src_85edf4dc8a71",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.85
+    },
+    {
+      "source_id": "src_c2a370f3dff8",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.96
+    }
+  ],
+  "credits": 3.6390311999999994
+}
