@@ -2,12 +2,13 @@
   "brand": "Bem Apoiado",
   "site_tagline": "Escolha com o que está escrito, não com o que é prometido.",
   "site_intro": "Guias sobre colchão, travesseiro, roupa de cama, toalha e cadeira feitos a partir de normas técnicas, órgãos reguladores e fichas de fabricantes. Cada afirmação aponta para o trecho exato da fonte.",
-  "scope": "compras de sono, cama, banho e home office (colchão, travesseiro, base de cama, roupa de cama, toalha, cadeira e mesa de trabalho)",
+  "scope": "compras de sono, cama, banho, clima do quarto e home office (colchão, travesseiro, base de cama, roupa de cama, toalha, ventilador, ar-condicionado, climatizador e aquecedor para o quarto, cadeira e mesa de trabalho)",
   "audience": "leigos que vão comprar e querem decidir sem cair em propaganda",
-  "category_label": "Sono, cama, banho e home office",
+  "category_label": "Sono, cama, banho, clima do quarto e home office",
   "regulator_hints": [
     "Inmetro (certificação compulsória de colchões de espuma e de molas; perguntas frequentes em gov.br/inmetro)",
     "Inmetro (etiquetagem de produtos têxteis: composição das fibras e cuidados de conservação na etiqueta de lençol, edredom, cobertor, toalha e roupão)",
+    "Inmetro (Programa Brasileiro de Etiquetagem: etiqueta ENCE de consumo e eficiência de ar-condicionado, ventiladores e outros aparelhos; tabelas por modelo e certificação compulsória em gov.br/inmetro)",
     "Diário Oficial da União (texto das portarias)",
     "ABNT (normas NBR de colchões e de cadeiras de escritório)",
     "Anvisa (só para produtos com finalidade terapêutica registrados)",
@@ -110,6 +111,26 @@
       "body_contact": true
     },
     {
+      "id": "ventilador",
+      "label": "Ventilador",
+      "body_contact": false
+    },
+    {
+      "id": "ar_condicionado",
+      "label": "Ar-condicionado",
+      "body_contact": false
+    },
+    {
+      "id": "climatizador",
+      "label": "Climatizador de ar",
+      "body_contact": false
+    },
+    {
+      "id": "aquecedor",
+      "label": "Aquecedor de ambiente",
+      "body_contact": false
+    },
+    {
       "id": "outro",
       "label": "Outro"
     }
@@ -207,6 +228,17 @@
       "kinds": [
         "toalha",
         "roupao"
+      ]
+    },
+    {
+      "id": "clima-do-quarto",
+      "label": "Clima do quarto",
+      "intro": "Ventilador, ar-condicionado, climatizador e aquecedor: potência, consumo na etiqueta do Inmetro e tamanho do quarto, pelo que os fabricantes declaram.",
+      "kinds": [
+        "ventilador",
+        "ar_condicionado",
+        "climatizador",
+        "aquecedor"
       ]
     },
     {
