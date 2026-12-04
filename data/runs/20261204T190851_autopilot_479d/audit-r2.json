@@ -1,0 +1,86 @@
+{
+  "findings": [
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "compatibilidade-tamanho#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "alimentacao-usb#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam o cabo USB 2.0 com malha de nylon, as 2 portas USB do AC327, o Targus AWE81US com HUB de 4 portas USB-A e a menção a “Conexão USB 5Vdc”. Porém, o trecho do catálogo não mostra que essa conexão aparece “em alguns modelos”; essa delimitação excede o que foi citado.",
+      "fix": "No catálogo da Multilaser, há a menção a “Conexão USB 5Vdc”."
+    },
+    {
+      "ref": "velocidade-ruido#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado sustenta apenas que a velocidade do cooler é de 1400 rpm. Não há evidência citada para a afirmação de que a ficha técnica não informa o nível de ruído em decibéis.",
+      "fix": "Segundo a Multilaser, a velocidade do cooler do AC327 é de 1400 rpm."
+    },
+    {
+      "ref": "medidas-peso#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho sustenta apenas que o tamanho do cooler é de 125 mm. Não informa que a ficha técnica não apresenta o peso total do suporte nem outras medidas.",
+      "fix": "No AC327 da Multilaser, o tamanho do cooler é de 125 mm."
+    },
+    {
+      "ref": "conexoes-especiais#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado sustenta apenas que o cooler GRIZEL tem conexão Molex de 4 pinos e 3 pinos. Não há evidência citada para a afirmação de que outros modelos do catálogo usam conexão USB ou USB 5Vdc.",
+      "fix": "Segundo a Multilaser, o cooler GRIZEL utiliza conexão Molex de 4 pinos e 3 pinos."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado sustenta que há compatibilidade com notebooks de até 17 polegadas, mas não afirma que essa compatibilidade vale apenas para alguns modelos.",
+      "fix": "Se seu notebook tem até 17 polegadas, a Multilaser declara compatibilidade nessa faixa; confirme na ficha do modelo que você está considerando se essa especificação se aplica a ele."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "alimentacao-usb#0",
+      "msg": "OVERSTATED. Os trechos sustentam o cabo USB 2.0 com malha de nylon, as 2 portas USB do AC327, o Targus AWE81US com HUB de 4 portas USB-A e a menção a “Conexão USB 5Vdc”. Porém, o trecho do catálogo não mostra que essa conexão aparece “em alguns modelos”; essa delimitação excede o que foi citado. Versão sustentável: No catálogo da Multilaser, há a menção a “Conexão USB 5Vdc”."
+    },
+    {
+      "ref": "velocidade-ruido#0",
+      "msg": "UNSUPPORTED. O trecho citado sustenta apenas que a velocidade do cooler é de 1400 rpm. Não há evidência citada para a afirmação de que a ficha técnica não informa o nível de ruído em decibéis. Versão sustentável: Segundo a Multilaser, a velocidade do cooler do AC327 é de 1400 rpm."
+    },
+    {
+      "ref": "medidas-peso#0",
+      "msg": "UNSUPPORTED. O trecho sustenta apenas que o tamanho do cooler é de 125 mm. Não informa que a ficha técnica não apresenta o peso total do suporte nem outras medidas. Versão sustentável: No AC327 da Multilaser, o tamanho do cooler é de 125 mm."
+    },
+    {
+      "ref": "conexoes-especiais#0",
+      "msg": "UNSUPPORTED. O trecho citado sustenta apenas que o cooler GRIZEL tem conexão Molex de 4 pinos e 3 pinos. Não há evidência citada para a afirmação de que outros modelos do catálogo usam conexão USB ou USB 5Vdc. Versão sustentável: Segundo a Multilaser, o cooler GRIZEL utiliza conexão Molex de 4 pinos e 3 pinos."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "UNSUPPORTED. O trecho citado sustenta que há compatibilidade com notebooks de até 17 polegadas, mas não afirma que essa compatibilidade vale apenas para alguns modelos. Versão sustentável: Se seu notebook tem até 17 polegadas, a Multilaser declara compatibilidade nessa faixa; confirme na ficha do modelo que você está considerando se essa especificação se aplica a ele."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "velocidade-ruido#0",
+      "problem": "A seção promete informar a velocidade e o ruído, mas o bloco só traz a velocidade de 1400 rpm do AC327 e não informa o nível de ruído.",
+      "fix": "Mudar o título para algo como \"Velocidade do cooler\"."
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "medidas-peso#0",
+      "problem": "A seção promete medidas e peso, mas o bloco só informa o tamanho do cooler do AC327, de 125 mm, sem trazer o peso.",
+      "fix": "Mudar o título para algo como \"Tamanho do cooler\"."
+    }
+  ],
+  "usage": {
+    "input_tokens": 9090,
+    "output_tokens": 2706,
+    "calls": 3
+  }
+}

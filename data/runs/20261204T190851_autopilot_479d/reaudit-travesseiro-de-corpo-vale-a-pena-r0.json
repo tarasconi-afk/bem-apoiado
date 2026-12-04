@@ -1,0 +1,83 @@
+{
+  "model": "gpt-5.6-luna",
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "O bloco repete alegações de auxiliar o alinhamento e a estabilidade e as relaciona ao uso do travesseiro; isso sugere benefício de postura ou condição corporal, o que é vedado pela regra de saúde, mesmo quando atribuído ao fabricante. A recomendação para gestantes dormir de lado é sustentada pelo trecho, mas a formulação apresenta o produto como auxiliar nessa finalidade.",
+      "fix": "Se você dorme de lado, confira travesseiros de corpo cujo fabricante indique uso abraçado e entre os joelhos; a Ortobom descreve o Hug como capaz de cumprir essa dupla função. Para gestantes, a marca recomenda o Hug para dormir na posição lateral."
+    },
+    {
+      "ref": "o-que-eh-travesseiro-corpo#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-e-materiais#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-e-materiais#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-de-conservacao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-de-conservacao#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho citado apresenta “Instruções de cuidado” da página do produto, mas não informa que esses dados estão em uma etiqueta. Os limites e proibições de conservação, porém, são sustentados.",
+      "fix": "Na página do Travesseiro Hug da Ortobom, as instruções de cuidado informam: lavagem a no máximo 40 °C em processo suave; proibição de alvejamento; secagem em tambor a no máximo 60 °C; passadoria a no máximo 110 °C, sem vapor; e proibição de limpeza a seco."
+    },
+    {
+      "ref": "capa-removivel#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capa-removivel#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "certificacao-inmetro#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "O bloco recomenda um produto para gestantes e associa seu uso a uma necessidade de sono ligada à gravidez. Mesmo atribuindo a recomendação à marca, isso sugere adequação do produto a uma condição de saúde, o que é vedado.",
+      "fix": "A ficha da Ortobom menciona o Hug para uso na posição lateral. Para qualquer orientação relacionada à gravidez, procure um profissional de saúde."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ]
+}

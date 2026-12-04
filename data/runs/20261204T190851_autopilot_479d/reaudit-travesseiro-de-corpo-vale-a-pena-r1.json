@@ -1,0 +1,38 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Se você dorme de lado, confira travesseiros de corpo cujo fabricante indique uso abraçado e entre os joelhos; a Ortobom descreve o Hug como capaz de cumprir essa dupla função. Para gestantes, a marca recomenda o Hug para dormir na posição lateral.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_4d0af86b1ec7",
+        "clm_b3693b6137d5"
+      ]
+    },
+    {
+      "ref": "cuidados-de-conservacao#1",
+      "action": "replace",
+      "text": "Na página do Travesseiro Hug da Ortobom, as instruções de cuidado informam: lavagem a no máximo 40 °C em processo suave; proibição de alvejamento; secagem em tambor a no máximo 60 °C; passadoria a no máximo 110 °C, sem vapor; e proibição de limpeza a seco.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_233c77b08db0"
+      ]
+    },
+    {
+      "ref": "como-decidir#1",
+      "action": "replace",
+      "text": "A ficha da Ortobom menciona o Hug para uso na posição lateral. Para qualquer orientação relacionada à gravidez, procure um profissional de saúde.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_b3693b6137d5"
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "cuidados-de-conservacao#1",
+      "msg": "MISATTRIBUTED. O trecho citado é do Travesseiro Viscopur, não do Travesseiro Hug, e informa instruções diferentes: proíbe lavagem, alvejamento e passadoria; permite secagem horizontal à sombra e limpeza a úmido profissional muito suave. Portanto, as temperaturas e condições descritas no bloco não são sustentadas pelo trecho. Versão sustentável: No documento citado da Ortobom sobre o Travesseiro Viscopur, as instruções informam: lavagem, alvejamento e passadoria proibidos; secagem permitida na horizontal à sombra; e limpeza a úmido profissional muito suave permitida."
+    }
+  ]
+}
