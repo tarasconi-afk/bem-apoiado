@@ -1,0 +1,211 @@
+{
+  "run_id": "20261204T190851_autopilot_479d",
+  "topic": "suporte-para-notebook-com-cooler-qual-escolher",
+  "accepted": [
+    {
+      "claim_id": "clm_5e12f6b919e5",
+      "question_id": "q_compat_tamanho",
+      "source_id": "src_85feedd66b96",
+      "new": true
+    },
+    {
+      "claim_id": "clm_8da22fab1590",
+      "question_id": "q_compat_tamanho",
+      "source_id": "src_85feedd66b96",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a25693863564",
+      "question_id": "q_alimentacao_usb",
+      "source_id": "src_85feedd66b96",
+      "new": true
+    },
+    {
+      "claim_id": "clm_8d9fbb84447e",
+      "question_id": "q_alimentacao_usb",
+      "source_id": "src_85feedd66b96",
+      "new": true
+    },
+    {
+      "claim_id": "clm_41730f4fbce3",
+      "question_id": "q_compat_tamanho",
+      "source_id": "src_edb5fc68e0d5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ab538718f4a4",
+      "question_id": "q_ventoinhas_fluxo",
+      "source_id": "src_edb5fc68e0d5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ed31bf5964b4",
+      "question_id": "q_ventoinhas_fluxo",
+      "source_id": "src_edb5fc68e0d5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_1f85d59e2cd6",
+      "question_id": "q_ventoinhas_fluxo",
+      "source_id": "src_edb5fc68e0d5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a38dafeb6dba",
+      "question_id": "q_alimentacao_usb",
+      "source_id": "src_edb5fc68e0d5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_09b8eacbdf7e",
+      "question_id": "q_alimentacao_usb",
+      "source_id": "src_edb5fc68e0d5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_b2d39a9d6e79",
+      "question_id": "q_peso_dimensoes",
+      "source_id": "src_edb5fc68e0d5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f90a788e3ffb",
+      "question_id": "q_compat_tamanho",
+      "source_id": "src_13c8ea5cc63e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f19d9549c793",
+      "question_id": "q_compat_tamanho",
+      "source_id": "src_13c8ea5cc63e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_baa5ba505f39",
+      "question_id": "q_ventoinhas_fluxo",
+      "source_id": "src_13c8ea5cc63e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f90a788e3ffb",
+      "question_id": "q_ventoinhas_fluxo",
+      "source_id": "src_13c8ea5cc63e",
+      "new": false
+    },
+    {
+      "claim_id": "clm_f90a788e3ffb",
+      "question_id": "q_altura_angulo",
+      "source_id": "src_13c8ea5cc63e",
+      "new": false
+    },
+    {
+      "claim_id": "clm_f90a788e3ffb",
+      "question_id": "q_alimentacao_usb",
+      "source_id": "src_13c8ea5cc63e",
+      "new": false
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_85feedd66b96",
+      "question_id": "q_ventoinhas_fluxo",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Velocidade ± 2000 RPM Fluxo de Ar 70 CFM"
+    },
+    {
+      "source_id": "src_85feedd66b96",
+      "question_id": "q_ventoinhas_fluxo",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Velocidade ± 2500 RPM Fluxo de Ar 75 CFM"
+    },
+    {
+      "source_id": "src_85feedd66b96",
+      "question_id": "q_ventoinhas_fluxo",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Fluxo de Ar 110CFM Velocidade ± 1400 RPM"
+    },
+    {
+      "source_id": "src_85feedd66b96",
+      "question_id": "q_ventoinhas_fluxo",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Cooler RGB Eclipse 120mm Velocidade ±1300RPM Fluxo de Ar 43,4CFM"
+    },
+    {
+      "source_id": "src_edb5fc68e0d5",
+      "question_id": "q_peso_dimensoes",
+      "reason": "SCHEMA: Too small: expected string to have >=12 characters",
+      "quote": "Peso(g) 850"
+    }
+  ],
+  "coverage": {
+    "q_compat_tamanho": 5,
+    "q_ventoinhas_fluxo": 5,
+    "q_altura_angulo": 1,
+    "q_ruido_db": 0,
+    "q_alimentacao_usb": 5,
+    "q_peso_dimensoes": 1,
+    "q_uso_leitor": 0
+  },
+  "unanswered": [
+    "q_ruido_db",
+    "q_uso_leitor"
+  ],
+  "usage": {
+    "input_tokens": 20189,
+    "output_tokens": 2226,
+    "calls": 4
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_85feedd66b96",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    },
+    {
+      "source_id": "src_85feedd66b96",
+      "chunk": 1,
+      "keep": false,
+      "p_useful": 0
+    },
+    {
+      "source_id": "src_85feedd66b96",
+      "chunk": 2,
+      "keep": false,
+      "p_useful": 0.01
+    },
+    {
+      "source_id": "src_85feedd66b96",
+      "chunk": 3,
+      "keep": false,
+      "p_useful": 0
+    },
+    {
+      "source_id": "src_85feedd66b96",
+      "chunk": 4,
+      "keep": false,
+      "p_useful": 0.1
+    },
+    {
+      "source_id": "src_85feedd66b96",
+      "chunk": 5,
+      "keep": true,
+      "p_useful": 0.87
+    },
+    {
+      "source_id": "src_edb5fc68e0d5",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    },
+    {
+      "source_id": "src_13c8ea5cc63e",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.74
+    }
+  ],
+  "credits": 5.5454803199999985
+}
