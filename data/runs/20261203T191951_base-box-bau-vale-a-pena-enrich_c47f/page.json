@@ -1,0 +1,65 @@
+{
+  "slug": "base-box-bau-vale-a-pena",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 189072,
+    "output_tokens": 32628,
+    "calls": 49
+  },
+  "credits": 14.755886639999998,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O leitor pode entender que todo box baú tem compartimento com largura e comprimento 10 cm menores que as medidas externas e profundidade de 25 cm, mas esses números vêm da ficha do Box Baú Original da Castor (medidas-e-compatibilidade#0); Dizer que, no Box Baú",
+      "O leitor pode entender que as medidas internas são uma regra para qualquer base box baú, embora os 10 cm e os 25 cm sejam dados do modelo Box Baú Original da Castor (como-decidir#0); Reescrever para: \"Se você precisa guardar objetos sob a cama, escolha uma bas",
+      "A seção promete informar materiais do estrado e do revestimento, mas o bloco só traz dados dos revestimentos (materiais-estrado-revestimento#0); Mudar o título da seção para “Materiais do revestimento”"
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se você precisa guardar objetos sob a cama, considere a base baú e confira as medidas internas do compartimento.",
+      "Se quer abrir a tampa sem segurá-la, procure uma ficha que informe tampa mantida aberta e pistões pneumáticos ou a gás.",
+      "Se o peso dos usuários estiver perto do limite, confira a capacidade por pessoa e se ela inclui ou exclui o peso do colchão.",
+      "Confira as medidas externas e a compatibilidade com o colchão antes da compra.",
+      "Se a altura da cama for uma preocupação, some a altura da estrutura e dos pés e confira a altura total sem colchão.",
+      "Verifique na garantia os prazos separados para estrutura, tecido e mecanismos, além das condições de uso e montagem."
+    ],
+    "missing": [
+      "Para o leitor leigo: O leitor pode entender que todo box baú tem compartimento com largura e comprimento 10 cm menores que as medidas externas e profundidade de 25 cm, mas esses números vêm da ficha do Box Baú Original da Castor (medidas-e-compatibilidade#0); Dizer que, no Box Baú",
+      "Para o leitor leigo: O leitor pode entender que as medidas internas são uma regra para qualquer base box baú, embora os 10 cm e os 25 cm sejam dados do modelo Box Baú Original da Castor (como-decidir#0); Reescrever para: \"Se você precisa guardar objetos sob a cama, escolha uma bas",
+      "Para o leitor leigo: A seção promete informar materiais do estrado e do revestimento, mas o bloco só traz dados dos revestimentos (materiais-estrado-revestimento#0); Mudar o título da seção para “Materiais do revestimento”",
+      "Uma comparação mais direta com uma base box comum, mostrando quando o espaço de armazenamento e a abertura facilitada compensam possíveis custos ou limitações.",
+      "Medidas internas e compatibilidade com colchões para mais tamanhos e modelos, não apenas o casal Probel Luxo Suede e a referência genérica da Castor.",
+      "Informação consolidada sobre o que acompanha cada modelo e sobre quem realiza a montagem.",
+      "Mais detalhes primários sobre volume útil, esforço de abertura e eventuais limitações de uso do compartimento."
+    ],
+    "publishable": false,
+    "summary": "Publicável. A resposta curta e a seção “Como decidir” explicam quando a base baú vale a pena e dão critérios concretos para conferir no anúncio, como espaço interno, capacidade, pistões, altura, medidas e garantia. A página poderia ficar mais completa com comparação a uma base comum e informações de montagem e itens inclusos, mas já ajuda o leitor a escolher sem depender de propaganda.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "medidas-e-compatibilidade#0",
+        "problem": "O leitor pode entender que todo box baú tem compartimento com largura e comprimento 10 cm menores que as medidas externas e profundidade de 25 cm, mas esses números vêm da ficha do Box Baú Original da Castor.",
+        "fix": "Dizer que, no Box Baú Original da Castor, o compartimento tem largura e comprimento 10 cm menores que as medidas externas e profundidade de 25 cm; para outros modelos, orientar a conferir a ficha técnica."
+      },
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "como-decidir#0",
+        "problem": "O leitor pode entender que as medidas internas são uma regra para qualquer base box baú, embora os 10 cm e os 25 cm sejam dados do modelo Box Baú Original da Castor.",
+        "fix": "Reescrever para: \"Se você precisa guardar objetos sob a cama, escolha uma base box baú e confira as medidas internas na ficha do modelo. No Box Baú Original da Castor, o compartimento tem largura e comprimento 10 cm menores que as medidas externas e profundidade de 25 cm.\""
+      },
+      {
+        "check": "secao_nao_entrega",
+        "ref": "materiais-estrado-revestimento#0",
+        "problem": "A seção promete informar materiais do estrado e do revestimento, mas o bloco só traz dados dos revestimentos.",
+        "fix": "Mudar o título da seção para “Materiais do revestimento”."
+      }
+    ]
+  }
+}

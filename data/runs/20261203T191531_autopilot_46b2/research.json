@@ -1,0 +1,120 @@
+{
+  "run_id": "20261203T191531_autopilot_46b2",
+  "topic": "como-escolher-edredom-para-o-frio",
+  "accepted": [
+    {
+      "claim_id": "clm_253f2a33b5dc",
+      "question_id": "q_composicao_fibras",
+      "source_id": "src_dd19b56fb24c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a7248a80324a",
+      "question_id": "q_composicao_fibras",
+      "source_id": "src_dd19b56fb24c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_56c52498cbf2",
+      "question_id": "q_composicao_fibras",
+      "source_id": "src_dd19b56fb24c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_4fe0740cad41",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_dd19b56fb24c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_2fe93601d171",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_dd19b56fb24c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_c6c2b65940a8",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_dd19b56fb24c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_6e50d6fc8fee",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_dd19b56fb24c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_da37932be173",
+      "question_id": "q_tamanho_cama",
+      "source_id": "src_dd19b56fb24c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_b4b1e7678111",
+      "question_id": "q_uso_leitor",
+      "source_id": "src_dd19b56fb24c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f4f0265b30e8",
+      "question_id": "q_gramatura_estacao",
+      "source_id": "src_d0af30016976",
+      "new": true
+    },
+    {
+      "claim_id": "clm_4c1958643949",
+      "question_id": "q_pluma_sintetico_calor",
+      "source_id": "src_d0af30016976",
+      "new": true
+    },
+    {
+      "claim_id": "clm_b9311d469c90",
+      "question_id": "q_tamanho_cama",
+      "source_id": "src_d0af30016976",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_d0af30016976",
+      "question_id": "q_cuidado_lavagem",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Lavagem: Lavar em processo suave na máquina, com temperatura máxima de 40°C; Produtos Químicos: Proibido usar alvejante (cloro ou similares) e não realizar lavagem a seco; Secagem: Não seque em máquin"
+    }
+  ],
+  "coverage": {
+    "q_gramatura_estacao": 1,
+    "q_pluma_sintetico_calor": 1,
+    "q_declaracao_antialergico": 0,
+    "q_cuidado_lavagem": 4,
+    "q_composicao_fibras": 3,
+    "q_tamanho_cama": 2,
+    "q_uso_leitor": 1
+  },
+  "unanswered": [
+    "q_declaracao_antialergico"
+  ],
+  "usage": {
+    "input_tokens": 5522,
+    "output_tokens": 1647,
+    "calls": 2
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_dd19b56fb24c",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    },
+    {
+      "source_id": "src_d0af30016976",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    }
+  ],
+  "credits": 2.81509488
+}
