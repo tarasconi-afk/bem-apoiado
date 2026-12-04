@@ -1,0 +1,59 @@
+{
+  "removed": [
+    "composicao-fibras#0",
+    "medidas-king#0"
+  ],
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "composicao-fibras#0",
+      "medidas-king#0"
+    ],
+    "decision_criteria": [
+      "Em geral, escolha king se quiser a maior cobertura: nos exemplos, ele tem largura maior e comprimento igual ou maior que o queen.",
+      "Confira a medida exata em largura × comprimento, porque fabricantes usam dimensões diferentes para o mesmo tamanho.",
+      "Compare a medida do cobertor com as dimensões da cama antes da compra.",
+      "Para uma cama queen, há fabricante que indica cobertor de 2,60 m × 2,40 m; confira, porém, a ficha do modelo escolhido."
+    ],
+    "missing": [
+      "Indicação mais completa dos fabricantes sobre qual medida de cobertor corresponde a cada tamanho de cama e quanto de sobra deve ficar nas laterais.",
+      "Uma regra que diferencie a escolha pelo tamanho da cama da escolha pela cobertura desejada, como maior sobra nas laterais ou nos pés."
+    ],
+    "publishable": false,
+    "summary": "A página responde diretamente que o cobertor king é maior que o queen nos exemplos apresentados e dá medidas concretas para comparação. Também orienta o leitor a conferir a ficha técnica, já que as dimensões variam entre fabricantes; a composição das fibras, porém, não contribui para responder à dúvida principal.",
+    "filler_ratio": 0.2,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "medidas-king#0",
+      "composicao-fibras#0"
+    ],
+    "decision_criteria": [
+      "Escolha o king se quiser, em geral, um cobertor mais largo e com comprimento igual ou maior que o queen.",
+      "Compare a largura e o comprimento exatos na ficha técnica, porque as medidas variam entre fabricantes.",
+      "Confira se as medidas do cobertor são compatíveis com o tamanho da cama e com a cobertura desejada.",
+      "Para uma cama queen, verifique a medida específica indicada pelo fabricante, pois um modelo pode ter dimensões diferentes do padrão de outra marca."
+    ],
+    "missing": [
+      "Indicação dos fabricantes sobre o tamanho de cama correspondente a cada modelo king e queen, especialmente para os produtos da tabela.",
+      "Uma comparação direta das medidas da cama queen e king com as medidas dos cobertores para indicar a sobra lateral e nos pés.",
+      "Uma regra mais explícita para escolher entre queen e king quando o comprador quer maior cobertura, além de apenas conferir as medidas."
+    ],
+    "publishable": false,
+    "summary": "A página responde diretamente que o cobertor king é maior nos exemplos apresentados e dá medidas concretas para comparação. Também orienta o leitor a conferir largura, comprimento e compatibilidade com a cama na ficha técnica; os blocos sobre composição das fibras e a lista inicial apenas repetem ou desviam da decisão principal, mas não comprometem a publicação.",
+    "filler_ratio": 0.2,
+    "model_opinion": true
+  }
+}

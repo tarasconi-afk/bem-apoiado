@@ -3,17 +3,19 @@
   "page_type": "decision_compare",
   "status": "approved",
   "title": "Base box conjugada ou bipartida: qual escolher",
-  "description": "Como escolher entre base bipartida e inteira pela passagem para o quarto e pelo tamanho do colchão.",
+  "description": "Escolha entre base bipartida ou inteira pelo espaço de passagem e peso suportado. Confira na ficha o tamanho, o peso suportado e como os módulos se unem.",
   "primary_query": "cama box conjugada ou bipartida: diferença",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-04",
   "verdict": {
-    "text": "Para colchões Queen, King e Superking, a Ortobom indica base bipartida para suas linhas Bellona, Orion ou Orthotel Boutique, com larguras entre 158 cm e 193 cm; a Probel afirma que seus modelos bipartidos facilitam o transporte e a instalação. Para colchão casal ou menor, a Ortobom orienta considerar uma estrutura de um módulo.",
-    "basis": "evidence",
+    "text": "Considere a quantidade de módulos: a Ortobom indica estruturas com dois módulos para bases Queen ou maiores e com um módulo para bases casal ou menores. Para o peso, verifique a capacidade informada para cada modelo; nos trechos citados, a Probel informa até 150 kg por pessoa e a King Koil, até 150 kg por lado.",
+    "basis": "reasoning",
     "claim_ids": [
-      "clm_93179d5f7deb",
       "clm_215efc23d4aa",
-      "clm_e3014f462eb6",
-      "clm_dd2b5ccac7a0"
+      "clm_dd2b5ccac7a0",
+      "clm_043130212a0f",
+      "clm_67f210b249ac",
+      "clm_88582c1eafd0",
+      "clm_ae3e6a757851"
     ]
   },
   "sections": [
@@ -41,7 +43,7 @@
         {
           "kind": "callout",
           "tone": "warning",
-          "text": "A Ortobom avisa que o produto tem peso elevado. Leve isso em conta ao transportar a base até o quarto.",
+          "text": "A Ortobom avisa que o produto tem peso elevado.",
           "basis": "evidence",
           "claim_ids": [
             "clm_d8d963b3237e"
@@ -125,28 +127,42 @@
         },
         {
           "kind": "paragraph",
-          "text": "A Probel informa que modelos bipartidos facilitam o transporte e a instalação. Confira na ficha se o modelo é descrito como \"bipartido\".",
+          "text": "Se você busca facilitar o transporte e a instalação, considere uma base bipartida: segundo a Probel, modelos em dois módulos facilitam essas tarefas. A Probel oferece bases bipartidas em tamanhos Queen e King; confira na ficha se aparece \"bipartida\" ou \"dois volumes\".",
           "basis": "evidence",
           "claim_ids": [
-            "clm_e3014f462eb6"
+            "clm_e3014f462eb6",
+            "clm_585fdfd5899b",
+            "clm_8d1d3308ffb1"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Se a passagem não é uma limitação e você prefere uma peça única, procure na ficha por uma base inteira ou \"inteiriça\" (um volume), conforme a Probel oferece em alguns modelos.",
+          "text": "Se você dorme em casal e a passagem não é problema, pode escolher uma base inteira: alguns modelos da Probel vêm em um único volume. Confira na ficha se está escrito \"inteiriça\" ou \"um volume\".",
           "basis": "evidence",
           "claim_ids": [
+            "clm_4822bf8567fd",
             "clm_bc0e81b89cbe",
             "clm_63cbc75872c9"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Se escolher a base bipartida, verifique no manual se os dois módulos se unem com chapa e parafusos: a Ortobom informa que a chapa para união é fixada com 2 parafusos. Se escolher a inteira, confirme na ficha que informa \"um volume\".",
+          "text": "Confira o peso que a base suporta: em páginas da Probel, há modelos com indicação de até 150 kg por pessoa quando há um colchão sobre a base. A King Koil informa que o Box Baú suporta até 150 kg por lado; compare essa capacidade declarada com o peso de cada pessoa.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_ba9ee6ae1bb9",
-            "clm_bc0e81b89cbe"
+            "clm_043130212a0f",
+            "clm_67f210b249ac",
+            "clm_88582c1eafd0",
+            "clm_ae3e6a757851"
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Se a base é bipartida, verifique como os dois módulos se unem: a Ortobom informa que eles se juntam com uma chapa de união fixada com 2 parafusos. Procure na ficha ou no manual as instruções de montagem para confirmar o tipo de encaixe.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_a6e68c0ae0ec",
+            "clm_ba9ee6ae1bb9"
           ]
         }
       ]
@@ -154,7 +170,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261126T190753_autopilot_3a8e+editor:20261126T191427_cama-box-conjugada-ou-bipartida-diferenca-autocorrecao_1a95",
+    "run_id": "20261126T190753_autopilot_3a8e+editor:20261126T191427_cama-box-conjugada-ou-bipartida-diferenca-autocorrecao_1a95+reaudit:20261204T010436_autopilot_0637+editor:20261204T010436_autopilot_0637",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
