@@ -1,0 +1,114 @@
+{
+  "run_id": "20261204T010436_autopilot_0637",
+  "topic": "cobertor-tamanho-king-ou-queen-qual-e-maior",
+  "accepted": [
+    {
+      "claim_id": "clm_ff8b093d2f39",
+      "question_id": "q_medidas_king_queen",
+      "source_id": "src_1f9a9995068e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_21d98f27b770",
+      "question_id": "q_medida_king",
+      "source_id": "src_1f9a9995068e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_bec8fa34b18f",
+      "question_id": "q_medida_queen",
+      "source_id": "src_1f9a9995068e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_1ae9b42d13cc",
+      "question_id": "q_medida_queen",
+      "source_id": "src_54336ab4f99f",
+      "new": true
+    },
+    {
+      "claim_id": "clm_afd89f8bffce",
+      "question_id": "q_indicacao_cama",
+      "source_id": "src_54336ab4f99f",
+      "new": true
+    },
+    {
+      "claim_id": "clm_e8885f804e81",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_54336ab4f99f",
+      "new": true
+    },
+    {
+      "claim_id": "clm_c7833eb2a91a",
+      "question_id": "q_restricao_leitor",
+      "source_id": "src_54336ab4f99f",
+      "new": true
+    },
+    {
+      "claim_id": "clm_8f56027df7e1",
+      "question_id": "q_medida_queen",
+      "source_id": "src_2cd63f38c5d9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_1f8c572c9130",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_2cd63f38c5d9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a9c405e59b1b",
+      "question_id": "q_indicacao_cama",
+      "source_id": "src_2cd63f38c5d9",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_54336ab4f99f",
+      "question_id": "q_uso_leitor",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Toque extra macio tipo flannel/seda; Alta densidade (400g/m²) para maior aquecimento"
+    }
+  ],
+  "coverage": {
+    "q_medidas_king_queen": 1,
+    "q_medida_king": 1,
+    "q_medida_queen": 3,
+    "q_indicacao_cama": 2,
+    "q_composicao_fibra": 2,
+    "q_uso_leitor": 0,
+    "q_restricao_leitor": 1
+  },
+  "unanswered": [
+    "q_uso_leitor"
+  ],
+  "usage": {
+    "input_tokens": 4875,
+    "output_tokens": 1159,
+    "calls": 3
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_1f9a9995068e",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.95
+    },
+    {
+      "source_id": "src_54336ab4f99f",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    },
+    {
+      "source_id": "src_2cd63f38c5d9",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.78
+    }
+  ],
+  "credits": 1.7499335999999999
+}

@@ -2,72 +2,52 @@
   "slug": "cobertor-tamanho-king-ou-queen-qual-e-maior",
   "page_type": "decision_compare",
   "status": "draft",
-  "title": "Cobertor king ou queen: qual é maior",
-  "description": "Veja as medidas exatas que fabricantes declaram para cobertores king e queen, e qual tamanho serve para sua cama.",
+  "title": "Cobertor tamanho king ou queen: qual é maior",
+  "description": "Escolha cobertor queen ou king conforme sua cama e confira as medidas exatas na ficha, pois variam entre marcas.",
   "primary_query": "cobertor tamanho king ou queen: qual é maior",
-  "updated_at": "2026-11-20",
+  "updated_at": "2026-12-04",
   "verdict": {
-    "text": "O cobertor king é maior que o queen, segundo fabricantes como Kacyumara, Plumasul e Sultan. Fabricantes como Döhler e Plumasul declaram king com 2,80 m × 2,60 m ou 2,80 m × 2,40 m, enquanto queen varia entre 2,40 m × 2,60 m e 2,20 m × 2,40 m. Escolha o tamanho que corresponde à sua cama: queen para cama queen, king para cama king.",
-    "basis": "evidence",
+    "text": "Se sua cama é queen, escolha um cobertor queen; se é king size, escolha um cobertor king, pois os fabricantes associam esses tamanhos às respectivas camas e informam medidas diferentes para cada um, segundo fabricantes como Bouton, Sultan e Plumasul. Se você estiver comparando modelos de marcas diferentes, confira a medida exata em centímetros na ficha antes de comprar, porque as dimensões variam entre fabricantes.",
+    "basis": "reasoning",
     "claim_ids": [
-      "clm_04e2bb347daf",
-      "clm_0e4444df0771",
+      "clm_02c49e7e95af",
+      "clm_159b40723d5b",
       "clm_059fb9ffbb4e",
-      "clm_0ba24704c19b",
-      "clm_77f3a22bc929",
-      "clm_9fa82c497bbf"
+      "clm_0e4444df0771",
+      "clm_12f63e7aa23f"
     ]
   },
   "sections": [
     {
-      "id": "composicao-das-fibras",
-      "heading": "Composição das fibras",
+      "id": "medidas-king",
+      "heading": "Qual é a medida exata do cobertor king",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Nos modelos citados, a Döhler informa microfibra flanelada 100% poliéster em um cobertor king e em modelos queen, enquanto a Karsten informa composição 100% poliéster em um cobertor queen.",
+          "text": "Os fabricantes declaram medidas diferentes para o cobertor king, segundo fabricantes como Döhler, Plumasul e Atlântica. Döhler informa 2,80 m de largura por 2,50 m de comprimento; Plumasul, 2,80 m × 2,60 m; Atlântica, 2,60 m × 2,80 m; Corttex, 2,40 m × 2,60 m. Sultan declara 2,60 m × 2,40 m.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_2c30db1ba9f2",
-            "clm_5b30b3770b69",
-            "clm_58308dcac160",
-            "clm_5dbec3e58fd1",
-            "clm_62fdee222867"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "A Corttex informa 100% poliéster em cobertores apresentados nas páginas citadas, e a Sultan informa composição 100% poliéster no catálogo citado. O Inmetro não avalia propriedades como antialérgico ou antiácaro que possam aparecer em rótulos de produtos.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_bb2c1065896b",
-            "clm_80180cc12666",
-            "clm_d3f47566b021"
+            "clm_09124b720915",
+            "clm_0e4444df0771",
+            "clm_ff8b093d2f39",
+            "clm_a4cabdfbce8b",
+            "clm_059fb9ffbb4e"
           ]
         }
       ]
     },
     {
-      "id": "diferenca-entre-os-tamanhos",
-      "heading": "Qual é a diferença entre os tamanhos",
+      "id": "composicao-fibras",
+      "heading": "Composição da fibra em cobertores queen e king",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Nos exemplos citados, Plumasul e Döhler apresentam king com 2,80 m na primeira medida e queen com 2,40 m; no catálogo Sultan, king aparece com 2,60 m x 2,40 m e queen com 2,40 m x 2,20 m. Nos modelos citados, as segundas medidas podem ser iguais ou diferir pouco.",
-          "basis": "reasoning",
-          "claim_ids": [
-            "clm_0e4444df0771",
-            "clm_09124b720915",
-            "clm_059fb9ffbb4e"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "A Döhler informa que o cobertor queen de 2,60 m x 2,40 m oferece ótima cobertura para camas Queen e que o cobertor king de 2,80 m x 2,40 m oferece ótima cobertura para camas King.",
+          "text": "No cobertor king, a Döhler declara 100% poliéster em microfibra flanelada. O cobertor queen de microfibra da Appel é 100% poliéster com gramatura de Flannel 180 g/m² e Sherpa 200 g/m². A Sultan informa, em seu catálogo, composição de 100% poliéster.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_0ba24704c19b",
-            "clm_77f3a22bc929"
+            "clm_2c30db1ba9f2",
+            "clm_056f6d216e8e",
+            "clm_80180cc12666"
           ]
         }
       ]
@@ -78,34 +58,29 @@
       "blocks": [
         {
           "kind": "table",
-          "caption": "Medidas de cobertor king e queen declaradas pelos fabricantes",
+          "caption": "Medidas de edredom queen e king declaradas por fabricantes (largura × comprimento)",
           "columns": [
-            "Tamanho",
-            "Largura × Comprimento",
-            "Indicado para"
+            "Fabricante",
+            "Queen",
+            "King"
           ],
           "rows": [
             {
               "cells": [
                 {
-                  "text": "King",
+                  "text": "Sultan",
+                  "claim_ids": []
+                },
+                {
+                  "text": "Segundo a Sultan, 2,40 m × 2,20 m",
                   "claim_ids": [
-                    "clm_0e4444df0771"
+                    "clm_059fb9ffbb4e"
                   ]
                 },
                 {
-                  "text": "2,80 m × 2,60 m (Plumasul); 2,80 m × 2,50 m (Döhler); 2,60 m × 2,40 m (Sultan); 2,20 m × 2,40 m (Corttex)",
+                  "text": "Segundo a Sultan, 2,60 m × 2,40 m",
                   "claim_ids": [
-                    "clm_0e4444df0771",
-                    "clm_09124b720915",
-                    "clm_059fb9ffbb4e",
-                    "clm_5178c03915c6"
-                  ]
-                },
-                {
-                  "text": "Segundo a Altenburg, cama king (1,93 m × 2,03 m)",
-                  "claim_ids": [
-                    "clm_21842d021187"
+                    "clm_059fb9ffbb4e"
                   ]
                 }
               ]
@@ -113,28 +88,79 @@
             {
               "cells": [
                 {
-                  "text": "Queen",
+                  "text": "Döhler",
+                  "claim_ids": []
+                },
+                {
+                  "text": "Segundo a Döhler, 2,40 m × 2,50 m",
+                  "claim_ids": [
+                    "clm_09124b720915"
+                  ]
+                },
+                {
+                  "text": "Segundo a Döhler, 2,80 m × 2,50 m",
+                  "claim_ids": [
+                    "clm_09124b720915"
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "text": "Plumasul",
+                  "claim_ids": []
+                },
+                {
+                  "text": "Segundo a Plumasul, 2,40 m × 2,60 m",
                   "claim_ids": [
                     "clm_0e4444df0771"
                   ]
                 },
                 {
-                  "text": "2,40 m × 2,60 m (Plumasul); 2,60 m × 2,40 m (Döhler); 2,30 m × 2,50 m (Appel edredom); 2,10 m × 2,30 m (Appel cobertor); 2,20 m × 2,40 m (Corttex)",
+                  "text": "Segundo a Plumasul, 2,80 m × 2,60 m",
                   "claim_ids": [
-                    "clm_0e4444df0771",
-                    "clm_0ba24704c19b",
-                    "clm_02318467d0b3",
-                    "clm_071641ac04ea",
-                    "clm_f3ca7da3c80e",
-                    "clm_3c1cc9ca9d3e"
+                    "clm_0e4444df0771"
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "text": "Atlântica",
+                  "claim_ids": []
+                },
+                {
+                  "text": "Segundo a Atlântica, 2,40 m × 2,60 m",
+                  "claim_ids": [
+                    "clm_bec8fa34b18f"
                   ]
                 },
                 {
-                  "text": "Segundo a Bouton, cama queen (1,58 m × 1,98 m); a Döhler apresenta cobertores queen como adequados para camas Queen",
+                  "text": "Segundo a Atlântica, 2,60 m × 2,80 m",
                   "claim_ids": [
-                    "clm_02c49e7e95af",
-                    "clm_0ba24704c19b",
-                    "clm_9fa82c497bbf"
+                    "clm_ff8b093d2f39"
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "text": "Corttex",
+                  "claim_ids": []
+                },
+                {
+                  "text": "Segundo a Corttex, 2,20 m × 2,40 m",
+                  "claim_ids": [
+                    "clm_a4cabdfbce8b"
+                  ]
+                },
+                {
+                  "text": "Segundo a Corttex, 2,40 m × 2,60 m",
+                  "claim_ids": [
+                    "clm_a4cabdfbce8b"
                   ]
                 }
               ]
@@ -143,13 +169,33 @@
         },
         {
           "kind": "paragraph",
-          "text": "Para uma cama queen, a Döhler apresenta cobertores queen como adequados, e a Appel lista um produto chamado Queen. Para uma cama king, a Döhler apresenta cobertores king como adequados.",
+          "text": "Para uma cama queen, a Bouton indica colchão de 1,58 m × 1,98 m com até 40 cm de altura. A Döhler informa edredom queen de 2,40 m × 2,50 m, e a Sultan informa cobertor queen de 2,40 m × 2,20 m.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_0ba24704c19b",
-            "clm_9fa82c497bbf",
-            "clm_3c1cc9ca9d3e",
-            "clm_77f3a22bc929"
+            "clm_02c49e7e95af",
+            "clm_09124b720915",
+            "clm_059fb9ffbb4e"
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Para uma cama king size, a Bouton indica colchão de 1,93 m × 2,03 m com até 40 cm de altura. A Altenburg afirma que seu edredom king é desenvolvido para camas king size. A Döhler informa edredom king de 2,80 m × 2,50 m, e a Sultan informa cobertor king de 2,60 m × 2,40 m.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_159b40723d5b",
+            "clm_00416520ba39",
+            "clm_09124b720915",
+            "clm_059fb9ffbb4e"
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Se você quer o produto maior entre os tamanhos queen e king, os dados mostram que o king é mais largo e tem comprimento igual ou maior: cobertores da Sultan e edredons da Döhler e Plumasul. A Sultan associa 2,60 m × 2,40 m ao king e 2,40 m × 2,20 m ao queen; a Döhler declara 2,80 m × 2,50 m para king e 2,40 m × 2,50 m para queen; a Plumasul informa 2,80 m × 2,60 m para king e 2,40 m × 2,60 m para queen.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_059fb9ffbb4e",
+            "clm_09124b720915",
+            "clm_0e4444df0771"
           ]
         }
       ]
@@ -157,18 +203,18 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261120T191451_autopilot_9b14+edit:20261120T191451_autopilot_9b14",
+    "run_id": "20261204T010436_autopilot_0637+editor:20261204T010808_cobertor-tamanho-king-ou-queen-qual-e-maior-autocorrecao_cfa5",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
     "review": {
       "answers_primary_query": "yes",
       "concrete_guidance": true,
-      "filler_ratio": 0.1111111111111111,
+      "filler_ratio": 0.2,
       "criteria": 4,
       "reader_fit": true,
       "quick_answer": true,
-      "rule_publishable": true
+      "rule_publishable": false
     }
   }
 }

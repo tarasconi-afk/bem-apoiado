@@ -1,0 +1,88 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos mostram, em exemplos de Sultan, Döhler e Plumasul, que os produtos King têm medidas maiores que os Queen e que certos produtos são apresentados para camas do tamanho correspondente. Porém, não sustentam a generalização “na maioria dos fabricantes”, nem estabelecem como regra geral que a escolha deve sempre seguir esse pareamento.",
+      "fix": "Nos exemplos citados, os cobertores King têm largura maior e comprimento igual ou maior que os Queen. Sultan, Döhler e Plumasul apresentam produtos associados a camas do tamanho correspondente; por isso, vale conferir as medidas do cobertor e da cama antes de escolher."
+    },
+    {
+      "ref": "medidas-king#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "composicao-fibras#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que a Sultan informa composição de 100% poliéster, mas não dizem que todos os seus cobertores têm essa composição. A frase generaliza a informação para os cobertores da marca.",
+      "fix": "A Sultan informa, em seu catálogo, composição de 100% poliéster."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r4",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos citados não dizem que o modelo Döhler de 2,40 m × 2,50 m é indicado para camas queen; eles mencionam outro produto, de 2,60 m × 2,40 m, e não há trecho citado da Atlântica afirmando que edredons queen cobrem bem camas queen.",
+      "fix": "Se sua cama é queen, considere que a Döhler declara que um cobertor de 2,60 m × 2,40 m oferece ótima cobertura para camas Queen e que outro modelo com essas medidas é ideal para camas Queen."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho da Döhler citado fala em 2,80 m × 2,40 m, não 2,80 m × 2,50 m. O trecho da Altenburg apenas menciona camas king size de 1,93 m × 2,03 m e que as laterais não fiquem curtas; não afirma que o edredom é desenvolvido especialmente para essas camas.",
+      "fix": "Se sua cama é king size, considere que a Döhler declara que um cobertor de 2,80 m × 2,40 m oferece ótima cobertura para camas King; a Altenburg menciona camas king size de 1,93 m × 2,03 m e a preocupação de que as laterais não fiquem curtas."
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos mostram, em exemplos de Sultan, Döhler e Plumasul, que os produtos King têm medidas maiores que os Queen e que certos produtos são apresentados para camas do tamanho correspondente. Porém, não sustentam a generalização “na maioria dos fabricantes”, nem estabelecem como regra geral que a escolha deve sempre seguir esse pareamento. Versão sustentável: Nos exemplos citados, os cobertores King têm largura maior e comprimento igual ou maior que os Queen. Sultan, Döhler e Plumasul apresentam produtos associados a camas do tamanho correspondente; por isso, vale conferir as medidas do cobertor e da cama antes de escolher."
+    },
+    {
+      "ref": "composicao-fibras#0",
+      "msg": "OVERSTATED. Os trechos sustentam que a Sultan informa composição de 100% poliéster, mas não dizem que todos os seus cobertores têm essa composição. A frase generaliza a informação para os cobertores da marca. Versão sustentável: A Sultan informa, em seu catálogo, composição de 100% poliéster."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "UNSUPPORTED. Os trechos citados não dizem que o modelo Döhler de 2,40 m × 2,50 m é indicado para camas queen; eles mencionam outro produto, de 2,60 m × 2,40 m, e não há trecho citado da Atlântica afirmando que edredons queen cobrem bem camas queen. Versão sustentável: Se sua cama é queen, considere que a Döhler declara que um cobertor de 2,60 m × 2,40 m oferece ótima cobertura para camas Queen e que outro modelo com essas medidas é ideal para camas Queen."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "UNSUPPORTED. O trecho da Döhler citado fala em 2,80 m × 2,40 m, não 2,80 m × 2,50 m. O trecho da Altenburg apenas menciona camas king size de 1,93 m × 2,03 m e que as laterais não fiquem curtas; não afirma que o edredom é desenvolvido especialmente para essas camas. Versão sustentável: Se sua cama é king size, considere que a Döhler declara que um cobertor de 2,80 m × 2,40 m oferece ótima cobertura para camas King; a Altenburg menciona camas king size de 1,93 m × 2,03 m e a preocupação de que as laterais não fiquem curtas."
+    }
+  ]
+}
