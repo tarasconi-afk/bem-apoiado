@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "altura-dimensoes#1.r2",
+      "problem": "A tabela atribui ao Realizações Hiper Soft de 14 cm as dimensões 40 × 60 cm, mas o trecho citado informa essas dimensões apenas para a versão de 12 cm.",
+      "fix": "Remover as dimensões da versão de 14 cm ou informar que 40 × 60 cm é a medida sustentada apenas para a versão de 12 cm."
+    }
+  ],
+  "usage": {
+    "input_tokens": 39672,
+    "output_tokens": 5907,
+    "calls": 3
+  }
+}

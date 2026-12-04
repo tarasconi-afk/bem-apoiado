@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "firmeza#0",
+      "problem": "A seção promete explicar o que significam os níveis de firmeza, mas o bloco apenas lista classificações e exemplos de modelos, sem explicar o significado de cada nível.",
+      "fix": "Mudar o título da seção para algo como \"Quais níveis de firmeza aparecem nos modelos citados\"."
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "altura-dimensoes#0",
+      "problem": "A seção promete orientar qual altura e tamanho padrão escolher, mas o bloco apenas informa as medidas encontradas nos modelos, sem orientar a escolha do tamanho padrão.",
+      "fix": "Mudar o título da seção para algo como \"Alturas e dimensões dos modelos citados\"."
+    }
+  ],
+  "usage": {
+    "input_tokens": 39540,
+    "output_tokens": 5263,
+    "calls": 3
+  }
+}

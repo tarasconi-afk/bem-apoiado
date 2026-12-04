@@ -1,0 +1,52 @@
+{
+  "slug": "como-escolher-travesseiro",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 309277,
+    "output_tokens": 64932,
+    "calls": 52
+  },
+  "credits": 21.021388320000003,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O título e a resposta curta prometem ensinar como escolher pela altura, firmeza e material, mas a página só orienta concretamente a escolha pela altura e apenas manda comparar os demais dados (verdict); Prometer apenas a comparação das alturas, níveis de firme"
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se prefere um travesseiro mais baixo, confira modelos de 12 cm, como o Probel Prosperidade e o Probel Realizações Hiper Soft.",
+      "Se prefere maior altura, confira modelos de 14 cm, como o Probel Zone e o Luuna Grid Tech.",
+      "Compare na ficha o material de enchimento: espuma, espuma viscoelástica, fibra siliconada, látex ou outros materiais declarados pelo fabricante.",
+      "Compare a firmeza informada: há exemplos extra macio, macio, médio e firme.",
+      "Confira as dimensões para verificar a compatibilidade com a fronha; os exemplos têm 40 × 60 cm ou 40 × 65 cm, e um modelo Probel é indicado para fronha de 50 × 70 cm.",
+      "Confira as instruções de lavagem e secagem, pois elas variam entre os modelos; alguns permitem lavagem a até 40 °C e secagem em tambor a até 60 °C, enquanto outros não podem ser lavados.",
+      "Confira o prazo de garantia na ficha; os exemplos informam 3 meses ou 90 dias.",
+      "Considere propriedades como hipoalergênico ou resistente a ácaros apenas como declarações do fabricante, não como certificações do Inmetro."
+    ],
+    "missing": [
+      "Para o leitor leigo: O título e a resposta curta prometem ensinar como escolher pela altura, firmeza e material, mas a página só orienta concretamente a escolha pela altura e apenas manda comparar os demais dados (verdict); Prometer apenas a comparação das alturas, níveis de firme",
+      "Uma regra relacionando a altura ideal à posição de dormir, largura dos ombros ou preferência de suporte.",
+      "Uma regra prática para escolher entre firmeza macia, média e firme conforme o perfil ou uso do comprador.",
+      "Mais fichas de fabricantes cruzando modelo, material, altura, firmeza e dimensões em uma única tabela.",
+      "Informação específica sobre o peso do travesseiro e o país de origem na ficha ou etiqueta.",
+      "Vida útil recomendada pelos fabricantes e condições detalhadas de cobertura da garantia."
+    ],
+    "publishable": false,
+    "summary": "Publicável: a página responde à dúvida com critérios concretos de compra, especialmente altura, firmeza, material, dimensões, cuidados e garantia. A resposta curta permite escolher entre opções de 12 cm e 14 cm, embora faltasse uma regra baseada na posição de dormir e uma orientação mais clara para escolher a firmeza.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título e a resposta curta prometem ensinar como escolher pela altura, firmeza e material, mas a página só orienta concretamente a escolha pela altura e apenas manda comparar os demais dados.",
+        "fix": "Prometer apenas a comparação das alturas, níveis de firmeza e materiais informados nas fichas, sem afirmar que a página ensina como escolher entre essas opções."
+      }
+    ]
+  }
+}
