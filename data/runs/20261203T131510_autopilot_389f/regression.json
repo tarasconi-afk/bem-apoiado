@@ -1,0 +1,65 @@
+{
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "edredom-dupla-face#1"
+    ],
+    "decision_criteria": [
+      "Escolha o tamanho correspondente à cama, mas confira as medidas exatas na ficha porque elas variam entre fabricantes.",
+      "Compare as medidas declaradas por diferentes fabricantes antes da compra, especialmente nos tamanhos casal, queen e king.",
+      "Confira a gramatura e a indicação térmica do fabricante; há modelos de 170 g/m² indicados para clima frio e de 130 g/m² indicados para todas as estações.",
+      "Se quiser identificar o enchimento, confira se a ficha declara o material, como poliéster ou microfibra.",
+      "Leia a composição na embalagem ou na ficha para verificar as fibras e os percentuais em massa.",
+      "Confira os símbolos de lavagem, secagem, alvejamento, passagem e limpeza a seco específicos do modelo.",
+      "Em modelos dupla face, compare as características de cada lado, como gramatura, textura e material."
+    ],
+    "missing": [
+      "Valores de gramatura que o fabricante recomenda especificamente para verão e inverno, ou uma tabela relacionando gramatura e nível de aquecimento.",
+      "Peso e medidas da embalagem declarados pelo fabricante.",
+      "Informação sobre como cada lado do edredom dupla face é identificado na própria peça ou na embalagem.",
+      "Uma explicação mais direta sobre como usar a gramatura para escolher entre modelos mais leves e mais quentes, quando o fabricante não indicar a estação de uso."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: responde à dúvida com regras práticas de tamanho, gramatura, composição e cuidados, e orienta o leitor sobre o que conferir na ficha do produto. Ela não cobre peso da embalagem, recomendações completas de verão e inverno nem a identificação dos lados do modelo dupla face, mas essas lacunas não impedem uma decisão básica de compra.",
+    "filler_ratio": 0.05,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha o tamanho do edredom conforme o tamanho da cama, mas confira as medidas exatas na ficha porque elas variam entre fabricantes.",
+      "Para solteiro, compare medidas como 1,50 m × 2,10 m, 1,60 m × 2,20 m e 1,80 m × 2,40 m; para casal, compare 2,00 m × 2,10 m e 2,20 m × 2,40 m.",
+      "Para queen e king, confira a tabela do fabricante, pois as medidas variam entre marcas e modelos.",
+      "Quanto maior a gramatura em g/m², mais denso, volumoso e quente tende a ser o edredom.",
+      "Confira na ficha o material do enchimento, como poliéster, microfibra ou plumas de ganso, e a composição do tecido externo.",
+      "Verifique na embalagem ou na ficha os nomes das fibras, seus percentuais e as dimensões de cada componente.",
+      "Confira os símbolos ou textos de conservação específicos do modelo antes da compra, especialmente instruções de lavagem, secagem, alvejamento, passagem e limpeza a seco.",
+      "No edredom dupla face, observe os materiais, as gramaturas e as características de cada lado, como Fleece de 180 g/m² e Sherpa de 200 g/m² no modelo citado."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Uma tabela consolidada do fabricante relacionando solteiro, casal, queen e king às medidas exatas de cada modelo.",
+      "Uma orientação do fabricante relacionando faixas de gramatura ao uso no verão e no inverno, com valores declarados.",
+      "O peso e as medidas da embalagem do edredom, quando essa informação for relevante para transporte ou armazenamento.",
+      "Informação do fabricante sobre como identificar na peça cada lado de um edredom dupla face, especialmente quando os lados têm gramaturas diferentes.",
+      "Uma resposta curta com pelo menos um exemplo numérico de medida ou gramatura para tornar a decisão imediata."
+    ],
+    "publishable": false,
+    "summary": "Publicável: a página dá critérios concretos para escolher tamanho, gramatura, enchimento, composição e cuidados, além de apresentar medidas comparativas de vários fabricantes. Ela leva o leitor à ficha do produto, mas a resposta curta é genérica e deveria incluir um exemplo numérico ou uma regra mais direta; também faltam dados de verão/inverno, embalagem e identificação dos lados da dupla face.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  },
+  "score_before": 4,
+  "score_after": 3
+}

@@ -5,7 +5,7 @@
   "title": "Lençol de malha ou de algodão: qual escolher",
   "description": "Compare composição, gramatura, contagem de fios, altura compatível com colchão, cuidados de lavagem e encolhimento entre lençol de malha e lençol de algodão.",
   "primary_query": "lençol de malha ou de algodão",
-  "updated_at": "2026-10-31",
+  "updated_at": "2026-12-03",
   "verdict": {
     "text": "Há produtos identificados como malha fio penteado 100% algodão, segundo a Altenburg. Se prefere algodão com contagem de fios declarada, confira percal ou cetim na ficha do produto. Para escolher a altura do lençol com elástico, meça seu colchão: a Altenburg lista malha Queen de 1,58 m × 1,98 m × 40 cm; para algodão, confira qual altura declarada corresponde ao seu.",
     "basis": "reasoning",
@@ -150,10 +150,10 @@
                   "claim_ids": []
                 },
                 {
-                  "text": "Segundo a Teka e a Appel, lavar com cores similares; evitar amaciante em excesso; usar sabão neutro",
+                  "text": "Segundo a Teka, lavar com cores similares e evitar amaciante em excesso; segundo a Appel, usar sabão neutro",
                   "claim_ids": [
                     "clm_0102678ce439",
-                    "clm_4b9aeb80f022",
+                    "clm_12c191e1c6a8",
                     "clm_2c618a1ff1dc"
                   ]
                 }
@@ -201,7 +201,7 @@
         },
         {
           "kind": "table",
-          "caption": "Altura compatível com colchão: malha vs. algodão (confira na ficha do produto)",
+          "caption": "Medidas e altura de lençol com elástico: malha vs. algodão (confira na ficha do produto)",
           "columns": [
             "Tamanho",
             "Lençol de malha (Altenburg)",
@@ -217,18 +217,16 @@
                   ]
                 },
                 {
-                  "text": "Segundo a Altenburg, 1,58 m × 1,98 m × 40 cm",
+                  "text": "1,58 m × 1,98 m × 40 cm",
                   "claim_ids": [
-                    "clm_31809dc35d6e",
-                    "clm_4c05e2ee082d"
+                    "clm_31809dc35d6e"
                   ]
                 },
                 {
-                  "text": "Segundo a Karsten, alturas de 30 cm ou 40 cm conforme modelo",
+                  "text": "Modelos Karsten citados: 30 cm ou 40 cm de altura",
                   "claim_ids": [
                     "clm_0105c7d61b30",
-                    "clm_5bb535e91d3d",
-                    "clm_b5191248892e"
+                    "clm_5bb535e91d3d"
                   ]
                 }
               ]
@@ -248,17 +246,17 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261031T011035_autopilot_3603",
+    "run_id": "20261031T011035_autopilot_3603+reaudit:20261203T131510_autopilot_389f",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
     "review": {
       "answers_primary_query": "partial",
       "concrete_guidance": true,
-      "reader_fit": true,
-      "quick_answer": true,
       "filler_ratio": 0,
       "criteria": 5,
+      "reader_fit": true,
+      "quick_answer": true,
       "rule_publishable": true
     }
   }
