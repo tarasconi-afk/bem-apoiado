@@ -1,0 +1,180 @@
+{
+  "findings": [
+    {
+      "ref": "altura-dimensoes#1.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "altura-dimensoes#1.r1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho que informa 40 × 60 cm é do modelo Probel Prosperidade, não do modelo Probel Nasa Paz citado na tabela. Para o Nasa Paz, o trecho citado informa apenas a altura de 12 cm.",
+      "fix": "Manter apenas “Altura (cm): Segundo a Probel, 12” para o Nasa Paz, ou citar uma evidência do próprio Nasa Paz que informe suas dimensões."
+    },
+    {
+      "ref": "altura-dimensoes#1.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "altura-dimensoes#1.r4",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "garantia-certificacoes#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "tipos-enchimento#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam “espuma”, mas não qualificam esse enchimento como “espuma comum”.",
+      "fix": "Fabricantes como Probel e Luuna oferecem diferentes materiais de enchimento: espuma, viscoelástico, fibra siliconada e látex Talalay."
+    },
+    {
+      "ref": "tipos-enchimento#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos são descrições dos fabricantes, mas o bloco apresenta as características do Zone e do Grid Tech como fatos, sem atribuí-las explicitamente à Probel e à Luuna. Além disso, “maior durabilidade e conforto” omite a comparação expressa pela Luuna: maior do que o látex comum.",
+      "fix": "Segundo a Probel, no Paz Viscoelástico D30 a espuma viscoelástica se adapta à anatomia da cabeça e da região cervical. Segundo a Probel, no Zone, a espuma de alta resiliência com gel oferece suporte duradouro e dissipa o calor. Segundo a Luuna, no Grid Tech, o material é fabricado por um processo especializado para obter textura mais suave e uniforme e oferece maior durabilidade e conforto do que o látex comum."
+    },
+    {
+      "ref": "altura-dimensoes#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "altura-dimensoes#1.r3",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos não informam que o modelo de 14 cm tem altura de 14 cm nem associam a ele as dimensões 40 × 60. O trecho com 40 × 60 refere-se ao modelo de 12 cm, enquanto o trecho do modelo de 14 cm informa apenas o tipo de enchimento.",
+      "fix": "Modelo Probel Realizações Hiper Soft Extra Macio (14 cm): o trecho citado informa enchimento de espuma. Em outro trecho, a Probel informa 40 × 60 cm para a versão de 12 cm."
+    },
+    {
+      "ref": "firmeza#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que os modelos D30 e D40 são classificados como firmes pela Probel, mas não dizem que essa classificação ocorre conforme a densidade da espuma.",
+      "fix": "Os exemplos citados mostram modelos classificados como extra macio, médio e firme, segundo a Probel e a Luuna. A Probel descreve os modelos D30 e D40 citados como firmes."
+    },
+    {
+      "ref": "firmeza#1.r0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A tabela apresenta a classificação como fato geral, embora o trecho citado seja uma declaração da Probel. Além disso, os trechos não sustentam que a classificação ocorre conforme material e densidade; eles apenas informam a firmeza e descrevem a espuma Hiper Soft como macia e de alta resiliência.",
+      "fix": "Segundo a Probel, o modelo Realizações Hiper Soft é classificado como extra macio; sua espuma Hiper Soft é descrita como macia e de alta resiliência."
+    },
+    {
+      "ref": "firmeza#1.r1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A classificação 'Macio' é apresentada sem atribuição, embora a evidência venha da Probel. O trecho citado informa apenas que o tipo de enchimento é espuma e não sustenta que a classificação decorra de material e densidade.",
+      "fix": "Segundo a Probel, o modelo Prosperidade tem enchimento de espuma. Se a classificação 'Macio' for mantida, ela deve ser atribuída à Probel, sem afirmar que decorre do material e da densidade."
+    },
+    {
+      "ref": "firmeza#1.r2",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A tabela apresenta 'Médio' como classificação geral do modelo, mas o trecho é uma declaração da Luuna e deveria ser atribuído a ela. Também não há evidência citada de que a classificação decorra do material e da densidade.",
+      "fix": "Segundo a Luuna, o modelo Grid Tech tem firmeza média."
+    },
+    {
+      "ref": "firmeza#1.r3",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A tabela apresenta 'Firme' como classificação geral, embora os trechos sejam declarações da Probel. Eles sustentam a firmeza dos dois modelos, mas não dizem que a classificação ocorre conforme material e densidade.",
+      "fix": "Segundo a Probel, os modelos Paz Viscoelástico D30 e Zone Espuma HR Gel D40 têm nível de firmeza firme."
+    },
+    {
+      "ref": "etiqueta-ficha#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "etiqueta-ficha#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "garantia-certificacoes#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam apenas alguns dados de altura, enchimento e firmeza da Probel e instruções de cuidado de um modelo da Ortobom. Não sustentam que esses dados estejam informados para cada modelo, que os cuidados variem conforme o material, nem a recomendação sobre prazo de garantia.",
+      "fix": "Para escolher, compare os dados de altura, tipo de enchimento e firmeza disponíveis nas fichas dos modelos citados. Consulte também as instruções de cuidado do modelo, como as instruções da Ortobom que permitem lavagem a até 40 °C e secagem em tambor a até 60 °C."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "As alturas de 12 cm e 14 cm estão nos trechos, e a comparação de altura decorre diretamente delas. Porém, nenhum trecho citado informa tipo de enchimento, nível de firmeza ou instruções de lavagem específicas para esses modelos, nem sustenta a afirmação de que esses dados devem ser conferidos na ficha técnica.",
+      "fix": "Se você prefere um travesseiro mais baixo, o Probel Prosperidade, com 12 cm, é uma opção. Se quer maior altura, o Probel Zone e o Luuna Grid Tech, ambos com 14 cm, são alternativas."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam dimensões de um modelo Probel, a firmeza de outro modelo Probel e instruções de cuidado de um modelo Ortobom. Não sustentam o tipo de enchimento, o prazo de garantia, nem que todos os dados listados estejam disponíveis na ficha técnica ou etiqueta dos produtos citados. O trecho do Inmetro apenas afirma que travesseiros devem atender ao regulamento técnico mencionado.",
+      "fix": "Antes de comprar, confira nas fontes do produto as dimensões, a firmeza e as instruções de cuidado quando informadas. Nos trechos citados, há dimensões e firmeza da Probel e instruções de cuidado da Ortobom."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "altura-dimensoes#1.r1",
+      "msg": "MISATTRIBUTED. O trecho que informa 40 × 60 cm é do modelo Probel Prosperidade, não do modelo Probel Nasa Paz citado na tabela. Para o Nasa Paz, o trecho citado informa apenas a altura de 12 cm. Versão sustentável: Manter apenas “Altura (cm): Segundo a Probel, 12” para o Nasa Paz, ou citar uma evidência do próprio Nasa Paz que informe suas dimensões."
+    },
+    {
+      "ref": "tipos-enchimento#0",
+      "msg": "OVERSTATED. Os trechos sustentam “espuma”, mas não qualificam esse enchimento como “espuma comum”. Versão sustentável: Fabricantes como Probel e Luuna oferecem diferentes materiais de enchimento: espuma, viscoelástico, fibra siliconada e látex Talalay."
+    },
+    {
+      "ref": "tipos-enchimento#1",
+      "msg": "MISATTRIBUTED. Os trechos são descrições dos fabricantes, mas o bloco apresenta as características do Zone e do Grid Tech como fatos, sem atribuí-las explicitamente à Probel e à Luuna. Além disso, “maior durabilidade e conforto” omite a comparação expressa pela Luuna: maior do que o látex comum. Versão sustentável: Segundo a Probel, no Paz Viscoelástico D30 a espuma viscoelástica se adapta à anatomia da cabeça e da região cervical. Segundo a Probel, no Zone, a espuma de alta resiliência com gel oferece suporte duradouro e dissipa o calor. Segundo a Luuna, no Grid Tech, o material é fabricado por um processo especializado para obter textura mais suave e uniforme e oferece maior durabilidade e conforto do que o látex comum."
+    },
+    {
+      "ref": "altura-dimensoes#1.r3",
+      "msg": "UNSUPPORTED. Os trechos não informam que o modelo de 14 cm tem altura de 14 cm nem associam a ele as dimensões 40 × 60. O trecho com 40 × 60 refere-se ao modelo de 12 cm, enquanto o trecho do modelo de 14 cm informa apenas o tipo de enchimento. Versão sustentável: Modelo Probel Realizações Hiper Soft Extra Macio (14 cm): o trecho citado informa enchimento de espuma. Em outro trecho, a Probel informa 40 × 60 cm para a versão de 12 cm."
+    },
+    {
+      "ref": "firmeza#0",
+      "msg": "OVERSTATED. Os trechos sustentam que os modelos D30 e D40 são classificados como firmes pela Probel, mas não dizem que essa classificação ocorre conforme a densidade da espuma. Versão sustentável: Os exemplos citados mostram modelos classificados como extra macio, médio e firme, segundo a Probel e a Luuna. A Probel descreve os modelos D30 e D40 citados como firmes."
+    },
+    {
+      "ref": "firmeza#1.r0",
+      "msg": "MISATTRIBUTED. A tabela apresenta a classificação como fato geral, embora o trecho citado seja uma declaração da Probel. Além disso, os trechos não sustentam que a classificação ocorre conforme material e densidade; eles apenas informam a firmeza e descrevem a espuma Hiper Soft como macia e de alta resiliência. Versão sustentável: Segundo a Probel, o modelo Realizações Hiper Soft é classificado como extra macio; sua espuma Hiper Soft é descrita como macia e de alta resiliência."
+    },
+    {
+      "ref": "firmeza#1.r1",
+      "msg": "MISATTRIBUTED. A classificação 'Macio' é apresentada sem atribuição, embora a evidência venha da Probel. O trecho citado informa apenas que o tipo de enchimento é espuma e não sustenta que a classificação decorra de material e densidade. Versão sustentável: Segundo a Probel, o modelo Prosperidade tem enchimento de espuma. Se a classificação 'Macio' for mantida, ela deve ser atribuída à Probel, sem afirmar que decorre do material e da densidade."
+    },
+    {
+      "ref": "firmeza#1.r2",
+      "msg": "MISATTRIBUTED. A tabela apresenta 'Médio' como classificação geral do modelo, mas o trecho é uma declaração da Luuna e deveria ser atribuído a ela. Também não há evidência citada de que a classificação decorra do material e da densidade. Versão sustentável: Segundo a Luuna, o modelo Grid Tech tem firmeza média."
+    },
+    {
+      "ref": "firmeza#1.r3",
+      "msg": "MISATTRIBUTED. A tabela apresenta 'Firme' como classificação geral, embora os trechos sejam declarações da Probel. Eles sustentam a firmeza dos dois modelos, mas não dizem que a classificação ocorre conforme material e densidade. Versão sustentável: Segundo a Probel, os modelos Paz Viscoelástico D30 e Zone Espuma HR Gel D40 têm nível de firmeza firme."
+    },
+    {
+      "ref": "como-decidir#0",
+      "msg": "OVERSTATED. Os trechos sustentam apenas alguns dados de altura, enchimento e firmeza da Probel e instruções de cuidado de um modelo da Ortobom. Não sustentam que esses dados estejam informados para cada modelo, que os cuidados variem conforme o material, nem a recomendação sobre prazo de garantia. Versão sustentável: Para escolher, compare os dados de altura, tipo de enchimento e firmeza disponíveis nas fichas dos modelos citados. Consulte também as instruções de cuidado do modelo, como as instruções da Ortobom que permitem lavagem a até 40 °C e secagem em tambor a até 60 °C."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "UNSUPPORTED. As alturas de 12 cm e 14 cm estão nos trechos, e a comparação de altura decorre diretamente delas. Porém, nenhum trecho citado informa tipo de enchimento, nível de firmeza ou instruções de lavagem específicas para esses modelos, nem sustenta a afirmação de que esses dados devem ser conferidos na ficha técnica. Versão sustentável: Se você prefere um travesseiro mais baixo, o Probel Prosperidade, com 12 cm, é uma opção. Se quer maior altura, o Probel Zone e o Luuna Grid Tech, ambos com 14 cm, são alternativas."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "OVERSTATED. Os trechos sustentam dimensões de um modelo Probel, a firmeza de outro modelo Probel e instruções de cuidado de um modelo Ortobom. Não sustentam o tipo de enchimento, o prazo de garantia, nem que todos os dados listados estejam disponíveis na ficha técnica ou etiqueta dos produtos citados. O trecho do Inmetro apenas afirma que travesseiros devem atender ao regulamento técnico mencionado. Versão sustentável: Antes de comprar, confira nas fontes do produto as dimensões, a firmeza e as instruções de cuidado quando informadas. Nos trechos citados, há dimensões e firmeza da Probel e instruções de cuidado da Ortobom."
+    }
+  ]
+}

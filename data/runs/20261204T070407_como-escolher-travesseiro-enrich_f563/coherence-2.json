@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "O título e a resposta curta prometem ensinar como escolher pela altura, firmeza e material, mas a página só orienta concretamente a escolha pela altura e apenas manda comparar os demais dados.",
+      "fix": "Prometer apenas a comparação das alturas, níveis de firmeza e materiais informados nas fichas, sem afirmar que a página ensina como escolher entre essas opções."
+    }
+  ],
+  "usage": {
+    "input_tokens": 31732,
+    "output_tokens": 5443,
+    "calls": 2
+  }
+}
