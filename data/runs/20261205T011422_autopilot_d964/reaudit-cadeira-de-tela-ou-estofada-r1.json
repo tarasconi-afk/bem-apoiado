@@ -1,0 +1,68 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Escolha uma cadeira de tela quando priorizar ventilação em usos prolongados; considere uma cadeira estofada quando quiser espuma e opções de revestimento. Confira na ficha técnica o material e, se informado, a densidade da espuma; para uso diário de 8 horas, a Flexform indica verificar a faixa de 45 a 55 kg/m³.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_4f59795df3d3",
+        "clm_b8de95003ec1",
+        "clm_338d4e70e583"
+      ]
+    },
+    {
+      "ref": "identificar-no-anuncio#0",
+      "action": "replace",
+      "text": "Segundo a moveis-schuster, o código 118.106.06 corresponde a uma cadeira com assento estofado e encosto em tela, enquanto o código 118.106.03 corresponde a uma cadeira com assento e encosto em tela natural. Verifique qual configuração está indicada para o produto.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_615d8c7804b3"
+      ]
+    },
+    {
+      "ref": "especificacoes-estofada#1",
+      "action": "replace",
+      "text": "Segundo a Flexform, se a ficha técnica declarar a densidade da espuma, verifique se ela está na faixa de 45 a 55 kg/m³ para uso diário de 8 horas.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_338d4e70e583"
+      ]
+    },
+    {
+      "ref": "regulagens-oferecidas#0",
+      "action": "replace",
+      "text": "A Flexform lista como regulagens relevantes a altura do assento por pistão a gás, o apoio lombar ajustável em altura, a profundidade do assento, a inclinação do encosto e o apoio de braços ajustável. Confira essas regulagens na ficha técnica do modelo específico que você está comprando.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_53bde72caca1"
+      ]
+    },
+    {
+      "ref": "como-decidir#0",
+      "action": "replace",
+      "text": "Se você prioriza ventilação em uso prolongado, verifique se a cadeira tem encosto ou assento em tela. A ThunderX3 descreve a Yama3 como tendo material de malha respirável; ao avaliar uma cadeira de tela, a ergocadeiras recomenda conferir se a tensão é uniforme em toda a superfície.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_4f59795df3d3",
+        "clm_0d08f45d350c"
+      ]
+    },
+    {
+      "ref": "como-decidir#1",
+      "action": "replace",
+      "text": "Se você prioriza sensação de acolchoamento e opções de revestimento, escolha uma cadeira estofada. Segundo a Funcional, um assento estofado pode ter espuma de alta resiliência e diversas opções de revestimento. Para uso diário de 8 horas, segundo a Flexform, verifique na ficha técnica se a densidade da espuma está entre 45 e 55 kg/m³.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_b8de95003ec1",
+        "clm_338d4e70e583"
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "regulagens-oferecidas#0",
+      "msg": "UNSUPPORTED. O trecho sustenta a lista de regulagens atribuída à Flexform, mas não diz para conferir essas regulagens na ficha técnica do modelo específico comprado. Versão sustentável: A Flexform lista como regulagens que determinam ergonomia verificável a altura do assento por pistão a gás, o apoio lombar ajustável em altura, a profundidade do assento, a inclinação do encosto e o apoio de braços ajustável."
+    }
+  ]
+}
