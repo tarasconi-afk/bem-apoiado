@@ -1,0 +1,42 @@
+{
+  "patches": [
+    {
+      "ref": "o-que-fabricantes-declaram#1",
+      "action": "replace",
+      "text": "Appel declara que o algodão egípcio tem filamentos mais longos que o comum, gera fio mais uniforme com menos pontas soltas e felpa que resiste melhor às lavagens, garantindo maciez e durabilidade superiores. A Karsten declara que as fibras longas impedem formação de bolinhas, o toque é mais macio e confortável, e que a fibra tem propriedades hipoalergênicas e altamente respiráveis; o Inmetro não avalia essa propriedade.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_fb3c245b3322",
+        "clm_f16fb4e0ab6b",
+        "clm_fc5990575d4d",
+        "clm_3b58b95388a9"
+      ]
+    },
+    {
+      "ref": "cuidados-conservacao#1",
+      "action": "replace",
+      "text": "Na Toalha de Banho Mêmphis da Appel, a orientação é lavar na máquina a até 30°C, sem alvejante e separada de peças escuras; secar no varal, sem secadora; e passar com ferro a até 110°C, evitando vapor. No Jogo de Cama Nanda da Karsten, a orientação é lavar a 40°C, não alvejar, secar em tambor a no máximo 60°C, passar a no máximo 150°C e não lavar a seco. No Jogo de Cama Ventura, a Karsten recomenda lavar tipos de tecidos distintos separadamente, não misturar cores claras e escuras, usar ciclo leve e enxaguar com bastante água.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_884a9d07abf8",
+        "clm_d2d1eb455827",
+        "clm_2a0adc0fd772",
+        "clm_2b409ba6d37e"
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "cuidados-conservacao#1",
+      "msg": "parágrafo com 97 palavras; encurte para no máximo 70."
+    },
+    {
+      "ref": "o-que-fabricantes-declaram#1",
+      "msg": "repete o bloco o-que-fabricantes-declaram#0 (100% das palavras): corte este bloco ou diga só o que ele acrescenta."
+    },
+    {
+      "ref": "cuidados-conservacao#1",
+      "msg": "repete o bloco cuidados-conservacao#0 (100% das palavras): corte este bloco ou diga só o que ele acrescenta."
+    }
+  ]
+}
