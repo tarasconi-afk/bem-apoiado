@@ -22,26 +22,27 @@ describe('título/descrição pelo Search Console: escolha', () => {
   const s = snap([
     row('a', 'nm', 236, 0, 9.8), row('a', 'o que significa nm', 600, 1, 5),
     row('b', 'b busca', 150, 0, 4), // elegível, menos impressões
-    row('c', 'c busca', 19, 0, 3), // abaixo de 20 impressões
+    row('c', 'c busca', 49, 0, 3), // abaixo de 50 impressões
     row('d', 'd busca', 500, 1, 24), // posição > 20
     row('e', 'e busca', 300, 3, 5), // CTR = 1%
     row('f', 'f busca', 900, 0, 2), // rascunho
   ]);
   const pages = ['a', 'b', 'c', 'd', 'e'].map((x) => page(x)).concat(page('f', 'draft'));
 
-  it('pega a de mais impressões entre ≥20 impressões, posição ≤20 e CTR <1%, só no ar', () => {
+  it('pega a de mais impressões entre ≥50 impressões, posição ≤20 e CTR <1%, só no ar', () => {
     expect(pickSnippetPage(s, pages, {}, new Set(), NOW)?.page.slug).toBe('a');
   });
   it('pula página com resultado pendente no quadro', () => {
     expect(pickSnippetPage(s, pages, {}, new Set(['a']), NOW)?.page.slug).toBe('b');
   });
-  it('espera 14 dias depois da última reescrita da mesma página', () => {
+  it('espera 28 dias depois da última reescrita da mesma página', () => {
     const log = (at: string): SnippetLog => ({ a: { at, run_id: 'r', period: '', before: { title: '', description: '', impressions: 0, clicks: 0, ctr: 0, position: 0 }, after: { title: '', description: '' } } });
     expect(pickSnippetPage(s, pages, log('2026-11-01T00:00:00Z'), new Set(), NOW)?.page.slug).toBe('b');
-    expect(pickSnippetPage(s, pages, log('2026-10-28T00:00:00Z'), new Set(), NOW)?.page.slug).toBe('a');
+    expect(pickSnippetPage(s, pages, log('2026-10-28T00:00:00Z'), new Set(), NOW)?.page.slug).toBe('b');
+    expect(pickSnippetPage(s, pages, log('2026-10-14T00:00:00Z'), new Set(), NOW)?.page.slug).toBe('a');
   });
   it('nada elegível = nada', () => {
-    expect(pickSnippetPage(snap([row('c', 'c', 19, 0, 3)]), pages, {}, new Set(), NOW)).toBeNull();
+    expect(pickSnippetPage(snap([row('c', 'c', 49, 0, 3)]), pages, {}, new Set(), NOW)).toBeNull();
   });
 });
 

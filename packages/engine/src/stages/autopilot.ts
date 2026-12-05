@@ -767,7 +767,7 @@ export async function runCycle(runId: string): Promise<CycleResult> {
   // inteiro às 4h de 05/11) e a página ficou sem orçamento ou parou no meio da redação.
   const m1 = await maintainProducts(runId, steps);
   const m5 = await maintainGsc(steps);
-  // Título/descrição de página no topo do Google com pouco clique (< 1 crédito; 1 página por ciclo, 14 dias por página).
+  // Título/descrição de página no topo do Google com pouco clique (< 1 crédito; 1 página por ciclo, 28 dias por página).
   const m5b = await maintainSnippet(runId, steps);
   const m6 = await maintainIdeas(steps);
   const m7 = await maintainLinks(steps);

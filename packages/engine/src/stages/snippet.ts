@@ -13,14 +13,18 @@ import { descriptionNumbers } from './page.ts';
 // o título não repete a pergunta que o leitor digitou nem diz o que a página entrega. Uma chamada barata reescreve SÓ
 // título e descrição, com as buscas reais da página. Sem fato novo, sem número que a página não tenha. Sai como mudança
 // de texto no resultado do ciclo, para o editor aprovar (cartão mostra "Título"/"Descrição" antes → depois).
-// No máximo 1 página por ciclo e 1 vez a cada 14 dias por página; o registro guarda os números de antes para medir.
+// No máximo 1 página por ciclo e 1 vez a cada 28 dias por página; o registro guarda os números de antes para medir.
+// 05/12: eram 14 dias e 20 impressões. O retrato cobre 4 semanas, então 14 dias depois metade dos dados ainda era do
+// título antigo e o passo reescrevia de novo antes de o novo ser medido (colchao-para-casal-com-pesos-diferentes teve
+// o título trocado 4 vezes em 3 semanas, com 30 impressões). Com 28 dias o retrato inteiro é do título atual; com 50
+// impressões, 0 clique já diz alguma coisa.
 
 // 12/11: limiares do BA enquanto o site é novo (a página com mais impressões tinha 32, posição 13); com 100/10 o passo
 // nunca rodaria por meses.
-export const SNIPPET_MIN_IMPRESSIONS = 20;
+export const SNIPPET_MIN_IMPRESSIONS = 50;
 export const SNIPPET_MAX_POSITION = 20;
 export const SNIPPET_MAX_CTR = 0.01;
-export const SNIPPET_INTERVAL_DAYS = 14;
+export const SNIPPET_INTERVAL_DAYS = 28;
 export const SNIPPET_MIN_CREDITS = 2;
 export const SNIPPET_STATE = 'snippet-gsc.json';
 const TITLE = PageSpec.shape.title;
@@ -137,7 +141,7 @@ export async function maintainSnippet(runId: string, steps: string[], deps: Snip
     steps.push(`título/descrição de ${page.slug}: adiado (orçamento do ciclo)`);
     return false;
   }
-  // Marca a tentativa antes da chamada: falha ou proposta recusada também esperam 14 dias.
+  // Marca a tentativa antes da chamada: falha ou proposta recusada também esperam 28 dias.
   const now = deps.now ?? new Date();
   const entry: SnippetEntry = { at: now.toISOString(), run_id: runId, period: `${snap.start}..${snap.end}`, before: { title: page.title, description: page.description, impressions: stats.impressions, clicks: stats.clicks, ctr: stats.ctr, position: stats.position }, after: { title: page.title, description: page.description } };
   writeState(SNIPPET_STATE, { ...log, [page.slug]: entry });
