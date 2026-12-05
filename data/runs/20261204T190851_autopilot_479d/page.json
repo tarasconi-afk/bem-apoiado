@@ -1,0 +1,39 @@
+{
+  "slug": "suporte-para-notebook-com-cooler-qual-escolher",
+  "status": "PASS",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 128845,
+    "output_tokens": 27195,
+    "calls": 54
+  },
+  "credits": 13.43711831999999,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se o notebook tem entre 9 e 17 polegadas, procure um modelo cuja ficha declare essa faixa de compatibilidade.",
+      "Se você precisa alimentar o cooler e ainda conectar periféricos, confira quantas portas USB o suporte oferece: o AC327 declara duas portas USB.",
+      "Se precisa de mais conexões USB-A, confira um modelo com hub de quatro portas, como o Targus AWE81US citado na página.",
+      "Confira a rotação declarada do cooler quando esse dado for importante; o AC327 informa 1400 rpm.",
+      "Verifique o tipo de conexão antes da compra: o GRIZEL utiliza conexões Molex de 4 e 3 pinos, que podem não atender ao uso pretendido."
+    ],
+    "missing": [
+      "Tabela relacionando cada modelo à faixa exata de tamanho do notebook compatível.",
+      "Informações sobre altura, ângulos de inclinação, estabilidade e conforto de uso de cada suporte.",
+      "Número de ventoinhas, fluxo de ar e nível de ruído declarados pelos fabricantes.",
+      "Peso e medidas do suporte aberto e fechado.",
+      "Indicação mais clara de qual modelo atende a notebook pesado, uso prolongado ou necessidade de maior ergonomia.",
+      "Esclarecimento sobre o significado e a compatibilidade das conexões USB-A e Molex para o comprador leigo."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável porque oferece uma regra prática: conferir o tamanho compatível do notebook e as portas ou conexões necessárias, com exemplos concretos de faixa de tela, USB e rotação. Ela poderia orientar melhor a escolha ao comparar ergonomia, estabilidade, ruído, fluxo de ar e medidas dos modelos.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}

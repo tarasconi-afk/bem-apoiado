@@ -1,0 +1,102 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam compatibilidade de 9 a 17 polegadas e compatibilidade de até 17 polegadas, mas não identificam esses produtos como sendo o LUIGIA. Além disso, dizer que qualquer notebook de até 17 polegadas é atendido excede o trecho que limita a faixa a 9–17 polegadas.",
+      "fix": "A escolha depende do tamanho do notebook e das portas USB, segundo as informações citadas. A Multilaser declara compatibilidade de 9 a 17 polegadas para um de seus produtos e de até 17 polegadas para outro; o AC327 tem duas portas USB para alimentação e conexão de outros dispositivos, e o Targus AWE81US é descrito com hub de quatro portas USB-A."
+    },
+    {
+      "ref": "compatibilidade-tamanho#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam as faixas de 9 a 17 polegadas e de até 17 polegadas, mas não mostram quais delas correspondem aos modelos LUIGIA, ZELDA, INGVAR e LOTHAIRE. O trecho do Targus apenas identifica o produto como de 16 polegadas; não afirma literalmente que essa seja sua compatibilidade.",
+      "fix": "A Multilaser cita produtos compatíveis com notebooks de 9 a 17 polegadas e produtos compatíveis com notebooks de até 17 polegadas. Em sua página, também aparece o produto “Cooler Plano para Notebooks 16'' Targus - AWE69US”."
+    },
+    {
+      "ref": "alimentacao-usb#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que o AC327 tem cabo USB 2.0 com malha de nylon e duas portas USB, e que o AWE81US tem hub com quatro portas USB-A. Porém, o trecho \"Conexão USB 5Vdc\" não identifica os modelos LUIGIA, ZELDA, QUAN, INGVAR e LOTHAIRE nem demonstra que todos eles usam essa conexão.",
+      "fix": "Mantenha as afirmações sobre o AC327 e o AWE81US. Para a parte intermediária, escreva apenas: \"O catálogo da Multilaser menciona conexão USB 5Vdc\"; ou acrescente evidência que associe explicitamente essa especificação a cada um dos modelos listados."
+    },
+    {
+      "ref": "velocidade-ruido#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho sustenta que o AC327 tem velocidade de cooler de 1400 rpm, mas não sustenta a afirmação geral de que os fabricantes não informaram o nível de ruído em dB nas fichas técnicas consultadas.",
+      "fix": "No trecho citado da página da Multilaser, consta que a velocidade do cooler é de 1400 rpm; o trecho não informa nível de ruído em dB."
+    },
+    {
+      "ref": "medidas-peso#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado sustenta apenas que o tamanho do cooler é de 125 mm. Não informa que as fichas técnicas não apresentaram o peso total nem as medidas de altura e profundidade, abertas ou dobradas.",
+      "fix": "No AC327 da Multilaser, o tamanho do cooler é de 125 mm. Com o trecho citado, não é possível concluir se o peso total ou as medidas de altura e profundidade foram informados."
+    },
+    {
+      "ref": "conexoes-especiais#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho citado sustenta apenas a informação de conexão Molex de 4 e 3 pinos. Ele não menciona o modelo GRIZEL, os demais modelos, conexões USB ou USB 5Vdc, nem a seção de alimentação; portanto, essas afirmações são atribuídas à Multilaser sem que o trecho apresentado as contenha.",
+      "fix": "No trecho citado, a Multilaser informa: “Conexão Molex 4 Pinos e 3 Pinos”."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A compatibilidade de 9 a 17 polegadas aparece no trecho como declaração da Multilaser, mas o bloco a apresenta como fato geral sem atribuí-la à marca. Além disso, o trecho citado não identifica explicitamente o modelo LUIGIA.",
+      "fix": "Segundo a Multilaser, há compatibilidade com notebooks de 9 a 17 polegadas; confirme na ficha se essa especificação se aplica ao LUIGIA."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A compatibilidade com notebooks de até 17 polegadas é uma declaração da Multilaser, mas o bloco a apresenta como fato geral sem atribuição. O trecho citado também não identifica explicitamente os modelos ZELDA, INGVAR ou LOTHAIRE.",
+      "fix": "Segundo a Multilaser, há compatibilidade com notebooks de até 17 polegadas; confirme na ficha de cada modelo se essa especificação se aplica ao ZELDA, ao INGVAR ou ao LOTHAIRE."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A existência de duas portas USB para alimentação e conexão de outros dispositivos é uma declaração da Multilaser, mas o bloco a apresenta como fato geral sem atribuí-la à marca.",
+      "fix": "Segundo a Multilaser, o modelo AC327 tem duas portas USB para alimentação e conexão de outros dispositivos; confirme esse recurso na ficha."
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "UNSUPPORTED. Os trechos sustentam compatibilidade de 9 a 17 polegadas e compatibilidade de até 17 polegadas, mas não identificam esses produtos como sendo o LUIGIA. Além disso, dizer que qualquer notebook de até 17 polegadas é atendido excede o trecho que limita a faixa a 9–17 polegadas. Versão sustentável: A escolha depende do tamanho do notebook e das portas USB, segundo as informações citadas. A Multilaser declara compatibilidade de 9 a 17 polegadas para um de seus produtos e de até 17 polegadas para outro; o AC327 tem duas portas USB para alimentação e conexão de outros dispositivos, e o Targus AWE81US é descrito com hub de quatro portas USB-A."
+    },
+    {
+      "ref": "compatibilidade-tamanho#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam as faixas de 9 a 17 polegadas e de até 17 polegadas, mas não mostram quais delas correspondem aos modelos LUIGIA, ZELDA, INGVAR e LOTHAIRE. O trecho do Targus apenas identifica o produto como de 16 polegadas; não afirma literalmente que essa seja sua compatibilidade. Versão sustentável: A Multilaser cita produtos compatíveis com notebooks de 9 a 17 polegadas e produtos compatíveis com notebooks de até 17 polegadas. Em sua página, também aparece o produto “Cooler Plano para Notebooks 16'' Targus - AWE69US”."
+    },
+    {
+      "ref": "alimentacao-usb#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam que o AC327 tem cabo USB 2.0 com malha de nylon e duas portas USB, e que o AWE81US tem hub com quatro portas USB-A. Porém, o trecho \"Conexão USB 5Vdc\" não identifica os modelos LUIGIA, ZELDA, QUAN, INGVAR e LOTHAIRE nem demonstra que todos eles usam essa conexão. Versão sustentável: Mantenha as afirmações sobre o AC327 e o AWE81US. Para a parte intermediária, escreva apenas: \"O catálogo da Multilaser menciona conexão USB 5Vdc\"; ou acrescente evidência que associe explicitamente essa especificação a cada um dos modelos listados."
+    },
+    {
+      "ref": "velocidade-ruido#0",
+      "msg": "UNSUPPORTED. O trecho sustenta que o AC327 tem velocidade de cooler de 1400 rpm, mas não sustenta a afirmação geral de que os fabricantes não informaram o nível de ruído em dB nas fichas técnicas consultadas. Versão sustentável: No trecho citado da página da Multilaser, consta que a velocidade do cooler é de 1400 rpm; o trecho não informa nível de ruído em dB."
+    },
+    {
+      "ref": "medidas-peso#0",
+      "msg": "UNSUPPORTED. O trecho citado sustenta apenas que o tamanho do cooler é de 125 mm. Não informa que as fichas técnicas não apresentaram o peso total nem as medidas de altura e profundidade, abertas ou dobradas. Versão sustentável: No AC327 da Multilaser, o tamanho do cooler é de 125 mm. Com o trecho citado, não é possível concluir se o peso total ou as medidas de altura e profundidade foram informados."
+    },
+    {
+      "ref": "conexoes-especiais#0",
+      "msg": "MISATTRIBUTED. O trecho citado sustenta apenas a informação de conexão Molex de 4 e 3 pinos. Ele não menciona o modelo GRIZEL, os demais modelos, conexões USB ou USB 5Vdc, nem a seção de alimentação; portanto, essas afirmações são atribuídas à Multilaser sem que o trecho apresentado as contenha. Versão sustentável: No trecho citado, a Multilaser informa: “Conexão Molex 4 Pinos e 3 Pinos”."
+    },
+    {
+      "ref": "como-decidir#0",
+      "msg": "MISATTRIBUTED. A compatibilidade de 9 a 17 polegadas aparece no trecho como declaração da Multilaser, mas o bloco a apresenta como fato geral sem atribuí-la à marca. Além disso, o trecho citado não identifica explicitamente o modelo LUIGIA. Versão sustentável: Segundo a Multilaser, há compatibilidade com notebooks de 9 a 17 polegadas; confirme na ficha se essa especificação se aplica ao LUIGIA."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "MISATTRIBUTED. A compatibilidade com notebooks de até 17 polegadas é uma declaração da Multilaser, mas o bloco a apresenta como fato geral sem atribuição. O trecho citado também não identifica explicitamente os modelos ZELDA, INGVAR ou LOTHAIRE. Versão sustentável: Segundo a Multilaser, há compatibilidade com notebooks de até 17 polegadas; confirme na ficha de cada modelo se essa especificação se aplica ao ZELDA, ao INGVAR ou ao LOTHAIRE."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "MISATTRIBUTED. A existência de duas portas USB para alimentação e conexão de outros dispositivos é uma declaração da Multilaser, mas o bloco a apresenta como fato geral sem atribuí-la à marca. Versão sustentável: Segundo a Multilaser, o modelo AC327 tem duas portas USB para alimentação e conexão de outros dispositivos; confirme esse recurso na ficha."
+    }
+  ]
+}

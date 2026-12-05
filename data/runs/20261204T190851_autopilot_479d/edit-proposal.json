@@ -1,0 +1,70 @@
+{
+  "edits": [
+    {
+      "ref": "verdict",
+      "action": "rewrite",
+      "text": "A escolha depende do tamanho do notebook e das portas USB necessárias, segundo a Multilaser: alguns modelos cobrem de 9 a 17 polegadas, outros até 17 polegadas; o AC327 tem 2 portas USB para alimentação e conexão de outros dispositivos, e o Targus AWE81US inclui hub com 4 portas USB-A.",
+      "claim_ids": [
+        "clm_5e12f6b919e5",
+        "clm_8da22fab1590",
+        "clm_a38dafeb6dba",
+        "clm_f90a788e3ffb"
+      ],
+      "reason": "Remove repetição de 'segundo a Multilaser' e deixa a frase mais direta, sem perder nenhum fato."
+    },
+    {
+      "ref": "compatibilidade-tamanho#0",
+      "action": "rewrite",
+      "text": "Segundo a Multilaser, há coolers compatíveis com notebooks de 9 a 17 polegadas, outros compatíveis até 17 polegadas, e também o Cooler Plano para Notebooks 16'' Targus.",
+      "claim_ids": [
+        "clm_5e12f6b919e5",
+        "clm_8da22fab1590",
+        "clm_f19d9549c793"
+      ],
+      "reason": "Unifica as duas menções à Multilaser em uma só frase, mais curta e clara."
+    },
+    {
+      "ref": "alimentacao-usb#0",
+      "action": "rewrite",
+      "text": "Segundo a Multilaser, o AC327 tem cabo USB 2.0 com malha de nylon e 2 portas USB para alimentação e conexão de outros dispositivos; o Targus AWE81US inclui hub com 4 portas USB-A.",
+      "claim_ids": [
+        "clm_a38dafeb6dba",
+        "clm_09b8eacbdf7e",
+        "clm_f90a788e3ffb"
+      ],
+      "reason": "Condensa as frases mantendo todos os dados, eliminando repetição de atribuição."
+    },
+    {
+      "ref": "como-decidir#0",
+      "action": "rewrite",
+      "text": "Se seu notebook tem de 9 a 17 polegadas, escolha um modelo com essa faixa de compatibilidade informada pela Multilaser.",
+      "claim_ids": [
+        "clm_5e12f6b919e5"
+      ],
+      "reason": "Remove a instrução genérica 'confirme na ficha do produto', que é filler sem valor informativo adicional."
+    },
+    {
+      "ref": "como-decidir#1",
+      "action": "rewrite",
+      "text": "Se quiser 2 portas USB para alimentar o cooler e conectar outros dispositivos, o AC327 oferece esse recurso, segundo a Multilaser.",
+      "claim_ids": [
+        "clm_a38dafeb6dba"
+      ],
+      "reason": "Tira a repetição de 'confirme na ficha', já tratada no bloco anterior."
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "rewrite",
+      "text": "Se precisar de um hub com 4 portas USB-A, escolha o Targus AWE81US, segundo a Multilaser.",
+      "claim_ids": [
+        "clm_f90a788e3ffb"
+      ],
+      "reason": "Remove frase vaga sobre 'conferir se a conexão atende aos periféricos', mantendo só o fato relevante."
+    }
+  ],
+  "refused": [],
+  "usage": {
+    "input_tokens": 4012,
+    "output_tokens": 4505
+  }
+}

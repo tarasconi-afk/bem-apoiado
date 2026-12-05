@@ -1,0 +1,198 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "alimentacao-usb#0",
+      "action": "replace",
+      "text": "No AC327 da Multilaser, o cooler utiliza cabo USB 2.0 com malha de nylon e oferece 2 portas USB para alimentação e conexão de outros dispositivos, segundo a Multilaser. O Targus AWE81US inclui um hub com 4 portas USB-A, segundo a Multilaser.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_09b8eacbdf7e",
+        "clm_a38dafeb6dba",
+        "clm_f90a788e3ffb"
+      ]
+    },
+    {
+      "ref": "velocidade-ruido#0",
+      "action": "replace",
+      "text": "Segundo a Multilaser, a velocidade do cooler do AC327 é de 1400 rpm.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_1f85d59e2cd6"
+      ]
+    },
+    {
+      "ref": "medidas-peso#0",
+      "action": "replace",
+      "text": "No AC327 da Multilaser, o tamanho do cooler é de 125 mm.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_b2d39a9d6e79"
+      ]
+    },
+    {
+      "ref": "conexoes-especiais#0",
+      "action": "replace",
+      "text": "Segundo a Multilaser, o cooler GRIZEL utiliza conexão Molex de 4 pinos e 3 pinos.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_8d9fbb84447e"
+      ]
+    },
+    {
+      "ref": "como-decidir#1",
+      "action": "replace",
+      "text": "Se seu notebook tem até 17 polegadas, a Multilaser declara compatibilidade nessa faixa; confirme na ficha do modelo que você está considerando se essa especificação se aplica a ele.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_8da22fab1590"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Suporte para notebook com cooler: qual escolher",
+    "description": "Compare compatibilidade com tamanho de tela, número de ventoinhas, fluxo de ar, portas USB e alimentação para escolher o suporte certo.",
+    "verdict": {
+      "text": "A escolha depende do tamanho do seu notebook e das portas USB disponíveis, segundo a Multilaser. A Multilaser declara compatibilidade de 9 a 17 polegadas em alguns modelos e de até 17 polegadas em outros; o AC327 oferece duas portas USB para alimentação e conexão de outros dispositivos, e o Targus AWE81US inclui hub com quatro portas USB-A.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_5e12f6b919e5",
+        "clm_8da22fab1590",
+        "clm_a38dafeb6dba",
+        "clm_f90a788e3ffb"
+      ]
+    },
+    "sections": [
+      {
+        "id": "compatibilidade-tamanho",
+        "heading": "Compatibilidade por tamanho de notebook",
+        "blocks": [
+          {
+            "text": "A Multilaser cita produtos compatíveis com notebooks de 9 a 17 polegadas e produtos compatíveis com notebooks de até 17 polegadas. Em sua página, também aparece o produto Cooler Plano para Notebooks 16'' Targus, segundo a Multilaser.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5e12f6b919e5",
+              "clm_8da22fab1590",
+              "clm_f19d9549c793"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "alimentacao-usb",
+        "heading": "Fonte de alimentação e portas USB",
+        "blocks": [
+          {
+            "text": "No AC327 da Multilaser, o cooler utiliza cabo USB 2.0 com malha de nylon e oferece 2 portas USB para alimentação e conexão de outros dispositivos, segundo a Multilaser. O Targus AWE81US inclui um hub com 4 portas USB-A, segundo a Multilaser.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_09b8eacbdf7e",
+              "clm_a38dafeb6dba",
+              "clm_f90a788e3ffb"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "velocidade-ruido",
+        "heading": "Velocidade do cooler e ruído",
+        "blocks": [
+          {
+            "text": "Segundo a Multilaser, a velocidade do cooler do AC327 é de 1400 rpm.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1f85d59e2cd6"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "medidas-peso",
+        "heading": "Medidas e peso do suporte",
+        "blocks": [
+          {
+            "text": "No AC327 da Multilaser, o tamanho do cooler é de 125 mm.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_b2d39a9d6e79"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "conexoes-especiais",
+        "heading": "Tipos de conexão do cooler",
+        "blocks": [
+          {
+            "text": "Segundo a Multilaser, o cooler GRIZEL utiliza conexão Molex de 4 pinos e 3 pinos.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_8d9fbb84447e"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "text": "Se seu notebook mede de 9 a 17 polegadas de tela, a Multilaser declara compatibilidade nessa faixa; confirme na ficha do produto qual modelo oferece essa especificação.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5e12f6b919e5"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você quer duas portas USB para alimentar o cooler e conectar outros dispositivos, segundo a Multilaser, o AC327 oferece esse recurso; confirme na ficha.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_a38dafeb6dba"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você precisa de um hub com quatro portas USB-A, escolha o Targus AWE81US e confira se a conexão atende aos seus periféricos, segundo a Multilaser.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_f90a788e3ffb"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "alimentacao-usb#0",
+      "msg": "OVERSTATED. Os trechos sustentam o cabo USB 2.0 com malha de nylon, as 2 portas USB do AC327, o Targus AWE81US com HUB de 4 portas USB-A e a menção a “Conexão USB 5Vdc”. Porém, o trecho do catálogo não mostra que essa conexão aparece “em alguns modelos”; essa delimitação excede o que foi citado. Versão sustentável: No catálogo da Multilaser, há a menção a “Conexão USB 5Vdc”."
+    },
+    {
+      "ref": "velocidade-ruido#0",
+      "msg": "UNSUPPORTED. O trecho citado sustenta apenas que a velocidade do cooler é de 1400 rpm. Não há evidência citada para a afirmação de que a ficha técnica não informa o nível de ruído em decibéis. Versão sustentável: Segundo a Multilaser, a velocidade do cooler do AC327 é de 1400 rpm."
+    },
+    {
+      "ref": "medidas-peso#0",
+      "msg": "UNSUPPORTED. O trecho sustenta apenas que o tamanho do cooler é de 125 mm. Não informa que a ficha técnica não apresenta o peso total do suporte nem outras medidas. Versão sustentável: No AC327 da Multilaser, o tamanho do cooler é de 125 mm."
+    },
+    {
+      "ref": "conexoes-especiais#0",
+      "msg": "UNSUPPORTED. O trecho citado sustenta apenas que o cooler GRIZEL tem conexão Molex de 4 pinos e 3 pinos. Não há evidência citada para a afirmação de que outros modelos do catálogo usam conexão USB ou USB 5Vdc. Versão sustentável: Segundo a Multilaser, o cooler GRIZEL utiliza conexão Molex de 4 pinos e 3 pinos."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "UNSUPPORTED. O trecho citado sustenta que há compatibilidade com notebooks de até 17 polegadas, mas não afirma que essa compatibilidade vale apenas para alguns modelos. Versão sustentável: Se seu notebook tem até 17 polegadas, a Multilaser declara compatibilidade nessa faixa; confirme na ficha do modelo que você está considerando se essa especificação se aplica a ele."
+    }
+  ],
+  "usage": {
+    "input_tokens": 9755,
+    "output_tokens": 568
+  }
+}
