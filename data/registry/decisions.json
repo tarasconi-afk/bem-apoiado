@@ -160,5 +160,51 @@
     "at": "2026-12-05T07:05:40.964Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "elg.com.br",
+    "confidence": 0.92,
+    "reason": "Site oficial que fabrica e comercializa suportes para notebook com modelos próprios identificados (NTB8520B, NTB8520W), apresentando características de fabricante com linha de produtos específica.",
+    "at": "2026-12-05T19:16:03.713Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "ELG"
+  },
+  {
+    "host": "support.hp.com",
+    "confidence": 0.95,
+    "reason": "HP é fabricante de notebooks e oferece suporte oficial com especificações de seus produtos acessórios, incluindo suporte para notebook.",
+    "at": "2026-12-05T19:16:03.713Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "HP"
+  },
+  {
+    "host": "tributodevido.com.br",
+    "confidence": 0.95,
+    "reason": "Empresa de consultoria tributária (taxtech) que não fabrica, não regula, não padroniza nem testa produtos de sono/cama/banho/clima/home office. Oferece serviços de gestão de créditos tributários e classificação fiscal, não é fonte primária ",
+    "at": "2026-12-05T19:16:03.713Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "prodergsuprimentos.com.br",
+    "confidence": 0.95,
+    "reason": "Site de loja/e-commerce que revende produtos ergonômicos (suporte de notebook), não é fabricante dos produtos que comercializa.",
+    "at": "2026-12-05T19:16:03.713Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "ergomania.com.br",
+    "confidence": 0.92,
+    "reason": "Site oficial que afirma fabricar produtos ergonômicos (suportes para notebook estão na lista de tipos aceitos), com descrição 'Compre direto com o fabricante' e ficha técnica de produto próprio.",
+    "at": "2026-12-05T19:16:03.713Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "ErgoMania"
   }
 ]

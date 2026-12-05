@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "certificacao-inmetro#0",
+      "problem": "A seção promete explicar o que a certificação do Inmetro avalia e o que não avalia, mas os blocos só informam que colchões de molas estão excluídos da certificação compulsória e quais informações devem constar no produto.",
+      "fix": "Mudar o título para algo como “O que o Inmetro exige informar e o que não é avaliado nos colchões de molas”."
+    }
+  ],
+  "usage": {
+    "input_tokens": 21483,
+    "output_tokens": 2373,
+    "calls": 3
+  }
+}

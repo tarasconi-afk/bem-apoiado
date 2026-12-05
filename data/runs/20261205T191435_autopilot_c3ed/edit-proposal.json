@@ -1,0 +1,53 @@
+{
+  "edits": [
+    {
+      "ref": "verdict",
+      "action": "rewrite",
+      "text": "Escolha o colchão de molas ensacadas pelo peso de cada pessoa, conferindo se ambos cabem na capacidade declarada pelo fabricante (Maxflex, Probel, Ortobom). Se um dos dois se mexe muito à noite, prefira um modelo com movimento independente (molas ensacadas individualmente). Para sensação macia, busque classificação Macio ou Plush; para equilíbrio, Intermediário.",
+      "reason": "Frases mais curtas e diretas, mesmo conteúdo, mais fácil de ler."
+    },
+    {
+      "ref": "capacidade-peso#0",
+      "action": "rewrite",
+      "text": "A Probel e a Ortobom declaram a capacidade de suporte em kg por pessoa de cada modelo, variando de 110 kg a 150 kg nos exemplos citados. Confira esse dado na ficha técnica do colchão escolhido para garantir que suporte o peso de cada um de vocês.",
+      "claim_ids": [
+        "clm_058f0392a3fc",
+        "clm_1e902a8a9ec4",
+        "clm_052fb7d7ccc1",
+        "clm_0369f2edd05f",
+        "clm_0937e7b90149"
+      ],
+      "reason": "Remove repetição de atribuição ('segundo a Probel e a Ortobom' duas vezes) e deixa a frase mais objetiva."
+    },
+    {
+      "ref": "cuidados-limpeza#0",
+      "action": "rewrite",
+      "text": "Segundo a Ortobom, escove e aspire o colchão mensalmente, evitando ferro, secador ou outras fontes de calor e vapor sobre ele. A Duoflex recomenda não expor o colchão ao sol, para evitar ácaros e oxidação. Se a capa for removível, a Luuna orienta lavá-la a cada 6 meses, à mão ou em máquina no ciclo delicado com água fria, secando pendurada ao ar.",
+      "claim_ids": [
+        "clm_193cee860b4b",
+        "clm_820e6a0d631b",
+        "clm_00e5a57201d3",
+        "clm_05fb4440ab00"
+      ],
+      "reason": "Une as recomendações em frases mais curtas sem perder nenhuma informação."
+    },
+    {
+      "ref": "medidas-altura#0",
+      "action": "rewrite",
+      "text": "Segundo a Castor, o colchão casal mede 1,38 × 1,88 m. A altura varia por modelo: a Probel e a Americanflex registram 24 cm, 27 cm e 30 cm, por isso confira a ficha técnica do produto escolhido. Para colchões de molas conjugados, o Inmetro exige informar a altura sem os pés e a altura dos pés separadamente.",
+      "claim_ids": [
+        "clm_007a1311f7ce",
+        "clm_5cadea43bd09",
+        "clm_3a882d04dc17",
+        "clm_0a492db65a74",
+        "clm_6d3a7b66065e"
+      ],
+      "reason": "Frase mais enxuta, mantendo todos os dados e fontes."
+    }
+  ],
+  "refused": [],
+  "usage": {
+    "input_tokens": 12799,
+    "output_tokens": 4020
+  }
+}
