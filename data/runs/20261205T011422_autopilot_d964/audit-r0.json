@@ -1,0 +1,106 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos mostram medidas de um produto da moveis-schuster, dimensões de tampo, faixa de regulagem e capacidade de carga de produtos Flexform, mas não sustentam a generalização de que mesas fixas têm alturas declaradas e tamanhos variados de tampo, nem a recomendação de escolher entre fixa ou regulável conforme o espaço e a necessidade. Também não há trecho explícito sobre conferir o mecanismo de regulagem como critério geral.",
+      "fix": "As fichas citadas informam medidas de tampo, altura ou faixa de regulagem e, em um caso, capacidade de até 80 kg; nas mesas reguláveis citadas, a altura pode ser ajustada entre os valores mínimo e máximo informados pelo fabricante."
+    },
+    {
+      "ref": "altura-fixa-ou-regulavel#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado apenas apresenta “a: 985” e não afirma que a mesa é fixa, que não permite ajuste, que a altura é declarada em milímetros ou que essa medida corresponde à altura. Portanto, essas afirmações não são sustentadas pelo trecho literal.",
+      "fix": "No modelo citado da Móveis Schuster, o trecho informa apenas “a: 985”."
+    },
+    {
+      "ref": "altura-fixa-ou-regulavel#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho sustenta a faixa de regulagem da Mesa Tech Max 140, de 72 cm a 116 cm, mas não diz que mesas reguláveis em geral usam mecanismo elétrico ou manual nem descreve o mecanismo do modelo citado.",
+      "fix": "Segundo a Flexform, a Mesa Tech Max 140 tem regulagem mínima de 72 cm e máxima de 116 cm."
+    },
+    {
+      "ref": "tamanho-tampo#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos sustentam as medidas e o material da Mesa Tech 120 apenas pela Flexform; o trecho da Artely não diz que o tamanho do tampo é uma das primeiras medidas a conferir nem confirma as especificações da Flexform. Assim, essas afirmações são atribuídas indevidamente à Artely. Além disso, os trechos não apresentam a recomendação de conferir primeiro essa medida.",
+      "fix": "A Flexform informa que a Mesa Tech 120 tem tampo retangular de MDP, com 18 mm de espessura e 1.200 × 600 mm (C × P). A Artely informa que o tampo da Mesa para Computador 160 mede 800 × 460 × 15 mm."
+    },
+    {
+      "ref": "capacidade-carga#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam apenas que cada um dos três modelos suporta até 80 kg de carga. Não dizem que capacidade de carga é necessariamente o peso do tampo incluindo computador, monitor, teclado e objetos, nem atribuem essa definição à Flexform.",
+      "fix": "A Flexform informa que a Mesa Tech 120, a Mesa Tech Black 120 e a Mesa Tech Max 140 suportam até 80 kg de carga."
+    },
+    {
+      "ref": "capacidade-carga#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho sustenta a capacidade declarada de até 80 kg, mas não menciona monitor, computador, suportes, documentos ou objetos do dia a dia, nem recomenda conferir e somar o peso dos itens. A orientação prática pode decorrer da informação sobre a carga, mas não é apresentada pela Flexform no trecho citado.",
+      "fix": "Confira o peso total dos itens que pretende colocar sobre a mesa e compare-o com a capacidade de até 80 kg declarada pela Flexform."
+    },
+    {
+      "ref": "regulagem-eletrica#0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho sustenta essas características para a Mesa Tech 120, mas o bloco generaliza ao afirmar que mesas com altura regulável elétrica usam painel eletrônico. A evidência não estabelece essa regra para todas as mesas desse tipo.",
+      "fix": "A Mesa Tech 120 da Flexform exibe um painel eletrônico que indica as medidas em centímetros, oferece memória para 4 posições e ajusta a altura em 1 cm a cada aperto do botão, segundo a Flexform."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#4",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos mostram medidas de um produto da moveis-schuster, dimensões de tampo, faixa de regulagem e capacidade de carga de produtos Flexform, mas não sustentam a generalização de que mesas fixas têm alturas declaradas e tamanhos variados de tampo, nem a recomendação de escolher entre fixa ou regulável conforme o espaço e a necessidade. Também não há trecho explícito sobre conferir o mecanismo de regulagem como critério geral. Versão sustentável: As fichas citadas informam medidas de tampo, altura ou faixa de regulagem e, em um caso, capacidade de até 80 kg; nas mesas reguláveis citadas, a altura pode ser ajustada entre os valores mínimo e máximo informados pelo fabricante."
+    },
+    {
+      "ref": "altura-fixa-ou-regulavel#0",
+      "msg": "UNSUPPORTED. O trecho citado apenas apresenta “a: 985” e não afirma que a mesa é fixa, que não permite ajuste, que a altura é declarada em milímetros ou que essa medida corresponde à altura. Portanto, essas afirmações não são sustentadas pelo trecho literal. Versão sustentável: No modelo citado da Móveis Schuster, o trecho informa apenas “a: 985”."
+    },
+    {
+      "ref": "altura-fixa-ou-regulavel#1",
+      "msg": "OVERSTATED. O trecho sustenta a faixa de regulagem da Mesa Tech Max 140, de 72 cm a 116 cm, mas não diz que mesas reguláveis em geral usam mecanismo elétrico ou manual nem descreve o mecanismo do modelo citado. Versão sustentável: Segundo a Flexform, a Mesa Tech Max 140 tem regulagem mínima de 72 cm e máxima de 116 cm."
+    },
+    {
+      "ref": "tamanho-tampo#0",
+      "msg": "MISATTRIBUTED. Os trechos sustentam as medidas e o material da Mesa Tech 120 apenas pela Flexform; o trecho da Artely não diz que o tamanho do tampo é uma das primeiras medidas a conferir nem confirma as especificações da Flexform. Assim, essas afirmações são atribuídas indevidamente à Artely. Além disso, os trechos não apresentam a recomendação de conferir primeiro essa medida. Versão sustentável: A Flexform informa que a Mesa Tech 120 tem tampo retangular de MDP, com 18 mm de espessura e 1.200 × 600 mm (C × P). A Artely informa que o tampo da Mesa para Computador 160 mede 800 × 460 × 15 mm."
+    },
+    {
+      "ref": "capacidade-carga#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam apenas que cada um dos três modelos suporta até 80 kg de carga. Não dizem que capacidade de carga é necessariamente o peso do tampo incluindo computador, monitor, teclado e objetos, nem atribuem essa definição à Flexform. Versão sustentável: A Flexform informa que a Mesa Tech 120, a Mesa Tech Black 120 e a Mesa Tech Max 140 suportam até 80 kg de carga."
+    },
+    {
+      "ref": "capacidade-carga#1",
+      "msg": "UNSUPPORTED. O trecho sustenta a capacidade declarada de até 80 kg, mas não menciona monitor, computador, suportes, documentos ou objetos do dia a dia, nem recomenda conferir e somar o peso dos itens. A orientação prática pode decorrer da informação sobre a carga, mas não é apresentada pela Flexform no trecho citado. Versão sustentável: Confira o peso total dos itens que pretende colocar sobre a mesa e compare-o com a capacidade de até 80 kg declarada pela Flexform."
+    },
+    {
+      "ref": "regulagem-eletrica#0",
+      "msg": "OVERSTATED. O trecho sustenta essas características para a Mesa Tech 120, mas o bloco generaliza ao afirmar que mesas com altura regulável elétrica usam painel eletrônico. A evidência não estabelece essa regra para todas as mesas desse tipo. Versão sustentável: A Mesa Tech 120 da Flexform exibe um painel eletrônico que indica as medidas em centímetros, oferece memória para 4 posições e ajusta a altura em 1 cm a cada aperto do botão, segundo a Flexform."
+    }
+  ]
+}

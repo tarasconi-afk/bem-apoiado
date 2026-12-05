@@ -1,0 +1,59 @@
+{
+  "model": "gpt-5.6-luna",
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que a malha é respirável em uso prolongado, que há assento estofado com espuma e opções de revestimento, e que a ficha técnica pode indicar densidade de 45 a 55 kg/m³ para uso diário de 8 horas. Porém, nenhum trecho citado menciona regulagens ou capacidade de carga, nem orienta verificar esses itens.",
+      "fix": "Escolha uma cadeira de tela quando priorizar ventilação em usos prolongados; considere uma cadeira estofada quando quiser espuma e opções de revestimento. Confira na ficha técnica o material e, se informado, a densidade da espuma; para uso diário de 8 horas, a Flexform indica verificar a faixa de 45 a 55 kg/m³."
+    },
+    {
+      "ref": "identificar-no-anuncio#0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho da fabricante distingue dois códigos e suas configurações, mas não afirma que o anúncio ou a ficha técnica deve indicar claramente essa informação. O uso de “deve” transforma uma distinção do documento em exigência geral.",
+      "fix": "Segundo a moveis-schuster, o código 118.106.06 corresponde a uma cadeira com assento estofado e encosto em tela, enquanto o código 118.106.03 corresponde a uma cadeira com assento e encosto em tela natural. Verifique qual configuração está indicada para o produto."
+    },
+    {
+      "ref": "especificacoes-tela#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "especificacoes-estofada#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "especificacoes-estofada#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho orienta verificar se a densidade está na faixa de 45 a 55 kg/m³ para uso diário de 8 horas, mas não afirma explicitamente que essa faixa é recomendada.",
+      "fix": "Segundo a Flexform, se a ficha técnica declarar a densidade da espuma, verifique se ela está na faixa de 45 a 55 kg/m³ para uso diário de 8 horas."
+    },
+    {
+      "ref": "regulagens-oferecidas#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho da Flexform apenas lista as regulagens; não afirma que cadeiras de tela e estofadas podem oferecer todas elas, nem sustenta a recomendação de conferir a ficha técnica independentemente do material. A atribuição à Flexform faz parecer que ela declarou essas ideias.",
+      "fix": "A Flexform lista como regulagens relevantes a altura do assento por pistão a gás, o apoio lombar ajustável em altura, a profundidade do assento, a inclinação do encosto e o apoio de braços ajustável."
+    },
+    {
+      "ref": "referencias-nr17#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos não sustentam a recomendação geral de escolher uma cadeira com encosto ou assento em tela para quem trabalha muitas horas. A ThunderX3 descreve a Yama3 como tendo material de malha respirável, mas não especifica encosto ou assento nem formula essa regra de escolha; a ergocadeiras fala apenas sobre tensão uniforme da tela.",
+      "fix": "A ThunderX3 descreve a Yama3 como tendo material de malha respirável para uso prolongado. Ao avaliar uma cadeira de tela, a ergocadeiras recomenda verificar se a tensão é uniforme em toda a superfície."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A Funcional sustenta assento estofado e opções de revestimento, mas o trecho da Flexform só recomenda verificar se a densidade está entre 45 e 55 kg/m³ para uso diário de 8 horas. Portanto, atribuir a escolha da cadeira estofada à Funcional e à Flexform mistura o alcance das fontes.",
+      "fix": "Segundo a Funcional, um assento estofado pode ter espuma de alta resiliência e diversas opções de revestimento. Para uso diário de 8 horas, segundo a Flexform, verifique na ficha técnica se a densidade da espuma está entre 45 e 55 kg/m³."
+    }
+  ]
+}
