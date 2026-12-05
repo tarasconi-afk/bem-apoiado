@@ -1,0 +1,122 @@
+{
+  "run_id": "20261205T070535_autopilot_372b",
+  "topic": "suporte-para-notebook-qual-escolher",
+  "accepted": [
+    {
+      "claim_id": "clm_f0428aebb8fb",
+      "question_id": "q_opcao_ajustavel",
+      "source_id": "src_b21ebc844d6c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_b2c92719d8ac",
+      "question_id": "q_uso_leitor",
+      "source_id": "src_b21ebc844d6c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_1224854e976c",
+      "question_id": "q_elevacao_tela",
+      "source_id": "src_b21ebc844d6c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_021d20abe26c",
+      "question_id": "q_opcao_ajustavel",
+      "source_id": "src_1da29d6df7e7",
+      "new": true
+    },
+    {
+      "claim_id": "clm_49f8ce0dd60c",
+      "question_id": "q_tamanho_peso_compatibilidade",
+      "source_id": "src_1da29d6df7e7",
+      "new": true
+    },
+    {
+      "claim_id": "clm_eff3e499e3de",
+      "question_id": "q_montagem_itens_inclusos",
+      "source_id": "src_1da29d6df7e7",
+      "new": true
+    },
+    {
+      "claim_id": "clm_b38de74b3f6d",
+      "question_id": "q_elevacao_tela",
+      "source_id": "src_1da29d6df7e7",
+      "new": true
+    },
+    {
+      "claim_id": "clm_7a0c4f7c1fb2",
+      "question_id": "q_tamanho_peso_compatibilidade",
+      "source_id": "src_52460f83ab45",
+      "new": true
+    },
+    {
+      "claim_id": "clm_3315b06e0b8a",
+      "question_id": "q_opcao_ajustavel",
+      "source_id": "src_52460f83ab45",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ed2310aad163",
+      "question_id": "q_montagem_itens_inclusos",
+      "source_id": "src_52460f83ab45",
+      "new": true
+    },
+    {
+      "claim_id": "clm_4924e3ba1b1a",
+      "question_id": "q_uso_leitor",
+      "source_id": "src_52460f83ab45",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_tamanho_peso_compatibilidade": 2,
+    "q_opcao_fixo": 0,
+    "q_opcao_ajustavel": 3,
+    "q_opcao_dobravel": 0,
+    "q_elevacao_tela": 2,
+    "q_montagem_itens_inclusos": 2,
+    "q_uso_leitor": 2
+  },
+  "unanswered": [
+    "q_opcao_fixo",
+    "q_opcao_dobravel"
+  ],
+  "usage": {
+    "input_tokens": 9742,
+    "output_tokens": 1862,
+    "calls": 3
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_c5037da12976"
+  ],
+  "triage": [
+    {
+      "source_id": "src_b21ebc844d6c",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.63
+    },
+    {
+      "source_id": "src_1da29d6df7e7",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.98
+    },
+    {
+      "source_id": "src_52460f83ab45",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.9
+    },
+    {
+      "source_id": "src_c5037da12976",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.08
+    }
+  ],
+  "credits": 7.333117679999998
+}

@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "medidas-peso-transportabilidade#0",
+      "problem": "A seção promete medidas, peso e portabilidade, mas o bloco só informa que o suporte é leve e fácil de transportar e manda conferir as medidas, sem apresentar medidas ou peso.",
+      "fix": "Mudar o título para algo como \"Portabilidade\" ou retirar da promessa de título medidas e peso."
+    }
+  ],
+  "usage": {
+    "input_tokens": 10311,
+    "output_tokens": 2262,
+    "calls": 3
+  }
+}

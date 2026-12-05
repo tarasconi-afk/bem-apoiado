@@ -1,0 +1,70 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que os modelos têm diferentes números de níveis, além de informar peso e dimensões, mas não dizem que as medidas são do suporte fechado. Também não apresentam explicitamente a orientação de escolha ou transporte como recomendação da Reliza.",
+      "fix": "A escolha pode considerar quantos níveis de altura são necessários e se o suporte será transportado. Para comparar modelos, confira o número de níveis, o peso e as dimensões informadas na ficha técnica."
+    },
+    {
+      "ref": "tipos-suporte-notebook#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos citados descrevem um produto específico da Reliza, mas o bloco generaliza para “seus suportes ajustáveis”.",
+      "fix": "A Reliza declara que esse suporte ajustável tem regulagem de largura para adaptar-se a diferentes modelos e tamanhos de notebook e é indicado para home office e estudos. Segundo a marca, o ABS é resistente e durável para o uso diário, sem perda de estabilidade."
+    },
+    {
+      "ref": "medidas-peso-transportabilidade#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "altura-olhos-tela#0",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "O bloco repete uma alegação de saúde do fabricante ao dizer que ajustar a tela ajuda a manter a coluna alinhada. Além disso, a afirmação sobre a NR-17 e o ângulo de 15 a 20 graus não aparece no trecho citado.",
+      "fix": "A Reliza afirma que ajustar a tela na altura ideal melhora o conforto. O trecho citado não sustenta a referência à NR-17 nem o parâmetro de 15 a 20 graus."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A afirmação de que a regulagem de largura permite adaptar o suporte a diferentes modelos e tamanhos é apresentada como fato, mas o trecho citado é uma declaração da Reliza.",
+      "fix": "Segundo a Reliza, o produto conta com cinco regulagens de altura e regulagem de largura, o que, de acordo com a fabricante, permite adaptá-lo a diferentes modelos e tamanhos de notebooks."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos sustentam que os modelos têm diferentes números de níveis, além de informar peso e dimensões, mas não dizem que as medidas são do suporte fechado. Também não apresentam explicitamente a orientação de escolha ou transporte como recomendação da Reliza. Versão sustentável: A escolha pode considerar quantos níveis de altura são necessários e se o suporte será transportado. Para comparar modelos, confira o número de níveis, o peso e as dimensões informadas na ficha técnica."
+    },
+    {
+      "ref": "tipos-suporte-notebook#0",
+      "msg": "OVERSTATED. Os trechos citados descrevem um produto específico da Reliza, mas o bloco generaliza para “seus suportes ajustáveis”. Versão sustentável: A Reliza declara que esse suporte ajustável tem regulagem de largura para adaptar-se a diferentes modelos e tamanhos de notebook e é indicado para home office e estudos. Segundo a marca, o ABS é resistente e durável para o uso diário, sem perda de estabilidade."
+    },
+    {
+      "ref": "altura-olhos-tela#0",
+      "msg": "SAFETY_CLAIM. O bloco repete uma alegação de saúde do fabricante ao dizer que ajustar a tela ajuda a manter a coluna alinhada. Além disso, a afirmação sobre a NR-17 e o ângulo de 15 a 20 graus não aparece no trecho citado. Versão sustentável: A Reliza afirma que ajustar a tela na altura ideal melhora o conforto. O trecho citado não sustenta a referência à NR-17 nem o parâmetro de 15 a 20 graus."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "MISATTRIBUTED. A afirmação de que a regulagem de largura permite adaptar o suporte a diferentes modelos e tamanhos é apresentada como fato, mas o trecho citado é uma declaração da Reliza. Versão sustentável: Segundo a Reliza, o produto conta com cinco regulagens de altura e regulagem de largura, o que, de acordo com a fabricante, permite adaptá-lo a diferentes modelos e tamanhos de notebooks."
+    }
+  ]
+}
