@@ -1,0 +1,221 @@
+{
+  "run_id": "20261205T131441_autopilot_2864",
+  "topic": "como-escolher-mesa-de-trabalho",
+  "accepted": [
+    {
+      "claim_id": "clm_ee62a6b3f531",
+      "question_id": "q_altura_usuario_faixa",
+      "source_id": "src_b562afab76f9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_202f6f8cffbe",
+      "question_id": "q_ficha_tecnica_tampo",
+      "source_id": "src_b562afab76f9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_dbf82b8cdbec",
+      "question_id": "q_ficha_tecnica_tampo",
+      "source_id": "src_b562afab76f9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_3130bbb8ba40",
+      "question_id": "q_ficha_tecnica_tampo",
+      "source_id": "src_b562afab76f9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_e51d301fe34b",
+      "question_id": "q_altura_usuario_faixa",
+      "source_id": "src_193ca6099175",
+      "new": true
+    },
+    {
+      "claim_id": "clm_2e1c28a89feb",
+      "question_id": "q_altura_usuario_faixa",
+      "source_id": "src_193ca6099175",
+      "new": true
+    },
+    {
+      "claim_id": "clm_4e8f3b35ad89",
+      "question_id": "q_altura_usuario_faixa",
+      "source_id": "src_193ca6099175",
+      "new": true
+    },
+    {
+      "claim_id": "clm_1dcbd3ce13e2",
+      "question_id": "q_ficha_tecnica_tampo",
+      "source_id": "src_193ca6099175",
+      "new": true
+    },
+    {
+      "claim_id": "clm_96dc493991ef",
+      "question_id": "q_uso_leitor",
+      "source_id": "src_193ca6099175",
+      "new": true
+    },
+    {
+      "claim_id": "clm_511af02e8d44",
+      "question_id": "q_opcao_mesa_fixa",
+      "source_id": "src_081d75052b78",
+      "new": true
+    },
+    {
+      "claim_id": "clm_83c029213a85",
+      "question_id": "q_opcao_mesa_fixa",
+      "source_id": "src_4894bfd49207",
+      "new": true
+    },
+    {
+      "claim_id": "clm_83c029213a85",
+      "question_id": "q_ficha_tecnica_tampo",
+      "source_id": "src_4894bfd49207",
+      "new": false
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_193ca6099175",
+      "question_id": "q_altura_usuario_faixa",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "A mesa deve ser regulável (na maioria dos casos de 56 a 72 cm), para atender a uma faixa de trabalhadores baixos a altos."
+    },
+    {
+      "source_id": "src_193ca6099175",
+      "question_id": "q_opcao_mesa_regulavel",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "A mesa deve ser regulável (na maioria dos casos de 56 a 72 cm), para atender a uma faixa de trabalhadores baixos a altos."
+    },
+    {
+      "source_id": "src_193ca6099175",
+      "question_id": "q_uso_leitor",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "O uso prolongado de um notebook em uma mesa padrão pode causar tensão no pescoço, nas mãos, nos pulsos e nos ombros, pois os notebooks possuem telas menores e mais baixas, teclados menores e touchpads"
+    },
+    {
+      "source_id": "src_193ca6099175",
+      "question_id": "q_uso_leitor",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Ajustar a altura do posto de trabalho para as posições preferidas em relação aos monitores e controles pode reduzir esforços visuais, no pescoço, nos ombros e nas costas."
+    }
+  ],
+  "coverage": {
+    "q_altura_usuario_faixa": 4,
+    "q_opcao_mesa_fixa": 2,
+    "q_opcao_mesa_regulavel": 0,
+    "q_capacidade_carga": 0,
+    "q_ficha_tecnica_tampo": 5,
+    "q_peso_dimensoes_embalada": 0,
+    "q_uso_leitor": 1
+  },
+  "unanswered": [
+    "q_opcao_mesa_regulavel",
+    "q_capacidade_carga",
+    "q_peso_dimensoes_embalada"
+  ],
+  "usage": {
+    "input_tokens": 29014,
+    "output_tokens": 2162,
+    "calls": 6
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_8ae8d7145bab",
+    "src_0ba6343e78ee"
+  ],
+  "triage": [
+    {
+      "source_id": "src_12c3792daa9a",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.15
+    },
+    {
+      "source_id": "src_12c3792daa9a",
+      "chunk": 1,
+      "keep": true,
+      "p_useful": 0.84
+    },
+    {
+      "source_id": "src_12c3792daa9a",
+      "chunk": 2,
+      "keep": false,
+      "p_useful": 0.15
+    },
+    {
+      "source_id": "src_b562afab76f9",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.84
+    },
+    {
+      "source_id": "src_b562afab76f9",
+      "chunk": 1,
+      "keep": false,
+      "p_useful": 0.01
+    },
+    {
+      "source_id": "src_193ca6099175",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.01
+    },
+    {
+      "source_id": "src_193ca6099175",
+      "chunk": 1,
+      "keep": true,
+      "p_useful": 0.73
+    },
+    {
+      "source_id": "src_193ca6099175",
+      "chunk": 2,
+      "keep": false,
+      "p_useful": 0.31
+    },
+    {
+      "source_id": "src_193ca6099175",
+      "chunk": 3,
+      "keep": true,
+      "p_useful": 0.9
+    },
+    {
+      "source_id": "src_193ca6099175",
+      "chunk": 4,
+      "keep": false,
+      "p_useful": 0.35
+    },
+    {
+      "source_id": "src_193ca6099175",
+      "chunk": 5,
+      "keep": false,
+      "p_useful": 0.02
+    },
+    {
+      "source_id": "src_081d75052b78",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    },
+    {
+      "source_id": "src_8ae8d7145bab",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.36
+    },
+    {
+      "source_id": "src_0ba6343e78ee",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.34
+    },
+    {
+      "source_id": "src_4894bfd49207",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.52
+    }
+  ],
+  "credits": 2.73996768
+}
