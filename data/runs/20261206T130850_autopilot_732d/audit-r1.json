@@ -1,0 +1,164 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam cilindro de 80 mm para 1,65–1,80 m e de 100 mm acima de 1,85 m ou abaixo de 1,60 m. Porém, não dizem que mecanismo datilo funciona para até 6 horas; ao contrário, descrevem-no como adequado para jornadas de 8 horas em certas condições. Também apresentam Relax para jornadas de 8 horas ou mais e sincronizado para uso corporativo intensivo, sem sustentar a recomendação geral de escolher qualquer um deles acima de 8 horas nem que o sincronizado tenha ajuste de tensão. As faixas de peso e densidade citadas são específicas e não estabelecem uma regra única para todo usuário com 100 kg ou mais.",
+      "fix": "Para pessoas entre 1,65 m e 1,80 m, um cilindro de 80 mm costuma ser suficiente; acima de 1,85 m ou abaixo de 1,60 m, um cilindro de 100 mm oferece mais margem de ajuste. Para jornadas de 8 horas ou mais, a Flexform cita mecanismos Relax e, em uso corporativo intensivo, sincronizado. Para usuários entre 100 kg e 130 kg, a ergocadeiras cita espuma com densidade mínima de 50 kg/m³; acima de 130 kg, 55 kg/m³, e recomenda conferir a capacidade declarada."
+    },
+    {
+      "ref": "altura-e-pistao#0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho da Flexform recomenda verificar a altura da mesa e o curso do pistão, dizendo que pistões de 100 mm ou mais cobrem melhor a variação de alturas de mesas domésticas. Ele não limita essa orientação a pessoas mais altas.",
+      "fix": "A Flexform recomenda verificar a altura da mesa e o curso do pistão; pistões com curso amplo, de 100 mm ou mais, cobrem melhor a variação de alturas de mesas domésticas e podem ajudar a posicionar os cotovelos aproximadamente na altura da mesa, com os ombros relaxados."
+    },
+    {
+      "ref": "altura-e-pistao#1.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "altura-e-pistao#1.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "altura-e-pistao#1.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "profundidade-assento#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos citados não definem explicitamente a profundidade do assento como a distância entre a borda frontal e o encosto, nem sustentam essa definição atribuída conjuntamente à ergocadeiras e à Flexform. Eles apenas mencionam ajustar essa distância e a profundidade efetiva. A recomendação para usuários mais baixos e para assentos muito profundos é sustentada.",
+      "fix": "A profundidade do assento pode ser ajustada por um assento deslizante ou por regulagem de profundidade; para usuários mais baixos, esse recurso pode adaptar a distância entre o encosto e a borda frontal."
+    },
+    {
+      "ref": "profundidade-assento#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho diz que o assento deslizante é o recurso que mais resolve o problema e permite mover o assento para frente ou para trás em relação ao encosto. O bloco transforma isso em uma afirmação absoluta de que ele resolve o problema e acrescenta que o ajuste ocorre conforme o comprimento das pernas, informação não presente no trecho citado.",
+      "fix": "Segundo a ergocadeiras, o assento deslizante é o recurso que mais resolve esse problema e permite ajustar a profundidade efetiva movendo o assento para frente ou para trás em relação ao encosto."
+    },
+    {
+      "ref": "mecanismo-encosto#0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho lista três mecanismos da Flexform, mas não afirma que cadeiras de estudo têm exatamente três tipos. Além disso, diz que o datilo é adequado para jornadas de 8 horas, enquanto o bloco amplia para 'até 8 horas'.",
+      "fix": "Segundo a Flexform, há mecanismos datilo, relax e sincronizado: o datilo inclina apenas o encosto, com tensão fixa, e é adequado para jornadas de 8 horas; o relax inclina encosto e assento, com tensão ajustável por peso, e é adequado para jornadas de 8 horas ou mais; o sincronizado inclina encosto e assento em proporção coordenada, mantendo o ângulo ideal do quadril."
+    },
+    {
+      "ref": "mecanismo-encosto#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que o ajuste de tensão permite calibrar a resistência ao peso e que pesos de 60 kg e 90 kg exigem tensões diferentes para uma reclinação controlada e confortável, mas não dizem que o ajuste de tensão é 'importante'.",
+      "fix": "Segundo a Flexform, mecanismos sincronizados têm ajuste de tensão para calibrar a resistência da mola ao peso do usuário; por isso, um usuário de 60 kg e outro de 90 kg precisam de tensões diferentes para que a reclinação seja controlada e confortável."
+    },
+    {
+      "ref": "peso-capacidade#0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho sustenta a distinção entre peso máximo suportado e peso máximo recomendado, mas não diz para conferir sempre a ficha técnica do modelo nem que o limite foi necessariamente testado pelo fabricante. Também afirma que o teste é geralmente realizado em condições controladas, não em todos os casos.",
+      "fix": "Segundo a ergocadeiras, o peso máximo suportado é o limite estrutural absoluto, geralmente testado em condições controladas, enquanto o peso máximo recomendado é aquele em que o fabricante garante o funcionamento dos componentes conforme especificado no uso diário."
+    },
+    {
+      "ref": "peso-capacidade#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho sustenta as recomendações específicas para pessoas de 110 kg e 130 kg, mas não afirma de modo geral que toda pessoa com 100 kg ou mais deve considerar uma margem de segurança.",
+      "fix": "Segundo a ergocadeiras, quem pesa 110 kg deve buscar cadeiras com capacidade declarada de pelo menos 130 kg, e quem pesa 130 kg deve procurar capacidade de pelo menos 150 kg."
+    },
+    {
+      "ref": "peso-capacidade#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "revestimento-clima#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "revestimento-clima#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho diz que a sensação de calor acumulado começa de forma leve após 30 a 60 minutos e só depois fica desconfortável, mas o bloco afirma que as cadeiras começam a ficar desconfortáveis já nesse intervalo. Também intensifica \"ficando desconfortáveis\" para \"ficam muito desconfortáveis\".",
+      "fix": "Segundo a ergocadeiras, PU e PVC bloqueiam a transferência de calor; a sensação de calor acumulado começa de forma leve após 30 a 60 minutos e fica desconfortável depois de 2 a 3 horas em ambientes sem climatização."
+    },
+    {
+      "ref": "revestimento-clima#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam o uso de assento deslizante para ajustar a profundidade e descrevem compressão em um caso específico: pessoa de 1,58 m com assento acima de 52 cm. O bloco generaliza isso para qualquer pessoa mais baixa, inclui uma alternativa não explicitamente citada (regulagem de profundidade) e afirma de modo amplo que a escolha evita a compressão.",
+      "fix": "Se o assento parecer comprido, considere um assento deslizante para ajustar a profundidade em relação ao encosto. Em pessoas de cerca de 1,58 m, um assento acima de 52 cm pode comprimir a parte posterior das coxas e dos joelhos quando a pessoa se senta encostada."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos não sustentam a recomendação de mecanismo datilo para jornadas de até 6 horas; o trecho sobre datilo o classifica como adequado para jornadas de 8 horas com variação postural moderada. Além disso, a listagem para até 6 horas não identifica os modelos como datilo.",
+      "fix": "Para jornadas de 8 horas, o mecanismo datilo é descrito como adequado quando há variação postural moderada. Para jornadas de 8 horas ou mais, os trechos indicam mecanismos Relax ou sincronizado, com os recursos especificados."
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos sustentam cilindro de 80 mm para 1,65–1,80 m e de 100 mm acima de 1,85 m ou abaixo de 1,60 m. Porém, não dizem que mecanismo datilo funciona para até 6 horas; ao contrário, descrevem-no como adequado para jornadas de 8 horas em certas condições. Também apresentam Relax para jornadas de 8 horas ou mais e sincronizado para uso corporativo intensivo, sem sustentar a recomendação geral de escolher qualquer um deles acima de 8 horas nem que o sincronizado tenha ajuste de tensão. As faixas de peso e densidade citadas são específicas e não estabelecem uma regra única para todo usuário com 100 kg ou mais. Versão sustentável: Para pessoas entre 1,65 m e 1,80 m, um cilindro de 80 mm costuma ser suficiente; acima de 1,85 m ou abaixo de 1,60 m, um cilindro de 100 mm oferece mais margem de ajuste. Para jornadas de 8 horas ou mais, a Flexform cita mecanismos Relax e, em uso corporativo intensivo, sincronizado. Para usuários entre 100 kg e 130 kg, a ergocadeiras cita espuma com densidade mínima de 50 kg/m³; acima de 130 kg, 55 kg/m³, e recomenda conferir a capacidade declarada."
+    },
+    {
+      "ref": "altura-e-pistao#0",
+      "msg": "OVERSTATED. O trecho da Flexform recomenda verificar a altura da mesa e o curso do pistão, dizendo que pistões de 100 mm ou mais cobrem melhor a variação de alturas de mesas domésticas. Ele não limita essa orientação a pessoas mais altas. Versão sustentável: A Flexform recomenda verificar a altura da mesa e o curso do pistão; pistões com curso amplo, de 100 mm ou mais, cobrem melhor a variação de alturas de mesas domésticas e podem ajudar a posicionar os cotovelos aproximadamente na altura da mesa, com os ombros relaxados."
+    },
+    {
+      "ref": "profundidade-assento#0",
+      "msg": "UNSUPPORTED. Os trechos citados não definem explicitamente a profundidade do assento como a distância entre a borda frontal e o encosto, nem sustentam essa definição atribuída conjuntamente à ergocadeiras e à Flexform. Eles apenas mencionam ajustar essa distância e a profundidade efetiva. A recomendação para usuários mais baixos e para assentos muito profundos é sustentada. Versão sustentável: A profundidade do assento pode ser ajustada por um assento deslizante ou por regulagem de profundidade; para usuários mais baixos, esse recurso pode adaptar a distância entre o encosto e a borda frontal."
+    },
+    {
+      "ref": "profundidade-assento#1",
+      "msg": "OVERSTATED. O trecho diz que o assento deslizante é o recurso que mais resolve o problema e permite mover o assento para frente ou para trás em relação ao encosto. O bloco transforma isso em uma afirmação absoluta de que ele resolve o problema e acrescenta que o ajuste ocorre conforme o comprimento das pernas, informação não presente no trecho citado. Versão sustentável: Segundo a ergocadeiras, o assento deslizante é o recurso que mais resolve esse problema e permite ajustar a profundidade efetiva movendo o assento para frente ou para trás em relação ao encosto."
+    },
+    {
+      "ref": "mecanismo-encosto#0",
+      "msg": "OVERSTATED. O trecho lista três mecanismos da Flexform, mas não afirma que cadeiras de estudo têm exatamente três tipos. Além disso, diz que o datilo é adequado para jornadas de 8 horas, enquanto o bloco amplia para 'até 8 horas'. Versão sustentável: Segundo a Flexform, há mecanismos datilo, relax e sincronizado: o datilo inclina apenas o encosto, com tensão fixa, e é adequado para jornadas de 8 horas; o relax inclina encosto e assento, com tensão ajustável por peso, e é adequado para jornadas de 8 horas ou mais; o sincronizado inclina encosto e assento em proporção coordenada, mantendo o ângulo ideal do quadril."
+    },
+    {
+      "ref": "mecanismo-encosto#1",
+      "msg": "UNSUPPORTED. Os trechos sustentam que o ajuste de tensão permite calibrar a resistência ao peso e que pesos de 60 kg e 90 kg exigem tensões diferentes para uma reclinação controlada e confortável, mas não dizem que o ajuste de tensão é 'importante'. Versão sustentável: Segundo a Flexform, mecanismos sincronizados têm ajuste de tensão para calibrar a resistência da mola ao peso do usuário; por isso, um usuário de 60 kg e outro de 90 kg precisam de tensões diferentes para que a reclinação seja controlada e confortável."
+    },
+    {
+      "ref": "peso-capacidade#0",
+      "msg": "OVERSTATED. O trecho sustenta a distinção entre peso máximo suportado e peso máximo recomendado, mas não diz para conferir sempre a ficha técnica do modelo nem que o limite foi necessariamente testado pelo fabricante. Também afirma que o teste é geralmente realizado em condições controladas, não em todos os casos. Versão sustentável: Segundo a ergocadeiras, o peso máximo suportado é o limite estrutural absoluto, geralmente testado em condições controladas, enquanto o peso máximo recomendado é aquele em que o fabricante garante o funcionamento dos componentes conforme especificado no uso diário."
+    },
+    {
+      "ref": "peso-capacidade#1",
+      "msg": "OVERSTATED. O trecho sustenta as recomendações específicas para pessoas de 110 kg e 130 kg, mas não afirma de modo geral que toda pessoa com 100 kg ou mais deve considerar uma margem de segurança. Versão sustentável: Segundo a ergocadeiras, quem pesa 110 kg deve buscar cadeiras com capacidade declarada de pelo menos 130 kg, e quem pesa 130 kg deve procurar capacidade de pelo menos 150 kg."
+    },
+    {
+      "ref": "revestimento-clima#1",
+      "msg": "OVERSTATED. O trecho diz que a sensação de calor acumulado começa de forma leve após 30 a 60 minutos e só depois fica desconfortável, mas o bloco afirma que as cadeiras começam a ficar desconfortáveis já nesse intervalo. Também intensifica \"ficando desconfortáveis\" para \"ficam muito desconfortáveis\". Versão sustentável: Segundo a ergocadeiras, PU e PVC bloqueiam a transferência de calor; a sensação de calor acumulado começa de forma leve após 30 a 60 minutos e fica desconfortável depois de 2 a 3 horas em ambientes sem climatização."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "OVERSTATED. Os trechos sustentam o uso de assento deslizante para ajustar a profundidade e descrevem compressão em um caso específico: pessoa de 1,58 m com assento acima de 52 cm. O bloco generaliza isso para qualquer pessoa mais baixa, inclui uma alternativa não explicitamente citada (regulagem de profundidade) e afirma de modo amplo que a escolha evita a compressão. Versão sustentável: Se o assento parecer comprido, considere um assento deslizante para ajustar a profundidade em relação ao encosto. Em pessoas de cerca de 1,58 m, um assento acima de 52 cm pode comprimir a parte posterior das coxas e dos joelhos quando a pessoa se senta encostada."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "UNSUPPORTED. Os trechos não sustentam a recomendação de mecanismo datilo para jornadas de até 6 horas; o trecho sobre datilo o classifica como adequado para jornadas de 8 horas com variação postural moderada. Além disso, a listagem para até 6 horas não identifica os modelos como datilo. Versão sustentável: Para jornadas de 8 horas, o mecanismo datilo é descrito como adequado quando há variação postural moderada. Para jornadas de 8 horas ou mais, os trechos indicam mecanismos Relax ou sincronizado, com os recursos especificados."
+    }
+  ]
+}

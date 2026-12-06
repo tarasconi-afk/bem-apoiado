@@ -1,0 +1,89 @@
+{
+  "model": "gpt-5.6-luna",
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam as medidas dos tamanhos de cama e que a dimensão deve constar na etiqueta, além de trazerem exemplos de lençóis com alturas de elástico específicas. Porém, não sustentam a regra geral de medir a altura do colchão e escolher aba igual ou maior, nem afirmam que a etiqueta deve informar percentuais de algodão e poliéster ou cuidados de lavagem, secagem e ferro.",
+      "fix": "Use apenas: “As medidas indicadas são: solteiro (0,88 m × 1,88 m), casal (1,38 m × 1,88 m), queen (1,58 m × 1,98 m) e king (1,93 m × 2,03 m), segundo os trechos da Appel e da Castor. A dimensão do produto têxtil deve constar na etiqueta. As fichas citadas informam, por exemplo, lençol com elástico para colchão de até 30 cm e outro com 40 cm de altura.”"
+    },
+    {
+      "ref": "composicao-textil#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos da Appel apenas informam a composição de produtos específicos (60% algodão e 40% poliéster); não afirmam que a etiqueta deve obrigatoriamente indicar o percentual de cada fibra. O trecho do Inmetro citado também não sustenta essa obrigação. Além disso, não há nos trechos evidência de fabricantes que declarem 100% algodão.",
+      "fix": "A Appel informa que determinados lençóis de percal da marca têm composição de 60% algodão e 40% poliéster."
+    },
+    {
+      "ref": "composicao-textil#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A associação entre percal e respirabilidade, absorção e secagem rápida aparece apenas no trecho da Buddemeyer. Os trechos da Altenburg e da Appel apenas informam composições de produtos e não sustentam essas propriedades; portanto, o texto não deve atribuir essa afirmação conjuntamente a Buddemeyer, Altenburg e Appel.",
+      "fix": "Segundo a Buddemeyer, tecidos a partir de 180 fios, cuja trama é chamada de percal, são conhecidos por respirabilidade, alta absorção e secagem rápida. Quanto à composição, os trechos mostram exemplos de percal 100% algodão e de misturas de algodão e poliéster."
+    },
+    {
+      "ref": "tipos-acabamento-fios#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "tipos-acabamento-fios#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos mostram a Altenburg declarando cetim de algodão com 400 fios e a Buddemeyer mencionando jogo de cama cetim de 300 fios com 100% algodão. Portanto, não sustentam que a Altenburg indique cetim em modelos de 300 fios; além disso, os trechos não chamam cetim de acabamento.",
+      "fix": "Cetim é um tecido ou declaração de fabricação apresentada em modelos com diferentes contagens de fios, segundo os fabricantes citados. A Altenburg mostra um modelo de 400 fios, e a Buddemeyer menciona um jogo de cama de cetim com 300 fios e 100% algodão."
+    },
+    {
+      "ref": "tipos-acabamento-fios#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam exemplos de 140 e 200 fios, mas não mostram modelos de 180 ou 300 fios. Também não dizem que quanto maior o número de fios, mais denso é o tecido.",
+      "fix": "A contagem de fios varia entre os modelos citados pelos fabricantes: há um produto Sultan Day by Day de 140 fios e produtos de 200 fios mencionados pela Altenburg e pela Karsten."
+    },
+    {
+      "ref": "cuidados-conservacao#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado não afirma que a etiqueta deve obrigatoriamente informar os cuidados de conservação, nem menciona os exemplos de temperatura, secadora, ferro, lavagem a seco ou alvejamento.",
+      "fix": "Os cuidados de conservação podem ser indicados por símbolos, textos ou ambos, conforme a opção do fabricante ou do importador."
+    },
+    {
+      "ref": "cuidados-conservacao#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam 40°C e 60°C, além de ferro a até 110°C nos produtos citados, mas não sustentam a faixa de 110°C a 150°C. Além disso, os exemplos vêm de dois produtos específicos, não permitem concluir que sejam cuidados comuns em geral.",
+      "fix": "Nos produtos citados, há exemplos de lavagem a 40°C ou 60°C, proibição de secar em tambor, secagem em varal, ferro a até 110°C e regras diferentes para alvejante, segundo Trussardi e Teka."
+    },
+    {
+      "ref": "cuidados-conservacao#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-tamanho#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam apenas que a indicação de tamanho ou dimensão é obrigatória na etiqueta e deve ser indicada quando aplicável. Eles não dizem que fabricantes declaram medidas de lençol com elástico no formato largura × comprimento × altura de aba nem fornecem o exemplo numérico apresentado.",
+      "fix": "A indicação de tamanho ou dimensão, quando aplicável, é obrigatória e deve constar na etiqueta ou em meio equivalente do produto têxtil."
+    },
+    {
+      "ref": "medidas-tamanho#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho informa as medidas de um produto específico sem elástico, mas não estabelece como regra geral que todo sobrelençol tenha apenas largura e comprimento, nem afirma que isso ocorre por não possuir aba para prender no colchão.",
+      "fix": "A Döhler informa que um lençol avulso sem elástico, utilizável como sobrelençol, mede 1,40 m × 2,50 m."
+    },
+    {
+      "ref": "medidas-tamanho#2",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos mostram medidas de altura de aba de 30 cm e 35 cm em dois produtos da Andreza com as mesmas medidas de largura e comprimento, além de 40 cm e 45 cm em produtos da Karsten. Porém, não dizem que se deve sempre conferir a ficha do produto, e os exemplos da Karsten são de tamanhos diferentes (casal e king), não de modelos da mesma marca e tamanho.",
+      "fix": "A Andreza informa alturas de 30 cm e 35 cm para produtos com 1,40 m × 1,90 m; a Karsten informa alturas de 40 cm e 45 cm em modelos distintos."
+    },
+    {
+      "ref": "como-decidir-tamanho-altura#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos mostram medidas de produtos, compatibilidade com determinadas dimensões e a obrigatoriedade de informar tamanho, mas não dizem que o consumidor deve medir largura, comprimento e altura nem estabelecem a regra de escolher altura de aba igual ou maior que a do colchão. Também não há menção expressa a \"altura de aba\".",
+      "fix": "Se você vai comprar lençol com elástico, compare as medidas informadas na ficha do produto com as medidas do seu colchão e verifique a altura máxima ou indicada para o colchão, quando essa informação estiver disponível."
+    },
+    {
+      "ref": "como-decidir-tamanho-altura#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A Döhler afirma que um modelo sem elástico pode ser usado como sobrelençol e informa suas medidas. Porém, o trecho da Appel citado descreve um lençol com elástico e não sustenta a recomendação de conferir modelos sem elástico ou de usar a peça para cobrir o colchão sem prender. \"Sem prender\" também não é dito literalmente nos trechos.",
+      "fix": "Se quer uma peça para usar como sobrelençol, confira modelos sem elástico e suas medidas; a Döhler descreve um modelo sem elástico como utilizável dessa forma."
+    }
+  ]
+}
