@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "caso_sem_orientacao",
+      "ref": "como-decidir#0.r2",
+      "problem": "Quem quer variar a firmeza não sabe se deve escolher espuma ou molas ensacadas, porque a linha apenas diz que os dois têm opções de firmeza, sem indicar o que escolher ou conferir.",
+      "fix": "Reescrever a orientação para explicitar que tanto espumas de diferentes densidades quanto molas ensacadas com diferentes níveis de firmeza podem atender a esse objetivo, e indicar que o leitor deve comparar a densidade ou o nível de firmeza do modelo."
+    }
+  ],
+  "usage": {
+    "input_tokens": 32788,
+    "output_tokens": 4356,
+    "calls": 3
+  }
+}

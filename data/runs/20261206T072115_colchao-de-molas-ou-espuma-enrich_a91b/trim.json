@@ -1,0 +1,82 @@
+{
+  "removed": [
+    "transferencia-movimento#1",
+    "como-decidir#0.r1",
+    "como-decidir#1"
+  ],
+  "before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": false,
+    "reader_problems": [
+      "A página não explica claramente quando escolher espuma e quando escolher molas; apresenta apenas critérios isolados, como transferência de movimento e níveis de firmeza.",
+      "O termo densidade aparece sem explicar que D20, D33 e D45 indicam quilos de espuma por metro cúbico nem relacioná-lo ao peso do usuário.",
+      "A recomendação de espuma é baseada em uma única marca e não há regra equivalente para escolher entre os diferentes tipos de molas.",
+      "A resposta não informa de modo prático o que conferir na ficha de um colchão de molas, como tipo de molejo, firmeza, capacidade ou garantia."
+    ],
+    "filler_refs": [
+      "transferencia-movimento#1",
+      "como-decidir#0.r1",
+      "como-decidir#1"
+    ],
+    "decision_criteria": [
+      "Para quem dorme em casal e quer reduzir a transferência de movimento, molas ensacadas são uma opção indicada.",
+      "Molas bonnel ou contínuas transferem mais movimento porque uma estrutura conecta as partes do colchão.",
+      "Espumas podem ter densidades diferentes, de D20 a D45 segundo a fonte citada, e o comprador deve comparar a densidade informada no modelo.",
+      "Colchões de espuma geralmente são mais firmes que os de mola, segundo a fonte citada.",
+      "Molas ensacadas podem oferecer diferentes níveis de firmeza.",
+      "O comprador deve conferir na etiqueta o fabricante, a marca, o modelo, as dimensões, o tipo de colchão e a densidade quando aplicável.",
+      "O selo e a certificação do Inmetro não comprovam propriedades terapêuticas ou alegações de tratamento de problemas de saúde."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Para o leitor leigo: A página não explica claramente quando escolher espuma e quando escolher molas; apresenta apenas critérios isolados, como transferência de movimento e níveis de firmeza.",
+      "Para o leitor leigo: O termo densidade aparece sem explicar que D20, D33 e D45 indicam quilos de espuma por metro cúbico nem relacioná-lo ao peso do usuário.",
+      "Para o leitor leigo: A recomendação de espuma é baseada em uma única marca e não há regra equivalente para escolher entre os diferentes tipos de molas.",
+      "Para o leitor leigo: A resposta não informa de modo prático o que conferir na ficha de um colchão de molas, como tipo de molejo, firmeza, capacidade ou garantia.",
+      "Uma regra comparativa direta para escolher espuma ou molas conforme peso, posição de dormir, uso individual ou em casal e preferência de firmeza.",
+      "Uma explicação simples do significado de densidade D e uma tabela de densidade relacionada ao peso, válida para o caso apresentado.",
+      "Informação de fonte primária sobre capacidade de peso e limites de uso dos diferentes tipos de colchão.",
+      "Comparação de durabilidade declarada pelos fabricantes para espuma, molas bonnel, molas ensacadas e modelos híbridos.",
+      "Orientação sobre quais características conferir na ficha de um colchão de molas, já que a densidade da espuma não é o critério principal nesse tipo.",
+      "Informações obrigatórias específicas da etiqueta e da embalagem dos colchões de molas, se forem diferentes das de colchões de espuma."
+    ],
+    "publishable": false,
+    "summary": "A página traz critérios úteis sobre transferência de movimento, firmeza, densidade e certificação, mas não responde de forma suficientemente direta à escolha entre colchão de molas e espuma. Falta uma regra prática comparando os dois tipos e um caminho de compra que indique o que conferir para cada caso; por isso, não merece publicação neste formato.",
+    "filler_ratio": 0.125,
+    "model_opinion": false
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "como-decidir#0.r1"
+    ],
+    "decision_criteria": [
+      "Para quem dorme em casal, molas ensacadas reduzem a transferência de movimento entre os lados da cama.",
+      "Para variar a firmeza, compare a densidade da espuma, de D20 a D45, ou o nível de firmeza informado para colchões de molas ensacadas.",
+      "Para quem busca suporte firme, a página informa que colchões de espuma geralmente são mais firmes que os de molas.",
+      "Ao comprar um colchão de espuma, confira na etiqueta a densidade nominal de cada lâmina e, em modelos compostos, as espessuras.",
+      "Confira o tipo de colchão, as dimensões, a densidade declarada e o selo ou as informações de conformidade do Inmetro na etiqueta.",
+      "Molas bonnel conectam a estrutura e tendem a transferir mais o movimento de um lado para o outro do que molas ensacadas."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Uma regra direta para escolher entre espuma e molas conforme o caso do comprador, como peso, posição de dormir, uso individual ou em casal e orçamento.",
+      "Dados de fabricantes comparando a capacidade de suporte e a indicação de colchões de espuma e de molas para diferentes faixas de peso.",
+      "Uma comparação clara de durabilidade, preço e firmeza entre espuma, molas bonnel e molas ensacadas.",
+      "Orientação específica sobre quando a densidade da espuma deve ser priorizada e quando a composição de um colchão de molas deve ser conferida."
+    ],
+    "publishable": false,
+    "summary": "A página traz critérios úteis sobre transferência de movimento, firmeza, densidade e conferência da etiqueta, mas não responde rapidamente à escolha principal entre colchão de molas e espuma. O veredito apenas descreve características, e a tabela cobre situações pontuais sem oferecer uma regra geral de escolha; por isso, a página precisa de uma resposta curta comparativa e de critérios mais claros antes da publicação.",
+    "filler_ratio": 0.045454545454545456,
+    "model_opinion": false
+  }
+}

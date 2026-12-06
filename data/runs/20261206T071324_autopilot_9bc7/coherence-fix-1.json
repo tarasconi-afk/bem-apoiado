@@ -1,0 +1,37 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "A altura certa do travesseiro depende de como você dorme: de costas, escolha baixo ou médio que preencha o espaço entre a cervical e a nuca; de lado, busque um travesseiro firme; de bruços, use dois travesseiros bem baixos, segundo a Duoflex e a Castor. Confira a altura em centímetros na ficha técnica do modelo.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_166e9af8e75e",
+        "clm_cfcbc6baef62",
+        "clm_d9533963f58a"
+      ]
+    },
+    {
+      "ref": "como-decidir#1",
+      "action": "replace",
+      "text": "Se você alterna entre posições, confira travesseiros com altura ajustável. O Travesseiro Conforto Regulável da Ortobom e o King Premium da Ortobom permitem ajuste em duas alturas diferentes, segundo a Ortobom.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_10d5f458cea6",
+        "clm_172b12199fa7"
+      ]
+    }
+  ],
+  "kept": false,
+  "audited": [
+    "verdict",
+    "como-decidir#0",
+    "como-decidir#1",
+    "como-decidir#2"
+  ],
+  "still": [
+    "verdict: UNSUPPORTED",
+    "como-decidir#1: UNSUPPORTED",
+    "como-decidir#2: OVERSTATED"
+  ]
+}
