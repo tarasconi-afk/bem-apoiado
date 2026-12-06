@@ -1,0 +1,182 @@
+{
+  "run_id": "20261206T072115_colchao-de-molas-ou-espuma-enrich_a91b",
+  "topic": "colchao-de-molas-ou-espuma",
+  "accepted": [
+    {
+      "claim_id": "clm_2490db6a5b81",
+      "question_id": "q_tipos",
+      "source_id": "src_742b6fad0f64",
+      "new": true
+    },
+    {
+      "claim_id": "clm_2acfe850bcad",
+      "question_id": "q_tipos",
+      "source_id": "src_742b6fad0f64",
+      "new": true
+    },
+    {
+      "claim_id": "clm_b65aa8cc064c",
+      "question_id": "q_movimento",
+      "source_id": "src_742b6fad0f64",
+      "new": true
+    },
+    {
+      "claim_id": "clm_4cbaa4bc09cc",
+      "question_id": "q_movimento",
+      "source_id": "src_742b6fad0f64",
+      "new": true
+    },
+    {
+      "claim_id": "clm_05339843d563",
+      "question_id": "q_firmeza",
+      "source_id": "src_742b6fad0f64",
+      "new": true
+    },
+    {
+      "claim_id": "clm_0f7657881b79",
+      "question_id": "q_terapeutico",
+      "source_id": "src_742b6fad0f64",
+      "new": true
+    },
+    {
+      "claim_id": "clm_681e2463d2e7",
+      "question_id": "q_tipos",
+      "source_id": "src_53308efae96c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_c60434792aad",
+      "question_id": "q_tipos",
+      "source_id": "src_53308efae96c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_45f47161670b",
+      "question_id": "q_tipos",
+      "source_id": "src_53308efae96c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_30cc7cb310b0",
+      "question_id": "q_movimento",
+      "source_id": "src_53308efae96c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_c60434792aad",
+      "question_id": "q_densidade",
+      "source_id": "src_53308efae96c",
+      "new": false
+    },
+    {
+      "claim_id": "clm_b7bf8c36e7e0",
+      "question_id": "q_durabilidade",
+      "source_id": "src_53308efae96c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_293c99edf9b5",
+      "question_id": "q_durabilidade",
+      "source_id": "src_53308efae96c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_c0030a4545ec",
+      "question_id": "q_tipos",
+      "source_id": "src_3e5f1695c8a3",
+      "new": true
+    },
+    {
+      "claim_id": "clm_056de4b771c2",
+      "question_id": "q_tipos",
+      "source_id": "src_3e5f1695c8a3",
+      "new": true
+    },
+    {
+      "claim_id": "clm_57a9092a1f44",
+      "question_id": "q_tipos",
+      "source_id": "src_3e5f1695c8a3",
+      "new": true
+    },
+    {
+      "claim_id": "clm_57a9092a1f44",
+      "question_id": "q_movimento",
+      "source_id": "src_3e5f1695c8a3",
+      "new": false
+    },
+    {
+      "claim_id": "clm_d67694110427",
+      "question_id": "q_durabilidade",
+      "source_id": "src_3e5f1695c8a3",
+      "new": true
+    },
+    {
+      "claim_id": "clm_008bc8384271",
+      "question_id": "q_durabilidade",
+      "source_id": "src_3e5f1695c8a3",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_742b6fad0f64",
+      "question_id": "q_tipos",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "A espuma viscoelástica reata ao calor e à pressão do corpo, moldando-se ao formato de quem está deitado e distribuindo o peso de forma mais uniforme."
+    },
+    {
+      "source_id": "src_742b6fad0f64",
+      "question_id": "q_durabilidade",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "O látex entrega justamente esse equilíbrio: tem resposta elástica, ou seja, sustenta o corpo e volta à forma original rapidamente, sem o afundamento permanente que espumas comuns apresentam com o temp"
+    },
+    {
+      "source_id": "src_53308efae96c",
+      "question_id": "q_tipos",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Colchões de Molas\n\nConforto que se adapta ao corpo.\n\nEach mola trabalha de forma independente, garantindo suporte anatômico e conforto contínuo."
+    }
+  ],
+  "coverage": {
+    "q_tipos": 8,
+    "q_movimento": 4,
+    "q_densidade": 1,
+    "q_firmeza": 1,
+    "q_durabilidade": 4,
+    "q_certificacao": 0,
+    "q_etiqueta": 0,
+    "q_terapeutico": 1
+  },
+  "unanswered": [
+    "q_certificacao",
+    "q_etiqueta"
+  ],
+  "usage": {
+    "input_tokens": 7671,
+    "output_tokens": 3050,
+    "calls": 3
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_742b6fad0f64",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.98
+    },
+    {
+      "source_id": "src_53308efae96c",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.93
+    },
+    {
+      "source_id": "src_3e5f1695c8a3",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.98
+    }
+  ],
+  "credits": 25.27250928
+}

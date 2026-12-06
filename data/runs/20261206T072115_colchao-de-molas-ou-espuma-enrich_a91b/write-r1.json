@@ -1,0 +1,552 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Segundo a Ortobom e a Simmons, molas ensacadas reduzem a transferência de movimentos entre pessoas. A Castor oferece espumas em diferentes densidades, que se adaptam ao biotipo e às preferências de cada cliente. O Inmetro certifica colchões de espuma e também colchões de molas, em programas distintos.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_0522b96db922",
+        "clm_2bfe0b0f071c",
+        "clm_93b29dcbf3ee",
+        "clm_100325e3f984",
+        "clm_1878dca29850",
+        "clm_169ebeb22fb8"
+      ]
+    },
+    {
+      "ref": "tipos-construcao#2",
+      "action": "replace",
+      "text": "Segundo a Probel, no molejo de molas ensacadas (molejo pocket), há 196 molas por metro quadrado, confeccionadas em aço carbono temperado com 2 mm de bitola e 23 cm de altura.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_305e295b0070"
+      ]
+    },
+    {
+      "ref": "transferencia-movimento#2",
+      "action": "replace",
+      "text": "Nos sistemas antigos de molas contínuas, uma única estrutura de arame conecta todo o colchão, o que faz o movimento de um lado ser sentido no outro, segundo a Biflex.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_b65aa8cc064c"
+      ]
+    },
+    {
+      "ref": "densidade-espuma#0",
+      "action": "replace",
+      "text": "Segundo a Castor, há diferentes densidades de espuma, de D20 a D45, que se adaptam ao biotipo e às preferências de cada cliente.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_93b29dcbf3ee"
+      ]
+    },
+    {
+      "ref": "densidade-espuma#1",
+      "action": "replace",
+      "text": "O Inmetro exige que a densidade declarada na etiqueta corresponda à do produto. No caso específico em que a densidade real da lâmina é declarada na etiqueta em vez do termo \"D=65\", admite-se tolerância de ±10%, desde que não seja inferior a 65 kg/m³.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0b73d73fc633",
+        "clm_22debc2cce4e"
+      ]
+    },
+    {
+      "ref": "densidade-espuma#3",
+      "action": "replace",
+      "text": "Colchões de molas estão excluídos dos requisitos de certificação obrigatória do Inmetro para colchões de espuma.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0e570f4c735f"
+      ]
+    },
+    {
+      "ref": "firmeza-conforto#1",
+      "action": "replace",
+      "text": "Segundo a Simmons, colchões extra firme oferecem suporte extremamente robusto, enquanto os ultra macios proporcionam clara percepção de afundamento do corpo.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_38dd22b16ba1",
+        "clm_5c98f6485237",
+        "clm_63cd744ddfed"
+      ]
+    },
+    {
+      "ref": "firmeza-conforto#2",
+      "action": "replace",
+      "text": "A Probel informa que colchões de espuma geralmente são mais firmes que os de mola. Colchões de molas ensacadas abrangem diversos níveis de firmeza.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_3ba326bc3f68",
+        "clm_43f5f25cce28"
+      ]
+    },
+    {
+      "ref": "certificacao-etiqueta#0",
+      "action": "replace",
+      "text": "O Inmetro estabelece certificação compulsória para colchões e colchonetes de espuma flexível de poliuretano, com base nas normas ABNT NBR 13579-1 e 13579-2. Para colchões de molas, também foi adotada certificação compulsória mediante avaliação de requisitos de desempenho por Organismo de Certificação de Produto acreditado pelo Inmetro.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_100325e3f984",
+        "clm_12cadc22b5f0",
+        "clm_1878dca29850",
+        "clm_169ebeb22fb8"
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Dorme em casal",
+          "claim_ids": []
+        },
+        {
+          "text": "Segundo a Ortobom e a Simmons, molas ensacadas",
+          "claim_ids": [
+            "clm_0522b96db922",
+            "clm_2bfe0b0f071c"
+          ]
+        },
+        {
+          "text": "Segundo a Ortobom e a Simmons, minimizam a transferência de movimento entre pessoas",
+          "claim_ids": [
+            "clm_0522b96db922",
+            "clm_2bfe0b0f071c"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Quer variar a firmeza conforme sua preferência",
+          "claim_ids": []
+        },
+        {
+          "text": "Segundo a Castor, espuma (D20 a D45); segundo a Probel, também molas ensacadas",
+          "claim_ids": [
+            "clm_93b29dcbf3ee",
+            "clm_43f5f25cce28"
+          ]
+        },
+        {
+          "text": "Segundo a Castor, a espuma se adapta ao biotipo e às preferências; segundo a Probel, as molas ensacadas abrangem diversos níveis de firmeza",
+          "claim_ids": [
+            "clm_93b29dcbf3ee",
+            "clm_43f5f25cce28"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Busca suporte firme",
+          "claim_ids": []
+        },
+        {
+          "text": "Segundo a Probel, espuma",
+          "claim_ids": [
+            "clm_3ba326bc3f68"
+          ]
+        },
+        {
+          "text": "Segundo a Probel, colchões de espuma geralmente são mais firmes que os de mola",
+          "claim_ids": [
+            "clm_3ba326bc3f68"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#1",
+      "action": "replace",
+      "text": "Ao comprar colchão de espuma, confira na etiqueta a densidade declarada. Segundo a Castor, há opções de D20 a D45 associadas ao biotipo e às preferências. O Inmetro exige que a densidade declarada corresponda à oferecida no produto; confirme também a presença do Selo de Identificação da Conformidade.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_0b73d73fc633",
+        "clm_93b29dcbf3ee",
+        "clm_3d9da75d7683",
+        "clm_b074cbd639e0"
+      ]
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "replace",
+      "text": "Segundo a Biflex, nos sistemas antigos de molas contínuas, uma única estrutura de arame conecta todo o colchão; quando um lado se mexe, o outro sente.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_b65aa8cc064c"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Colchão de molas ou espuma: qual escolher",
+    "description": "Entenda como cada tipo é construído, como transferem movimento, o que a densidade significa e o que o Inmetro certifica em cada um.",
+    "verdict": {
+      "text": "Molas ensacadas reduzem a transferência de movimentos entre pessoas, segundo a Ortobom e a Simmons. A Castor oferece espumas em diferentes densidades, que se adaptam ao biotipo e às preferências de cada cliente. O Inmetro certifica colchões de espuma e também colchões de molas, em programas distintos.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_0522b96db922",
+        "clm_2bfe0b0f071c",
+        "clm_93b29dcbf3ee",
+        "clm_100325e3f984",
+        "clm_1878dca29850",
+        "clm_169ebeb22fb8"
+      ]
+    },
+    "sections": [
+      {
+        "id": "tipos-construcao",
+        "heading": "Como cada tipo de colchão é construído",
+        "blocks": [
+          {
+            "text": "Colchão de espuma flexível de poliuretano é constituído majoritariamente por bloco de espuma, devidamente revestido para uso em cama ou base.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_57e4e2f3a06f"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Colchão misto combina chapa dura (de madeira, compensado ou materiais similares) ou camadas de outros materiais, sobrepostas por lâminas de espuma de poliuretano em uma ou ambas as faces e nas laterais.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3d12c19ee7b0"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Probel, no molejo de molas ensacadas (molejo pocket), há 196 molas por metro quadrado, confeccionadas em aço carbono temperado com 2 mm de bitola e 23 cm de altura.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_305e295b0070"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Colchões de molas contínuas (bonnel) usam uma única estrutura de arame que conecta todo o colchão, o que faz o movimento de um lado balançar o outro, segundo a Biflex.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_b65aa8cc064c"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "transferencia-movimento",
+        "heading": "Transferência de movimento entre duas pessoas",
+        "blocks": [
+          {
+            "text": "Colchões com molas ensacadas individualmente minimizam a transferência de movimento, permitindo que cada um durma sem ser incomodado pelos movimentos do outro, segundo a Castor.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_bf8a61154683"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Ortobom afirma que molas superpocket com molas ensacadas individualmente diminuem as vibrações e evitam que os movimentos de uma pessoa interfiram diretamente no sono da outra.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0522b96db922"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "densidade-espuma",
+        "heading": "O que a densidade da espuma significa",
+        "blocks": [
+          {
+            "text": "Segundo a Castor, há diferentes densidades de espuma, de D20 a D45, que se adaptam ao biotipo e às preferências de cada cliente.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_93b29dcbf3ee"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O Inmetro exige que a densidade declarada na etiqueta corresponda à do produto. No caso específico em que a densidade real da lâmina é declarada na etiqueta em vez do termo \"D=65\", admite-se tolerância de ±10%, desde que não seja inferior a 65 kg/m³.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0b73d73fc633",
+              "clm_22debc2cce4e"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Para colchões tradicionais de espuma, o Inmetro estabelece densidade mínima de 20 kg/m³; para colchões auxiliares, box conjugados e mistos, a densidade mínima é 28 kg/m³.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_a85a0cccebe4"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Colchões de molas estão excluídos dos requisitos de certificação obrigatória do Inmetro para colchões de espuma.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0e570f4c735f"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "firmeza-conforto",
+        "heading": "Firmeza e conforto: o que define cada um",
+        "blocks": [
+          {
+            "text": "Segundo a Biflex, firmeza (sustentar bem o corpo) e dureza (desconfortável) são conceitos diferentes: um colchão pode ser firme sem ser duro.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_05339843d563"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Simmons, colchões extra firme oferecem suporte extremamente robusto, enquanto os ultra macios proporcionam clara percepção de afundamento do corpo.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_38dd22b16ba1",
+              "clm_5c98f6485237",
+              "clm_63cd744ddfed"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Probel informa que colchões de espuma geralmente são mais firmes que os de mola. Colchões de molas ensacadas abrangem diversos níveis de firmeza.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3ba326bc3f68",
+              "clm_43f5f25cce28"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "certificacao-etiqueta",
+        "heading": "Certificação do Inmetro e informações obrigatórias",
+        "blocks": [
+          {
+            "text": "O Inmetro estabelece certificação compulsória para colchões e colchonetes de espuma flexível de poliuretano, com base nas normas ABNT NBR 13579-1 e 13579-2. Para colchões de molas, também foi adotada certificação compulsória mediante avaliação de requisitos de desempenho por Organismo de Certificação de Produto acreditado pelo Inmetro.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_100325e3f984",
+              "clm_12cadc22b5f0",
+              "clm_1878dca29850",
+              "clm_169ebeb22fb8"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O Inmetro avalia, em colchões de espuma, a espuma flexível de poliuretano, o revestimento e a chapa dura. As demais propriedades e materiais declarados pelo fabricante não são avaliados, incluindo propriedades terapêuticas anunciadas.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2cc56e363292",
+              "clm_f616b772652c"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O Selo de Identificação da Conformidade é obrigatório nos colchões de espuma. Em 2024, o Inmetro avaliou colchões de espuma analisando 98 fabricantes e 134 modelos em quatro critérios essenciais: informações da etiqueta, dimensões, densidade e teor de cinzas.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3d9da75d7683",
+              "clm_3f93f602acd5"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A etiqueta do colchão deve ter no mínimo 150 cm², em material durável e indelével, fixada permanentemente no revestimento em local visível mesmo quando embalado, com informações de fabricante, marca, modelo, dimensões, tipo de colchão e densidade.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2714549236fe",
+              "clm_634d14fe73b3",
+              "clm_03f4e6488b5d",
+              "clm_29c33cfe9a2e"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O Inmetro não avalia se um colchão trata, alivia ou previne dor, problemas de coluna ou outras condições de saúde. Colchões com indicação para prevenção, tratamento ou reabilitação ficam sob regulamentação da ANVISA.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_2cc56e363292",
+              "clm_f616b772652c",
+              "clm_5ecd83851e80"
+            ],
+            "kind": "callout",
+            "tone": "info"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Qual tipo escolher conforme sua situação",
+            "columns": [
+              "Sua situação",
+              "Por quê"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Dorme em casal",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Ortobom e a Simmons, minimizam movimento entre pessoas, evitando que um acordar perturbe o sono do outro",
+                    "claim_ids": [
+                      "clm_0522b96db922",
+                      "clm_2bfe0b0f071c"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Dorme em casal",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Ortobom e a Simmons, minimizam a transferência de movimento entre pessoas",
+                    "claim_ids": [
+                      "clm_0522b96db922",
+                      "clm_2bfe0b0f071c"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Quer variar a firmeza conforme sua preferência",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Castor, a espuma se adapta ao biotipo e às preferências; segundo a Probel, as molas ensacadas abrangem diversos níveis de firmeza",
+                    "claim_ids": [
+                      "clm_93b29dcbf3ee",
+                      "clm_43f5f25cce28"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Busca suporte firme",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Probel, colchões de espuma geralmente são mais firmes que os de mola",
+                    "claim_ids": [
+                      "clm_3ba326bc3f68"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Ao comprar colchão de espuma, confira na etiqueta a densidade declarada, segundo a Castor. Segundo a Castor, há opções de D20 a D45 associadas ao biotipo e às preferências. O Inmetro exige que a densidade declarada corresponda à oferecida no produto; confirme também a presença do Selo de Identificação da Conformidade.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_0b73d73fc633",
+              "clm_93b29dcbf3ee",
+              "clm_3d9da75d7683",
+              "clm_b074cbd639e0"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Biflex, nos sistemas antigos de molas contínuas, uma única estrutura de arame conecta todo o colchão; quando um lado se mexe, o outro sente.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_b65aa8cc064c"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "MISATTRIBUTED. As afirmações sobre molas ensacadas minimizarem a transferência de movimento e sobre espumas variarem conforme a densidade vêm de fabricantes, mas são apresentadas como fatos gerais. Além disso, os trechos não sustentam integralmente que a escolha dependa do peso, da preferência por firmeza, nem que o Inmetro certifique apenas colchões de espuma; eles apenas mencionam adaptação ao biotipo e às preferências, a exclusão de colchões de molas de certos requisitos e a certificação compulsória de requisitos de desempenho. Versão sustentável: Ortobom e Simmons afirmam que molas ensacadas reduzem a interferência ou transferência de movimentos entre pessoas. A Castor informa que oferece espumas em diferentes densidades, que se adaptariam ao biotipo e às preferências dos clientes. O trecho do Inmetro exclui colchões de molas dos requisitos citados e informa certificação compulsória para requisitos de desempenho, sem permitir concluir aqui que apenas colchões de espuma são certificados."
+    },
+    {
+      "ref": "tipos-construcao#2",
+      "msg": "MISATTRIBUTED. O trecho citado da Probel sustenta os números e as características das molas do molejo pocket, mas não afirma que cada mola é envolvida em um tecido separado nem apresenta essa descrição geral dos colchões de molas ensacadas. Versão sustentável: Segundo a Probel, no molejo pocket, são 196 molas por metro quadrado, confeccionadas em aço carbono temperado de 2 mm de bitola e 23 cm de altura."
+    },
+    {
+      "ref": "transferencia-movimento#2",
+      "msg": "UNSUPPORTED. Os trechos sustentam a transferência de movimento em sistemas antigos de molas contínuas, explicada pela estrutura única de arame conectando o colchão. O trecho do Inmetro apenas define colchão de espuma e não afirma que o movimento se transfere nele; também não sustenta a ausência de separação independente dos apoios como causa geral. Versão sustentável: Nos sistemas antigos de molas contínuas, o movimento de um lado pode ser sentido no outro porque uma única estrutura de arame conecta todo o colchão, segundo a Biflex."
+    },
+    {
+      "ref": "densidade-espuma#0",
+      "msg": "UNSUPPORTED. O trecho não diz que a densidade é medida em kg/m³ nem que indica quanto peso a espuma aguenta. Ele apenas informa que a Castor oferece densidades de D20 a D45, adaptadas ao biotipo e às preferências dos clientes. Versão sustentável: Segundo a Castor, há diferentes densidades de espuma, de D20 a D45, que se adaptam ao biotipo e às preferências de cada cliente."
+    },
+    {
+      "ref": "densidade-espuma#1",
+      "msg": "OVERSTATED. O trecho sobre tolerância de ±10% vale para o caso específico em que o fornecedor declara na etiqueta exatamente a densidade real da lâmina de aglomerado, em vez de declarar “D=65”. O bloco generaliza essa tolerância para toda densidade declarada e menciona apenas a margem acima do valor nominal. Versão sustentável: O Inmetro exige que a densidade declarada corresponda à do produto. No caso específico de uma lâmina de aglomerado cuja densidade real seja declarada na etiqueta em vez de “D=65”, admite-se tolerância de ±10%, desde que a densidade não seja inferior a 65 kg/m³."
+    },
+    {
+      "ref": "densidade-espuma#3",
+      "msg": "UNSUPPORTED. O trecho informa que colchões de molas estão excluídos dos requisitos aprovados, mas não afirma que o Inmetro certifica apenas colchões de espuma. Também não declara especificamente que a densidade não se aplica a colchões de molas. Versão sustentável: Colchões de molas estão excluídos do cumprimento dos requisitos aprovados pelo Inmetro."
+    },
+    {
+      "ref": "firmeza-conforto#1",
+      "msg": "MISATTRIBUTED. As descrições de suporte extremamente robusto e de afundamento são posições da Simmons, mas o texto as apresenta como fatos gerais sem atribuição explícita à marca. Versão sustentável: Segundo a Simmons, colchões extra firme oferecem suporte extremamente robusto, enquanto os ultra macios proporcionam clara percepção de afundamento do corpo."
+    },
+    {
+      "ref": "firmeza-conforto#2",
+      "msg": "OVERSTATED. Os trechos sustentam que colchões de molas ensacadas abrangem diversos níveis de firmeza, mas não dizem que isso ocorre conforme o tipo e a quantidade de molas. Versão sustentável: A Probel informa que colchões de espuma geralmente são mais firmes que os de mola e que colchões de molas ensacadas abrangem diversos níveis de firmeza."
+    },
+    {
+      "ref": "certificacao-etiqueta#0",
+      "msg": "OVERSTATED. Os trechos sustentam a certificação compulsória para colchões e colchonetes de espuma e, separadamente, a certificação compulsória para colchões de molas. Portanto, dizer que ela é estabelecida “apenas” para produtos de espuma cria uma exclusividade que os próprios trechos não sustentam. Versão sustentável: O Inmetro estabelece certificação compulsória para colchões e colchonetes de espuma flexível de poliuretano, com base nas normas ABNT NBR 13579-1 e 13579-2. Para colchões de molas, também foi adotada certificação compulsória mediante avaliação de requisitos de desempenho por Organismo de Certificação de Produto acreditado pelo Inmetro."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "MISATTRIBUTED. O trecho da Probel apenas informa a quantidade, o material e a altura das molas ensacadas. Ele não sustenta que cada mola se adapta às curvas do corpo, reduz vibrações entre os lados, seja indicada para casais com grande diferença de peso ou seja a melhor opção. Versão sustentável: Segundo a Probel, o sistema de molas ensacadas citado tem 196 molas por m², feitas de aço carbono temperado, com bitola de 2 mm e 23 cm de altura."
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "msg": "OVERSTATED. A Castor relaciona diferentes densidades de espuma ao biotipo e às preferências, enquanto a Probel apenas diz que as molas ensacadas abrangem diversos níveis de firmeza. O bloco estende a adaptação ao biotipo também às molas ensacadas e apresenta a combinação como a melhor opção. Versão sustentável: Segundo a Castor, a espuma está disponível em densidades D20 a D45, adaptadas ao biotipo e às preferências. Segundo a Probel, as molas ensacadas abrangem diversos níveis de firmeza."
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "msg": "OVERSTATED. O trecho sustenta que colchões de espuma geralmente são mais firmes que os de mola e podem ser preferíveis para quem busca suporte mais firme, mas não menciona a faixa específica D28 a D45. Versão sustentável: Segundo a Probel, colchões de espuma geralmente são mais firmes que os de mola e podem ser preferíveis para quem busca suporte mais firme durante o sono."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "OVERSTATED. Os trechos não dizem que a densidade deve ser expressa em kg/m³ nem que o consumidor deve confirmar a correspondência com sua faixa de peso. A Castor apenas menciona densidades D20 a D45 adaptadas ao biotipo e às preferências; o Inmetro exige que a densidade declarada na etiqueta corresponda à oferecida no produto. Versão sustentável: Ao comprar colchão de espuma, confira na etiqueta a densidade declarada e se ela corresponde à densidade oferecida no produto. A Castor informa opções de D20 a D45 associadas ao biotipo e às preferências. Confirme também a presença do Selo de Identificação da Conformidade, que continuou sendo exigido nos produtos."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "MISATTRIBUTED. O trecho da Biflex explica que, nos sistemas antigos de mola contínua, uma estrutura de arame conecta o colchão e faz com que o movimento de um lado seja sentido no outro. Não afirma que molas contínuas são econômicas, adequadas para quem dorme sozinho ou causam maior transferência quando alguém sobe na cama. Versão sustentável: Segundo a Biflex, nos sistemas antigos de mola contínua, uma única estrutura de arame conecta todo o colchão; quando um lado se mexe, o outro sente."
+    }
+  ],
+  "usage": {
+    "input_tokens": 23147,
+    "output_tokens": 2132
+  }
+}

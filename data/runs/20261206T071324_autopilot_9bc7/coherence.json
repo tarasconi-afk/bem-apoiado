@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "caso_sem_orientacao",
+      "ref": "verdict",
+      "problem": "A resposta cita quem dorme de lado e de bruços, mas a seção “Como decidir” não orienta esses leitores sobre o que escolher ou conferir para esses casos.",
+      "fix": "Incluir na seção “Como decidir” a orientação sustentada pelos trechos: para dormir de lado, buscar um travesseiro firme; para dormir de bruços, usar dois travesseiros bem baixos, um para a cabeça e outro sob o abdômen."
+    },
+    {
+      "check": "produto_como_solucao",
+      "ref": "como-decidir#1",
+      "problem": "O bloco apresenta travesseiros ajustáveis como opção para quem alterna entre posições ou não sabe qual altura manter, mas os trechos apenas informam que os modelos têm duas alturas ajustáveis e se adaptam às necessidades, sem relacioná-los especificamente a esse caso.",
+      "fix": "Reescrever para dizer apenas que os modelos citados permitem ajustar a altura em duas posições diferentes, ou tirar a indicação de que essa característica resolve a alternância entre posições."
+    }
+  ],
+  "usage": {
+    "input_tokens": 5252,
+    "output_tokens": 1267,
+    "calls": 1
+  }
+}
