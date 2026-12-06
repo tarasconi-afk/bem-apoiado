@@ -1,0 +1,365 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Nas fichas técnicas citadas, a Flexform informa que a Mesa Tech 120 tem tampo de 1200 × 600 mm e suporta até 80 kg, enquanto a Mesa Tech Max 140 tem ajuste de 72 a 116 cm. Para bancadas de trabalho em teleatendimento e telemarketing, a NR-17 indica no mínimo 90 cm de profundidade e 100 cm de largura quando há material de consulta, e de 75 cm de profundidade e 90 cm de largura quando não há.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_079bfac410eb",
+        "clm_141c803d3b5a",
+        "clm_0774510f9152",
+        "clm_3130bbb8ba40",
+        "clm_202f6f8cffbe"
+      ]
+    },
+    {
+      "ref": "altura-fixa-ou-regulavel#0",
+      "action": "replace",
+      "text": "A seguir, veja uma explicação geral sobre a diferença entre mesas de altura fixa e regulável.",
+      "basis": "framing",
+      "claim_ids": []
+    },
+    {
+      "ref": "altura-fixa-ou-regulavel#1",
+      "action": "replace",
+      "text": "Segundo a NR-17, se a altura da tela do monitor, do teclado e da cadeira puder ser facilmente regulada, trabalhadores grandes e pequenos podem usar o mesmo posto de trabalho com conforto.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_96dc493991ef"
+      ]
+    },
+    {
+      "ref": "medidas-do-tampo#0",
+      "action": "replace",
+      "text": "A seguir, veja as medidas de tampo apresentadas nas fontes citadas.",
+      "basis": "framing",
+      "claim_ids": []
+    },
+    {
+      "ref": "medidas-do-tampo#1.r0",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Trabalho em teleatendimento e telemarketing com material de consulta",
+          "claim_ids": [
+            "clm_3130bbb8ba40"
+          ]
+        },
+        {
+          "text": "90 cm",
+          "claim_ids": [
+            "clm_3130bbb8ba40"
+          ]
+        },
+        {
+          "text": "100 cm",
+          "claim_ids": [
+            "clm_3130bbb8ba40"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "medidas-do-tampo#1.r1",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Trabalho em teleatendimento e telemarketing sem material de consulta",
+          "claim_ids": [
+            "clm_202f6f8cffbe"
+          ]
+        },
+        {
+          "text": "75 cm",
+          "claim_ids": [
+            "clm_202f6f8cffbe"
+          ]
+        },
+        {
+          "text": "90 cm",
+          "claim_ids": [
+            "clm_202f6f8cffbe"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "altura-regulagem#1",
+      "action": "replace",
+      "text": "A Politorno informa que a Escrivaninha 3 Gavetas Madri tem 77 cm de altura.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_43a05df06bf0"
+      ]
+    },
+    {
+      "ref": "capacidade-carga-material#0",
+      "action": "replace",
+      "text": "A Flexform informa que a Mesa Tech 120 suporta até 80 kg de carga.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_141c803d3b5a"
+      ]
+    },
+    {
+      "ref": "capacidade-carga-material#1",
+      "action": "replace",
+      "text": "Na ficha técnica da Flexform, o tampo da Mesa Tech 120 é de MDP, com 18 mm de espessura.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_079bfac410eb"
+      ]
+    },
+    {
+      "ref": "medidas-peso-mesa#0",
+      "action": "replace",
+      "text": "A seguir, veja as informações disponíveis na ficha técnica sobre medidas e pesos.",
+      "basis": "framing",
+      "claim_ids": []
+    },
+    {
+      "ref": "como-decidir#0",
+      "action": "replace",
+      "text": "Se você trabalha em teleatendimento ou telemarketing com material de consulta sobre a bancada, a NR-17 estabelece, nesse contexto, no mínimo 90 cm de profundidade e 100 cm de largura.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_3130bbb8ba40"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Como escolher mesa de trabalho: altura, tamanho e capacidade",
+    "description": "Escolha mesa de trabalho pela altura (fixa ou regulável), tamanho do tampo, capacidade de carga e material. Confira as medidas na ficha técnica do fabricante.",
+    "verdict": {
+      "text": "Nas fichas técnicas citadas, a Flexform informa que a Mesa Tech 120 tem tampo de 1200 × 600 mm e suporta até 80 kg, enquanto a Mesa Tech Max 140 tem ajuste de 72 a 116 cm. Para bancadas de trabalho em teleatendimento e telemarketing, a NR-17 indica no mínimo 90 cm de profundidade e 100 cm de largura quando há material de consulta, e de 75 cm de profundidade e 90 cm de largura quando não há, segundo a Flexform.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_079bfac410eb",
+        "clm_141c803d3b5a",
+        "clm_0774510f9152",
+        "clm_3130bbb8ba40",
+        "clm_202f6f8cffbe"
+      ]
+    },
+    "sections": [
+      {
+        "id": "altura-fixa-ou-regulavel",
+        "heading": "Mesa de altura fixa ou regulável",
+        "blocks": [
+          {
+            "text": "Segundo a NR-17, se a altura da tela do monitor, do teclado e da cadeira puder ser facilmente regulada, trabalhadores grandes e pequenos podem usar o mesmo posto de trabalho com conforto.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_96dc493991ef"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "medidas-do-tampo",
+        "heading": "Qual tamanho de tampo escolher",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Tamanho mínimo de tampo conforme o uso",
+            "columns": [
+              "Tipo de uso",
+              "Profundidade mínima",
+              "Largura mínima"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Trabalho em teleatendimento e telemarketing com material de consulta",
+                    "claim_ids": [
+                      "clm_3130bbb8ba40"
+                    ]
+                  },
+                  {
+                    "text": "90 cm",
+                    "claim_ids": [
+                      "clm_3130bbb8ba40"
+                    ]
+                  },
+                  {
+                    "text": "100 cm",
+                    "claim_ids": [
+                      "clm_3130bbb8ba40"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Trabalho em teleatendimento e telemarketing sem material de consulta",
+                    "claim_ids": [
+                      "clm_202f6f8cffbe"
+                    ]
+                  },
+                  {
+                    "text": "75 cm",
+                    "claim_ids": [
+                      "clm_202f6f8cffbe"
+                    ]
+                  },
+                  {
+                    "text": "90 cm",
+                    "claim_ids": [
+                      "clm_202f6f8cffbe"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "No tampo da Mesa Tech 120 da Flexform, as medidas declaradas são 1200 mm de largura por 600 mm de profundidade. Na Escrivaninha 3 Gavetas Madri da Politorno, a largura é 163 cm e a profundidade é 52 cm.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_079bfac410eb",
+              "clm_43a05df06bf0"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "altura-regulagem",
+        "heading": "Altura fixa ou regulável: qual escolher",
+        "blocks": [
+          {
+            "text": "Para mesa com altura regulável, a ficha técnica informa a faixa mínima e máxima de ajuste, segundo a Flexform. Na Mesa Tech Max 140 da Flexform, essa faixa vai de 72 cm a 116 cm, permitindo adaptação a diferentes alturas de uso.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0774510f9152"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Politorno informa que a Escrivaninha 3 Gavetas Madri tem 77 cm de altura.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_43a05df06bf0"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se a mesa tem regulagem elétrica, confira como funciona: a Mesa Tech 120 da Flexform usa painel eletrônico com memória em 4 posições e ajusta 1 cm a cada pressão do botão.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1b3df9eb1f7d"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "capacidade-carga-material",
+        "heading": "Capacidade de carga e material do tampo",
+        "blocks": [
+          {
+            "text": "A Flexform informa que a Mesa Tech 120 suporta até 80 kg de carga.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_141c803d3b5a"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Na ficha técnica da Flexform, o tampo da Mesa Tech 120 é de MDP, com 18 mm de espessura.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_079bfac410eb"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "text": "Se você trabalha em teleatendimento ou telemarketing com material de consulta sobre a bancada, a NR-17 estabelece, nesse contexto, no mínimo 90 cm de profundidade e 100 cm de largura.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3130bbb8ba40"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você quer ajustar a mesa para diferentes alturas de uso, confira na ficha técnica a faixa de regulagem, segundo a Flexform. Por exemplo, na Mesa Tech Max 140 da Flexform, a faixa é de 72 cm a 116 cm de altura.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0774510f9152"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se a altura da mesa é fixa, confira na ficha técnica as três medidas: largura, profundidade e altura total, segundo a Politorno. Na Escrivaninha 3 Gavetas Madri da Politorno, as medidas são 163 cm de largura, 77 cm de altura e 52 cm de profundidade.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_43a05df06bf0"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos da Flexform mostram dados de modelos específicos, mas não sustentam uma orientação geral para toda mesa de altura fixa nem informam a altura total do tampo. Além disso, as medidas mínimas de 90 × 100 cm e 75 × 90 cm vêm de uma regra específica para bancadas de teleatendimento/telemarketing, apresentada no bloco como recomendação geral para qualquer uso. Versão sustentável: Nas fichas citadas, a Flexform informa que a Mesa Tech 120 tem tampo de 1200 × 600 mm e suporta até 80 kg, enquanto a Mesa Tech Max 140 tem ajuste de 72 a 116 cm. Para bancadas de trabalho em teleatendimento/telemarketing, o trecho citado da NR 17 indica mínimo de 90 cm de profundidade e 100 cm de largura quando há material de consulta, e de 75 cm de profundidade e 90 cm de largura quando não há."
+    },
+    {
+      "ref": "altura-fixa-ou-regulavel#0",
+      "msg": "FACT_IN_FRAMING. Embora a base seja “framing”, o bloco afirma fatos sobre mesas e não há trechos citados que os sustentem. Versão sustentável: A seguir, veja uma explicação geral sobre a diferença entre mesas de altura fixa e regulável."
+    },
+    {
+      "ref": "altura-fixa-ou-regulavel#1",
+      "msg": "MISATTRIBUTED. O trecho citado fala da regulagem da tela do monitor, do teclado e da cadeira, não da altura da mesa. Além disso, ele é atribuído à NR-17, embora o trecho fornecido venha de um manual da Fundacentro e não mostre essa atribuição à NR-17. Versão sustentável: Segundo o trecho citado, se a altura da tela do monitor, do teclado e da cadeira puder ser facilmente regulada, trabalhadores grandes e pequenos podem usar o mesmo posto de trabalho com conforto."
+    },
+    {
+      "ref": "medidas-do-tampo#0",
+      "msg": "FACT_IN_FRAMING. O bloco afirma fatos sobre o efeito das dimensões no espaço de trabalho e recomenda verificar as medidas sempre em centímetros ou milímetros, mas não cita evidências para essas afirmações. Versão sustentável: A seguir, veja as medidas de tampo apresentadas nas fontes citadas."
+    },
+    {
+      "ref": "medidas-do-tampo#1.r0",
+      "msg": "OVERSTATED. Os valores estão corretos, mas o trecho estabelece essa medida para bancadas com material de consulta no trabalho em teleatendimento/telemarketing; o bloco a apresenta como regra geral para qualquer uso. Versão sustentável: Para trabalho em teleatendimento/telemarketing com material de consulta, a bancada deve ter no mínimo 90 cm de profundidade e 100 cm de largura."
+    },
+    {
+      "ref": "medidas-do-tampo#1.r1",
+      "msg": "OVERSTATED. Os valores estão corretos, mas o trecho estabelece essa medida para bancadas sem material de consulta no trabalho em teleatendimento/telemarketing; o bloco a apresenta como regra geral para qualquer uso. Versão sustentável: Para trabalho em teleatendimento/telemarketing sem material de consulta, a bancada deve ter no mínimo 75 cm de profundidade e 90 cm de largura."
+    },
+    {
+      "ref": "altura-regulagem#1",
+      "msg": "OVERSTATED. O trecho informa que a escrivaninha tem 77 cm de altura, mas não diz que ela é de altura fixa nem que a ficha informa apenas a altura total declarada. O trecho também lista largura e profundidade. Versão sustentável: A Politorno informa que a Escrivaninha 3 Gavetas Madri tem 77 cm de altura."
+    },
+    {
+      "ref": "capacidade-carga-material#0",
+      "msg": "OVERSTATED. O trecho sustenta que a mesa suporta até 80 kg de carga, mas não define capacidade de carga como o peso máximo que especificamente o tampo suporta nem apresenta expressamente esse dado como estando em uma ficha técnica. Versão sustentável: A Flexform informa que a Mesa Tech 120 suporta até 80 kg de carga."
+    },
+    {
+      "ref": "capacidade-carga-material#1",
+      "msg": "MISATTRIBUTED. O trecho citado informa apenas que o tampo é de MDP com 18 mm de espessura. Ele não menciona MDF, vidro ou aço; portanto, essas alternativas não podem ser atribuídas à Flexform com base na evidência citada. Versão sustentável: A ficha informa que o tampo da Mesa Tech 120 é de MDP, com 18 mm de espessura."
+    },
+    {
+      "ref": "medidas-peso-mesa#0",
+      "msg": "FACT_IN_FRAMING. Embora a base seja “framing”, o bloco afirma fatos sobre o conteúdo da ficha técnica e sobre a utilidade das informações, sem qualquer trecho citado que os sustente. Versão sustentável: A seguir, veja as informações disponíveis na ficha técnica sobre medidas e pesos."
+    },
+    {
+      "ref": "como-decidir#0",
+      "msg": "OVERSTATED. O trecho limita a medida à bancada com material de consulta no contexto de trabalho em teleatendimento/telemarketing, no Anexo II da NR-17. O bloco apresenta essa regra como geral para qualquer pessoa que trabalhe com documentos ou livros sobre a mesa. Versão sustentável: Se você trabalha em teleatendimento ou telemarketing com material de consulta sobre a bancada, a NR-17 estabelece, nesse contexto, no mínimo 90 cm de profundidade e 100 cm de largura."
+    }
+  ],
+  "usage": {
+    "input_tokens": 16691,
+    "output_tokens": 1406
+  }
+}

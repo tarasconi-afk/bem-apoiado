@@ -1,0 +1,51 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "A Döhler descreve o modelo de 250 g/m² como adequado para meia-estação ou como camada complementar em dias frios, e o modelo de 350 g/m² como oferecendo aquecimento sem perder leveza. O Inmetro informa que a etiqueta deve apresentar o nome das fibras ou filamentos têxteis e seus percentuais em massa.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_6440f47401e0",
+        "clm_23f8010fb15b",
+        "clm_1a9fa3a6c7bf"
+      ]
+    },
+    {
+      "ref": "cuidados-conservacao#2",
+      "action": "replace",
+      "text": "Como referência de cuidados com peças de algodão, a ficha do jogo de cama Teka Imperial Plus 200 fios 100% algodão indica lavagem a até 60°C em processo normal, secagem em tambor a até 60°C e não usar alvejante.",
+      "basis": "evidence",
+      "claim_ids": []
+    },
+    {
+      "ref": "como-decidir#3",
+      "action": "replace",
+      "text": "O Inmetro lista como informação obrigatória o nome das fibras ou filamentos têxteis e seus percentuais em massa.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_1a9fa3a6c7bf"
+      ]
+    },
+    {
+      "ref": "como-decidir#4",
+      "action": "replace",
+      "text": "Se você quer 100% poliéster, procure essa composição: o cobertor Intense da Buddemeyer e o cobertor Queen Eva da Döhler são descritos como 100% poliéster.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_3bebdfa74640",
+        "clm_5bae51fde01a"
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "cuidados-conservacao#2",
+      "msg": "BASIS_REQUIRES_CLAIMS evidence"
+    },
+    {
+      "ref": "description",
+      "msg": "a descrição para o Google afirma 250, 350, que não está no título e não passa pelo auditor: diga o que o leitor decide e o que confere, sem número ou medida."
+    }
+  ]
+}

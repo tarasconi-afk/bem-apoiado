@@ -1,0 +1,146 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos da Flexform mostram dados de modelos específicos, mas não sustentam uma orientação geral para toda mesa de altura fixa nem informam a altura total do tampo. Além disso, as medidas mínimas de 90 × 100 cm e 75 × 90 cm vêm de uma regra específica para bancadas de teleatendimento/telemarketing, apresentada no bloco como recomendação geral para qualquer uso.",
+      "fix": "Nas fichas citadas, a Flexform informa que a Mesa Tech 120 tem tampo de 1200 × 600 mm e suporta até 80 kg, enquanto a Mesa Tech Max 140 tem ajuste de 72 a 116 cm. Para bancadas de trabalho em teleatendimento/telemarketing, o trecho citado da NR 17 indica mínimo de 90 cm de profundidade e 100 cm de largura quando há material de consulta, e de 75 cm de profundidade e 90 cm de largura quando não há."
+    },
+    {
+      "ref": "altura-fixa-ou-regulavel#0",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "Embora a base seja “framing”, o bloco afirma fatos sobre mesas e não há trechos citados que os sustentem.",
+      "fix": "A seguir, veja uma explicação geral sobre a diferença entre mesas de altura fixa e regulável."
+    },
+    {
+      "ref": "altura-fixa-ou-regulavel#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho citado fala da regulagem da tela do monitor, do teclado e da cadeira, não da altura da mesa. Além disso, ele é atribuído à NR-17, embora o trecho fornecido venha de um manual da Fundacentro e não mostre essa atribuição à NR-17.",
+      "fix": "Segundo o trecho citado, se a altura da tela do monitor, do teclado e da cadeira puder ser facilmente regulada, trabalhadores grandes e pequenos podem usar o mesmo posto de trabalho com conforto."
+    },
+    {
+      "ref": "medidas-do-tampo#0",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "O bloco afirma fatos sobre o efeito das dimensões no espaço de trabalho e recomenda verificar as medidas sempre em centímetros ou milímetros, mas não cita evidências para essas afirmações.",
+      "fix": "A seguir, veja as medidas de tampo apresentadas nas fontes citadas."
+    },
+    {
+      "ref": "medidas-do-tampo#1.r0",
+      "verdict": "OVERSTATED",
+      "problem": "Os valores estão corretos, mas o trecho estabelece essa medida para bancadas com material de consulta no trabalho em teleatendimento/telemarketing; o bloco a apresenta como regra geral para qualquer uso.",
+      "fix": "Para trabalho em teleatendimento/telemarketing com material de consulta, a bancada deve ter no mínimo 90 cm de profundidade e 100 cm de largura."
+    },
+    {
+      "ref": "medidas-do-tampo#1.r1",
+      "verdict": "OVERSTATED",
+      "problem": "Os valores estão corretos, mas o trecho estabelece essa medida para bancadas sem material de consulta no trabalho em teleatendimento/telemarketing; o bloco a apresenta como regra geral para qualquer uso.",
+      "fix": "Para trabalho em teleatendimento/telemarketing sem material de consulta, a bancada deve ter no mínimo 75 cm de profundidade e 90 cm de largura."
+    },
+    {
+      "ref": "medidas-do-tampo#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "altura-regulagem#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "altura-regulagem#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho informa que a escrivaninha tem 77 cm de altura, mas não diz que ela é de altura fixa nem que a ficha informa apenas a altura total declarada. O trecho também lista largura e profundidade.",
+      "fix": "A Politorno informa que a Escrivaninha 3 Gavetas Madri tem 77 cm de altura."
+    },
+    {
+      "ref": "altura-regulagem#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-carga-material#0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho sustenta que a mesa suporta até 80 kg de carga, mas não define capacidade de carga como o peso máximo que especificamente o tampo suporta nem apresenta expressamente esse dado como estando em uma ficha técnica.",
+      "fix": "A Flexform informa que a Mesa Tech 120 suporta até 80 kg de carga."
+    },
+    {
+      "ref": "capacidade-carga-material#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho citado informa apenas que o tampo é de MDP com 18 mm de espessura. Ele não menciona MDF, vidro ou aço; portanto, essas alternativas não podem ser atribuídas à Flexform com base na evidência citada.",
+      "fix": "A ficha informa que o tampo da Mesa Tech 120 é de MDP, com 18 mm de espessura."
+    },
+    {
+      "ref": "medidas-peso-mesa#0",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "Embora a base seja “framing”, o bloco afirma fatos sobre o conteúdo da ficha técnica e sobre a utilidade das informações, sem qualquer trecho citado que os sustente.",
+      "fix": "A seguir, veja as informações disponíveis na ficha técnica sobre medidas e pesos."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho limita a medida à bancada com material de consulta no contexto de trabalho em teleatendimento/telemarketing, no Anexo II da NR-17. O bloco apresenta essa regra como geral para qualquer pessoa que trabalhe com documentos ou livros sobre a mesa.",
+      "fix": "Se você trabalha em teleatendimento ou telemarketing com material de consulta sobre a bancada, a NR-17 estabelece, nesse contexto, no mínimo 90 cm de profundidade e 100 cm de largura."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos da Flexform mostram dados de modelos específicos, mas não sustentam uma orientação geral para toda mesa de altura fixa nem informam a altura total do tampo. Além disso, as medidas mínimas de 90 × 100 cm e 75 × 90 cm vêm de uma regra específica para bancadas de teleatendimento/telemarketing, apresentada no bloco como recomendação geral para qualquer uso. Versão sustentável: Nas fichas citadas, a Flexform informa que a Mesa Tech 120 tem tampo de 1200 × 600 mm e suporta até 80 kg, enquanto a Mesa Tech Max 140 tem ajuste de 72 a 116 cm. Para bancadas de trabalho em teleatendimento/telemarketing, o trecho citado da NR 17 indica mínimo de 90 cm de profundidade e 100 cm de largura quando há material de consulta, e de 75 cm de profundidade e 90 cm de largura quando não há."
+    },
+    {
+      "ref": "altura-fixa-ou-regulavel#0",
+      "msg": "FACT_IN_FRAMING. Embora a base seja “framing”, o bloco afirma fatos sobre mesas e não há trechos citados que os sustentem. Versão sustentável: A seguir, veja uma explicação geral sobre a diferença entre mesas de altura fixa e regulável."
+    },
+    {
+      "ref": "altura-fixa-ou-regulavel#1",
+      "msg": "MISATTRIBUTED. O trecho citado fala da regulagem da tela do monitor, do teclado e da cadeira, não da altura da mesa. Além disso, ele é atribuído à NR-17, embora o trecho fornecido venha de um manual da Fundacentro e não mostre essa atribuição à NR-17. Versão sustentável: Segundo o trecho citado, se a altura da tela do monitor, do teclado e da cadeira puder ser facilmente regulada, trabalhadores grandes e pequenos podem usar o mesmo posto de trabalho com conforto."
+    },
+    {
+      "ref": "medidas-do-tampo#0",
+      "msg": "FACT_IN_FRAMING. O bloco afirma fatos sobre o efeito das dimensões no espaço de trabalho e recomenda verificar as medidas sempre em centímetros ou milímetros, mas não cita evidências para essas afirmações. Versão sustentável: A seguir, veja as medidas de tampo apresentadas nas fontes citadas."
+    },
+    {
+      "ref": "medidas-do-tampo#1.r0",
+      "msg": "OVERSTATED. Os valores estão corretos, mas o trecho estabelece essa medida para bancadas com material de consulta no trabalho em teleatendimento/telemarketing; o bloco a apresenta como regra geral para qualquer uso. Versão sustentável: Para trabalho em teleatendimento/telemarketing com material de consulta, a bancada deve ter no mínimo 90 cm de profundidade e 100 cm de largura."
+    },
+    {
+      "ref": "medidas-do-tampo#1.r1",
+      "msg": "OVERSTATED. Os valores estão corretos, mas o trecho estabelece essa medida para bancadas sem material de consulta no trabalho em teleatendimento/telemarketing; o bloco a apresenta como regra geral para qualquer uso. Versão sustentável: Para trabalho em teleatendimento/telemarketing sem material de consulta, a bancada deve ter no mínimo 75 cm de profundidade e 90 cm de largura."
+    },
+    {
+      "ref": "altura-regulagem#1",
+      "msg": "OVERSTATED. O trecho informa que a escrivaninha tem 77 cm de altura, mas não diz que ela é de altura fixa nem que a ficha informa apenas a altura total declarada. O trecho também lista largura e profundidade. Versão sustentável: A Politorno informa que a Escrivaninha 3 Gavetas Madri tem 77 cm de altura."
+    },
+    {
+      "ref": "capacidade-carga-material#0",
+      "msg": "OVERSTATED. O trecho sustenta que a mesa suporta até 80 kg de carga, mas não define capacidade de carga como o peso máximo que especificamente o tampo suporta nem apresenta expressamente esse dado como estando em uma ficha técnica. Versão sustentável: A Flexform informa que a Mesa Tech 120 suporta até 80 kg de carga."
+    },
+    {
+      "ref": "capacidade-carga-material#1",
+      "msg": "MISATTRIBUTED. O trecho citado informa apenas que o tampo é de MDP com 18 mm de espessura. Ele não menciona MDF, vidro ou aço; portanto, essas alternativas não podem ser atribuídas à Flexform com base na evidência citada. Versão sustentável: A ficha informa que o tampo da Mesa Tech 120 é de MDP, com 18 mm de espessura."
+    },
+    {
+      "ref": "medidas-peso-mesa#0",
+      "msg": "FACT_IN_FRAMING. Embora a base seja “framing”, o bloco afirma fatos sobre o conteúdo da ficha técnica e sobre a utilidade das informações, sem qualquer trecho citado que os sustente. Versão sustentável: A seguir, veja as informações disponíveis na ficha técnica sobre medidas e pesos."
+    },
+    {
+      "ref": "como-decidir#0",
+      "msg": "OVERSTATED. O trecho limita a medida à bancada com material de consulta no contexto de trabalho em teleatendimento/telemarketing, no Anexo II da NR-17. O bloco apresenta essa regra como geral para qualquer pessoa que trabalhe com documentos ou livros sobre a mesa. Versão sustentável: Se você trabalha em teleatendimento ou telemarketing com material de consulta sobre a bancada, a NR-17 estabelece, nesse contexto, no mínimo 90 cm de profundidade e 100 cm de largura."
+    }
+  ]
+}
