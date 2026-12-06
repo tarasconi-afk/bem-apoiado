@@ -1,0 +1,72 @@
+{
+  "score_before": 3,
+  "score_after": 3,
+  "kept": true,
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A página usa “gramatura” como critério central, mas não explica em linguagem simples que é o peso do tecido por metro quadrado.",
+      "Os cuidados do algodão usam como referência uma ficha de jogo de cama, não de um cobertor, o que pode confundir a aplicação da orientação."
+    ],
+    "filler_refs": [
+      "como-decidir#3",
+      "como-decidir#2.r4"
+    ],
+    "decision_criteria": [
+      "Para meia-estação ou como camada extra em dias frios, procurar gramatura de 250 g/m².",
+      "Para mais aquecimento sem perder leveza, procurar gramatura de 350 g/m².",
+      "Conferir na etiqueta o nome das fibras e os percentuais em massa.",
+      "Se a preferência for poliéster, conferir se a composição declarada é 100% poliéster.",
+      "Escolher as medidas do cobertor conforme o tamanho da cama, verificando as dimensões anunciadas.",
+      "Conferir na etiqueta de conservação as instruções específicas de lavagem, alvejamento, secagem e passagem."
+    ],
+    "missing": [
+      "Para o leitor leigo: A página usa “gramatura” como critério central, mas não explica em linguagem simples que é o peso do tecido por metro quadrado.",
+      "Para o leitor leigo: Os cuidados do algodão usam como referência uma ficha de jogo de cama, não de um cobertor, o que pode confundir a aplicação da orientação.",
+      "Uma explicação simples do que significa gramatura e de como comparar esse dado entre cobertores.",
+      "Uma tabela de fabricante relacionando gramatura, composição e nível de aquecimento para mais de um produto ou fibra.",
+      "Dados do fabricante sobre o peso total do cobertor, inclusive embalado, caso o leitor queira comparar volume e facilidade de manuseio.",
+      "Instruções de conservação específicas para cobertores de outras fibras citadas, como lã, acrílico e algodão, em vez de usar uma roupa de cama como referência."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável porque responde diretamente que 350 g/m² é a opção indicada para mais aquecimento e 250 g/m² atende à meia-estação ou a uma camada extra, além de orientar a conferência da composição, dos cuidados e das medidas. Porém, “gramatura” precisa ser explicada para leigos, e há repetição entre a resposta curta e o bloco “Como decidir”; a referência de cuidados do algodão também deveria ser substituída por uma ficha de cobertor.",
+    "filler_ratio": 0.1,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O texto usa “gramatura” como critério central, mas não explica em linguagem simples que ela é a quantidade de material em gramas por metro quadrado; isso dificulta a compreensão para quem não conhece o termo."
+    ],
+    "filler_refs": [
+      "como-decidir#3"
+    ],
+    "decision_criteria": [
+      "Para meia-estação ou como camada extra em dias frios, procurar gramatura de 250 g/m².",
+      "Para mais aquecimento sem perder tanta leveza, preferir 350 g/m².",
+      "Conferir na ficha ou etiqueta a gramatura declarada pelo fabricante.",
+      "Verificar a composição: os exemplos apresentados são cobertores 100% poliéster.",
+      "Conferir as medidas do cobertor em relação ao tamanho da cama.",
+      "Escolher o tamanho do produto pela medida declarada, e não apenas pelo nome solteiro, casal, queen ou king."
+    ],
+    "missing": [
+      "Para o leitor leigo: O texto usa “gramatura” como critério central, mas não explica em linguagem simples que ela é a quantidade de material em gramas por metro quadrado; isso dificulta a compreensão para quem não conhece o termo.",
+      "Uma explicação simples de que gramatura é o peso do tecido por metro quadrado.",
+      "Uma regra mais geral, sustentada por fabricantes, relacionando faixas de gramatura ao nível de aquecimento para diferentes composições.",
+      "Comparação de gramatura e aquecimento entre lã, microfibra, acrílico, algodão e outros materiais.",
+      "Informação sobre o peso total do cobertor, já que gramatura não é o mesmo que peso da peça inteira."
+    ],
+    "publishable": false,
+    "summary": "A página dá uma regra concreta: 250 g/m² para meia-estação ou camada extra e 350 g/m² para mais aquecimento, além de orientar a conferência da composição, da gramatura e das medidas no anúncio. Porém, não explica o termo central “gramatura”, contrariando a exigência de linguagem acessível para leigos; com essa definição simples, a página ficaria publicável.",
+    "filler_ratio": 0.05,
+    "model_opinion": false
+  }
+}

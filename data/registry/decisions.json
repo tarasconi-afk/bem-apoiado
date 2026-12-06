@@ -206,5 +206,47 @@
     "action": "allow",
     "source_class": "manufacturer",
     "publisher": "ErgoMania"
+  },
+  {
+    "host": "santanaimport.com.br",
+    "confidence": 0.95,
+    "reason": "É uma loja de e-commerce B2B que revende produtos de múltiplas categorias, não fabricante. Não atua como órgão regulador, entidade de padronização ou laboratório independente de testes.",
+    "at": "2026-12-06T01:12:31.953Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "masticmol.com.br",
+    "confidence": 0.92,
+    "reason": "Empresa com 20+ anos que se apresenta como fabricante de suporte para notebook, produto listado nos tipos aceitos pelo site de guias.",
+    "at": "2026-12-06T01:12:31.953Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "Masticmol"
+  },
+  {
+    "host": "digitalconveniencia.com.br",
+    "confidence": 0.95,
+    "reason": "Site de e-commerce que revende produtos (suporte para notebook); não é fabricante, regulador, órgão normalizador nem laboratório de testes independentes.",
+    "at": "2026-12-06T01:12:31.953Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "heitorborbasolucoes.com.br",
+    "confidence": 0.95,
+    "reason": "Site de consultoria corporativa que interpreta normas técnicas (NR-17) sobre ergonomia, não é fabricante, regulador, órgão normalizador nem laboratório de testes independentes.",
+    "at": "2026-12-06T01:12:31.953Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "centralsuportes.com.br",
+    "confidence": 0.95,
+    "reason": "Site é uma loja que revende suportes e acessórios de múltiplas marcas, não fabrica os produtos. Apenas vende ao consumidor e corporativo, caracterizando-se como marketplace/loja, não como fabricante ou fonte primária autorizada.",
+    "at": "2026-12-06T01:12:31.953Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
