@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "mecanismo-encosto#0",
+      "problem": "O título promete explicar e comparar os mecanismos datilo, Relax e sincronizado, mas o bloco só traz informações sobre o ajuste de tensão do mecanismo sincronizado.",
+      "fix": "Mudar o título para algo como \"Ajuste de tensão do mecanismo sincronizado\"; não prometer datilo, Relax e sincronizado nessa seção."
+    }
+  ],
+  "usage": {
+    "input_tokens": 19143,
+    "output_tokens": 1865,
+    "calls": 3
+  }
+}
