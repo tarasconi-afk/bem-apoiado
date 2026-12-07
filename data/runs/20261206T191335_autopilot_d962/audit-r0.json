@@ -1,0 +1,200 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que 9.000 BTUs é indicado, em média, para ambientes de até 15 m² e que área, pessoas, eletrônicos e incidência de sol devem ser considerados. Porém, não sustentam especificamente “sol forte da tarde”, que esses fatores “aumentam a carga térmica”, nem a recomendação de 12.000 BTUs para 12 m² com sol da tarde ou muitos equipamentos e 9.000 BTUs para sombra ou sol da manhã, tampouco a afirmação de eficiência sem superdimensionamento. Além disso, a fonte da Daikin é a única que afirma diretamente a referência de até 15 m²; Consul e Midea apenas dão faixas ou fatores de escolha.",
+      "fix": "Segundo a Daikin, 9.000 BTUs é, em média, indicado para ambientes residenciais de até 15 m². A escolha também deve considerar a área, a incidência de sol, o número de pessoas e os equipamentos eletrônicos, conforme as orientações citadas de Daikin, Consul e Midea. Para 12 m², a Consul apresenta as opções de 9.000 e 12.000 BTUs."
+    },
+    {
+      "ref": "capacidade-e-consumo#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-e-consumo#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-e-consumo#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-e-consumo#2",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho citado sustenta apenas que há classificação Inmetro A. Ele não diz que isso significa melhor eficiência energética nem sustenta, por si só, a afirmação sobre ambos os modelos.",
+      "fix": "A Philco informa classificação Inmetro A para o modelo citado."
+    },
+    {
+      "ref": "requisitos-eletricos#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que os dois registros da Philco indicam 220 V, mas não sustentam a recomendação de verificar a rede residencial com fabricante ou instalador nem a menção a 127 V.",
+      "fix": "Os dois modelos aparecem com tensão de 220 V, segundo os trechos da Philco."
+    },
+    {
+      "ref": "requisitos-eletricos#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho mostra apenas “DISJUNTORES A 16”. Ele não mostra que se trata especificamente do aparelho de 12.000 BTUs, não demonstra que 16 A seja uma exigência e não sustenta a recomendação de verificar o quadro elétrico.",
+      "fix": "A Philco informa disjuntor de 16 A no trecho citado."
+    },
+    {
+      "ref": "requisitos-eletricos#2",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "Embora o bloco esteja marcado como framing, ele afirma fatos e recomendações sobre dimensionamento profissional, fiação, disjuntor e tomada sem trechos de evidência citados.",
+      "fix": "A seguir, veja orientações sobre a instalação elétrica."
+    },
+    {
+      "ref": "fatores-ambiente#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que a exposição ao sol entra no cálculo e que, com sol direto, a Consul orienta elevar a base de 600 para 800 BTUs/m². Porém, não dizem que o sol da tarde exige mais BTUs que o sol da manhã ou que a sombra, nem qualificam a incidência solar como decisiva.",
+      "fix": "Segundo a Consul, a exposição ao sol deve ser considerada; se o ambiente receber sol direto, a base deve ser elevada de 600 para 800 BTUs por m²."
+    },
+    {
+      "ref": "fatores-ambiente#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos dizem que pessoas e eletrônicos são considerados no cálculo, mas não afirmam expressamente que eles aumentam a carga térmica. A regra da Philco sobre acrescentar 600 BTU/h por pessoa além das duas consideradas está sustentada.",
+      "fix": "O número de pessoas e os eletrônicos entram no cálculo de BTUs, segundo Consul e Midea. A Philco orienta acrescentar 600 BTU/h para cada pessoa além das duas consideradas no cálculo-base."
+    },
+    {
+      "ref": "fatores-ambiente#2",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho sustenta que a Daikin oferece uma calculadora, apresentada como forma prática, e que ela fornece uma estimativa da potência indicada. Porém, o trecho citado não identifica quais são os fatores resumidos como 'todos esses fatores', e 'potência correta' e 'cálculo preciso' são formulações mais fortes que uma estimativa.",
+      "fix": "A Daikin apresenta sua calculadora de BTUs como uma forma prática de estimar a potência indicada para cada espaço; segundo o trecho, a ferramenta analisa os fatores mencionados no material da Daikin."
+    },
+    {
+      "ref": "uso-e-conforto#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A afirmação sobre operar com baixo ruído aparece sem atribuição explícita à Daikin, embora o trecho citado seja de fabricante. Além disso, o trecho fala em ambientes que exigem tranquilidade, não especificamente em quartos.",
+      "fix": "A Daikin declara que o modelo de 9.000 BTUs opera com baixíssimo nível de ruído e é indicado, segundo a própria marca, para ambientes que exigem tranquilidade."
+    },
+    {
+      "ref": "uso-e-conforto#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos não dizem que esses modelos estão disponíveis em ambas as capacidades. O restante da afirmação sobre manter a temperatura, reduzir picos de energia e ruído e economizar é sustentado pelos trechos citados.",
+      "fix": "Modelos com tecnologia Inverter mantêm a temperatura ideal de forma constante e econômica, evitam picos de energia e geram menos ruído, segundo Philco e Consul."
+    },
+    {
+      "ref": "uso-e-conforto#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho sustenta o ajuste automático da condição durante a noite, mas não afirma que isso oferece mais conforto. A ausência de intervenção manual é uma consequência direta de 'ajusta automaticamente', mas o benefício adicional de conforto não está dito.",
+      "fix": "Modelos com função Dormir ajustam automaticamente a melhor condição para o ambiente durante a noite, segundo a Philco, sem necessidade de intervenção manual."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos da Daikin sustentam 9.000 BTUs para ambientes de até 15 m², mas não vinculam essa recomendação a sol da manhã ou sombra. Os trechos da Consul e da Midea apenas dizem que exposição solar, pessoas e eletrônicos devem ser considerados; não fornecem a faixa de 9.000 a 12.000 BTUs para sol da tarde ou o dia todo.",
+      "fix": "Para até 15 m², a Daikin indica, em média, 9.000 BTUs. Consul e Midea orientam considerar metragem, exposição solar, pessoas e eletrônicos; os trechos não especificam uma capacidade para cada condição solar."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho da Consul mostra 12 m², quarto casal padrão e os valores 9.000 e 12.000, mas o trecho citado não mostra qual valor corresponde a sol da manhã ou sombra e qual corresponde a sol da tarde ou o dia todo.",
+      "fix": "A Consul lista, para 12 m² em um quarto casal padrão, as capacidades de 9.000 e 12.000 BTUs, sem atribuir no trecho citado cada valor a uma condição de exposição solar."
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho sustenta a faixa de 9.000 a 12.000 BTUs para ambientes de 12 a 15 m² e menciona um aparelho de 12.000 BTUs, mas não mostra a divisão entre sol da manhã ou sombra e sol da tarde ou o dia todo.",
+      "fix": "Para ambientes de 12 a 15 m², a Consul lista 9.000 a 12.000 BTUs e menciona um aparelho de 12.000 BTUs; o trecho não especifica a capacidade conforme a exposição solar."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "OVERSTATED",
+      "problem": "A Daikin afirma que, em média, 9.000 BTUs são ideais para ambientes residenciais de até 15 m², mas o trecho não menciona quarto compacto nem condições de sol da manhã ou sombra.",
+      "fix": "Segundo a Daikin, em média, um aparelho de 9.000 BTUs é ideal para ambientes residenciais de até 15 m²."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos não dizem que sol da tarde ou luz durante todo o dia, em um ambiente de 12 a 15 m², exigem 12.000 BTUs, nem que essa escolha manterá a temperatura sem oscilações. Eles apenas listam capacidades e dizem que exposição solar é um fator a considerar.",
+      "fix": "Para 12 a 15 m², a Consul lista 9.000 a 12.000 BTUs e menciona um aparelho de 12.000 BTUs; a Consul também informa que a exposição ao sol deve ser considerada."
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Consul, Midea e Daikin dizem para considerar pessoas, eletrônicos, metragem e exposição solar, mas nenhum trecho citado afirma que esses fatores aumentam a carga térmica ou recomenda 12.000 BTUs mesmo em ambientes menores. Portanto, essa recomendação foi atribuída aos fabricantes sem que eles a tenham feito nos trechos.",
+      "fix": "Consul, Midea e Daikin orientam considerar a metragem, a exposição solar, o número de pessoas e os equipamentos eletrônicos ao escolher a capacidade do aparelho."
+    },
+    {
+      "ref": "como-decidir#4",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos sustentam que 9.000 BTUs é indicado, em média, para ambientes de até 15 m² e que área, pessoas, eletrônicos e incidência de sol devem ser considerados. Porém, não sustentam especificamente “sol forte da tarde”, que esses fatores “aumentam a carga térmica”, nem a recomendação de 12.000 BTUs para 12 m² com sol da tarde ou muitos equipamentos e 9.000 BTUs para sombra ou sol da manhã, tampouco a afirmação de eficiência sem superdimensionamento. Além disso, a fonte da Daikin é a única que afirma diretamente a referência de até 15 m²; Consul e Midea apenas dão faixas ou fatores de escolha. Versão sustentável: 9.000 BTUs é, em média, indicado para ambientes residenciais de até 15 m², segundo a Daikin. A escolha também deve considerar a área, a incidência de sol, o número de pessoas e os equipamentos eletrônicos, conforme as orientações citadas de Daikin, Consul e Midea. Para 12 m², a Consul apresenta as opções de 9.000 e 12.000 BTUs."
+    },
+    {
+      "ref": "capacidade-e-consumo#2",
+      "msg": "OVERSTATED. O trecho citado sustenta apenas que há classificação Inmetro A. Ele não diz que isso significa melhor eficiência energética nem sustenta, por si só, a afirmação sobre ambos os modelos. Versão sustentável: A Philco informa classificação Inmetro A para o modelo citado."
+    },
+    {
+      "ref": "requisitos-eletricos#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam que os dois registros da Philco indicam 220 V, mas não sustentam a recomendação de verificar a rede residencial com fabricante ou instalador nem a menção a 127 V. Versão sustentável: Os dois modelos aparecem com tensão de 220 V, segundo os trechos da Philco."
+    },
+    {
+      "ref": "requisitos-eletricos#1",
+      "msg": "OVERSTATED. O trecho mostra apenas “DISJUNTORES A 16”. Ele não mostra que se trata especificamente do aparelho de 12.000 BTUs, não demonstra que 16 A seja uma exigência e não sustenta a recomendação de verificar o quadro elétrico. Versão sustentável: A Philco informa disjuntor de 16 A no trecho citado."
+    },
+    {
+      "ref": "requisitos-eletricos#2",
+      "msg": "FACT_IN_FRAMING. Embora o bloco esteja marcado como framing, ele afirma fatos e recomendações sobre dimensionamento profissional, fiação, disjuntor e tomada sem trechos de evidência citados. Versão sustentável: A seguir, veja orientações sobre a instalação elétrica."
+    },
+    {
+      "ref": "fatores-ambiente#0",
+      "msg": "OVERSTATED. Os trechos sustentam que a exposição ao sol entra no cálculo e que, com sol direto, a Consul orienta elevar a base de 600 para 800 BTUs/m². Porém, não dizem que o sol da tarde exige mais BTUs que o sol da manhã ou que a sombra, nem qualificam a incidência solar como decisiva. Versão sustentável: Segundo a Consul, a exposição ao sol deve ser considerada; se o ambiente receber sol direto, a base deve ser elevada de 600 para 800 BTUs por m²."
+    },
+    {
+      "ref": "fatores-ambiente#1",
+      "msg": "OVERSTATED. Os trechos dizem que pessoas e eletrônicos são considerados no cálculo, mas não afirmam expressamente que eles aumentam a carga térmica. A regra da Philco sobre acrescentar 600 BTU/h por pessoa além das duas consideradas está sustentada. Versão sustentável: O número de pessoas e os eletrônicos entram no cálculo de BTUs, segundo Consul e Midea. A Philco orienta acrescentar 600 BTU/h para cada pessoa além das duas consideradas no cálculo-base."
+    },
+    {
+      "ref": "fatores-ambiente#2",
+      "msg": "OVERSTATED. O trecho sustenta que a Daikin oferece uma calculadora, apresentada como forma prática, e que ela fornece uma estimativa da potência indicada. Porém, o trecho citado não identifica quais são os fatores resumidos como 'todos esses fatores', e 'potência correta' e 'cálculo preciso' são formulações mais fortes que uma estimativa. Versão sustentável: A Daikin apresenta sua calculadora de BTUs como uma forma prática de estimar a potência indicada para cada espaço; segundo o trecho, a ferramenta analisa os fatores mencionados no material da Daikin."
+    },
+    {
+      "ref": "uso-e-conforto#0",
+      "msg": "MISATTRIBUTED. A afirmação sobre operar com baixo ruído aparece sem atribuição explícita à Daikin, embora o trecho citado seja de fabricante. Além disso, o trecho fala em ambientes que exigem tranquilidade, não especificamente em quartos. Versão sustentável: A Daikin declara que o modelo de 9.000 BTUs opera com baixíssimo nível de ruído e é indicado, segundo a própria marca, para ambientes que exigem tranquilidade."
+    },
+    {
+      "ref": "uso-e-conforto#1",
+      "msg": "UNSUPPORTED. Os trechos não dizem que esses modelos estão disponíveis em ambas as capacidades. O restante da afirmação sobre manter a temperatura, reduzir picos de energia e ruído e economizar é sustentado pelos trechos citados. Versão sustentável: Modelos com tecnologia Inverter mantêm a temperatura ideal de forma constante e econômica, evitam picos de energia e geram menos ruído, segundo Philco e Consul."
+    },
+    {
+      "ref": "uso-e-conforto#2",
+      "msg": "UNSUPPORTED. O trecho sustenta o ajuste automático da condição durante a noite, mas não afirma que isso oferece mais conforto. A ausência de intervenção manual é uma consequência direta de 'ajusta automaticamente', mas o benefício adicional de conforto não está dito. Versão sustentável: Modelos com função Dormir ajustam automaticamente a melhor condição para o ambiente durante a noite, segundo a Philco, sem necessidade de intervenção manual."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "OVERSTATED. Os trechos da Daikin sustentam 9.000 BTUs para ambientes de até 15 m², mas não vinculam essa recomendação a sol da manhã ou sombra. Os trechos da Consul e da Midea apenas dizem que exposição solar, pessoas e eletrônicos devem ser considerados; não fornecem a faixa de 9.000 a 12.000 BTUs para sol da tarde ou o dia todo. Versão sustentável: Para até 15 m², a Daikin indica, em média, 9.000 BTUs. Consul e Midea orientam considerar metragem, exposição solar, pessoas e eletrônicos; os trechos não especificam uma capacidade para cada condição solar."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "OVERSTATED. O trecho da Consul mostra 12 m², quarto casal padrão e os valores 9.000 e 12.000, mas o trecho citado não mostra qual valor corresponde a sol da manhã ou sombra e qual corresponde a sol da tarde ou o dia todo. Versão sustentável: A Consul lista, para 12 m² em um quarto casal padrão, as capacidades de 9.000 e 12.000 BTUs, sem atribuir no trecho citado cada valor a uma condição de exposição solar."
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "msg": "OVERSTATED. O trecho sustenta a faixa de 9.000 a 12.000 BTUs para ambientes de 12 a 15 m² e menciona um aparelho de 12.000 BTUs, mas não mostra a divisão entre sol da manhã ou sombra e sol da tarde ou o dia todo. Versão sustentável: Para ambientes de 12 a 15 m², a Consul lista 9.000 a 12.000 BTUs e menciona um aparelho de 12.000 BTUs; o trecho não especifica a capacidade conforme a exposição solar."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "OVERSTATED. A Daikin afirma que, em média, 9.000 BTUs são ideais para ambientes residenciais de até 15 m², mas o trecho não menciona quarto compacto nem condições de sol da manhã ou sombra. Versão sustentável: Segundo a Daikin, em média, um aparelho de 9.000 BTUs é ideal para ambientes residenciais de até 15 m²."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "OVERSTATED. Os trechos não dizem que sol da tarde ou luz durante todo o dia, em um ambiente de 12 a 15 m², exigem 12.000 BTUs, nem que essa escolha manterá a temperatura sem oscilações. Eles apenas listam capacidades e dizem que exposição solar é um fator a considerar. Versão sustentável: Para 12 a 15 m², a Consul lista 9.000 a 12.000 BTUs e menciona um aparelho de 12.000 BTUs; a Consul também informa que a exposição ao sol deve ser considerada."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "MISATTRIBUTED. Consul, Midea e Daikin dizem para considerar pessoas, eletrônicos, metragem e exposição solar, mas nenhum trecho citado afirma que esses fatores aumentam a carga térmica ou recomenda 12.000 BTUs mesmo em ambientes menores. Portanto, essa recomendação foi atribuída aos fabricantes sem que eles a tenham feito nos trechos. Versão sustentável: Consul, Midea e Daikin orientam considerar a metragem, a exposição solar, o número de pessoas e os equipamentos eletrônicos ao escolher a capacidade do aparelho."
+    }
+  ]
+}
