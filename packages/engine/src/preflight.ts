@@ -1,5 +1,6 @@
 import { ENV_FILE_PATH } from './env.ts';
 import { recordCharge } from './credits.ts';
+import { MODELS } from './models.ts';
 import { keysOf, secret } from './secrets.ts';
 import { braveUsageByKey, BRAVE_MONTHLY_CAP, MONTHLY_CREDIT_CAP, usageByKey } from './search.ts';
 import { writeState } from './store.ts';
@@ -28,9 +29,11 @@ export interface Checagem {
 
 const OK_IA: Checagem = { servico: 'ia', veredito: 'ok', detalhe: 'o roteador respondeu e cobrou', resolver: '' };
 
-// Modelo mais barato do catálogo, uma palavra de entrada e pouquíssima saída: ~0,0003 crédito por checagem.
-// Quatro ciclos e três vigias por dia dão menos de um crédito por mês — mais barato que uma frase gerada.
-const MODELO = process.env.BEM_PREFLIGHT_MODEL ?? 'gpt-5-nano';
+// Um modelo que o motor USA (o auditor, o mais barato dos papéis), uma palavra de entrada e pouquíssima saída.
+// 07/12: era 'gpt-5-nano', que saiu do catálogo da chave em 06/12; o preflight devolvia 403 "Model not available
+// for this key" e bloqueou os ciclos com todos os modelos de trabalho respondendo. Checar um modelo que não se usa
+// dá falso alarme; checar o auditor prova que a conta trabalha.
+const MODELO = process.env.BEM_PREFLIGHT_MODEL ?? MODELS.auditor.id;
 // Com max_tokens: 1 o roteador devolve HTTP 400 "output limit reached" mesmo com crédito: este modelo gasta
 // tokens de raciocínio antes de escrever. Visto na VPS em 28/10, e um preflight assim acusaria "fora do ar" em
 // todo ciclo com tudo funcionando — falso alarme é pior que alarme nenhum, porque ensina a ignorar o email.
