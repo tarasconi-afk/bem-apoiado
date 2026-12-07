@@ -3,17 +3,16 @@
   "page_type": "buying_guide",
   "status": "draft",
   "title": "Cadeira para estudar: qual escolher pela altura, regulagens e peso",
-  "description": "Escolha cadeira de estudo pela sua altura, jornada de trabalho e peso.",
+  "description": "Escolha cadeira pela altura, jornada de trabalho e clima do ambiente, conferindo pistão, mecanismo e revestimento na ficha.",
   "primary_query": "cadeira para estudar: qual escolher",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "verdict": {
-    "text": "Para pessoas entre 1,65 m e 1,80 m, um cilindro de 80 mm costuma ser suficiente; acima de 1,85 m ou abaixo de 1,60 m, um cilindro de 100 mm oferece mais margem de ajuste, segundo a ergocadeiras. Para jornadas de 8 horas ou mais, a Flexform cita mecanismos Relax e, em uso corporativo intensivo, sincronizado. Para usuários entre 100 kg e 130 kg, a ergocadeiras recomenda espuma com densidade mínima de 50 kg/m³; acima de 130 kg, 55 kg/m³.",
+    "text": "Escolha pelo seu tamanho e jornada: abaixo de 1,60 m ou acima de 1,85 m, um cilindro de 100 mm oferece mais margem de ajuste; entre 1,65 m e 1,80 m, um de 80 mm costuma bastar, segundo a ergocadeiras. Para 8 horas ou mais de trabalho, segundo a Flexform, o mecanismo relax é adequado: ele inclina encosto e assento juntos e permite calibrar a tensão ao seu peso; mecanismos sincronizados também coordenam esses movimentos.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_efa122bc12cb",
-      "clm_f97ac5466052",
       "clm_13ca6086aab0",
-      "clm_947e7e32f6bb"
+      "clm_0ee7da27eecc"
     ]
   },
   "sections": [
@@ -195,38 +194,37 @@
         {
           "kind": "paragraph",
           "text": "Se você tem menos de 1,60 m ou mais de 1,85 m, procure cadeiras com pistão de 100 mm para ajustar a altura do assento com mais margem, segundo a ergocadeiras. Entre 1,65 m e 1,80 m, um pistão de 80 mm costuma bastar, segundo a ergocadeiras.",
-          "basis": "reasoning",
+          "basis": "evidence",
           "claim_ids": [
             "clm_efa122bc12cb"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Se o assento parecer comprido, considere um assento deslizante para ajustar a profundidade em relação ao encosto, segundo a ergocadeiras. Em pessoas de cerca de 1,58 m, um assento acima de 52 cm pode comprimir a parte posterior das coxas e dos joelhos quando a pessoa se senta encostada, segundo a ergocadeiras.",
-          "basis": "reasoning",
+          "text": "Se precisar ajustar a profundidade do assento conforme o comprimento das suas pernas, escolha um modelo com assento deslizante, que permite movê-lo para frente ou para trás em relação ao encosto, segundo a ergocadeiras.",
+          "basis": "evidence",
           "claim_ids": [
             "clm_091dcde9cf02",
-            "clm_0507c5c96d00"
+            "clm_3604880144bf"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Para jornadas de 8 horas ou mais, a Flexform indica o mecanismo Relax, com tensão ajustável. Para jornadas de 8 horas ou mais com uso corporativo intensivo, menciona o mecanismo sincronizado, que coordena a inclinação do encosto e do assento, segundo a Flexform.",
-          "basis": "reasoning",
+          "text": "Para jornadas de 8 horas ou mais, a Flexform descreve o mecanismo relax como adequado: ele inclina encosto e assento juntos e permite ajustar a tensão ao peso do usuário. Mecanismos sincronizados coordenam a inclinação e permitem calibrar a resistência ao peso do usuário.",
+          "basis": "evidence",
           "claim_ids": [
-            "clm_f97ac5466052",
-            "clm_13ca6086aab0"
+            "clm_13ca6086aab0",
+            "clm_0ee7da27eecc"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Se o seu ambiente é quente ou sem climatização, escolha revestimento mesh, segundo a ergocadeiras. Se pesa 100 kg ou mais, confira na ficha técnica a capacidade declarada (que deve superar seu peso com margem de segurança) e a densidade da espuma: mínimo 50 kg/m³ entre 100 e 130 kg, ou 55 kg/m³ acima de 130 kg, conforme a ergocadeiras.",
-          "basis": "reasoning",
+          "text": "Em quarto quente ou sem ar-condicionado, prefira encosto de tela mesh (malha aberta) a PU ou PVC, segundo a ergocadeiras e a Cavaletti. Segundo a ergocadeiras, mesh oferece circulação de ar que mantém a temperatura corporal estável mesmo em dias quentes. PU e PVC bloqueiam o calor e ficam desconfortáveis após 2 a 3 horas sem climatização, conforme a ergocadeiras e a Cavaletti. A Cavaletti declara que a tela proporciona melhor ventilação natural durante o uso.",
+          "basis": "evidence",
           "claim_ids": [
             "clm_d0aca58a011d",
             "clm_dbfd901f7825",
-            "clm_947e7e32f6bb",
-            "clm_4defd5e20774"
+            "clm_0321c020610d"
           ]
         }
       ]
@@ -234,17 +232,17 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261206T130850_autopilot_732d",
+    "run_id": "20261206T130850_autopilot_732d+editor:20261207T114510_cadeira-para-estudar-qual-escolher-ajuste_9f41",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
     "review": {
       "answers_primary_query": "yes",
       "concrete_guidance": true,
-      "reader_fit": false,
-      "quick_answer": false,
       "filler_ratio": 0,
       "criteria": 8,
+      "reader_fit": false,
+      "quick_answer": false,
       "rule_publishable": false
     }
   }
