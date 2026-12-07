@@ -1,0 +1,87 @@
+{
+  "status": "EDITOR_ADJUST",
+  "review": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O leitor que tem uma cama king é informado da medida, mas a seção “Como decidir pelo tamanho certo” não diz que jogo escolher nem o que conferir para esse caso (verdict); Incluir na seção uma orientação para colchão king de 1,93 m × 2,03 m, indicando conferir ",
+      "A tabela se apresenta como válida para cada tamanho de colchão, mas não traz uma linha de decisão para o tamanho king (como-decidir#0.r0); Mudar o título da tabela para deixar claro que ela cobre apenas solteiro, casal e queen, ou incluir uma linha de king com",
+      "O título promete as medidas de cada peça do jogo de cama, mas a página não apresenta as medidas de todas as peças para todos os tamanhos, especialmente para o king (verdict); Reescrever a promessa para algo como “Tamanhos de jogo de cama: medidas do colchão, d"
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se o colchão mede 0,88 m × 1,88 m, escolher jogo solteiro e conferir se o lençol com elástico tem essas medidas.",
+      "Para colchão casal de 1,38 m × 1,88 m, escolher jogo casal e conferir profundidade de até 30 cm no lençol com elástico.",
+      "Para colchão queen de cerca de 1,58 m a 1,60 m × 1,98 m a 2,00 m, escolher jogo queen e conferir lençol com elástico de até 40 cm.",
+      "Se o colchão tiver mais de 30 cm de altura, conferir na ficha a profundidade máxima do lençol com elástico.",
+      "Comparar a largura e o comprimento do colchão com as medidas declaradas para não confundir casal, queen e king.",
+      "Conferir no anúncio a quantidade de peças e de fronhas incluídas no tamanho escolhido.",
+      "Verificar na etiqueta a composição das fibras, os percentuais, as dimensões das peças e as instruções de lavagem e secagem."
+    ],
+    "missing": [
+      "Uma linha completa para o tamanho king, com medida do colchão, dimensões do lençol com elástico, altura máxima e fronhas.",
+      "Informação sobre o tamanho solteirão, caso seja uma opção pesquisada pelo público.",
+      "Medidas do lençol de cima para cada tamanho de jogo.",
+      "Tabela completa com a quantidade de peças e de fronhas de cada tamanho, em vez de apenas exemplos de solteiro e casal.",
+      "Altura máxima do lençol com elástico para cada tamanho, especialmente a confirmação específica para king.",
+      "Diferença entre casal padrão, queen e king apresentada de forma completa e consistente, incluindo as variações declaradas pelos fabricantes."
+    ],
+    "publishable": false,
+    "summary": "A página é útil e publicável porque dá medidas concretas para solteiro, casal e queen, explica como comparar o colchão com o anúncio e orienta a conferir a altura do lençol com elástico, a quantidade de peças e a etiqueta. Porém, responde apenas parcialmente à dúvida: falta a linha do king, o tamanho solteirão não é tratado e não há medidas do lençol de cima nem uma tabela completa de peças para todos os tamanhos.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "caso_sem_orientacao",
+        "ref": "verdict",
+        "problem": "O leitor que tem uma cama king é informado da medida, mas a seção “Como decidir pelo tamanho certo” não diz que jogo escolher nem o que conferir para esse caso.",
+        "fix": "Incluir na seção uma orientação para colchão king de 1,93 m × 2,03 m, indicando conferir um lençol com elástico nessas medidas e altura máxima de 40 cm, conforme os trechos da Plumasul e da Altenburg."
+      },
+      {
+        "check": "secao_nao_entrega",
+        "ref": "como-decidir#0.r0",
+        "problem": "A tabela se apresenta como válida para cada tamanho de colchão, mas não traz uma linha de decisão para o tamanho king.",
+        "fix": "Mudar o título da tabela para deixar claro que ela cobre apenas solteiro, casal e queen, ou incluir uma linha de king com as medidas já citadas na página."
+      },
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título promete as medidas de cada peça do jogo de cama, mas a página não apresenta as medidas de todas as peças para todos os tamanhos, especialmente para o king.",
+        "fix": "Reescrever a promessa para algo como “Tamanhos de jogo de cama: medidas do colchão, do lençol com elástico e das fronhas”, deixando claro que as medidas variam conforme o produto e que a ficha deve ser conferida."
+      }
+    ]
+  },
+  "review_before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para colchão de 0,88 m × 1,88 m, escolher jogo solteiro e conferir se o lençol com elástico tem essa medida.",
+      "Para colchão de 1,38 m × 1,88 m, escolher jogo casal.",
+      "Para colchão de 1,58 m a 1,60 m × 1,98 m a 2,00 m, escolher jogo queen.",
+      "Conferir a altura máxima do colchão suportada pelo lençol com elástico: os exemplos variam de 30 cm a 40 cm.",
+      "Se o colchão tiver mais de 30 cm de altura, procurar na ficha um lençol com elástico de até 40 cm.",
+      "Conferir no anúncio a quantidade de peças e de fronhas incluídas.",
+      "Usar a largura e o comprimento para diferenciar casal, queen e king, em vez de confiar apenas no nome do tamanho.",
+      "Verificar na etiqueta a composição das fibras, as medidas das peças e as instruções de lavagem e secagem."
+    ],
+    "missing": [
+      "Medidas do jogo solteirão e a distinção entre solteiro e solteirão, conforme ficha de fabricante.",
+      "Medidas completas do jogo king, incluindo lençol com elástico e fronha, na tabela de decisão.",
+      "Medidas do lençol de cima para cada tamanho.",
+      "Quantidade de peças e de fronhas para queen, king e demais tamanhos, não apenas para exemplos solteiro e casal.",
+      "Altura máxima do colchão informada para todos os tamanhos, com indicação do produto ou fabricante correspondente."
+    ],
+    "publishable": true,
+    "summary": "Publicável. A página responde rapidamente com as principais medidas de colchão e dá critérios concretos para escolher solteiro, casal e queen, diferenciar queen de king e conferir a altura do colchão, a composição e a quantidade de peças. Fica parcial para a pauta porque não detalha solteirão, não apresenta o king na tabela principal e não informa as medidas do lençol de cima nem a composição completa de peças para todos os tamanhos.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}

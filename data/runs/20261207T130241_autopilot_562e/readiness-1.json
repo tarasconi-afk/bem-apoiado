@@ -1,0 +1,30 @@
+{
+  "rules": [
+    {
+      "rule": "Se você quer um aparelho com reservatório de água, escolha um climatizador e confira a capacidade declarada na ficha do modelo; ela varia de 5 L no Midea ACM52 a 60 L no Ventisol CLIN60 PRO.",
+      "claim_ids": [
+        "clm_b71e8f23c499",
+        "clm_ead41730ed16"
+      ]
+    },
+    {
+      "rule": "Se você prioriza comparar a vazão de ar do aparelho, confira a vazão declarada na ficha: ventiladores informam o valor em m³/s, enquanto climatizadores consultados informam o valor em m³/h.",
+      "claim_ids": [
+        "clm_6598fbef0668",
+        "clm_dae6173b671f",
+        "clm_ad129c48b08e"
+      ]
+    }
+  ],
+  "ready": false,
+  "missing": [
+    "Fonte primária que explique a diferença de funcionamento entre ventilador e climatizador, incluindo se o climatizador exige água, altera a umidade do ambiente e em quais condições cada aparelho é indicado.",
+    "Orientação de fabricante ou regulador que diga quando escolher ventilador ou climatizador conforme clima, umidade, ventilação do cômodo e objetivo de uso.",
+    "Critério primário para comparar a área de atendimento de ventiladores e climatizadores, com métricas equivalentes e aplicáveis aos dois tipos."
+  ],
+  "queries": [
+    "site:gov.br ventilador climatizador diferença umidade água escolher",
+    "site:*.com.br fabricante climatizador ventilador quando escolher um ou outro umidade",
+    "site:inmetro.gov.br climatizador ventilador área de atendimento vazão comparação"
+  ]
+}
