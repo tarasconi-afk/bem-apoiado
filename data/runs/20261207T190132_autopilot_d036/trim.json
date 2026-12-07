@@ -1,0 +1,76 @@
+{
+  "removed": [
+    "comparar-consumo-etiqueta#2",
+    "funcoes-disponiveis#0",
+    "funcoes-disponiveis#1",
+    "como-decidir#0"
+  ],
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [
+      "A expressão “várias horas por dia” não informa um período ou critério mais concreto para o leitor decidir quando o inverter compensa.",
+      "Há um erro de edição em “9, segundo a Consul.000 BTUs”, que prejudica a compreensão da capacidade."
+    ],
+    "filler_refs": [
+      "comparar-consumo-etiqueta#2",
+      "funcoes-disponiveis#0",
+      "funcoes-disponiveis#1",
+      "como-decidir#0"
+    ],
+    "decision_criteria": [
+      "Escolha o inverter se pretende usar o ar-condicionado por várias horas ao dia, pois ele ajusta a velocidade do compressor, mantém a temperatura mais estável e tende a consumir menos e fazer menos ruído.",
+      "Compare a classificação de eficiência e o consumo de energia na ficha ou etiqueta de cada modelo, em vez de presumir que todo inverter é mais econômico.",
+      "Dimensione a capacidade em BTUs pela área do cômodo, incidência de sol, número de pessoas e quantidade de eletrônicos.",
+      "Para 12 a 15 m², a tabela citada indica aparelhos de 9.000 a 12.000 BTUs, conforme as condições do ambiente.",
+      "Evite comprar capacidade excessiva ou insuficiente: o excesso pode reduzir a remoção de umidade, enquanto a falta faz o compressor trabalhar continuamente e gastar mais.",
+      "Confira recursos de uso, como ventilação automática, função dormir e modo turbo, quando esses recursos forem importantes para o seu caso."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Para o leitor leigo: A expressão “várias horas por dia” não informa um período ou critério mais concreto para o leitor decidir quando o inverter compensa.",
+      "Para o leitor leigo: Há um erro de edição em “9, segundo a Consul.000 BTUs”, que prejudica a compreensão da capacidade.",
+      "Uma comparação direta, na mesma capacidade em BTUs, entre o consumo declarado de um modelo inverter e de um convencional.",
+      "Dados primários que indiquem após quantas horas de uso diário ou em qual padrão de uso a economia do inverter compensa a diferença de preço.",
+      "Uma explicação simples do que a etiqueta ENCE informa e de como interpretar o consumo normalizado de 1 hora por dia.",
+      "Modelos convencionais e inverter comparáveis com consumo em kWh/mês, classificação e condições equivalentes.",
+      "Uma recomendação de capacidade em BTUs separando claramente inverter e convencional, se os fabricantes fizerem essa distinção."
+    ],
+    "publishable": false,
+    "summary": "Publicável: a página dá uma regra útil — inverter tende a valer a pena para uso prolongado — e orienta o leitor a conferir eficiência, consumo e capacidade antes da compra. Porém, a resposta curta é vaga por dizer apenas “várias horas”, não demonstra o ponto de compensação e contém um erro de edição na faixa de BTUs; vale corrigir esses pontos antes ou na publicação.",
+    "filler_ratio": 0.2857142857142857,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se o ar-condicionado será usado várias horas por dia, prefira o inverter, que ajusta a velocidade do compressor e tende a consumir menos e fazer menos ruído.",
+      "Compare a classificação de eficiência e o consumo de energia na etiqueta ENCE ou na ficha técnica de cada modelo, em vez de presumir que todo inverter é mais econômico.",
+      "Escolha a capacidade em BTUs considerando a área do ambiente, a incidência de sol, o número de pessoas e os eletrônicos ligados.",
+      "Para ambientes de 12 a 15 m², a tabela da Consul indica aparelhos de 9.000 a 12.000 BTUs, conforme as condições do cômodo.",
+      "Evite comprar um aparelho com BTUs acima ou abaixo do necessário, pois o excesso pode reduzir a remoção de umidade e a falta pode fazer o compressor trabalhar continuamente e gastar mais.",
+      "Considere recursos como ajuste de ventilação e função Dormir se eles forem importantes para o uso noturno.",
+      "No exemplo citado, um split inverter Midea de 9.000 BTUs tem classificação A e consumo informado de 396,4 kWh/ano."
+    ],
+    "missing": [
+      "Uma regra numérica de horas de uso por dia ou de tempo de operação contínua que indique quando o custo adicional do inverter se compensa.",
+      "Uma comparação de consumo em kWh entre modelos inverter e convencionais da mesma capacidade em BTUs e condições equivalentes.",
+      "Uma orientação explícita sobre quando o modelo convencional pode ser mais adequado, como em uso esporádico ou por poucas horas.",
+      "Explicação simples do que a classificação ENCE significa e de como comparar corretamente o consumo informado entre modelos.",
+      "Tabelas de capacidade em BTUs para outras metragens e condições de ambiente, separando claramente as recomendações de cada fabricante."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: responde que o inverter tende a valer a pena para quem usa o aparelho várias horas por dia e orienta a conferir classificação, consumo e capacidade em BTUs. Ela oferece critérios práticos de compra, embora não informe um limite numérico de uso nem compare o consumo mensal de modelos equivalentes; o bloco sobre o funcionamento repete parte do veredicto.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}

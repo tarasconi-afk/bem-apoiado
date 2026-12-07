@@ -1,0 +1,118 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-funciona-inverter#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-funciona-inverter#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "comparar-consumo-etiqueta#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam apenas que o consumo se baseia em um ciclo normalizado de 1 hora por dia durante um mês. Não mencionam a unidade kWh/mês, a etiqueta ENCE nem a recomendação de comparar aparelhos de mesma capacidade em BTUs.",
+      "fix": "O consumo informado no documento é baseado nos resultados de um ciclo normalizado pelo Inmetro, de 1 hora por dia durante um mês."
+    },
+    {
+      "ref": "comparar-consumo-etiqueta#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos mostram as classificações D e C nos modelos e capacidades indicados, mas não dizem que a escala vai de A, mais eficiente, a E, menos eficiente, nem sustentam diretamente que comparar a classe permite decidir qual aparelho consome menos. Também apresentam as categorias dos aparelhos como inverter e convencional, enquanto os trechos citam apenas as designações REVERSO e FRIO.",
+      "fix": "No registro de 24.000 BTUs citado, os dois aparelhos aparecem com classificação D. No registro de 36.000 BTUs, um aparece com D e o outro com C."
+    },
+    {
+      "ref": "comparar-consumo-etiqueta#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos mostram que o documento apresenta uma faixa de classificação de eficiência e um consumo baseado em ciclo normalizado, mas não dizem que a etiqueta ENCE é o número oficial quando há divergência com a ficha do fabricante, nem estabelecem prioridade para comparação entre modelos.",
+      "fix": "A documentação do Inmetro apresenta a classificação de eficiência e o consumo calculado com base em um ciclo normalizado de 1 hora por dia durante um mês."
+    },
+    {
+      "ref": "capacidade-ambiente#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho da Philco citado só sustenta acrescentar 600 BTU/h por pessoa adicional; não sustenta todos os fatores nem os valores de 600/800 BTUs por m² e por eletrônico. Esses detalhes estão no trecho da Consul.",
+      "fix": "A Consul considera a área, a exposição ao sol e a quantidade de pessoas e eletrônicos, e indica 600 BTUs por m², 600 BTUs por pessoa adicional, 600 BTUs por eletrônico e 800 BTUs por m² com sol direto. No trecho citado, a Philco apenas indica acrescentar 600 BTU/h por pessoa adicional."
+    },
+    {
+      "ref": "capacidade-ambiente#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam 9.000 e 12.000 BTUs para um ambiente de 12 m² e a faixa de 9.000 a 12.000 BTUs para ambientes de 12 a 15 m², mas não associam esses valores a sombra, sol da manhã, sol da tarde ou alta carga térmica.",
+      "fix": "A Consul cita 9.000 e 12.000 BTUs para um ambiente de 12 m² e recomenda, para ambientes de 12 a 15 m², uma faixa de 9.000 a 12.000 BTUs."
+    },
+    {
+      "ref": "capacidade-ambiente#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "funcoes-disponiveis#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "funcoes-disponiveis#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos não sustentam que a classificação seja especificamente a ENCE em faixas de A a E, nem que a eficiência possa variar entre modelos inverter e convencionais. A evidência da Midea mostra apenas a classificação e o consumo anual de um produto específico; os trechos do Inmetro mostram uma faixa de classificação e exemplos de consumo, sem estabelecer essas afirmações gerais.",
+      "fix": "Confira, na tabela do Inmetro, a faixa de classificação e o consumo de energia calculado por mês. No exemplo citado da Midea, o produto tem classificação A e consumo informado de 396,4 kWh/ano."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam considerar área, sol, pessoas e eletrônicos no cálculo ou na escolha da capacidade, mas não dizem que essas variáveis, sozinhas, determinam o tamanho que a sala realmente precisa. Também não sustentam a recomendação de escolher a capacidade em vez de escolher o inverter apenas pela tecnologia, pois os trechos não discutem inverter.",
+      "fix": "Considere a área do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ao escolher ou calcular a capacidade em BTUs. A Philco informa que o dimensionamento da carga térmica deve ser feito por profissional qualificado."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "comparar-consumo-etiqueta#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam apenas que o consumo se baseia em um ciclo normalizado de 1 hora por dia durante um mês. Não mencionam a unidade kWh/mês, a etiqueta ENCE nem a recomendação de comparar aparelhos de mesma capacidade em BTUs. Versão sustentável: O consumo informado no documento é baseado nos resultados de um ciclo normalizado pelo Inmetro, de 1 hora por dia durante um mês."
+    },
+    {
+      "ref": "comparar-consumo-etiqueta#1",
+      "msg": "OVERSTATED. Os trechos mostram as classificações D e C nos modelos e capacidades indicados, mas não dizem que a escala vai de A, mais eficiente, a E, menos eficiente, nem sustentam diretamente que comparar a classe permite decidir qual aparelho consome menos. Também apresentam as categorias dos aparelhos como inverter e convencional, enquanto os trechos citam apenas as designações REVERSO e FRIO. Versão sustentável: No registro de 24.000 BTUs citado, os dois aparelhos aparecem com classificação D. No registro de 36.000 BTUs, um aparece com D e o outro com C."
+    },
+    {
+      "ref": "comparar-consumo-etiqueta#2",
+      "msg": "UNSUPPORTED. Os trechos mostram que o documento apresenta uma faixa de classificação de eficiência e um consumo baseado em ciclo normalizado, mas não dizem que a etiqueta ENCE é o número oficial quando há divergência com a ficha do fabricante, nem estabelecem prioridade para comparação entre modelos. Versão sustentável: A documentação do Inmetro apresenta a classificação de eficiência e o consumo calculado com base em um ciclo normalizado de 1 hora por dia durante um mês."
+    },
+    {
+      "ref": "capacidade-ambiente#0",
+      "msg": "MISATTRIBUTED. O trecho da Philco citado só sustenta acrescentar 600 BTU/h por pessoa adicional; não sustenta todos os fatores nem os valores de 600/800 BTUs por m² e por eletrônico. Esses detalhes estão no trecho da Consul. Versão sustentável: A Consul considera a área, a exposição ao sol e a quantidade de pessoas e eletrônicos, e indica 600 BTUs por m², 600 BTUs por pessoa adicional, 600 BTUs por eletrônico e 800 BTUs por m² com sol direto. No trecho citado, a Philco apenas indica acrescentar 600 BTU/h por pessoa adicional."
+    },
+    {
+      "ref": "capacidade-ambiente#1",
+      "msg": "OVERSTATED. Os trechos sustentam 9.000 e 12.000 BTUs para um ambiente de 12 m² e a faixa de 9.000 a 12.000 BTUs para ambientes de 12 a 15 m², mas não associam esses valores a sombra, sol da manhã, sol da tarde ou alta carga térmica. Versão sustentável: A Consul cita 9.000 e 12.000 BTUs para um ambiente de 12 m² e recomenda, para ambientes de 12 a 15 m², uma faixa de 9.000 a 12.000 BTUs."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "UNSUPPORTED. Os trechos não sustentam que a classificação seja especificamente a ENCE em faixas de A a E, nem que a eficiência possa variar entre modelos inverter e convencionais. A evidência da Midea mostra apenas a classificação e o consumo anual de um produto específico; os trechos do Inmetro mostram uma faixa de classificação e exemplos de consumo, sem estabelecer essas afirmações gerais. Versão sustentável: Confira, na tabela do Inmetro, a faixa de classificação e o consumo de energia calculado por mês. No exemplo citado da Midea, o produto tem classificação A e consumo informado de 396,4 kWh/ano."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "OVERSTATED. Os trechos sustentam considerar área, sol, pessoas e eletrônicos no cálculo ou na escolha da capacidade, mas não dizem que essas variáveis, sozinhas, determinam o tamanho que a sala realmente precisa. Também não sustentam a recomendação de escolher a capacidade em vez de escolher o inverter apenas pela tecnologia, pois os trechos não discutem inverter. Versão sustentável: Considere a área do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ao escolher ou calcular a capacidade em BTUs. A Philco informa que o dimensionamento da carga térmica deve ser feito por profissional qualificado."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "ar-condicionado-inverter-vale-a-pena",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 183500,
+    "output_tokens": 29381,
+    "calls": 36
+  },
+  "credits": 17.60547192,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A seção “Como decidir entre inverter e convencional” não explica qual das duas opções escolher; ela apenas orienta conferir a classificação e o consumo de um modelo inverter (como-decidir#0); Mudar o título da seção para “O que conferir na ficha do ar-condicio"
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se o ar-condicionado será usado várias horas por dia, prefira o inverter, que ajusta a velocidade do compressor e tende a consumir menos e fazer menos ruído.",
+      "Compare a classificação de eficiência e o consumo de energia na etiqueta ENCE ou na ficha técnica de cada modelo, em vez de presumir que todo inverter é mais econômico.",
+      "Escolha a capacidade em BTUs considerando a área do ambiente, a incidência de sol, o número de pessoas e os eletrônicos ligados.",
+      "Para ambientes de 12 a 15 m², a tabela da Consul indica aparelhos de 9.000 a 12.000 BTUs, conforme as condições do cômodo.",
+      "Evite comprar um aparelho com BTUs acima ou abaixo do necessário, pois o excesso pode reduzir a remoção de umidade e a falta pode fazer o compressor trabalhar continuamente e gastar mais.",
+      "Considere recursos como ajuste de ventilação e função Dormir se eles forem importantes para o uso noturno.",
+      "No exemplo citado, um split inverter Midea de 9.000 BTUs tem classificação A e consumo informado de 396,4 kWh/ano."
+    ],
+    "missing": [
+      "Para o leitor leigo: A seção “Como decidir entre inverter e convencional” não explica qual das duas opções escolher; ela apenas orienta conferir a classificação e o consumo de um modelo inverter (como-decidir#0); Mudar o título da seção para “O que conferir na ficha do ar-condicio",
+      "Uma regra numérica de horas de uso por dia ou de tempo de operação contínua que indique quando o custo adicional do inverter se compensa.",
+      "Uma comparação de consumo em kWh entre modelos inverter e convencionais da mesma capacidade em BTUs e condições equivalentes.",
+      "Uma orientação explícita sobre quando o modelo convencional pode ser mais adequado, como em uso esporádico ou por poucas horas.",
+      "Explicação simples do que a classificação ENCE significa e de como comparar corretamente o consumo informado entre modelos.",
+      "Tabelas de capacidade em BTUs para outras metragens e condições de ambiente, separando claramente as recomendações de cada fabricante."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde que o inverter tende a valer a pena para quem usa o aparelho várias horas por dia e orienta a conferir classificação, consumo e capacidade em BTUs. Ela oferece critérios práticos de compra, embora não informe um limite numérico de uso nem compare o consumo mensal de modelos equivalentes; o bloco sobre o funcionamento repete parte do veredicto.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "secao_nao_entrega",
+        "ref": "como-decidir#0",
+        "problem": "A seção “Como decidir entre inverter e convencional” não explica qual das duas opções escolher; ela apenas orienta conferir a classificação e o consumo de um modelo inverter.",
+        "fix": "Mudar o título da seção para “O que conferir na ficha do ar-condicionado” ou tirar da promessa a decisão entre inverter e convencional."
+      }
+    ]
+  }
+}

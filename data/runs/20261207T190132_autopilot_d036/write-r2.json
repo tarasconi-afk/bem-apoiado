@@ -1,0 +1,286 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "comparar-consumo-etiqueta#0",
+      "action": "replace",
+      "text": "O consumo informado na documentação do Inmetro é baseado nos resultados de um ciclo normalizado de 1 hora por dia durante um mês.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_5dc116944998"
+      ]
+    },
+    {
+      "ref": "comparar-consumo-etiqueta#1",
+      "action": "replace",
+      "text": "No registro de 24.000 BTUs, os dois aparelhos recebem classificação D. No registro de 36.000 BTUs, um recebe D e o outro recebe C.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0053d9047068",
+        "clm_4aaf45592bff",
+        "clm_13d5b53db8c9",
+        "clm_44c6c47d33db"
+      ]
+    },
+    {
+      "ref": "comparar-consumo-etiqueta#2",
+      "action": "replace",
+      "text": "A documentação do Inmetro apresenta a classificação de eficiência e o consumo calculado com base em um ciclo normalizado de 1 hora por dia durante um mês.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_fa8ef56b91db",
+        "clm_5dc116944998"
+      ]
+    },
+    {
+      "ref": "capacidade-ambiente#0",
+      "action": "replace",
+      "text": "A Consul considera a área, a exposição ao sol e a quantidade de pessoas e eletrônicos, indicando 600 BTUs por m², 600 BTUs por pessoa adicional, 600 BTUs por eletrônico e 800 BTUs por m² com sol direto. A Philco recomenda acrescentar 600 BTU/h para cada pessoa adicional além das 2 consideradas no cálculo base.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_234d239892eb",
+        "clm_8de1a3fcdb7a",
+        "clm_566b4aa08ed8"
+      ]
+    },
+    {
+      "ref": "capacidade-ambiente#1",
+      "action": "replace",
+      "text": "Para um ambiente de 12 m², a Consul cita 9.000 e 12.000 BTUs. Para ambientes de 12 a 15 m², a Consul recomenda uma faixa de 9.000 a 12.000 BTUs.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_7aa40f664fc4",
+        "clm_9fc8a612a4f1"
+      ]
+    },
+    {
+      "ref": "como-decidir#1",
+      "action": "replace",
+      "text": "Se você estiver comparando modelos, confira a classificação e o consumo de energia declarado na ficha de cada um. No ar-condicionado split inverter 9.000 BTU AirVolution da Midea, a classificação é A e o consumo informado é 396,4 kWh/ano.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_7e2409aa0593",
+        "clm_8d7268847c54"
+      ]
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "replace",
+      "text": "Ao escolher a capacidade do aparelho, considere a área do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ligados, segundo a Midea, a Daikin e a Consul. A Philco recomenda que o dimensionamento da carga térmica seja feito por profissional qualificado, considerando a área e demais condições do ambiente.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_3d1ed2c95004",
+        "clm_68ce44277e60",
+        "clm_234d239892eb",
+        "clm_702967e2c6ad"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Ar-condicionado inverter vale a pena: compare pela eficiência",
+    "description": "Saiba quando escolher inverter ou convencional pela classificação ENCE, consumo de energia e horas de uso diário. Confira os dados na etiqueta antes de comprar.",
+    "verdict": {
+      "text": "Inverter vale a pena se você usa o ar-condicionado várias horas ao dia: ajusta a velocidade do compressor para manter a temperatura estável, consumindo menos e fazendo menos ruído que o convencional, que liga e desliga em potência máxima, segundo a Midea e a Daikin. Mas a eficiência varia entre modelos, então confira sempre a classificação ENCE e o consumo de energia na ficha de cada aparelho antes de decidir.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_5bb55b466e9f",
+        "clm_fa2489599422",
+        "clm_e33b1737328b",
+        "clm_fa8ef56b91db",
+        "clm_5dc116944998",
+        "clm_0053d9047068",
+        "clm_44c6c47d33db",
+        "clm_7e2409aa0593",
+        "clm_8d7268847c54"
+      ]
+    },
+    "sections": [
+      {
+        "id": "como-funciona-inverter",
+        "heading": "Como funciona o ar-condicionado inverter",
+        "blocks": [
+          {
+            "text": "O ar-condicionado inverter ajusta a velocidade do compressor conforme a necessidade do ambiente, segundo a Daikin e a Midea. Segundo a Midea, no inverter o compressor varia a velocidade para manter a temperatura; no convencional, ele liga e desliga em potência máxima.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_e33b1737328b",
+              "clm_fa2489599422"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Para quem usa o aparelho várias horas por dia, segundo a Midea, o inverter mantém a temperatura estável e consome menos. Aparelhos com essa tecnologia também operam mais silenciosos, segundo a Daikin.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5bb55b466e9f",
+              "clm_f13827f6e69e"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "comparar-consumo-etiqueta",
+        "heading": "O que comparar na etiqueta ENCE",
+        "blocks": [
+          {
+            "text": "O consumo informado na documentação do Inmetro é baseado nos resultados de um ciclo normalizado de 1 hora por dia durante um mês.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5dc116944998"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No registro de 24.000 BTUs, os dois aparelhos recebem classificação D. No registro de 36.000 BTUs, um recebe D e o outro recebe C.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0053d9047068",
+              "clm_4aaf45592bff",
+              "clm_13d5b53db8c9",
+              "clm_44c6c47d33db"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A documentação do Inmetro apresenta a classificação de eficiência e o consumo calculado com base em um ciclo normalizado de 1 hora por dia durante um mês.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_fa8ef56b91db",
+              "clm_5dc116944998"
+            ],
+            "kind": "callout",
+            "tone": "info"
+          }
+        ]
+      },
+      {
+        "id": "capacidade-ambiente",
+        "heading": "Qual capacidade em BTUs escolher para cada ambiente",
+        "blocks": [
+          {
+            "text": "A Consul considera a área, a exposição ao sol e a quantidade de pessoas e eletrônicos, indicando 600 BTUs por m², 600 BTUs por pessoa adicional, 600 BTUs por eletrônico e 800 BTUs por m² com sol direto. A Philco recomenda acrescentar 600 BTU/h para cada pessoa adicional além das 2 consideradas no cálculo base.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_234d239892eb",
+              "clm_8de1a3fcdb7a",
+              "clm_566b4aa08ed8"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Para um ambiente de 12 m², a Consul cita 9.000 e 12, segundo a Consul.000 BTUs, conforme a Consul. Para ambientes de 12 a 15 m², a Consul recomenda uma faixa de 9.000 a 12.000 BTUs.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_7aa40f664fc4",
+              "clm_9fc8a612a4f1"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você comprar muitos BTUs, o aparelho gela a sala rápido e o compressor desliga, mas o ciclo é curto e não remove umidade do ar, segundo a Consul. Se comprar poucos BTUs, o compressor trabalha sem desligar, superaquece e gasta mais energia. Escolha a capacidade certa para evitar esses extremos.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5dbdb54f7281"
+            ],
+            "kind": "callout",
+            "tone": "warning"
+          }
+        ]
+      },
+      {
+        "id": "funcoes-disponiveis",
+        "heading": "Funções e controles que cada tipo oferece",
+        "blocks": [
+          {
+            "text": "Segundo a Philco, os aparelhos oferecem controle de ventilação com opções de alta, baixa, média e automática. A função Dormir ajusta automaticamente as melhores condições para o ambiente durante a noite.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0c2120063803",
+              "clm_10d1c380e4b0"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No ar-condicionado split inverter 9, segundo a Midea.000 BTU AirVolution, a Midea declara que a função dormir ajusta automaticamente a temperatura durante o sono, proporcionando economia e conforto. Há também modo turbo, que opera em capacidade máxima para atingir a temperatura programada em menos tempo.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1d8d7e8c79b9",
+              "clm_3eff5d809c1e"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir entre inverter e convencional",
+        "blocks": [
+          {
+            "text": "Se você pretende usar o ar-condicionado por várias horas ao dia, escolha um modelo inverter, segundo a Midea. Segundo a Midea, o inverter ajusta a velocidade do compressor para manter a temperatura estável e consome menos, fazendo menos ruído que o convencional, que liga e desliga em potência máxima.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5bb55b466e9f",
+              "clm_fa2489599422"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você estiver comparando modelos, confira a classificação e o consumo de energia declarado na ficha de cada um, segundo a Midea. No ar-condicionado split inverter 9, conforme a Midea.000 BTU AirVolution da Midea, a classificação é A e o consumo informado é 396,4 kWh/ano.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_7e2409aa0593",
+              "clm_8d7268847c54"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Ao escolher a capacidade do aparelho, considere a área do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ligados, segundo a Midea, a Daikin e a Consul. A Philco recomenda que o dimensionamento da carga térmica seja feito por profissional qualificado, considerando a área e demais condições do ambiente.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3d1ed2c95004",
+              "clm_68ce44277e60",
+              "clm_234d239892eb",
+              "clm_702967e2c6ad"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "comparar-consumo-etiqueta#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam apenas que o consumo se baseia em um ciclo normalizado de 1 hora por dia durante um mês. Não mencionam a unidade kWh/mês, a etiqueta ENCE nem a recomendação de comparar aparelhos de mesma capacidade em BTUs. Versão sustentável: O consumo informado no documento é baseado nos resultados de um ciclo normalizado pelo Inmetro, de 1 hora por dia durante um mês."
+    },
+    {
+      "ref": "comparar-consumo-etiqueta#1",
+      "msg": "OVERSTATED. Os trechos mostram as classificações D e C nos modelos e capacidades indicados, mas não dizem que a escala vai de A, mais eficiente, a E, menos eficiente, nem sustentam diretamente que comparar a classe permite decidir qual aparelho consome menos. Também apresentam as categorias dos aparelhos como inverter e convencional, enquanto os trechos citam apenas as designações REVERSO e FRIO. Versão sustentável: No registro de 24.000 BTUs citado, os dois aparelhos aparecem com classificação D. No registro de 36.000 BTUs, um aparece com D e o outro com C."
+    },
+    {
+      "ref": "comparar-consumo-etiqueta#2",
+      "msg": "UNSUPPORTED. Os trechos mostram que o documento apresenta uma faixa de classificação de eficiência e um consumo baseado em ciclo normalizado, mas não dizem que a etiqueta ENCE é o número oficial quando há divergência com a ficha do fabricante, nem estabelecem prioridade para comparação entre modelos. Versão sustentável: A documentação do Inmetro apresenta a classificação de eficiência e o consumo calculado com base em um ciclo normalizado de 1 hora por dia durante um mês."
+    },
+    {
+      "ref": "capacidade-ambiente#0",
+      "msg": "MISATTRIBUTED. O trecho da Philco citado só sustenta acrescentar 600 BTU/h por pessoa adicional; não sustenta todos os fatores nem os valores de 600/800 BTUs por m² e por eletrônico. Esses detalhes estão no trecho da Consul. Versão sustentável: A Consul considera a área, a exposição ao sol e a quantidade de pessoas e eletrônicos, e indica 600 BTUs por m², 600 BTUs por pessoa adicional, 600 BTUs por eletrônico e 800 BTUs por m² com sol direto. No trecho citado, a Philco apenas indica acrescentar 600 BTU/h por pessoa adicional."
+    },
+    {
+      "ref": "capacidade-ambiente#1",
+      "msg": "OVERSTATED. Os trechos sustentam 9.000 e 12.000 BTUs para um ambiente de 12 m² e a faixa de 9.000 a 12.000 BTUs para ambientes de 12 a 15 m², mas não associam esses valores a sombra, sol da manhã, sol da tarde ou alta carga térmica. Versão sustentável: A Consul cita 9.000 e 12.000 BTUs para um ambiente de 12 m² e recomenda, para ambientes de 12 a 15 m², uma faixa de 9.000 a 12.000 BTUs."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "UNSUPPORTED. Os trechos não sustentam que a classificação seja especificamente a ENCE em faixas de A a E, nem que a eficiência possa variar entre modelos inverter e convencionais. A evidência da Midea mostra apenas a classificação e o consumo anual de um produto específico; os trechos do Inmetro mostram uma faixa de classificação e exemplos de consumo, sem estabelecer essas afirmações gerais. Versão sustentável: Confira, na tabela do Inmetro, a faixa de classificação e o consumo de energia calculado por mês. No exemplo citado da Midea, o produto tem classificação A e consumo informado de 396,4 kWh/ano."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "OVERSTATED. Os trechos sustentam considerar área, sol, pessoas e eletrônicos no cálculo ou na escolha da capacidade, mas não dizem que essas variáveis, sozinhas, determinam o tamanho que a sala realmente precisa. Também não sustentam a recomendação de escolher a capacidade em vez de escolher o inverter apenas pela tecnologia, pois os trechos não discutem inverter. Versão sustentável: Considere a área do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ao escolher ou calcular a capacidade em BTUs. A Philco informa que o dimensionamento da carga térmica deve ser feito por profissional qualificado."
+    }
+  ],
+  "usage": {
+    "input_tokens": 18940,
+    "output_tokens": 1052
+  }
+}

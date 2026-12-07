@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "funcoes-disponiveis#0",
+      "problem": "A seção promete mostrar as funções e controles que cada tipo de aparelho oferece, mas este bloco só apresenta funções de aparelhos em geral e não compara inverter com convencional.",
+      "fix": "Mudar o título da seção para algo como “Funções e controles encontrados nos aparelhos”."
+    }
+  ],
+  "usage": {
+    "input_tokens": 16536,
+    "output_tokens": 1667,
+    "calls": 3
+  }
+}
