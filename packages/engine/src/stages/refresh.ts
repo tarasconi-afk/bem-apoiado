@@ -25,11 +25,36 @@ export const REFRESH_AFTER_DAYS = 7;
 // o título do produto estava idêntico na página nova (Castor D45, Luuna Cooling, Ortobom Highfoam...). A identidade é o
 // TÍTULO: casa o trecho inteiro ou o título sem a moldura (≥ 20 caracteres); a prova renovada guarda o que casou, que
 // está literalmente na captura nova. Troca de produto no mesmo ASIN muda o título e continua fora.
-export const tituloDoTrecho = (q: string) => (/^!\[(.+?)\]\(/.exec(q.trim())?.[1] ?? q).replace(/\s*[:|]\s*Amazon\.com\.br\b.*$/is, '').trim();
-export function trechoQueCasa(oldQuote: string, text: string): string | null {
+// 08/12/2026 (tarde, do FC): prova antiga vinda do índice de busca guarda o título CORTADO ("… Com 1 ..."); sem as
+// reticências o começo do título casa com a página completa.
+const RETICENCIAS = /\s*(?:\.{3}|…)\s*$/;
+export const tituloDoTrecho = (q: string) => (/^!\[(.+?)\]\(/.exec(q.trim())?.[1] ?? q).replace(/\s*[:|]\s*Amazon\.com\.br\b.*$/is, '').replace(RETICENCIAS, '').trim();
+// Título da página capturada: o primeiro "# " que não é bloco da Amazon ("Sobre este item", link de resumo).
+export const tituloDaCaptura = (text: string) =>
+  text.split('\n').map((l) => /^#\s+(.+)$/.exec(l.trim())?.[1]?.trim()).find((t): t is string => !!t && t.length >= 10 && !t.startsWith('[') && !/^sobre este item/i.test(t)) ?? null;
+// A Amazon reescreve títulos (FC: "Dremel 9929 Broca de gravador…" → "Ponta de Diamante para Gravador Dremel, 9929, Cinza").
+// Mesmo produto = mesma marca + TODOS os códigos com número do rótulo no título da página. Rótulo sem código não usa
+// esta saída; troca de modelo no ASIN continua fora.
+export function mesmoModelo(p: Pick<Product, 'label' | 'brand'>, text: string): string | null {
+  const t = tituloDaCaptura(text);
+  if (!t) return null;
+  const n = normalizeForMatch(t);
+  const codigos = p.label.split(/\s+/).filter((w) => /\d/.test(w) && w.length >= 3).map(normalizeForMatch);
+  return codigos.length && n.includes(normalizeForMatch(p.brand)) && codigos.every((c) => n.includes(c)) ? t : null;
+}
+export function trechoQueCasa(oldQuote: string, text: string, p?: Pick<Product, 'label' | 'brand'>): string | null {
   if (quoteAppearsIn(oldQuote, text)) return oldQuote;
   const t = tituloDoTrecho(oldQuote);
-  return t.length >= 20 && t !== oldQuote && quoteAppearsIn(t, text) ? t : null;
+  if (t.length >= 20 && t !== oldQuote && quoteAppearsIn(t, text)) return t;
+  return p ? mesmoModelo(p, text) : null;
+}
+// Resumo do índice de busca com o título cortado não prova nem desmente o anúncio: é falha de leitura.
+export function tituloCortado(oldQuote: string, text: string): boolean {
+  const t = normalizeForMatch(tituloDoTrecho(oldQuote));
+  return text.split('\n').some((l) => {
+    const m = /^(.{20,}?)\s*(?:\.{3}|…)\s*$/.exec(l.trim());
+    return !!m && t.startsWith(normalizeForMatch(m[1]!)) && !quoteAppearsIn(tituloDoTrecho(oldQuote), text);
+  });
 }
 // Captura sem a marca do produto (página genérica de ~1,4 KB, de política de devolução) é FALHA DE LEITURA, não
 // "trecho mudou" nem "sem estoque" (Herval e Emma saíram assim em 02/12).
@@ -136,8 +161,16 @@ export async function refreshProducts(
       continue;
     }
     const text = sourceText(fresh.id) ?? '';
+    if (tituloCortado(old.quote, text)) {
+      const why = 'anúncio não capturado: título cortado no índice de busca';
+      if (expired) {
+        retire(p, `prova vencida e ${why}`, now);
+        report.retired.push({ asin: p.asin, reason: why });
+      } else report.kept.push({ asin: p.asin, reason: why });
+      continue;
+    }
     const reason = semEstoque(text, fresh)
-      ?? (!trechoQueCasa(old.quote, text)
+      ?? (!trechoQueCasa(old.quote, text, p)
         ? 'trecho do anúncio mudou'
         : null);
     if (reason) {
@@ -146,7 +179,7 @@ export async function refreshProducts(
       continue;
     }
     // Mesmo conteúdo do arquivo anterior: o snapshot é reaproveitado e a prova ganha só a data nova.
-    const quote = trechoQueCasa(old.quote, text)!;
+    const quote = trechoQueCasa(old.quote, text, p)!;
     const claim = Claim.parse({ ...old, quote, id: claimIdFor(fresh.id, quote), source_id: fresh.id, captured_at: now.toISOString(), run_id: runId });
     idx.claims.set(claim.id, claim);
     idx.sources.set(fresh.id, fresh);
@@ -173,22 +206,31 @@ export async function refreshProducts(
 // a página traz a marca, não está sem estoque (semEstoque) e tem o mesmo título da prova antiga. O que volta aparece no
 // ramo de manutenção como qualquer renovação.
 export const REATIVAR_DESDE = '2026-11-01';
-const reativavel = (reason = '') => reason === 'trecho do anúncio mudou' || reason === 'anúncio sem oferta disponível' || reason.startsWith('sem estoque');
+const reativavel = (reason = '') => reason === 'trecho do anúncio mudou' || reason === 'anúncio sem oferta disponível' || reason.startsWith('sem estoque') || reason.startsWith('prova vencida e anúncio não capturado');
+// 08/12 (tarde, do FC): só leitura CONCLUSIVA (página com a marca) gasta a tentativa; leitura falha conta em
+// "reativar-falhas:" e desiste depois de REATIVAR_MAX_FALHAS. No FC a 1ª rodada perdeu a Makita DF333DZ assim.
+const REATIVAR_MAX_FALHAS = 6;
 async function reativarAposentadosPorEngano(report: RefreshReport, tried: Record<string, string>, now: Date, runId: string, capture: Capture, idx: ReturnType<typeof buildIndex>, labels: Map<string, string>, forbidden: string[]): Promise<void> {
   if (!existsSync(RETIRED_DIR)) return;
   for (const n of readdirSync(RETIRED_DIR).filter((x) => x.endsWith('.json'))) {
     const f = join(RETIRED_DIR, n);
     const r = JSON.parse(readFileSync(f, 'utf8')) as Product & { retired_at?: string; reason?: string };
-    if (!reativavel(r.reason) || (r.retired_at ?? '') < REATIVAR_DESDE || tried[`reativar:${r.asin}`]) continue;
+    const falhas = Number(tried[`reativar-falhas:${r.asin}`] ?? 0);
+    if (!reativavel(r.reason) || (r.retired_at ?? '') < REATIVAR_DESDE || tried[`reativar:${r.asin}`] || falhas >= REATIVAR_MAX_FALHAS) continue;
+    // Aposentado neste mesmo ciclo: acabou de ser lido; tenta no próximo.
+    if ((r.retired_at ?? '') === now.toISOString()) continue;
     if (existsSync(join(PRODUCTS_DIR, `${r.asin}.json`))) continue;
-    tried[`reativar:${r.asin}`] = now.toISOString();
     const old = idx.claims.get(r.availability_claim_id ?? '');
     if (!old) continue;
     const fresh = await capture(r.asin);
-    if (typeof fresh === 'string') continue;
-    const text = sourceText(fresh.id) ?? '';
-    const quote = trechoQueCasa(old.quote, text);
-    if (capturaSemAnuncio(text, r.brand) || semEstoque(text, fresh) || !quote) continue;
+    const text = typeof fresh === 'string' ? '' : (sourceText(fresh.id) ?? '');
+    if (typeof fresh === 'string' || capturaSemAnuncio(text, r.brand) || tituloCortado(old.quote, text)) {
+      tried[`reativar-falhas:${r.asin}`] = String(falhas + 1);
+      continue;
+    }
+    tried[`reativar:${r.asin}`] = now.toISOString();
+    const quote = trechoQueCasa(old.quote, text, r);
+    if (semEstoque(text, fresh) || !quote) continue;
     const { retired_at: _a, reason: _b, ...p } = r;
     const claim = Claim.parse({ ...old, quote, id: claimIdFor(fresh.id, quote), source_id: fresh.id, captured_at: now.toISOString(), run_id: runId });
     idx.claims.set(claim.id, claim);

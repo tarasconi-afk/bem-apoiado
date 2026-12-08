@@ -138,3 +138,29 @@ describe('moldura da Amazon no trecho e página genérica (08/12)', async () => 
     expect(capturaSemAnuncio('Colchão Herval MH 1420 | Amazon.com.br', 'Herval')).toBe(false);
   });
 });
+
+describe('título cortado, título reescrito e reativação que não gasta tentativa (08/12, tarde)', async () => {
+  const { trechoQueCasa, mesmoModelo, tituloCortado } = await import('../src/stages/refresh.ts');
+  it('reticências saem; mesma marca e códigos do rótulo identificam; troca de código fica fora', () => {
+    expect(trechoQueCasa('Colchão Castor D45 Black e White AIR Double Face 27cm ...', '# Colchão Castor D45 Black e White AIR Double Face 27cm Queen 158\n')).toBe('Colchão Castor D45 Black e White AIR Double Face 27cm');
+    expect(mesmoModelo({ label: 'Castor D45', brand: 'Castor' }, '# Colchão de Molas Castor D45 Queen\n')).toBe('Colchão de Molas Castor D45 Queen');
+    expect(mesmoModelo({ label: 'Castor D45', brand: 'Castor' }, '# Colchão Castor D33 Queen\n')).toBeNull();
+    expect(mesmoModelo({ label: 'Emma Original', brand: 'Emma' }, '# Colchão Emma Original Casal\n')).toBeNull();
+    expect(tituloCortado(QUOTE, 'Colchão Casal Emma Original 25 cm - 138x188 ...\nresumo')).toBe(true);
+  });
+  it('reativação: leitura falha não gasta a tentativa; a leitura seguinte reativa', async () => {
+    const later = new Date('2026-12-09T12:00:00.000Z');
+    const a = 'B000000099';
+    product(a, 0);
+    const p = read(productFile(a));
+    mkdirSync(join(root, 'data/products-retired'), { recursive: true });
+    writeFileSync(join(root, 'data/products-retired', `${a}.json`), JSON.stringify({ ...p, retired_at: '2026-12-08T01:00:00.000Z', reason: 'trecho do anúncio mudou' }));
+    const { unlinkSync, existsSync } = await import('node:fs');
+    unlinkSync(productFile(a));
+    await refreshProducts('run_r1', { now: later }, async (asin: string) => source(asin, '#### Alimentos e Bebidas\nDevolução em até 7 dias\n' + 'política '.repeat(50)), async () => null);
+    expect(existsSync(productFile(a))).toBe(false);
+    const r = await refreshProducts('run_r2', { now: new Date(later.getTime() + 3_600_000) }, async (asin: string) => source(asin, LISTING()), async () => null);
+    expect(existsSync(productFile(a))).toBe(true);
+    expect(r.kept.some((k) => k.asin === a && /reativado/.test(k.reason))).toBe(true);
+  });
+});
