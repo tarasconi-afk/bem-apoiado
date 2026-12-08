@@ -1,0 +1,182 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "manutencao-drenagem-filtro#0",
+      "action": "replace",
+      "text": "A Philco informa que alguns modelos podem interromper o funcionamento quando o reservatório de água atinge sua capacidade máxima; verifique se ele está cheio.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_406fd668907a"
+      ]
+    },
+    {
+      "ref": "capacidade-modelos#0",
+      "action": "replace",
+      "text": "A Consul associa ambientes de 12 a 15 m² à faixa de 9.000 a 12.000 BTUs, incluindo ar-condicionado de 12.000 BTUs.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_9fc8a612a4f1"
+      ]
+    },
+    {
+      "ref": "como-decidir#3",
+      "action": "replace",
+      "text": "Se não quer lidar com a possibilidade de interrupção quando o reservatório atingir a capacidade máxima e com a limpeza periódica dos filtros, considere esses procedimentos antes de escolher o portátil: alguns modelos podem interromper o funcionamento nessa situação, e Philco e Elgin indicam a limpeza periódica do filtro.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_406fd668907a",
+        "clm_9be6a323bd02",
+        "clm_3f79bbcc0832"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Ar-condicionado portátil vale a pena: quando escolher",
+    "description": "Saiba quando um ar-condicionado portátil compensa: confira ruído, dimensionamento de BTUs, manutenção e se cabe perto de uma janela.",
+    "verdict": {
+      "text": "O ar-condicionado portátil pode ser vantajoso para quem mora de aluguel ou muda com frequência, não exige instalação fixa e deve ficar perto de uma janela, segundo Midea e Philco. Para quem prioriza silêncio, a Midea afirma que o split inverter atende melhor, enquanto a Consul diz que portáteis geralmente produzem ruídos acima de 50 dB. Considere a área, o número de pessoas e a incidência de sol ao calcular os BTUs, verifique o reservatório e limpe o filtro conforme a frequência indicada.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_df6510714f9c",
+        "clm_14aedad57c7c",
+        "clm_6f342dc54a5f",
+        "clm_467ba287f66a",
+        "clm_8ec9576f201f",
+        "clm_108d87d29af0",
+        "clm_3d1ed2c95004",
+        "clm_b0ae5bd609f4",
+        "clm_406fd668907a",
+        "clm_9be6a323bd02"
+      ]
+    },
+    "sections": [
+      {
+        "id": "dimensionamento-btu",
+        "heading": "Dimensionar corretamente: área, sol, pessoas e eletrônicos",
+        "blocks": [
+          {
+            "text": "A metragem do ambiente é o ponto de partida, mas não decide sozinha, segundo fabricantes como Midea e Philco. Segundo a Midea, considere também a incidência de sol e o número de pessoas. A Philco acrescenta os aparelhos eletrônicos ligados. A Consul detalha: use 600 BTU/h por m², acrescente 600 BTU/h para cada pessoa adicional, 600 BTU/h para cada eletrônico e 800 BTU/h por m² se houver sol direto.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_108d87d29af0",
+              "clm_b0ae5bd609f4",
+              "clm_8de1a3fcdb7a",
+              "clm_3d1ed2c95004"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Escolher muitos BTUs gela rapidamente, mas o ciclo é curto e não remove umidade do ar, deixando o ambiente frio, porém úmido, segundo a Consul. Escolher poucos BTUs faz o compressor rodar constantemente, superaquecer e gastar muita energia sem atingir a temperatura desejada.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5dbdb54f7281"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "manutencao-drenagem-filtro",
+        "heading": "Manutenção: drenar reservatório e limpar filtro",
+        "blocks": [
+          {
+            "text": "A Philco informa que alguns modelos podem interromper o funcionamento quando o reservatório de água atinge sua capacidade máxima; verifique se ele está cheio.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_406fd668907a"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Philco orienta limpar o filtro a cada uma ou duas semanas em ambientes com muita poeira e pelo menos uma vez por mês nos demais casos. A Elgin orienta remover os filtros pela aba de retenção, limpá-los com aspirador de pó ou lavá-los com água e deixá-los secar à sombra.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_9be6a323bd02",
+              "clm_cd7beb243223"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "capacidade-modelos",
+        "heading": "Capacidade em BTU/h dos modelos portáteis",
+        "blocks": [
+          {
+            "text": "A Consul associa ambientes de 12 a 15 m² à faixa de 9.000 a 12.000 BTUs, incluindo ar-condicionado de 12.000 BTUs.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_9fc8a612a4f1"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "text": "Se você mora de aluguel, muda de casa com frequência ou não pode fazer instalação permanente, o portátil é uma opção, desde que tenha espaço perto de uma janela para direcionar o ar quente, segundo a Midea e a Philco.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_df6510714f9c",
+              "clm_14aedad57c7c",
+              "clm_6f342dc54a5f"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se precisa de silêncio para dormir ou trabalhar, escolha um split inverter em vez do portátil: aparelhos portáteis geralmente produzem acima de 50 dB, segundo a Midea e a Consul.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_467ba287f66a",
+              "clm_8ec9576f201f"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se quer climatizar um cômodo pequeno, confira se a capacidade em BTU atende à área, à incidência de sol, ao número de pessoas e aos eletrônicos do ambiente; a metragem é ponto de partida, mas não define sozinha, segundo a Midea e a Philco.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_df6510714f9c",
+              "clm_108d87d29af0",
+              "clm_b0ae5bd609f4",
+              "clm_3d1ed2c95004"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se não quer lidar com a possibilidade de interrupção quando o reservatório atingir a capacidade máxima e com a limpeza periódica dos filtros, considere esses procedimentos antes de escolher o portátil: alguns modelos podem interromper o funcionamento nessa situação, e Philco e Elgin indicam a limpeza periódica do filtro.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_406fd668907a",
+              "clm_9be6a323bd02",
+              "clm_3f79bbcc0832"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "manutencao-drenagem-filtro#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam que a Philco informa que alguns modelos podem interromper o funcionamento quando o reservatório atinge a capacidade máxima e orientam verificar se ele está cheio. Não sustentam a instrução adicional de seguir as instruções do modelo para drená-lo. Versão sustentável: A Philco informa que alguns modelos podem interromper o funcionamento quando o reservatório de água atinge sua capacidade máxima; verifique se ele está cheio."
+    },
+    {
+      "ref": "capacidade-modelos#0",
+      "msg": "OVERSTATED. O trecho apresenta a faixa e o modelo de 12.000 BTUs, mas não diz explicitamente que a Consul “recomenda” esses aparelhos. Versão sustentável: A Consul associa ambientes de 12 a 15 m² à faixa de 9.000 a 12.000 BTUs, incluindo ar-condicionado de 12.000 BTUs."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "UNSUPPORTED. Os trechos sustentam que alguns modelos podem interromper o funcionamento quando o reservatório atinge a capacidade máxima e que os filtros devem ser limpos periodicamente, mas não dizem que o reservatório precisa ser esvaziado nem apresentam isso como um procedimento a ser enfrentado. Versão sustentável: Se não quer lidar com a possibilidade de interrupção quando o reservatório atingir a capacidade máxima e com a limpeza periódica dos filtros, considere esses procedimentos antes de escolher o portátil: alguns modelos podem interromper o funcionamento nessa situação, e Philco e Elgin indicam a limpeza periódica do filtro."
+    }
+  ],
+  "usage": {
+    "input_tokens": 18457,
+    "output_tokens": 417
+  }
+}

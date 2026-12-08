@@ -1,0 +1,72 @@
+{
+  "score_before": 4,
+  "score_after": 4,
+  "kept": true,
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha o climatizador se quer apenas refrescar o ambiente, sem refrigerá-lo nem aquecê-lo.",
+      "Escolha o climatizador se precisa transportar o aparelho entre cômodos e não quer uma instalação planejada.",
+      "Escolha o ar-condicionado se precisa refrigerar o quarto ou outro ambiente.",
+      "Para dimensionar o ar-condicionado, considere a área, a incidência de sol, o número de pessoas e os aparelhos eletrônicos ligados.",
+      "Use como referência 600 BTU por metro quadrado, com acréscimos por pessoa e equipamento eletrônico; para sol direto, considere 800 BTU por metro quadrado.",
+      "Para 12 m², as referências apresentadas ficam entre 9.000 e 12.000 BTU, conforme as condições do ambiente.",
+      "Confira no anúncio ou na ficha a capacidade em BTU, a classificação energética e o consumo anual do ar-condicionado.",
+      "Verifique se a unidade externa do ar-condicionado terá as saídas de ar desbloqueadas e se a instalação atende ao disjuntor indicado.",
+      "Considere que o climatizador tem instalação simples, reservatório de água e compartimento para gelo.",
+      "Confira a frequência de limpeza dos filtros e demais componentes antes de comprar; os exemplos variam de semanalmente a cada 240 horas de uso."
+    ],
+    "missing": [
+      "Uma comparação mais completa entre modelos de climatizador, incluindo a área máxima indicada e o volume do reservatório de cada modelo.",
+      "Consumo de energia e eficiência declarados para os climatizadores, além de uma comparação equivalente entre os modelos de ar-condicionado.",
+      "Orientação específica do fabricante sobre o desempenho do climatizador em ambientes de baixa umidade.",
+      "Informação mais clara sobre a função de desumidificação do ar-condicionado e em quais condições ela deve pesar na escolha.",
+      "Voltagem, tipo de tomada e demais requisitos de instalação de cada modelo comparado.",
+      "Instruções do fabricante para troca e limpeza da água do climatizador.",
+      "Explicação geral do que as etiquetas do Inmetro/ENCE informam para cada tipo de aparelho."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: responde diretamente que o climatizador serve para refrescar e facilitar a portabilidade, enquanto o ar-condicionado é a escolha para refrigerar, e oferece regras concretas para dimensionar o ar-condicionado e conferir ficha, instalação e manutenção. Há lacunas nas comparações de consumo, baixa umidade, etiqueta e manutenção do climatizador, mas elas não impedem a decisão principal.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "como-decidir#0"
+    ],
+    "decision_criteria": [
+      "Escolha o climatizador se quer apenas refrescar o ambiente, sem refrigerá-lo nem aquecê-lo.",
+      "Escolha o climatizador se precisa transportar o aparelho entre cômodos ou não quer uma instalação planejada.",
+      "Escolha o ar-condicionado se precisa realmente refrigerar o quarto ou outro ambiente.",
+      "Para o ar-condicionado, considere metragem, incidência de sol, número de pessoas e equipamentos eletrônicos ao escolher a capacidade em BTUs.",
+      "Use como referência 600 BTU por metro quadrado, acrescendo 600 BTU por pessoa adicional e por equipamento eletrônico; em ambiente com sol direto, use 800 BTU por metro quadrado.",
+      "Confira exemplos de capacidade: 9.000 BTUs para até 12 m² e 9.000 a 12.000 BTUs para ambientes de 12 a 15 m², conforme o fabricante.",
+      "Compare a classificação energética e o consumo anual declarados na ficha do ar-condicionado.",
+      "Verifique a necessidade de limpeza periódica dos filtros e se as saídas de ar da unidade externa ficarão desbloqueadas."
+    ],
+    "missing": [
+      "Tabela do fabricante relacionando cada modelo de climatizador à área atendida e ao volume do reservatório.",
+      "Informação do fabricante sobre o desempenho do climatizador em ambientes de baixa umidade.",
+      "Explicação comparativa sobre a função de desumidificação do ar-condicionado.",
+      "Requisitos de instalação e voltagem dos modelos comparados, incluindo tomada, disjuntor e saída de ar para o exterior.",
+      "Comparação de consumo e eficiência energética entre climatizador e ar-condicionado, incluindo o que deve ser conferido na etiqueta aplicável a cada produto.",
+      "Instruções específicas dos fabricantes sobre troca ou limpeza da água, reservatório e filtros do climatizador."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: responde diretamente que o climatizador serve para refrescar, enquanto o ar-condicionado é a opção para refrigerar, e oferece critérios concretos de BTUs, metragem, incidência de sol, pessoas, eletrônicos, portabilidade e consumo. Faltam dados comparativos de climatizador, instalação, umidade e manutenção, mas a ausência não impede a decisão principal; o bloco como-decidir#0 repete quase integralmente o veredito.",
+    "filler_ratio": 0.07692307692307693,
+    "model_opinion": true
+  }
+}

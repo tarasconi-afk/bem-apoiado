@@ -1,0 +1,146 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que o climatizador refresca, mas não resfria nem aquece, e que pode ser levado entre cômodos sem adaptação ou instalação planejada. Porém, nenhum trecho afirma que o ar-condicionado refrigera ou aquece, nem sustenta diretamente a recomendação de escolhê-lo para essas necessidades.",
+      "fix": "Segundo a Elgin, o climatizador refresca os ambientes, mas não chega a resfriá-los ou aquecê-los. Ele tem instalação simples e pode ser levado para outros cômodos sem adaptação ou instalação previamente planejada."
+    },
+    {
+      "ref": "capacidade-e-area#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-e-area#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos citados sustentam as capacidades dos tanques, mas não demonstram que os fabricantes não informam capacidade em m² para esses modelos.",
+      "fix": "Para ficar sustentado, remova essa afirmação ou escreva apenas: \"A Cadence declara tanque de água de 8,4 litros para o modelo Compactar, e a Elgin informa tanque de 7,5 litros em seu climatizador FCE.\""
+    },
+    {
+      "ref": "instalacao-e-voltagem#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "instalacao-e-voltagem#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado informa apenas as tensões 127V e 220V do climatizador Cadence Compactar; não informa nem permite concluir que nenhum modelo citado tenha tipo de tomada específica.",
+      "fix": "Para o climatizador Cadence Compactar, o trecho citado informa versões de 127V e 220V."
+    },
+    {
+      "ref": "manutencao-do-ar-condicionado#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam a limpeza a cada duas semanas e dizem que filtros sujos prejudicam a circulação do ar, mas não afirmam que a limpeza garante circulação livre. “Garantir” é mais forte que a evidência.",
+      "fix": "Segundo a Elgin, o filtro deve ser limpo a cada duas semanas; filtros sujos não deixam o ar circular livremente. A limpeza pode ser feita removendo os filtros pela aba de retenção, aspirando o pó ou lavando-os com água e deixando-os secar à sombra. Também se pode usar água morna ou detergente neutro e pano, deixando o filtro secar naturalmente. Não use álcool ou solvente, pois isso pode danificar o aparelho."
+    },
+    {
+      "ref": "manutencao-do-ar-condicionado#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos da Midea não mencionam o modelo PHILCO PAC30FC, e os da Daikin não sustentam os prazos de 240 e 2880 horas. Além disso, a fonte da Daikin fala em frequência “sugerida” e “geralmente” semanal para filtros e mensal para o condensador, não em uma obrigação geral. A atribuição conjunta a Midea e Daikin e a identificação do aparelho excedem as evidências.",
+      "fix": "Segundo a Midea, em um produto Midea citado na fonte, a unidade interna indica limpeza do filtro após 240 horas de uso e substituição após 2880 horas. A Daikin informa que a frequência sugerida no manual de operação é geralmente semanal para os filtros e mensal para o condensador; recomenda limpá-lo com escova de pelos ou aspirador, sem encostar na fiação elétrica."
+    },
+    {
+      "ref": "manutencao-do-climatizador#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os dois trechos apresentam orientações da fabricante Cadence, mas o bloco as afirma diretamente como regras do produto, sem atribuí-las à Cadence.",
+      "fix": "Segundo a Cadence, no climatizador Compactar, o nível de água não deve ultrapassar o máximo estabelecido no reservatório. A fabricante também orienta adicionar gelo ou um recipiente com gel congelado ao reservatório para maior resfriamento."
+    },
+    {
+      "ref": "etiqueta-ence-e-classificacao-energetica#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho apenas diz “CLASSIFICAÇÃO INMETRO - A” em um documento da Philco. Ele não identifica no trecho o modelo PAC30FC, não menciona etiqueta do Programa Brasileiro de Etiquetagem e não sustenta a afirmação de que não há etiqueta ENCE ou classificação para climatizadores nas evidências.",
+      "fix": "Segundo a Philco, o documento citado informa “CLASSIFICAÇÃO INMETRO - A”. O trecho fornecido não permite confirmar o modelo PAC30FC nem afirmar a ausência de etiqueta ENCE ou de classificação para climatizadores."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho citado sustenta apenas que o climatizador refresca, sem resfriar ou aquecer. Ele não afirma que o ar-condicionado refrigera e aquece, embora o bloco atribua essa informação à Elgin.",
+      "fix": "Climatizador: segundo a Elgin, refresca o ambiente, mas não o resfria nem o aquece. Não incluir, com base neste trecho, a afirmação sobre o ar-condicionado."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho sobre o climatizador sustenta instalação simples e portabilidade. O trecho sobre a unidade externa sustenta que ela fica do lado de fora e que suas saídas devem permanecer desbloqueadas, mas não diz que o ar-condicionado exige instalação planejada.",
+      "fix": "Climatizador: segundo a Elgin, tem instalação simples e é portátil. Ar-condicionado: segundo a Elgin, a condensadora fica do lado de fora e suas saídas de ar devem permanecer desbloqueadas."
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos da Cadence sustentam a existência de um tanque de água e a adição de gelo. O trecho da Elgin não afirma que o ar-condicionado não tem reservatório de água; ele apenas diz que o climatizador não resfria nem aquece.",
+      "fix": "Climatizador: segundo a Cadence, este modelo tem tanque de água removível e permite adicionar gelo ao reservatório. Não afirmar, com base nos trechos citados, que o ar-condicionado não tem reservatório."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho sustenta apenas que o climatizador não resfria nem aquece. Não afirma que, para essas necessidades, a pessoa deve escolher um ar-condicionado, nem informa que o ar-condicionado desempenha essas funções.",
+      "fix": "Segundo a Elgin, o climatizador refresca os ambientes, mas não os resfria nem os aquece."
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#4",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "UNSUPPORTED. Os trechos sustentam que o climatizador refresca, mas não resfria nem aquece, e que pode ser levado entre cômodos sem adaptação ou instalação planejada. Porém, nenhum trecho afirma que o ar-condicionado refrigera ou aquece, nem sustenta diretamente a recomendação de escolhê-lo para essas necessidades. Versão sustentável: O climatizador refresca os ambientes, mas não chega a resfriá-los ou aquecê-los, segundo a Elgin. Ele tem instalação simples e pode ser levado para outros cômodos sem adaptação ou instalação previamente planejada."
+    },
+    {
+      "ref": "capacidade-e-area#1",
+      "msg": "UNSUPPORTED. Os trechos citados sustentam as capacidades dos tanques, mas não demonstram que os fabricantes não informam capacidade em m² para esses modelos. Versão sustentável: Para ficar sustentado, remova essa afirmação ou escreva apenas: \"A Cadence declara tanque de água de 8,4 litros para o modelo Compactar, e a Elgin informa tanque de 7,5 litros em seu climatizador FCE.\""
+    },
+    {
+      "ref": "instalacao-e-voltagem#1",
+      "msg": "UNSUPPORTED. O trecho citado informa apenas as tensões 127V e 220V do climatizador Cadence Compactar; não informa nem permite concluir que nenhum modelo citado tenha tipo de tomada específica. Versão sustentável: Para o climatizador Cadence Compactar, o trecho citado informa versões de 127V e 220V."
+    },
+    {
+      "ref": "manutencao-do-ar-condicionado#0",
+      "msg": "OVERSTATED. Os trechos sustentam a limpeza a cada duas semanas e dizem que filtros sujos prejudicam a circulação do ar, mas não afirmam que a limpeza garante circulação livre. “Garantir” é mais forte que a evidência. Versão sustentável: Segundo a Elgin, o filtro deve ser limpo a cada duas semanas; filtros sujos não deixam o ar circular livremente. A limpeza pode ser feita removendo os filtros pela aba de retenção, aspirando o pó ou lavando-os com água e deixando-os secar à sombra. Também se pode usar água morna ou detergente neutro e pano, deixando o filtro secar naturalmente. Não use álcool ou solvente, pois isso pode danificar o aparelho."
+    },
+    {
+      "ref": "manutencao-do-ar-condicionado#1",
+      "msg": "MISATTRIBUTED. Os trechos da Midea não mencionam o modelo PHILCO PAC30FC, e os da Daikin não sustentam os prazos de 240 e 2880 horas. Além disso, a fonte da Daikin fala em frequência “sugerida” e “geralmente” semanal para filtros e mensal para o condensador, não em uma obrigação geral. A atribuição conjunta a Midea e Daikin e a identificação do aparelho excedem as evidências. Versão sustentável: Segundo a Midea, em um produto Midea citado na fonte, a unidade interna indica limpeza do filtro após 240 horas de uso e substituição após 2880 horas. A Daikin informa que a frequência sugerida no manual de operação é geralmente semanal para os filtros e mensal para o condensador; recomenda limpá-lo com escova de pelos ou aspirador, sem encostar na fiação elétrica."
+    },
+    {
+      "ref": "manutencao-do-climatizador#0",
+      "msg": "MISATTRIBUTED. Os dois trechos apresentam orientações da fabricante Cadence, mas o bloco as afirma diretamente como regras do produto, sem atribuí-las à Cadence. Versão sustentável: Segundo a Cadence, no climatizador Compactar, o nível de água não deve ultrapassar o máximo estabelecido no reservatório. A fabricante também orienta adicionar gelo ou um recipiente com gel congelado ao reservatório para maior resfriamento."
+    },
+    {
+      "ref": "etiqueta-ence-e-classificacao-energetica#0",
+      "msg": "UNSUPPORTED. O trecho apenas diz “CLASSIFICAÇÃO INMETRO - A” em um documento da Philco. Ele não identifica no trecho o modelo PAC30FC, não menciona etiqueta do Programa Brasileiro de Etiquetagem e não sustenta a afirmação de que não há etiqueta ENCE ou classificação para climatizadores nas evidências. Versão sustentável: Segundo a Philco, o documento citado informa “CLASSIFICAÇÃO INMETRO - A”. O trecho fornecido não permite confirmar o modelo PAC30FC nem afirmar a ausência de etiqueta ENCE ou de classificação para climatizadores."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "MISATTRIBUTED. O trecho citado sustenta apenas que o climatizador refresca, sem resfriar ou aquecer. Ele não afirma que o ar-condicionado refrigera e aquece, embora o bloco atribua essa informação à Elgin. Versão sustentável: Climatizador: segundo a Elgin, refresca o ambiente, mas não o resfria nem o aquece. Não incluir, com base neste trecho, a afirmação sobre o ar-condicionado."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "MISATTRIBUTED. O trecho sobre o climatizador sustenta instalação simples e portabilidade. O trecho sobre a unidade externa sustenta que ela fica do lado de fora e que suas saídas devem permanecer desbloqueadas, mas não diz que o ar-condicionado exige instalação planejada. Versão sustentável: Climatizador: segundo a Elgin, tem instalação simples e é portátil. Ar-condicionado: segundo a Elgin, a condensadora fica do lado de fora e suas saídas de ar devem permanecer desbloqueadas."
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "msg": "MISATTRIBUTED. Os trechos da Cadence sustentam a existência de um tanque de água e a adição de gelo. O trecho da Elgin não afirma que o ar-condicionado não tem reservatório de água; ele apenas diz que o climatizador não resfria nem aquece. Versão sustentável: Climatizador: segundo a Cadence, este modelo tem tanque de água removível e permite adicionar gelo ao reservatório. Não afirmar, com base nos trechos citados, que o ar-condicionado não tem reservatório."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "UNSUPPORTED. O trecho sustenta apenas que o climatizador não resfria nem aquece. Não afirma que, para essas necessidades, a pessoa deve escolher um ar-condicionado, nem informa que o ar-condicionado desempenha essas funções. Versão sustentável: Segundo a Elgin, o climatizador refresca os ambientes, mas não os resfria nem os aquece."
+    }
+  ]
+}
