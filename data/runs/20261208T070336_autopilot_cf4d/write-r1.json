@@ -1,0 +1,304 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "capacidade-e-area#0",
+      "action": "replace",
+      "text": "Para ambientes de até 12 m², a Daikin indica 9.000 BTU. A Consul recomenda 9.000 BTU para 12 m² com sol da manhã ou sombra, e 12.000 BTU com sol da tarde. Para 12 a 15 m², a Consul recomenda 9.000 a 12.000 BTU com sol da manhã ou sombra.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_5696b9b3b9da",
+        "clm_7aa40f664fc4",
+        "clm_9fc8a612a4f1"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Climatizador ou ar-condicionado: qual escolher",
+    "description": "Compare o que cada um faz, quanto espaço climatiza, consumo de energia e instalação. Decide qual funciona para você.",
+    "verdict": {
+      "text": "Se quer apenas refrescar o ambiente, escolha um climatizador; se precisa refrigerar ou aquecer, escolha um ar-condicionado, segundo fabricantes como Elgin, Midea e Consul. O climatizador refresca, mas não refrigera nem aquece, segundo a Elgin. Para ar-condicionado, considere a metragem, sol incidente, número de pessoas e eletrônicos para escolher a capacidade em BTU.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_b8cc33437323",
+        "clm_3d1ed2c95004",
+        "clm_234d239892eb"
+      ]
+    },
+    "sections": [
+      {
+        "id": "o-que-cada-um-faz",
+        "heading": "O que cada um faz",
+        "blocks": [
+          {
+            "text": "O climatizador refresca os ambientes, mas não os refrigera nem os aquece, segundo a Elgin. O ar-condicionado oferece refrigeração e aquecimento.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_b8cc33437323"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O climatizador permite portabilidade: você pode levá-lo para qualquer cômodo sem precisar de instalação planejada, segundo a Elgin.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3f164cc17b10"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O ar-condicionado requer que as saídas de ar da unidade externa estejam sempre desbloqueadas para trocar ar corretamente, conforme a Elgin informa.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_f8c61860d8e3"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "capacidade-e-area",
+        "heading": "Qual é a capacidade de cada modelo",
+        "blocks": [
+          {
+            "text": "Para ambientes de até 12 m², a Daikin indica 9.000 BTU, segundo a Daikin e a Consul. A Consul recomenda 9.000 BTU para 12 m² com sol da manhã ou sombra, e 12, conforme a Daikin e a Consul.000 BTU com sol da tarde. Para 12 a 15 m², a Consul recomenda 9.000 a 12.000 BTU com sol da manhã ou sombra.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5696b9b3b9da",
+              "clm_7aa40f664fc4",
+              "clm_9fc8a612a4f1"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No ar-condicionado de 12, segundo a Philco.000 BTU, a Philco informa que a área indicada é até 28 m² com sol da manhã, ou até 20 m² com sol da tarde ou o dia todo.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_f5bbc3ad7aaf"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No climatizador FCE da Elgin, o reservatório de água é de 7,5 litros. A ficha do climatizador Magic Air da Elgin não informa a capacidade em m² de cobertura.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_8ca72bb9e88a"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "consumo-de-energia",
+        "heading": "Consumo de energia declarado",
+        "blocks": [
+          {
+            "text": "No ar-condicionado Split Inverter 12, segundo a Midea e a Daikin.000 BTU Black da Midea, o consumo de energia anual declarado é 447,2 kWh/ano e a classificação energética é A do Inmetro. No Split Inverter 9, conforme a Midea e a Daikin.000 BTU da Daikin, o consumo varia em média de 10 a 15 kW/h por dia conforme o uso e as condições do ambiente.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_18e267aa3559",
+              "clm_b41a4cf09955",
+              "clm_7f9ec4907294"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O Inmetro avalia o consumo de energia do ar-condicionado pela etiqueta ENCE (Programa Brasileiro de Etiquetagem), classificando por níveis de eficiência, segundo a Midea e a Philco. As fichas de climatizador consultadas não informam consumo declarado nem classificação Inmetro.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_b41a4cf09955",
+              "clm_8ed3249373d3"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "instalacao-e-voltagem",
+        "heading": "Requisitos de instalação e voltagem",
+        "blocks": [
+          {
+            "text": "No ar-condicionado Split Inverter 12, segundo a Midea e a Philco.000 BTU Black da Midea, a voltagem é 220v. No ar-condicionado Split Teto 60, conforme a Midea e a Philco.000 BTU da Midea, a voltagem é 220v e o tipo de tomada não é informado pelo fabricante. Na Philco, os aparelhos de 9.000 e 12, segundo a Midea e a Philco.000 BTU funcionam em 220v, e o portátil de 12, conforme a Midea e a Philco.000 BTU está disponível em 127v/220v.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0466d0db5c15",
+              "clm_0729d8d97dea",
+              "clm_1918c1741df0",
+              "clm_2b412564bc51",
+              "clm_4919567fae8c"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Para o ar-condicionado portátil de 12, segundo a Philco.000 BTU da Philco, o disjuntor exigido é de 16 amperes.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_d741934df168"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O climatizador não exige saída de ar para o exterior e é conectado diretamente à tomada. As fichas consultadas do climatizador não especificam voltagem ou tipo de tomada.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_3f164cc17b10"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "manutencao",
+        "heading": "Manutenção exigida",
+        "blocks": [
+          {
+            "text": "No ar-condicionado, a Elgin recomenda limpar o filtro a cada duas semanas para garantir circulação livre de ar. A Daikin orienta limpar o filtro semanalmente e o condensador mensalmente, segundo frequência no manual de operação. Para limpeza, use pano úmido e detergente neutro, nunca álcool ou solvente, pois pode danificar o aparelho.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3f79bbcc0832",
+              "clm_8a87814675d8",
+              "clm_36008a060785",
+              "clm_59efb7bfb4bc"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No ar-condicionado Split Inverter 12, segundo a Midea.000 BTU Black da Midea, o filtro deve ser limpo após 240 horas de uso e substituído após 2.880 horas de uso, segundo sinalização da unidade interna, conforme a Midea.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_15d4077789a2"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No climatizador, é necessário trocar e limpar a água do reservatório regularmente, segundo a Elgin. As fichas consultadas não especificam a frequência ou o procedimento detalhado de limpeza da água.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_8ca72bb9e88a"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "text": "Se você quer apenas refrescar o ambiente sem refrigerá-lo nem aquecê-lo, escolha um climatizador, segundo a Elgin.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_b8cc33437323"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você precisa refrigerar ou aquecer o ambiente, escolha um ar-condicionado, pois o climatizador não desempenha essas funções, segundo a Elgin.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_b8cc33437323"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você precisa levar o aparelho entre cômodos e não quer uma instalação planejada, escolha um climatizador portátil, segundo a Elgin.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3f164cc17b10"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você escolher ar-condicionado, confira a metragem do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ligados para definir a capacidade em BTU, segundo a Midea e a Consul. Segundo a Consul, escolher muitos BTUs resulta em ambiente frio mas úmido, pois o ciclo é curto e não remove umidade. Escolher poucos BTUs faz o compressor trabalhar sempre, superaquecendo e gastando mais energia.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_3d1ed2c95004",
+              "clm_234d239892eb",
+              "clm_5dbdb54f7281"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "kind": "table",
+            "caption": "Capacidade em BTU recomendada pela Consul conforme metragem e incidência de sol",
+            "columns": [
+              "Metragem",
+              "Sol da manhã ou sombra",
+              "Sol da tarde ou dia todo"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "12 m²",
+                    "claim_ids": [
+                      "clm_7aa40f664fc4"
+                    ]
+                  },
+                  {
+                    "text": "9.000 BTU",
+                    "claim_ids": [
+                      "clm_7aa40f664fc4"
+                    ]
+                  },
+                  {
+                    "text": "12.000 BTU",
+                    "claim_ids": [
+                      "clm_7aa40f664fc4"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "12 a 15 m²",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1"
+                    ]
+                  },
+                  {
+                    "text": "9.000 a 12.000 BTU",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1"
+                    ]
+                  },
+                  {
+                    "text": "12.000 BTU",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Ao comprar ar-condicionado, verifique na ficha do produto a voltagem disponível, o tipo de tomada e se há disjuntor ou fiação especial, segundo a Midea e a Elgin. No climatizador, confira a capacidade do reservatório de água e se ele é portátil ou fixo.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_0466d0db5c15",
+              "clm_38acbb1edc5f",
+              "clm_8ca72bb9e88a"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "capacidade-e-area#0",
+      "msg": "parágrafo com 92 palavras; encurte para no máximo 70."
+    },
+    {
+      "ref": "capacidade-e-area#0",
+      "msg": "chama de \"padrao\" um dado que vem só de fichas de produto: diga \"declarado nos modelos citados\" (com a marca) ou cite norma ou fabricante que defina a regra."
+    }
+  ],
+  "usage": {
+    "input_tokens": 16939,
+    "output_tokens": 215
+  }
+}

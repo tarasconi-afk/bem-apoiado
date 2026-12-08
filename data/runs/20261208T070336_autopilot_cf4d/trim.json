@@ -1,0 +1,92 @@
+{
+  "removed": [
+    "o-que-cada-um-faz#0",
+    "o-que-cada-um-faz#1",
+    "instalacao-e-voltagem#1",
+    "manutencao#2"
+  ],
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [
+      "BTU, compressor e ciclo curto aparecem sem explicação para leigos.",
+      "A resposta curta não diz diretamente qual aparelho escolher em cada situação; ela apenas diferencia o climatizador e lista fatores para calcular o ar-condicionado."
+    ],
+    "filler_refs": [
+      "o-que-cada-um-faz#0",
+      "o-que-cada-um-faz#1",
+      "instalacao-e-voltagem#1",
+      "manutencao#2"
+    ],
+    "decision_criteria": [
+      "Se a necessidade é apenas refrescar, sem resfriar ou aquecer o ambiente, escolher um climatizador.",
+      "Se é necessário resfriar de fato o cômodo, escolher um ar-condicionado.",
+      "Se o aparelho será levado entre cômodos e não se quer instalação planejada, escolher um climatizador portátil.",
+      "Para dimensionar o ar-condicionado, conferir metragem do cômodo, incidência de sol, número de pessoas e eletrônicos ligados.",
+      "Conferir a faixa de BTUs indicada para a área do ambiente, como 9.000 BTUs para até 12 m² e 9.000 a 12.000 BTUs para ambientes de 12 a 15 m², conforme os fabricantes citados.",
+      "Evitar capacidade excessiva, que pode deixar o ambiente frio e úmido, e capacidade insuficiente, que pode aumentar o esforço e o consumo do compressor.",
+      "Ao comprar um climatizador, conferir a capacidade do tanque de água; o modelo citado tem reservatório de 7,5 litros.",
+      "Ao comprar um ar-condicionado, conferir a voltagem disponível e o disjuntor indicado no catálogo.",
+      "Verificar as instruções de limpeza dos filtros e a frequência de manutenção no manual."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Para o leitor leigo: BTU, compressor e ciclo curto aparecem sem explicação para leigos.",
+      "Para o leitor leigo: A resposta curta não diz diretamente qual aparelho escolher em cada situação; ela apenas diferencia o climatizador e lista fatores para calcular o ar-condicionado.",
+      "Regra mais completa do fabricante relacionando área, incidência solar, pessoas e eletrônicos à capacidade em BTU/h.",
+      "Capacidade de refrigeração e consumo anual da etiqueta ENCE dos modelos de ar-condicionado comparados, com unidades padronizadas.",
+      "Área de cobertura em m² e volume do reservatório para cada climatizador comparado, não apenas um tanque de 7,5 litros.",
+      "Informação do fabricante sobre o desempenho do climatizador em ambientes de baixa umidade.",
+      "Explicação do que a função de desumidificação do ar-condicionado faz e em quais casos ela é relevante.",
+      "Requisitos completos de instalação, incluindo saída de ar para o exterior, tomada, voltagem e necessidade de unidade externa.",
+      "Informações específicas do fabricante ou do Inmetro sobre o que a etiqueta deve informar para climatizadores e ar-condicionado.",
+      "Explicação simples de BTU/h, compressor e ciclo curto para leitores leigos."
+    ],
+    "publishable": false,
+    "summary": "A página traz critérios concretos para escolher entre climatizador e ar-condicionado e permite conferir área, tanque, voltagem e manutenção. Porém, a resposta curta não entrega uma decisão rápida completa, usa termos técnicos sem explicar e deixa lacunas importantes sobre consumo, cobertura do climatizador, instalação e etiquetagem; precisa de revisão antes da publicação.",
+    "filler_ratio": 0.23529411764705882,
+    "model_opinion": false
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [
+      "A resposta curta não diz diretamente qual aparelho escolher em cada situação; ela apenas descreve o climatizador e menciona o cálculo do ar-condicionado.",
+      "BTU, ciclo curto, compressor e condensador aparecem sem explicação para leigos.",
+      "Há trechos corrompidos na apresentação das capacidades, como “12, conforme a Daikin e a Consul.000 BTUs” e “9, conforme a Midea e a Daikin.000 BTU”."
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se a necessidade é apenas refrescar o ambiente, sem resfriá-lo ou aquecê-lo, escolha um climatizador.",
+      "Se é importante levar o aparelho entre cômodos e evitar uma instalação planejada, escolha um climatizador portátil.",
+      "Para escolher a capacidade do ar-condicionado, confira a metragem do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ligados.",
+      "Evite capacidade excessiva no ar-condicionado, pois o ambiente pode ficar frio e úmido por causa de ciclos curtos.",
+      "Evite capacidade insuficiente no ar-condicionado, pois o compressor pode trabalhar continuamente e gastar mais energia.",
+      "Ao comprar um climatizador, confira a capacidade do tanque de água; o modelo citado tem reservatório de 7,5 litros.",
+      "Ao comprar um ar-condicionado, confira a voltagem disponível e o requisito de disjuntor informado na ficha."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Para o leitor leigo: A resposta curta não diz diretamente qual aparelho escolher em cada situação; ela apenas descreve o climatizador e menciona o cálculo do ar-condicionado.",
+      "Para o leitor leigo: BTU, ciclo curto, compressor e condensador aparecem sem explicação para leigos.",
+      "Para o leitor leigo: Há trechos corrompidos na apresentação das capacidades, como “12, conforme a Daikin e a Consul.000 BTUs” e “9, conforme a Midea e a Daikin.000 BTU”.",
+      "Uma explicação simples de BTU e uma tabela relacionando metragem, incidência de sol e capacidade do ar-condicionado.",
+      "A capacidade de área em metros quadrados dos climatizadores comparados, além do volume do reservatório.",
+      "Informação do fabricante sobre o desempenho do climatizador em ambientes de baixa umidade.",
+      "Consumo e eficiência energética comparáveis, preferencialmente com os dados da etiqueta ENCE quando aplicável.",
+      "Requisitos completos de instalação do ar-condicionado, incluindo saída da unidade externa, tomada, voltagem e circuito dedicado.",
+      "Orientações do fabricante para limpeza da água, reservatório e filtro do climatizador.",
+      "Correção dos trechos com números de BTU corrompidos."
+    ],
+    "publishable": false,
+    "summary": "A página oferece critérios concretos e, no bloco “Como decidir”, responde à escolha entre climatizador e ar-condicionado. Porém, a resposta curta não dá uma regra direta, usa termos técnicos sem explicar e contém números corrompidos; além disso, faltam dados essenciais dos climatizadores e de instalação e consumo. Deve ser corrigida antes da publicação.",
+    "filler_ratio": 0,
+    "model_opinion": false
+  }
+}

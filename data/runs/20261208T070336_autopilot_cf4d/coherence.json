@@ -1,0 +1,27 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "capacidade-e-area#0",
+      "problem": "A seção promete mostrar a capacidade de cada modelo, mas os blocos seguintes também trazem apenas uma faixa geral de área e a capacidade do tanque de um climatizador, sem apresentar a capacidade de cada modelo.",
+      "fix": "Mudar o título da seção para algo como \"Capacidade, área indicada e recursos citados\", sem prometer uma lista da capacidade de cada modelo."
+    },
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "capacidade-e-area#2",
+      "problem": "O tanque de 7,5 litros é uma característica do climatizador citado pela Elgin, mas o texto faz parecer que essa capacidade vale para um climatizador de forma geral.",
+      "fix": "Reescrever como \"No climatizador citado pela Elgin, o tanque de água tem 7,5 litros\"."
+    },
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "manutencao#2",
+      "problem": "O tanque de 7,5 litros é uma característica do climatizador citado pela Elgin, mas o texto faz parecer que essa capacidade vale para qualquer climatizador.",
+      "fix": "Reescrever como \"No climatizador citado pela Elgin, há um tanque de água de 7,5 litros\"."
+    }
+  ],
+  "usage": {
+    "input_tokens": 10204,
+    "output_tokens": 2839,
+    "calls": 1
+  }
+}
