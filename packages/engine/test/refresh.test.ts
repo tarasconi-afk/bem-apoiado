@@ -122,3 +122,19 @@ describe('produtos para páginas no ar', () => {
     expect(pagesNeedingProducts(pages, topics, three, old, NOW)).toEqual(['a']);
   });
 });
+
+
+describe('moldura da Amazon no trecho e página genérica (08/12)', async () => {
+  const { tituloDoTrecho, trechoQueCasa, capturaSemAnuncio } = await import('../src/stages/refresh.ts');
+  it('o título sem a imagem nem o sufixo identifica o produto; troca de produto não casa', () => {
+    const img = '![Colchão Castor D45 Black e White AIR Double Face 27cm Queen 158](https://m.media-amazon.com/images/I/41V.jpg)';
+    expect(tituloDoTrecho(img)).toBe('Colchão Castor D45 Black e White AIR Double Face 27cm Queen 158');
+    expect(trechoQueCasa(img, 'Colchão Castor D45 Black e White AIR Double Face 27cm Queen 158 | Amazon.com.br\n' + 'x '.repeat(50))).toBe('Colchão Castor D45 Black e White AIR Double Face 27cm Queen 158');
+    expect(trechoQueCasa('Colchão Highfoam Solteiro (88x188x28) - Ortobom | Amazon.com.br', 'Colchão Highfoam Solteiro (88x188x28) - Ortobom : Amazon.com.br: Casa')).toBe('Colchão Highfoam Solteiro (88x188x28) - Ortobom');
+    expect(trechoQueCasa('Colchão Castor D33 Solteiro | Amazon.com.br', 'Colchão Castor D45 Queen | Amazon.com.br')).toBeNull();
+  });
+  it('página genérica sem a marca é falha de leitura', () => {
+    expect(capturaSemAnuncio('#### Alimentos e Bebidas\nDevolução em até 7 dias', 'Herval')).toBe(true);
+    expect(capturaSemAnuncio('Colchão Herval MH 1420 | Amazon.com.br', 'Herval')).toBe(false);
+  });
+});
