@@ -1,0 +1,108 @@
+{
+  "run_id": "20261208T010451_autopilot_b8e5",
+  "topic": "ventilador-de-teto-ou-de-coluna-qual-escolher",
+  "accepted": [
+    {
+      "claim_id": "clm_7b7fdfccb3b4",
+      "question_id": "q_vazao_velocidade",
+      "source_id": "src_2e27dfe2f7f5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_31d8a9291fd6",
+      "question_id": "q_vazao_velocidade",
+      "source_id": "src_2e27dfe2f7f5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_eee7a8e1565a",
+      "question_id": "q_opcao_coluna",
+      "source_id": "src_2e27dfe2f7f5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_67d05b0ccf39",
+      "question_id": "q_opcao_coluna",
+      "source_id": "src_2e27dfe2f7f5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_7e7d81a7de6c",
+      "question_id": "q_etiqueta_ence",
+      "source_id": "src_2e27dfe2f7f5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f74f6fcdb871",
+      "question_id": "q_opcao_coluna",
+      "source_id": "src_4ecf3e0ca0c9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_efe47480d180",
+      "question_id": "q_opcao_coluna",
+      "source_id": "src_4ecf3e0ca0c9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_629abe845cb2",
+      "question_id": "q_vazao_velocidade",
+      "source_id": "src_4ecf3e0ca0c9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f8b9e59cd7f2",
+      "question_id": "q_ruido_seguranca",
+      "source_id": "src_4ecf3e0ca0c9",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_medida_ambiente": 0,
+    "q_opcao_teto": 0,
+    "q_opcao_coluna": 4,
+    "q_vazao_velocidade": 3,
+    "q_ruido_seguranca": 1,
+    "q_etiqueta_ence": 1,
+    "q_uso_leitor": 0
+  },
+  "unanswered": [
+    "q_medida_ambiente",
+    "q_opcao_teto",
+    "q_uso_leitor"
+  ],
+  "usage": {
+    "input_tokens": 4880,
+    "output_tokens": 928,
+    "calls": 2
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_c65f62e3d683",
+    "src_11722fec8b86",
+    "src_8923eccf95de",
+    "src_b70d0ca4257f"
+  ],
+  "triage": [
+    {
+      "source_id": "src_2e27dfe2f7f5",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.97
+    },
+    {
+      "source_id": "src_4ecf3e0ca0c9",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.87
+    },
+    {
+      "source_id": "src_b70d0ca4257f",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.11
+    }
+  ],
+  "credits": 6.8737548
+}

@@ -294,5 +294,45 @@
     "action": "allow",
     "source_class": "manufacturer",
     "publisher": "Espectro 3D"
+  },
+  {
+    "host": "veltter.com.br",
+    "confidence": 0.95,
+    "reason": "Empresa de engenharia e manutenção industrial (B2B), não fabricante de produtos de consumo listados no site de guias de compra; conteúdo sobre normas é informativo, não fonte primária de testes ou regulação.",
+    "at": "2026-12-08T01:06:05.165Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "abrava.com.br",
+    "confidence": 0.95,
+    "reason": "ABRAVA é associação profissional/sindical que representa indústria de outro setor (refrigeração e HVAC), não fabrica produtos listados no site de guias, não é regulador público, não publica normas técnicas e não testa produtos independentem",
+    "at": "2026-12-08T01:06:05.165Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "wattsolucoes.com.br",
+    "confidence": 0.95,
+    "reason": "Empresa de instalação e manutenção de climatização comercial, não fabricante de produtos; apenas fornece serviços e conteúdo educativo sobre normas, sem ser fonte primária de testes ou regulação.",
+    "at": "2026-12-08T01:06:05.165Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "foconengenharia.com.br",
+    "confidence": 0.95,
+    "reason": "Empresa de consultoria e gerenciamento de obras, não fabricante, regulador, órgão normalizador ou laboratório de testes independentes. Apenas comenta sobre norma técnica sem ser autoridade primária.",
+    "at": "2026-12-08T01:06:05.165Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "cobresul.com.br",
+    "confidence": 0.95,
+    "reason": "Site é blog/conteúdo que explica normas técnicas (ABNT), não é fabricante, regulador, órgão normalizador ou laboratório de testes independentes.",
+    "at": "2026-12-08T01:06:05.165Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
