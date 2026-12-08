@@ -1,0 +1,101 @@
+{
+  "slug": "climatizador-ou-ar-condicionado-qual-escolher",
+  "primary_query": "climatizador ou ar-condicionado: qual escolher",
+  "page_type": "decision_compare",
+  "questions": [
+    {
+      "id": "q_capacidade_ambiente",
+      "text": "Qual a metragem quadrada do ambiente e quais faixas de BTU/h (ar-condicionado) ou de capacidade/área em m² (climatizador) o fabricante indica para cada modelo?"
+    },
+    {
+      "id": "q_opcao_ar_condicionado",
+      "text": "Qual a capacidade de refrigeração (BTU/h) e o consumo de energia declarado na etiqueta ENCE dos modelos de ar-condicionado comparados?"
+    },
+    {
+      "id": "q_opcao_climatizador",
+      "text": "Qual a capacidade de área (m²) e o volume do reservatório de água que o fabricante declara para os modelos de climatizador comparados?"
+    },
+    {
+      "id": "q_uso_umidade",
+      "text": "O que o fabricante informa sobre o desempenho do climatizador em ambientes de baixa umidade e sobre a função de desumidificação do ar-condicionado?"
+    },
+    {
+      "id": "q_restricao_instalacao",
+      "text": "Quais requisitos de instalação (saída de ar para o exterior, tipo de tomada, voltagem) o fabricante especifica para o ar-condicionado e para o climatizador?"
+    },
+    {
+      "id": "q_cuidado_manutencao",
+      "text": "Quais instruções de manutenção (troca e limpeza da água, limpeza do filtro ou reservatório) o manual do fabricante exige para o climatizador e para o ar-condicionado?"
+    },
+    {
+      "id": "q_etiqueta_ence",
+      "text": "O que a etiqueta do Programa Brasileiro de Etiquetagem (Inmetro) deve informar sobre consumo de energia e eficiência para ar-condicionado e para climatizador?"
+    }
+  ],
+  "source_ids": [
+    "src_0a00d8015852",
+    "src_45811f2a40d5",
+    "src_079f6c1ff032",
+    "src_d4ad45fdbbe6",
+    "src_47ec52f09572",
+    "src_08cc78853e4b",
+    "src_a16455c96f37",
+    "src_a32ff726e986",
+    "src_1b3df1b692f7",
+    "src_fa0ab3a00f79",
+    "src_5267559deb15",
+    "src_081364716ad1",
+    "src_ebf8a1a090b9",
+    "src_3a4ccbdc7e89",
+    "src_a5e22020805f"
+  ],
+  "editorial_notes": [
+    "Comparar apenas ar-condicionado e climatizador; não usar ventilador ou aquecedor como exemplo, mesmo para ilustrar consumo ou manutenção.",
+    "Não atribuir benefício de saúde (ex.: 'alivia calor', 'bom para alergia') a nenhum dos dois; usar só o que a ficha, o manual ou a etiqueta ENCE declaram.",
+    "Se a ficha do climatizador não informar capacidade em m², registrar essa lacuna em vez de comparar com o BTU do ar-condicionado como se fossem equivalentes.",
+    "Instalação e voltagem entram como dado a conferir no anúncio, nunca como promessa de resultado térmico.",
+    "Regra de decisão sustentada: Se você quer apenas refrescar o ambiente, sem refrigerá-lo nem aquecê-lo, escolha um climatizador. (evidências: clm_b8cc33437323)",
+    "Regra de decisão sustentada: Se você precisa refrigerar ou aquecer o ambiente, escolha um ar-condicionado, pois o climatizador não desempenha essas funções. (evidências: clm_b8cc33437323)",
+    "Regra de decisão sustentada: Se você precisa levar o aparelho entre cômodos e não quer uma instalação planejada, escolha um climatizador portátil. (evidências: clm_3f164cc17b10)",
+    "Regra de decisão sustentada: Se você escolher ar-condicionado, confira a metragem do cômodo, a incidência de sol, o número de pessoas e os eletrônicos para definir a capacidade em BTUs. (evidências: clm_3d1ed2c95004, clm_234d239892eb)"
+  ],
+  "focus_terms": [
+    "btu",
+    "m²",
+    "litros",
+    "ence",
+    "etiqueta",
+    "consumo",
+    "umidade",
+    "reservatório"
+  ],
+  "evidence_gaps": [
+    "Correção dos trechos corrompidos em capacidade-e-area#0 e consumo-de-energia#0 (\"12, conforme a Daikin e a Consul.000 BTUs\" e \"9, conforme a Midea e a\") requer acesso aos dados originais das fontes para restaurar as informações truncadas, o que não é possível apenas com reescrita.",
+    "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+    "Para o leitor leigo: A resposta curta não diz diretamente qual aparelho escolher em cada situação; ela apenas descreve o climatizador e menciona o cálculo do ar-condicionado.",
+    "Para o leitor leigo: BTU, ciclo curto, compressor e condensador aparecem sem explicação para leigos."
+  ],
+  "researched_source_ids": [
+    "src_0a00d8015852",
+    "src_45811f2a40d5",
+    "src_079f6c1ff032",
+    "src_d4ad45fdbbe6",
+    "src_47ec52f09572",
+    "src_08cc78853e4b",
+    "src_a16455c96f37",
+    "src_a32ff726e986",
+    "src_1b3df1b692f7",
+    "src_fa0ab3a00f79",
+    "src_5267559deb15",
+    "src_081364716ad1",
+    "src_ebf8a1a090b9",
+    "src_3a4ccbdc7e89",
+    "src_a5e22020805f"
+  ],
+  "improve_attempts": 0,
+  "product_kinds": [
+    "ar_condicionado",
+    "climatizador"
+  ],
+  "listing_terms": []
+}

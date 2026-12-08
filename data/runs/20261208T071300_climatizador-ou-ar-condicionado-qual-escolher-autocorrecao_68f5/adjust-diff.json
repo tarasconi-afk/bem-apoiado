@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-08T07:14:49.055Z",
+  "instruction": "Reescreva a resposta curta e o Como decidir com estas regras, que as fontes já sustentam: 1) Se você quer apenas refrescar o ambiente, sem refrigerá-lo nem aquecê-lo, escolha um climatizador 2) Se você precisa refrigerar ou aquecer o ambiente, escolha um ar-condicionado, pois o climatizador não desempenha essas funções 3) Se você precisa levar o aparelho entre cômodos e não quer uma instalação planejada, escolha um climatizador portátil 4) Se você escolher ar-condicionado, confira a metragem do cômodo, a incidência de sol, o número de pessoas e os eletrônicos para definir a capacidade em BTUs.",
+  "diffs": [
+    {
+      "where": "Descrição",
+      "before": "Compare o que cada um faz, quanto espaço climatiza, consumo de energia e instalação. Decide qual funciona para você.",
+      "after": "Escolha climatizador para refrescar ou ar-condicionado para refrigerar e aquecer. Confira metragem, sol, pessoas e eletrônicos para dimensionar."
+    },
+    {
+      "where": "Resposta curta",
+      "before": "O climatizador refresca os ambientes, mas não chega a resfriá-los ou aquecê-los, segundo a Elgin. Para calcular a capacidade do ar-condicionado, considere o tamanho do cômodo, a incidência de sol, o número de pessoas e os eletrônicos, segundo a Midea e a Consul.",
+      "after": "O climatizador refresca o ambiente, mas não chega a resfriá-lo nem aquecê-lo, segundo a Elgin. Para calcular a capacidade do ar-condicionado, considere a metragem do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ligados, segundo a Midea e a Consul."
+    },
+    {
+      "where": "Como decidir · bloco 1",
+      "before": "Se você quer apenas refrescar o ambiente sem refrigerá-lo nem aquecê-lo, escolha um climatizador, segundo a Elgin.",
+      "after": "Segundo a Elgin, o climatizador refresca os ambientes, mas não chega a resfriá-los ou aquecê-los."
+    },
+    {
+      "where": "Como decidir · bloco 2",
+      "before": "Se você precisa levar o aparelho entre cômodos e não quer uma instalação planejada, escolha um climatizador portátil, segundo a Elgin.",
+      "after": "A Elgin informa que o climatizador tem instalação simples e portabilidade, podendo ser levado para qualquer cômodo sem adaptação ou instalação planejada."
+    },
+    {
+      "where": "Como decidir · bloco 3",
+      "before": "Se você escolher ar-condicionado, confira a metragem do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ligados para definir a capacidade em BTU, segundo a Midea e a Consul. Segundo a Consul, escolher muitos BTUs resulta em ambiente frio mas úmido, pois o ciclo é curto e não remove umidade. Escolher poucos BTUs faz o compressor trabalhar sempre, superaquecendo e gastando mais energia.",
+      "after": "Se escolher um ar-condicionado, considere o tamanho do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ligados para determinar a capacidade necessária em BTUs. Segundo a Consul, escolher muitos BTUs pode deixar o ambiente frio mas úmido, pois o ciclo é curto e não remove umidade; escolher poucos BTUs faz o compressor trabalhar no limite, superaquecer e gastar mais energia."
+    },
+    {
+      "where": "Como decidir · bloco 4",
+      "before": "Ao comprar um climatizador, confira a capacidade do tanque de água: a Elgin informa 7,5 litros em um modelo. Para ar-condicionado, verifique na ficha a voltagem disponível.",
+      "after": "Como referência para o cálculo de BTU, a Consul indica 600 BTU para cada metro quadrado do ambiente; acrescente 600 BTU para cada pessoa adicional além da primeira, 600 BTU para cada equipamento eletrônico ligado (TV, computador), e aumente para 800 BTU por m² se o ambiente receber sol direto. Para 12 m² em um quarto casal padrão, a Consul apresenta os valores de 9.000 e 12.000 BTU."
+    }
+  ]
+}

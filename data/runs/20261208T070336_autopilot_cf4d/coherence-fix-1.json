@@ -1,0 +1,28 @@
+{
+  "patches": [
+    {
+      "ref": "capacidade-e-area#2",
+      "action": "replace",
+      "text": "No climatizador citado pela Elgin, o tanque de água tem 7,5 litros e há compartimento para gelo.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_8ca72bb9e88a"
+      ]
+    },
+    {
+      "ref": "manutencao#2",
+      "action": "remove"
+    }
+  ],
+  "kept": false,
+  "audited": [
+    "capacidade-e-area#0",
+    "capacidade-e-area#1",
+    "capacidade-e-area#2",
+    "manutencao#0",
+    "manutencao#1"
+  ],
+  "still": [
+    "capacidade-e-area#0: MISATTRIBUTED"
+  ]
+}

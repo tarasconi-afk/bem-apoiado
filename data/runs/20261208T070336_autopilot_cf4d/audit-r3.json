@@ -1,0 +1,130 @@
+{
+  "findings": [
+    {
+      "ref": "o-que-cada-um-faz#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "o-que-cada-um-faz#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "o-que-cada-um-faz#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-e-area#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos da Daikin sustentam apenas 9.000 BTUs para ambientes de até 12 m². A faixa de 9.000 a 12.000 BTUs para ambientes de 12 a 15 m² aparece no trecho da Consul, não no da Daikin; portanto, dizer repetidamente que as afirmações são segundo Daikin e Consul atribui à Daikin conteúdo que ela não declarou. Além disso, o texto está numericamente truncado e ambíguo.",
+      "fix": "A Daikin indica 9.000 BTUs para ambientes de até 12 m². A Consul apresenta 9.000 e 12.000 BTUs para 12 m² e uma faixa de 9.000 a 12.000 BTUs para ambientes de 12 a 15 m²."
+    },
+    {
+      "ref": "capacidade-e-area#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho da Philco mostra apenas um cálculo simplificado de metragem conforme a incidência solar. Ele não informa, no trecho citado, que se trata de um aparelho portátil de 12.000 BTUs nem diz que o aparelho atende essas áreas.",
+      "fix": "A Philco apresenta um cálculo simplificado segundo o qual ambientes com sol da manhã têm até 28 m² e ambientes com sol da tarde ou sol durante todo o dia têm até 20 m²."
+    },
+    {
+      "ref": "capacidade-e-area#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-de-energia#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "instalacao-e-voltagem#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos da Philco mostram tensões de 220 V e 127/220 V, mas não mostram, literalmente, que se trata de aparelhos de 9.000 e 12.000 BTUs nem que a versão 127/220 V seja portátil de 12.000 BTUs. A associação desses dados aos modelos e capacidades excede os trechos citados.",
+      "fix": "A Midea informa voltagem de 220 V para o Split Inverter 12.000 BTU Black e para o Split Teto 60.000 BTU. No catálogo citado, a Philco lista tensões de 220 V e 127/220 V para seus aparelhos."
+    },
+    {
+      "ref": "instalacao-e-voltagem#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho citado mostra apenas “DISJUNTORES A 16” e não identifica, no excerto apresentado, o aparelho portátil de 12.000 BTUs. A atribuição dessa corrente especificamente a esse aparelho não está demonstrada pelo trecho literal.",
+      "fix": "A Philco informa disjuntor de 16 A no catálogo citado."
+    },
+    {
+      "ref": "instalacao-e-voltagem#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "capacidade-e-area#0",
+      "msg": "MISATTRIBUTED. Os trechos da Daikin sustentam apenas 9.000 BTUs para ambientes de até 12 m². A faixa de 9.000 a 12.000 BTUs para ambientes de 12 a 15 m² aparece no trecho da Consul, não no da Daikin; portanto, dizer repetidamente que as afirmações são segundo Daikin e Consul atribui à Daikin conteúdo que ela não declarou. Além disso, o texto está numericamente truncado e ambíguo. Versão sustentável: A Daikin indica 9.000 BTUs para ambientes de até 12 m². A Consul apresenta 9.000 e 12.000 BTUs para 12 m² e uma faixa de 9.000 a 12.000 BTUs para ambientes de 12 a 15 m²."
+    },
+    {
+      "ref": "capacidade-e-area#1",
+      "msg": "UNSUPPORTED. O trecho da Philco mostra apenas um cálculo simplificado de metragem conforme a incidência solar. Ele não informa, no trecho citado, que se trata de um aparelho portátil de 12.000 BTUs nem diz que o aparelho atende essas áreas. Versão sustentável: A Philco apresenta um cálculo simplificado segundo o qual ambientes com sol da manhã têm até 28 m² e ambientes com sol da tarde ou sol durante todo o dia têm até 20 m²."
+    },
+    {
+      "ref": "instalacao-e-voltagem#0",
+      "msg": "OVERSTATED. Os trechos da Philco mostram tensões de 220 V e 127/220 V, mas não mostram, literalmente, que se trata de aparelhos de 9.000 e 12.000 BTUs nem que a versão 127/220 V seja portátil de 12.000 BTUs. A associação desses dados aos modelos e capacidades excede os trechos citados. Versão sustentável: A Midea informa voltagem de 220 V para o Split Inverter 12.000 BTU Black e para o Split Teto 60.000 BTU. No catálogo citado, a Philco lista tensões de 220 V e 127/220 V para seus aparelhos."
+    },
+    {
+      "ref": "instalacao-e-voltagem#1",
+      "msg": "OVERSTATED. O trecho citado mostra apenas “DISJUNTORES A 16” e não identifica, no excerto apresentado, o aparelho portátil de 12.000 BTUs. A atribuição dessa corrente especificamente a esse aparelho não está demonstrada pelo trecho literal. Versão sustentável: A Philco informa disjuntor de 16 A no catálogo citado."
+    }
+  ]
+}
