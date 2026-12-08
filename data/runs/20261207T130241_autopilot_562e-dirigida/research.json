@@ -1,0 +1,178 @@
+{
+  "run_id": "20261207T130241_autopilot_562e-dirigida",
+  "topic": "climatizador-ou-ventilador-qual-escolher",
+  "accepted": [
+    {
+      "claim_id": "clm_6888f4588c61",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_98aa3372dce5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_b8d14f87a230",
+      "question_id": "q_area_indicada",
+      "source_id": "src_98aa3372dce5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_54675f743cb1",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_98aa3372dce5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_54675f743cb1",
+      "question_id": "q_area_indicada",
+      "source_id": "src_98aa3372dce5",
+      "new": false
+    },
+    {
+      "claim_id": "clm_371a0028dffb",
+      "question_id": "q_area_indicada",
+      "source_id": "src_c75f6f7d4943",
+      "new": true
+    },
+    {
+      "claim_id": "clm_02bb13f89e9c",
+      "question_id": "q_opcao_ventilador",
+      "source_id": "src_c75f6f7d4943",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ad129c48b08e",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_a3b5b5ef44e6",
+      "new": true
+    },
+    {
+      "claim_id": "clm_396582c5bab6",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_a3b5b5ef44e6",
+      "new": true
+    },
+    {
+      "claim_id": "clm_74669d941166",
+      "question_id": "q_area_indicada",
+      "source_id": "src_e201b761346c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a5d404d12d2a",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_e201b761346c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_e48a622da649",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_09ceaa106533",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ead41730ed16",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_09ceaa106533",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a07f34560b60",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_542ad0c70001",
+      "new": true
+    },
+    {
+      "claim_id": "clm_2ea0e3919bbd",
+      "question_id": "q_area_indicada",
+      "source_id": "src_542ad0c70001",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_542ad0c70001",
+      "question_id": "q_opcao_climatizador",
+      "reason": "SCHEMA: Too small: expected string to have >=12 characters",
+      "quote": "23.000m³/h"
+    }
+  ],
+  "coverage": {
+    "q_area_indicada": 5,
+    "q_opcao_climatizador": 8,
+    "q_opcao_ventilador": 1,
+    "q_ence_desempenho": 0,
+    "q_aviso_umidade": 0,
+    "q_limpeza_reservatorio": 0
+  },
+  "unanswered": [
+    "q_ence_desempenho",
+    "q_aviso_umidade",
+    "q_limpeza_reservatorio"
+  ],
+  "usage": {
+    "input_tokens": 20522,
+    "output_tokens": 1545,
+    "calls": 7
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_af2dfc9b8ffb",
+    "src_4852a6156ffe"
+  ],
+  "triage": [
+    {
+      "source_id": "src_98aa3372dce5",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.86
+    },
+    {
+      "source_id": "src_98aa3372dce5",
+      "chunk": 1,
+      "keep": true,
+      "p_useful": 0.88
+    },
+    {
+      "source_id": "src_c75f6f7d4943",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.79
+    },
+    {
+      "source_id": "src_af2dfc9b8ffb",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.42
+    },
+    {
+      "source_id": "src_4852a6156ffe",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.41
+    },
+    {
+      "source_id": "src_a3b5b5ef44e6",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.96
+    },
+    {
+      "source_id": "src_e201b761346c",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    },
+    {
+      "source_id": "src_09ceaa106533",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.96
+    },
+    {
+      "source_id": "src_542ad0c70001",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.97
+    }
+  ],
+  "credits": 7.214608079999997
+}

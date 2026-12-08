@@ -1,0 +1,60 @@
+{
+  "slug": "tamanhos-de-jogo-de-cama",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 181044,
+    "output_tokens": 28132,
+    "calls": 27
+  },
+  "credits": 17.84477399999999,
+  "review": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A resposta curta inclui o tamanho king, mas a seção “Como decidir pelo tamanho certo” não orienta o leitor com colchão king sobre qual jogo escolher nem o que conferir na ficha (verdict); Incluir na seção “Como decidir pelo tamanho certo” uma orientação para c",
+      "O título e a resposta curta sugerem medidas das peças para todos os tamanhos citados, mas a página não apresenta na tabela nem em outra orientação as medidas das peças do tamanho king (verdict); Limitar a promessa ao que a página entrega, por exemplo: “Tamanho"
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para colchão de 0,88 m × 1,88 m, escolher jogo solteiro e conferir se o lençol com elástico tem essa medida.",
+      "Para colchão de 1,38 m × 1,88 m, escolher jogo casal.",
+      "Para colchão de 1,58 m a 1,60 m × 1,98 m a 2,00 m, escolher jogo queen.",
+      "Conferir a altura máxima do colchão suportada pelo lençol com elástico: os exemplos variam de 30 cm a 40 cm.",
+      "Se o colchão tiver mais de 30 cm de altura, procurar na ficha um lençol com elástico de até 40 cm.",
+      "Conferir no anúncio a quantidade de peças e de fronhas incluídas.",
+      "Usar a largura e o comprimento para diferenciar casal, queen e king, em vez de confiar apenas no nome do tamanho.",
+      "Verificar na etiqueta a composição das fibras, as medidas das peças e as instruções de lavagem e secagem."
+    ],
+    "missing": [
+      "Para o leitor leigo: A resposta curta inclui o tamanho king, mas a seção “Como decidir pelo tamanho certo” não orienta o leitor com colchão king sobre qual jogo escolher nem o que conferir na ficha (verdict); Incluir na seção “Como decidir pelo tamanho certo” uma orientação para c",
+      "Para o leitor leigo: O título e a resposta curta sugerem medidas das peças para todos os tamanhos citados, mas a página não apresenta na tabela nem em outra orientação as medidas das peças do tamanho king (verdict); Limitar a promessa ao que a página entrega, por exemplo: “Tamanho",
+      "Medidas do jogo solteirão e a distinção entre solteiro e solteirão, conforme ficha de fabricante.",
+      "Medidas completas do jogo king, incluindo lençol com elástico e fronha, na tabela de decisão.",
+      "Medidas do lençol de cima para cada tamanho.",
+      "Quantidade de peças e de fronhas para queen, king e demais tamanhos, não apenas para exemplos solteiro e casal.",
+      "Altura máxima do colchão informada para todos os tamanhos, com indicação do produto ou fabricante correspondente."
+    ],
+    "publishable": false,
+    "summary": "Publicável. A página responde rapidamente com as principais medidas de colchão e dá critérios concretos para escolher solteiro, casal e queen, diferenciar queen de king e conferir a altura do colchão, a composição e a quantidade de peças. Fica parcial para a pauta porque não detalha solteirão, não apresenta o king na tabela principal e não informa as medidas do lençol de cima nem a composição completa de peças para todos os tamanhos.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "caso_sem_orientacao",
+        "ref": "verdict",
+        "problem": "A resposta curta inclui o tamanho king, mas a seção “Como decidir pelo tamanho certo” não orienta o leitor com colchão king sobre qual jogo escolher nem o que conferir na ficha.",
+        "fix": "Incluir na seção “Como decidir pelo tamanho certo” uma orientação para colchão king, usando as medidas de 1,93 m × 2,03 m e indicando a conferência das medidas e da altura máxima do lençol com elástico na ficha."
+      },
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título e a resposta curta sugerem medidas das peças para todos os tamanhos citados, mas a página não apresenta na tabela nem em outra orientação as medidas das peças do tamanho king.",
+        "fix": "Limitar a promessa ao que a página entrega, por exemplo: “Tamanhos de jogo de cama: medidas do colchão e exemplos de peças para solteiro, casal e queen”, ou incluir uma orientação completa para o king."
+      }
+    ]
+  }
+}

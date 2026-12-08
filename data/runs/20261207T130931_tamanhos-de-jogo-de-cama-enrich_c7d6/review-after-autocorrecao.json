@@ -1,0 +1,36 @@
+{
+  "review": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se o colchão mede 0,88 m × 1,88 m, escolher jogo solteiro e conferir se o lençol com elástico tem essas medidas.",
+      "Para colchão casal de 1,38 m × 1,88 m, escolher jogo casal e conferir profundidade de até 30 cm no lençol com elástico.",
+      "Para colchão queen de cerca de 1,58 m a 1,60 m × 1,98 m a 2,00 m, escolher jogo queen e conferir lençol com elástico de até 40 cm.",
+      "Se o colchão tiver mais de 30 cm de altura, conferir na ficha a profundidade máxima do lençol com elástico.",
+      "Comparar a largura e o comprimento do colchão com as medidas declaradas para não confundir casal, queen e king.",
+      "Conferir no anúncio a quantidade de peças e de fronhas incluídas no tamanho escolhido.",
+      "Verificar na etiqueta a composição das fibras, os percentuais, as dimensões das peças e as instruções de lavagem e secagem."
+    ],
+    "missing": [
+      "Uma linha completa para o tamanho king, com medida do colchão, dimensões do lençol com elástico, altura máxima e fronhas.",
+      "Informação sobre o tamanho solteirão, caso seja uma opção pesquisada pelo público.",
+      "Medidas do lençol de cima para cada tamanho de jogo.",
+      "Tabela completa com a quantidade de peças e de fronhas de cada tamanho, em vez de apenas exemplos de solteiro e casal.",
+      "Altura máxima do lençol com elástico para cada tamanho, especialmente a confirmação específica para king.",
+      "Diferença entre casal padrão, queen e king apresentada de forma completa e consistente, incluindo as variações declaradas pelos fabricantes."
+    ],
+    "publishable": true,
+    "summary": "A página é útil e publicável porque dá medidas concretas para solteiro, casal e queen, explica como comparar o colchão com o anúncio e orienta a conferir a altura do lençol com elástico, a quantidade de peças e a etiqueta. Porém, responde apenas parcialmente à dúvida: falta a linha do king, o tamanho solteirão não é tratado e não há medidas do lençol de cima nem uma tabela completa de peças para todos os tamanhos.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  },
+  "usage": {
+    "input_tokens": 12654,
+    "output_tokens": 2805
+  }
+}
