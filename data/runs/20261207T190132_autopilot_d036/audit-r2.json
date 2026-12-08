@@ -1,0 +1,94 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-funciona-inverter#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-funciona-inverter#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-ambiente#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "funcoes-disponiveis#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "funcoes-disponiveis#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "comparar-consumo-etiqueta#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "comparar-consumo-etiqueta#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "comparar-consumo-etiqueta#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-ambiente#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-ambiente#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos citados informam a faixa de 9.000 a 12.000 BTUs para ambientes de 12 a 15 m², mas não dizem expressamente que a Consul “recomenda” essa faixa. Além disso, o trecho do texto está truncado em “12, segundo a Consul.000”.",
+      "fix": "Para 12 m², a Consul cita opções de 9.000 e 12.000 BTUs. Para ambientes de 12 a 15 m², a tabela da Consul informa a faixa de 9.000 a 12.000 BTUs."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "capacidade-ambiente#1",
+      "msg": "OVERSTATED. Os trechos citados informam a faixa de 9.000 a 12.000 BTUs para ambientes de 12 a 15 m², mas não dizem expressamente que a Consul “recomenda” essa faixa. Além disso, o trecho do texto está truncado em “12, segundo a Consul.000”. Versão sustentável: Para 12 m², a Consul cita opções de 9.000 e 12.000 BTUs. Para ambientes de 12 a 15 m², a tabela da Consul informa a faixa de 9.000 a 12.000 BTUs."
+    }
+  ]
+}
