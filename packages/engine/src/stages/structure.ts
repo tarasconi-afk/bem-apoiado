@@ -131,7 +131,9 @@ export function attributeSingleSource(d: Draft, sourceOf: (claimId: string) => {
     // "os trechos citados são todos da Castor, mas o bloco apresenta como fatos gerais as faixas de densidade
     // por peso; apenas a definição inicial é explicitamente atribuída"). MISATTRIBUTED na decisão e na resposta
     // curta foi a maior causa isolada de não convergência da semana.
-    const frases = base.match(/[^.!?]+[.!?]+\s*|[^.!?]+$/g) ?? [base];
+    // Ponto seguido de dígito não termina frase: "9.000 e 12.000 BTUs" virava "9.000 e 12, conforme a Daikin.000 BTUs"
+    // (08/12, ar-condicionado; os gates não pegaram). Vale para BTU, preço, mAh, fios, qualquer milhar.
+    const frases = (base.match(/(?:[^.!?]|[.!?](?=\d))+(?:[.!?]+(?!\d)\s*|$)/g) ?? [base]).filter(Boolean);
     let postas = 0;
     const saida = frases.map((f, i) => {
       if (postas >= MAX_ATRIBUICOES || atribuida(f, nomes)) return f;

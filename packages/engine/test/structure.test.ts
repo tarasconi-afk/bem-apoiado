@@ -106,6 +106,20 @@ describe('atribuição por código', () => {
   });
 });
 
+describe('atribuição não quebra número com ponto de milhar (08/12)', () => {
+  it('"9.000 e 12.000 BTUs" continua inteiro e a fonte vai para o fim da frase', async () => {
+    const { attributeSingleSource } = await import('../src/stages/structure.ts');
+    const src: Record<string, { publisher: string; source_class: string }> = { d: { publisher: 'Daikin', source_class: 'manufacturer' }, c: { publisher: 'Consul', source_class: 'manufacturer' } };
+    const d = {
+      title: 't', description: 'd', verdict: { text: 'Para quartos de até 12 m², escolha entre 9.000 e 12.000 BTUs. Confira a etiqueta.', basis: 'evidence', claim_ids: ['d', 'c'] },
+      sections: [{ id: 's', heading: 'S', blocks: [{ kind: 'paragraph', text: 'O modelo Split Inverter 12.000 BTU consome 1.050 W. Em 2.5 h de uso o gasto muda.', basis: 'evidence', claim_ids: ['d'] }] }],
+    } as never;
+    const r = attributeSingleSource(d, (id) => src[id]);
+    expect((r.draft as any).verdict.text).toBe('Para quartos de até 12 m², escolha entre 9.000 e 12.000 BTUs, segundo a Daikin e a Consul. Confira a etiqueta.');
+    expect((r.draft as any).sections[0].blocks[0].text).toBe('O modelo Split Inverter 12.000 BTU consome 1.050 W, segundo a Daikin. Em 2.5 h de uso o gasto muda, conforme a Daikin.');
+  });
+});
+
 describe('resposta curta a partir das regras', () => {
   it('usa as 2 primeiras regras com evidências existentes', async () => {
     const { verdictFromRules } = await import('../src/stages/page.ts');
