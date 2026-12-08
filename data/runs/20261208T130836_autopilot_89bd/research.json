@@ -1,0 +1,169 @@
+{
+  "run_id": "20261208T130836_autopilot_89bd",
+  "topic": "toalha-de-praia-ou-de-piscina-qual-a-diferenca",
+  "accepted": [
+    {
+      "claim_id": "clm_a5831e87d003",
+      "question_id": "q_opcao_praia",
+      "source_id": "src_9f9aa9ac75b3",
+      "new": true
+    },
+    {
+      "claim_id": "clm_43dbbd98d092",
+      "question_id": "q_dado_que_decide",
+      "source_id": "src_5999cde8679e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_7920d7b4115c",
+      "question_id": "q_opcao_praia",
+      "source_id": "src_5999cde8679e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_d593228b6d32",
+      "question_id": "q_opcao_piscina",
+      "source_id": "src_5999cde8679e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_86100e69106c",
+      "question_id": "q_uso_absorcao_secagem",
+      "source_id": "src_5999cde8679e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_64679503b162",
+      "question_id": "q_uso_absorcao_secagem",
+      "source_id": "src_5999cde8679e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_7e94ea749099",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_5999cde8679e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_1ea43b32b0a8",
+      "question_id": "q_opcao_praia",
+      "source_id": "src_25311b386dd7",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ae109e954730",
+      "question_id": "q_uso_absorcao_secagem",
+      "source_id": "src_25311b386dd7",
+      "new": true
+    },
+    {
+      "claim_id": "clm_9980ed795881",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_25311b386dd7",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ef84c7042bea",
+      "question_id": "q_dado_que_decide",
+      "source_id": "src_a3ea47508968",
+      "new": true
+    },
+    {
+      "claim_id": "clm_07938b4d2254",
+      "question_id": "q_dado_que_decide",
+      "source_id": "src_a3ea47508968",
+      "new": true
+    },
+    {
+      "claim_id": "clm_223d67bf58a9",
+      "question_id": "q_opcao_praia",
+      "source_id": "src_a3ea47508968",
+      "new": true
+    },
+    {
+      "claim_id": "clm_71da6a05de38",
+      "question_id": "q_opcao_praia",
+      "source_id": "src_a3ea47508968",
+      "new": true
+    },
+    {
+      "claim_id": "clm_e3538dd9bccd",
+      "question_id": "q_uso_absorcao_secagem",
+      "source_id": "src_a3ea47508968",
+      "new": true
+    },
+    {
+      "claim_id": "clm_2f06a1456aea",
+      "question_id": "q_uso_absorcao_secagem",
+      "source_id": "src_a3ea47508968",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a73d6b424c1a",
+      "question_id": "q_restricao_propriedades_declaradas",
+      "source_id": "src_a3ea47508968",
+      "new": true
+    },
+    {
+      "claim_id": "clm_d99296b0052f",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_a3ea47508968",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_dado_que_decide": 3,
+    "q_opcao_praia": 5,
+    "q_opcao_piscina": 1,
+    "q_cuidado_lavagem": 3,
+    "q_uso_absorcao_secagem": 5,
+    "q_restricao_propriedades_declaradas": 1,
+    "q_restricao_leitor": 0
+  },
+  "unanswered": [
+    "q_restricao_leitor"
+  ],
+  "usage": {
+    "input_tokens": 9291,
+    "output_tokens": 2579,
+    "calls": 4
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_ca90b9b6771d"
+  ],
+  "triage": [
+    {
+      "source_id": "src_9f9aa9ac75b3",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.98
+    },
+    {
+      "source_id": "src_ca90b9b6771d",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.32
+    },
+    {
+      "source_id": "src_5999cde8679e",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    },
+    {
+      "source_id": "src_25311b386dd7",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    },
+    {
+      "source_id": "src_a3ea47508968",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    }
+  ],
+  "credits": 11.130870240000002
+}

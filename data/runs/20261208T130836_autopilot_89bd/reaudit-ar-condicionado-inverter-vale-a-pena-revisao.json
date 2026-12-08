@@ -1,0 +1,65 @@
+{
+  "score_before": 4,
+  "score_after": 2.5,
+  "kept": false,
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se o aparelho será usado várias horas por dia, o inverter é a opção mais indicada porque ajusta a velocidade do compressor, mantém a temperatura mais estável e tende a consumir menos que o convencional.",
+      "Compare a classificação ENCE e o consumo de energia na ficha de cada modelo, em vez de escolher apenas pelo tipo inverter ou convencional.",
+      "Escolha a capacidade em BTUs considerando a área do ambiente, a incidência de sol, o número de pessoas e os eletrônicos ligados.",
+      "Evite comprar um aparelho superdimensionado ou subdimensionado, pois ambos podem prejudicar o funcionamento e aumentar o consumo.",
+      "Confira também recursos de uso, como controle de ventilação e função Dormir, quando eles forem importantes para sua rotina."
+    ],
+    "missing": [
+      "Uma comparação de consumo em kWh entre modelos inverter e convencionais de mesma capacidade em BTUs.",
+      "Um critério de retorno financeiro ou estimativa de quantas horas de uso tornam o inverter mais econômico, considerando a tarifa de energia.",
+      "Uma regra mais completa relacionando metragem e condições do ambiente à capacidade em BTUs para diferentes tamanhos de cômodo.",
+      "Explicação mais clara sobre como interpretar a etiqueta ENCE e o consumo informado no anúncio."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: responde que o inverter tende a valer a pena para quem usa o ar-condicionado por várias horas ao dia e orienta o leitor a conferir ENCE, consumo, capacidade e condições do ambiente. Não informa um ponto de equilíbrio em horas nem compara consumos de modelos equivalentes, mas ainda oferece uma regra de escolha concreta e um caminho prático de compra.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [
+      "A resposta usa “várias horas” sem informar uma faixa de uso ou um critério de custo que ajude a estimar quando a economia compensa.",
+      "Não há comparação direta do consumo de modelos inverter e convencionais de mesma capacidade em BTUs."
+    ],
+    "filler_refs": [
+      "funcoes-disponiveis#0"
+    ],
+    "decision_criteria": [
+      "Para quem usa o ar-condicionado por várias horas, o inverter pode ser mais vantajoso porque ajusta a velocidade do compressor, mantém a temperatura mais estável e tende a consumir menos.",
+      "Compare a classificação de eficiência energética e o consumo declarado na ficha ou etiqueta de cada modelo, em vez de escolher apenas pelo tipo inverter ou convencional.",
+      "Confira modelos de mesma capacidade em BTUs antes de comparar o consumo.",
+      "Dimensione a capacidade pelo tamanho do ambiente, incidência de sol, quantidade de pessoas e eletrônicos ligados.",
+      "Evite comprar um aparelho com BTUs acima ou abaixo do necessário, pois o dimensionamento inadequado pode prejudicar o conforto e aumentar o consumo."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Para o leitor leigo: A resposta usa “várias horas” sem informar uma faixa de uso ou um critério de custo que ajude a estimar quando a economia compensa.",
+      "Para o leitor leigo: Não há comparação direta do consumo de modelos inverter e convencionais de mesma capacidade em BTUs.",
+      "Comparação de consumo em kWh entre modelos inverter e convencionais de mesma capacidade em BTUs.",
+      "Faixa de horas de uso diário ou cálculo de custo que indique quando a economia do inverter compensa a diferença de preço.",
+      "Orientação mais direta dos fabricantes sobre o perfil de uso indicado para inverter e convencional.",
+      "Informação sobre o consumo mensal da etiqueta ENCE em uma comparação equivalente, já que o dado apresentado para o inverter é anual e de um único modelo."
+    ],
+    "publishable": false,
+    "summary": "A página oferece critérios práticos para comparar modelos — uso por várias horas, eficiência, consumo, capacidade e condições do ambiente — e ajuda na compra. Porém, responde apenas parcialmente a “vale a pena”: a resposta central é vaga, sem faixa concreta de horas, cálculo de custo ou comparação direta entre inverter e convencional da mesma capacidade. É publicável, mas seria mais forte com esses dados; o bloco sobre funções de ventilação e modo dormir não contribui para a decisão principal.",
+    "filler_ratio": 0.09090909090909091,
+    "model_opinion": true
+  }
+}

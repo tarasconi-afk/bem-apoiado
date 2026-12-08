@@ -1,0 +1,57 @@
+{
+  "slug": "toalha-de-praia-ou-de-piscina-qual-a-diferenca",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 3,
+  "usage": {
+    "input_tokens": 182117,
+    "output_tokens": 36425,
+    "calls": 35
+  },
+  "credits": 22.946680080000004,
+  "review": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O título promete explicar a diferença entre toalha de praia e toalha de piscina, mas a página apenas reúne características e exemplos de produtos, sem estabelecer uma diferença entre essas duas categorias (verdict); Reescrever a promessa para algo que a página",
+      "A resposta curta orienta quem quer usar a mesma toalha nos dois ambientes a procurar indicação explícita de praia e piscina, mas a seção “Como decidir” não manda conferir essa indicação nem diz o que escolher nesse caso (como-decidir#0); Acrescentar, usando o "
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se pretende usar a mesma toalha na praia e na piscina, escolha um modelo cuja ficha indique explicitamente os dois usos.",
+      "Para secagem mais rápida e menor volume, procure microfibra; a Appel declara que ela seca mais rápido que fibras naturais.",
+      "Para priorizar absorção, considere toalhas de algodão, associadas pelos fabricantes a boa absorção.",
+      "Confira no anúncio a composição, a gramatura e as medidas: os exemplos de algodão têm 320 a 440 g/m², e o modelo de microfibra tem 250 g/m² e mede 76 cm × 1,50 m.",
+      "Leia a etiqueta de composição e os cuidados de conservação; evite amaciante quando o fabricante informar que ele reduz a absorção.",
+      "Quanto maior a gramatura, mais encorpada tende a ser a toalha, segundo a explicação da Teka."
+    ],
+    "missing": [
+      "Para o leitor leigo: O título promete explicar a diferença entre toalha de praia e toalha de piscina, mas a página apenas reúne características e exemplos de produtos, sem estabelecer uma diferença entre essas duas categorias (verdict); Reescrever a promessa para algo que a página",
+      "Para o leitor leigo: A resposta curta orienta quem quer usar a mesma toalha nos dois ambientes a procurar indicação explícita de praia e piscina, mas a seção “Como decidir” não manda conferir essa indicação nem diz o que escolher nesse caso (como-decidir#0); Acrescentar, usando o ",
+      "Uma afirmação direta de que não há uma diferença padronizada entre toalha de praia e de piscina, com a distinção dependendo da indicação do fabricante.",
+      "Uma comparação com ficha primária de um modelo explicitamente destinado à piscina, incluindo composição, gramatura e medidas.",
+      "Critérios concretos relacionados ao uso na areia, ao cloro, à exposição ao sol e à facilidade de transporte ou secagem em cada ambiente.",
+      "Orientações de lavagem e secagem específicas para os modelos de praia e de piscina citados, em vez de um exemplo de toalha de rosto."
+    ],
+    "publishable": false,
+    "summary": "A página é útil e publicável porque mostra que os modelos podem se sobrepor, compara algodão e microfibra e dá critérios práticos de composição, gramatura, absorção, secagem e indicação de uso. Porém, responde apenas parcialmente à dúvida principal: não afirma de forma direta que não existe uma diferença padronizada entre toalha de praia e de piscina e não apresenta uma ficha de um modelo explicitamente destinado à piscina para comparação.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título promete explicar a diferença entre toalha de praia e toalha de piscina, mas a página apenas reúne características e exemplos de produtos, sem estabelecer uma diferença entre essas duas categorias.",
+        "fix": "Reescrever a promessa para algo que a página entrega, como “Veja gramaturas, materiais, medidas e informações da etiqueta em toalhas para praia e piscina”."
+      },
+      {
+        "check": "caso_sem_orientacao",
+        "ref": "como-decidir#0",
+        "problem": "A resposta curta orienta quem quer usar a mesma toalha nos dois ambientes a procurar indicação explícita de praia e piscina, mas a seção “Como decidir” não manda conferir essa indicação nem diz o que escolher nesse caso.",
+        "fix": "Acrescentar, usando o trecho sobre identificação do produto, que quem pretende usar a mesma toalha nos dois ambientes deve conferir na ficha ou na etiqueta a indicação de uso para praia e piscina, além da composição, tamanho e cuidados."
+      }
+    ]
+  }
+}

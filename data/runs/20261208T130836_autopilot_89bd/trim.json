@@ -1,0 +1,77 @@
+{
+  "removed": [
+    "como-decidir#0.r0",
+    "como-decidir#0.r1",
+    "como-decidir#0.r2",
+    "como-decidir#0.r3",
+    "como-decidir#1",
+    "como-decidir#2"
+  ],
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A comparação entre praia e piscina se apoia em exemplos de modelos, mas não deixa totalmente claro que não há uma diferença padronizada entre os dois tipos de toalha.",
+      "A tabela chama a toalha de microfibra da Appel de modelo de piscina, embora a própria ficha indique uso tanto na praia quanto na piscina."
+    ],
+    "filler_refs": [
+      "como-decidir#0.r0",
+      "como-decidir#0.r1",
+      "como-decidir#0.r2",
+      "como-decidir#0.r3",
+      "como-decidir#1",
+      "como-decidir#2"
+    ],
+    "decision_criteria": [
+      "Se pretende usar a mesma toalha na praia e na piscina, escolha um modelo cuja ficha indique explicitamente os dois usos.",
+      "Para uma toalha leve e de secagem rápida, confira modelos de microfibra, como o de 250 g/m² citado da Appel.",
+      "Para secar o corpo inteiro e também usar a toalha como cobertura na areia, prefira uma toalha maior de algodão, com cerca de 1,50 m de comprimento e gramatura próxima de 400 g/m².",
+      "Confira a gramatura: nos exemplos citados, as toalhas de algodão têm de 320 a 440 g/m², enquanto o modelo de microfibra tem 250 g/m².",
+      "Verifique na ficha as medidas, o material, a indicação de uso e as instruções de conservação.",
+      "Confira a composição e os tratamentos de conservação na etiqueta; evite amaciante quando o fabricante informar que ele reduz a absorção."
+    ],
+    "missing": [
+      "Para o leitor leigo: A comparação entre praia e piscina se apoia em exemplos de modelos, mas não deixa totalmente claro que não há uma diferença padronizada entre os dois tipos de toalha.",
+      "Para o leitor leigo: A tabela chama a toalha de microfibra da Appel de modelo de piscina, embora a própria ficha indique uso tanto na praia quanto na piscina.",
+      "Uma comparação explícita de fabricantes que explique se praia e piscina são categorias diferentes ou apenas indicações de uso.",
+      "Uma ficha de modelo indicado exclusivamente para piscina, com material, gramatura e medidas, para não comparar um modelo de uso duplo com uma categoria isolada.",
+      "Informações primárias sobre resistência ou cuidados específicos diante de areia, sol e cloro.",
+      "Orientações de lavagem e secagem específicas para os modelos de praia e piscina comparados.",
+      "Declarações de fabricante ou órgão oficial sobre retenção de calor, cheiro, ruído e segurança, caso esses fatores sejam relevantes para a escolha."
+    ],
+    "publishable": false,
+    "summary": "Publicável. A página responde de forma prática que a diferença não é fixa: o leitor deve conferir na ficha o uso indicado, o material, a gramatura, as medidas e a velocidade de secagem. Também oferece escolhas concretas para uso duplo, leveza e cobertura na areia. Porém, a tabela repete informações já apresentadas e trata como toalha de piscina um modelo que também é indicado para praia; vale ajustar essa nomenclatura para evitar uma comparação artificial.",
+    "filler_ratio": 0.35294117647058826,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se pretende usar a mesma toalha na praia e na piscina, escolha um modelo cuja ficha indique explicitamente os dois usos.",
+      "Para secagem mais rápida e menor volume, procure microfibra; a Appel declara que ela seca mais rápido que fibras naturais.",
+      "Para priorizar absorção, considere toalhas de algodão, associadas pelos fabricantes a boa absorção.",
+      "Confira no anúncio a composição, a gramatura e as medidas: os exemplos de algodão têm 320 a 440 g/m², e o modelo de microfibra tem 250 g/m² e mede 76 cm × 1,50 m.",
+      "Leia a etiqueta de composição e os cuidados de conservação; evite amaciante quando o fabricante informar que ele reduz a absorção.",
+      "Quanto maior a gramatura, mais encorpada tende a ser a toalha, segundo a explicação da Teka."
+    ],
+    "missing": [
+      "Uma afirmação direta de que não há uma diferença padronizada entre toalha de praia e de piscina, com a distinção dependendo da indicação do fabricante.",
+      "Uma comparação com ficha primária de um modelo explicitamente destinado à piscina, incluindo composição, gramatura e medidas.",
+      "Critérios concretos relacionados ao uso na areia, ao cloro, à exposição ao sol e à facilidade de transporte ou secagem em cada ambiente.",
+      "Orientações de lavagem e secagem específicas para os modelos de praia e de piscina citados, em vez de um exemplo de toalha de rosto."
+    ],
+    "publishable": true,
+    "summary": "A página é útil e publicável porque mostra que os modelos podem se sobrepor, compara algodão e microfibra e dá critérios práticos de composição, gramatura, absorção, secagem e indicação de uso. Porém, responde apenas parcialmente à dúvida principal: não afirma de forma direta que não existe uma diferença padronizada entre toalha de praia e de piscina e não apresenta uma ficha de um modelo explicitamente destinado à piscina para comparação.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}
