@@ -1,0 +1,132 @@
+{
+  "run_id": "20261209T070635_autopilot_7796",
+  "topic": "ar-condicionado-de-janela-ou-split-qual-escolher",
+  "accepted": [
+    {
+      "claim_id": "clm_6334060a99f3",
+      "question_id": "q_instalacao_local",
+      "source_id": "src_db91b15270ea",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f3b0eb12a8e1",
+      "question_id": "q_instalacao_local",
+      "source_id": "src_db91b15270ea",
+      "new": true
+    },
+    {
+      "claim_id": "clm_b3390758a2eb",
+      "question_id": "q_ruido_desempenho",
+      "source_id": "src_db91b15270ea",
+      "new": true
+    },
+    {
+      "claim_id": "clm_de8f45f61364",
+      "question_id": "q_ruido_desempenho",
+      "source_id": "src_db91b15270ea",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f528ca569e26",
+      "question_id": "q_uso_leitor",
+      "source_id": "src_db91b15270ea",
+      "new": true
+    },
+    {
+      "claim_id": "clm_6334060a99f3",
+      "question_id": "q_uso_leitor",
+      "source_id": "src_db91b15270ea",
+      "new": false
+    },
+    {
+      "claim_id": "clm_acb2728471ea",
+      "question_id": "q_ruido_desempenho",
+      "source_id": "src_cbfacc1bb331",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a1245eaff6be",
+      "question_id": "q_ruido_desempenho",
+      "source_id": "src_cbfacc1bb331",
+      "new": true
+    },
+    {
+      "claim_id": "clm_d06be80ba2e8",
+      "question_id": "q_ruido_desempenho",
+      "source_id": "src_cbfacc1bb331",
+      "new": true
+    },
+    {
+      "claim_id": "clm_43e05bc4757a",
+      "question_id": "q_ruido_desempenho",
+      "source_id": "src_cbfacc1bb331",
+      "new": true
+    },
+    {
+      "claim_id": "clm_bb8df3274e84",
+      "question_id": "q_instalacao_local",
+      "source_id": "src_cbfacc1bb331",
+      "new": true
+    },
+    {
+      "claim_id": "clm_34ee5f488be8",
+      "question_id": "q_exigencia_eletrica",
+      "source_id": "src_8771e6cda130",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a4c89ed85311",
+      "question_id": "q_opcao_split",
+      "source_id": "src_8771e6cda130",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_instalacao_local": 3,
+    "q_opcao_janela": 0,
+    "q_opcao_split": 1,
+    "q_ruido_desempenho": 6,
+    "q_exigencia_eletrica": 1,
+    "q_manutencao_filtro": 0,
+    "q_uso_leitor": 2
+  },
+  "unanswered": [
+    "q_opcao_janela",
+    "q_manutencao_filtro"
+  ],
+  "usage": {
+    "input_tokens": 12364,
+    "output_tokens": 1969,
+    "calls": 4
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_db91b15270ea",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.96
+    },
+    {
+      "source_id": "src_cbfacc1bb331",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.61
+    },
+    {
+      "source_id": "src_cfbad510844d",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.5
+    },
+    {
+      "source_id": "src_8771e6cda130",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.71
+    }
+  ],
+  "credits": 6.4459416
+}
