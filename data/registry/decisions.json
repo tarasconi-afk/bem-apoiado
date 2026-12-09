@@ -374,5 +374,39 @@
     "at": "2026-12-09T07:07:21.129Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "directindustry.com",
+    "confidence": 0.95,
+    "reason": "DirectIndustry é um marketplace B2B que agrega múltiplos fabricantes industriais, não fabrica produtos; funciona como plataforma de listagem de fornecedores, não como fonte primária.",
+    "at": "2026-12-09T13:13:58.400Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "abcpcertificacao.com.br",
+    "confidence": 0.92,
+    "reason": "Laboratório acreditado pela CGCRE/INMETRO (OCP nº 161) que testa e certifica produtos conforme normas técnicas, incluindo ventiladores. Realiza testes com método publicado por órgão regulador.",
+    "at": "2026-12-09T13:13:58.400Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "independent_test",
+    "publisher": "ABCP"
+  },
+  {
+    "host": "confea.org.br",
+    "confidence": 0.95,
+    "reason": "CONFEA é conselho profissional que não cria nem fiscaliza regras técnicas de produtos de sono/cama/banho/clima/home office; página vista trata de ventilador pulmonar (médico), fora do escopo do site de guias de compra.",
+    "at": "2026-12-09T13:13:58.400Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "inovide.com.br",
+    "confidence": 0.95,
+    "reason": "Empresa de consultoria em saúde, não fabricante nem órgão regulador ou normalizador. O PDF de norma ABNT é apenas conteúdo hospedado, não origem de criação de normas técnicas.",
+    "at": "2026-12-09T13:13:58.400Z",
+    "by": "motor",
+    "action": "block"
   }
 ]

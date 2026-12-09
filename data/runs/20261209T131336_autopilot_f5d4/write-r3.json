@@ -1,0 +1,284 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "vazao-ar-velocidades-ruido#1",
+      "action": "replace",
+      "text": "O ruído nem sempre é declarado em decibéis (dB) na ficha técnica. No climatizador Outlet da Midea, o fabricante declara apenas um baixo nível de ruído, sem especificar valores em dB. Segundo a Consul, quando disponível, o ruído é declarado em dB para cada velocidade do aparelho: alto, médio, baixo e mínimo.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_cb349d0ebef8",
+        "clm_8016ccd24e02"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Como escolher climatizador: capacidade, ruído e manutenção",
+    "description": "Escolha climatizador pela capacidade do reservatório, vazão de ar, velocidades e ruído.",
+    "verdict": {
+      "text": "Escolha o climatizador conforme a capacidade do reservatório (quanto maior, menos vezes reabastecer), a vazão de ar em m³/h (mais alta para ambientes maiores), o número de velocidades e o nível de ruído informado na ficha, segundo fabricantes como Cadence, Midea e Ventisol. Modelos com tanque removível facilitam a limpeza.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_2200418a974c",
+        "clm_25d1048be5ad",
+        "clm_857ec70cceef",
+        "clm_a4ce110cc5f4",
+        "clm_931761faf4fd"
+      ]
+    },
+    "sections": [
+      {
+        "id": "capacidade-do-reservatorio",
+        "heading": "Qual capacidade de reservatório escolher",
+        "blocks": [
+          {
+            "text": "Se você quer passar mais tempo sem reabastecer o aparelho, confira a capacidade do reservatório na ficha técnica, segundo a Cadence e a Midea. No climatizador Compactar da Cadence, o tanque removível possui 8,4 litros; no ACM52 da Midea, 4,5 litros. Quanto maior o tanque, maior a autonomia de funcionamento.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_2200418a974c",
+              "clm_25d1048be5ad"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você pretende facilitar o abastecimento e a limpeza, prefira um modelo com tanque removível, segundo a Midea. No climatizador Midea, o tanque é removível de fácil abastecimento e a rede de filtragem é lavável.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_857ec70cceef",
+              "clm_a4ce110cc5f4"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "kind": "table",
+            "caption": "Capacidade do reservatório em climatizadores de diferentes marcas",
+            "columns": [
+              "Marca e modelo",
+              "Capacidade do reservatório"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Cadence Compactar",
+                    "claim_ids": [
+                      "clm_2200418a974c"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Cadence, 8,4 L (tanque removível)",
+                    "claim_ids": [
+                      "clm_2200418a974c"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Midea ACM52",
+                    "claim_ids": [
+                      "clm_25d1048be5ad"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Midea, 4,5 L (tanque removível, sem bolsas de gelo)",
+                    "claim_ids": [
+                      "clm_2fe7bca1d51f"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Philco PCL1F",
+                    "claim_ids": [
+                      "clm_132f6234c3d8"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Philco, 4,5 L",
+                    "claim_ids": [
+                      "clm_132f6234c3d8"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Philco PCL14F",
+                    "claim_ids": [
+                      "clm_75826d1dff4d"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Philco, 14 L",
+                    "claim_ids": [
+                      "clm_75826d1dff4d"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Britânia BCL70",
+                    "claim_ids": [
+                      "clm_146c11cec081"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Britânia, 70 L",
+                    "claim_ids": [
+                      "clm_146c11cec081"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Ventisol CLIN120 IND-02",
+                    "claim_ids": [
+                      "clm_1cc5bf65cdcd"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Ventisol, 120 L",
+                    "claim_ids": [
+                      "clm_1cc5bf65cdcd"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vazao-ar-velocidades-ruido",
+        "heading": "Vazão de ar, velocidades e ruído",
+        "blocks": [
+          {
+            "text": "O número de velocidades de ventilação varia conforme o modelo, segundo a Philco e a Elgin. No climatizador PCL1F da Philco, há 3 velocidades (baixa, média e alta); no modelo Eco Cube da Elgin, há 2 níveis (alto e baixo).",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_04af0fc22fab",
+              "clm_075ab941b47f"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O ruído nem sempre é declarado em decibéis (dB) na ficha técnica, segundo a Midea e a Consul. No climatizador Outlet da Midea, o fabricante declara apenas um baixo nível de ruído, sem especificar valores em dB. Segundo a Consul, quando disponível, o ruído é declarado em dB para cada velocidade do aparelho: alto, médio, baixo e mínimo.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_cb349d0ebef8",
+              "clm_8016ccd24e02"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "ventilacao-ambiente-umidade",
+        "heading": "Ventilação do ambiente e umidade do ar",
+        "blocks": [
+          {
+            "text": "O climatizador retira umidade do ar durante o funcionamento e acumula água que precisa ser descartada regularmente, segundo a Elgin. Segundo a Elgin, modelos com reservatório acumulam água que necessita ser esvaziada a cada 24 a 48 horas, pois o processo térmico produz umidade.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_9468045d680e",
+              "clm_6c17426985e1"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Alguns modelos possuem tecnologia que reutiliza a água acumulada, dispensando o descarte manual, segundo a Elgin.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_8fd78d0773cb"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "limpeza-manutencao",
+        "heading": "Limpeza, troca de água e manutenção do filtro",
+        "blocks": [
+          {
+            "text": "O fabricante recomenda manter o nível de água do reservatório dentro do limite máximo, segundo a Cadence. Segundo a Cadence, certifique-se de que o nível de água nunca ultrapasse o máximo estabelecido no reservatório.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5f071aef248d"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Quanto à limpeza do filtro, a frequência varia conforme o ambiente, segundo a Philco e a Daikin. Segundo a Philco, em ambientes com muita poeira, o filtro deve ser limpo a cada uma ou duas semanas; nos demais, pelo menos uma vez por mês. A Daikin orienta remover e limpar o filtro de ar com pano úmido e detergente neutro, nunca álcool, e deixar secar naturalmente na sombra ou com pano seco.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_9be6a323bd02",
+              "clm_36008a060785"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O climatizador PCL1F da Philco acompanha filtro e pré-filtro antibacteriano e antimofo. Alguns modelos, como o PCL03FI da Philco, possuem filtro colmeia removível com alta capacidade de filtragem de ar.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_593182f29a44",
+              "clm_fee50e438972"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "text": "Se você quer passar mais tempo sem reabastecer o aparelho, procure modelos com maior capacidade de reservatório, segundo a Cadence e a Midea. O Compactar da Cadence declara 8,4 litros, enquanto o ACM52 da Midea declara 4,5 litros. Compare na ficha técnica qual se adequa melhor ao seu uso.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_2200418a974c",
+              "clm_25d1048be5ad"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se facilitar a limpeza e o abastecimento é prioridade, procure um modelo com tanque removível, segundo a Midea. Confira na ficha se ele traz filtragem lavável, como declara o climatizador Midea.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_857ec70cceef",
+              "clm_a4ce110cc5f4"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você precisa de maior circulação de ar, consulte a vazão em m³/h na ficha técnica e compare modelos, segundo a Ventisol e a Midea. O CLIN35 PRO da Ventisol declara 4.500 m³/h, muito maior que os 280 m³/h do ACM52 da Midea. Escolha conforme o tamanho do seu ambiente.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_931761faf4fd",
+              "clm_25d1048be5ad"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "vazao-ar-velocidades-ruido#1",
+      "msg": "chama de \"todos os modelos\" um dado que vem só de fichas de produto: diga \"declarado nos modelos citados\" (com a marca) ou cite norma ou fabricante que defina a regra."
+    }
+  ],
+  "usage": {
+    "input_tokens": 15572,
+    "output_tokens": 195
+  }
+}
