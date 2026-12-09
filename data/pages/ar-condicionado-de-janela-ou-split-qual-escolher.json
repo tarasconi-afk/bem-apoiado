@@ -7,7 +7,7 @@
   "primary_query": "ar-condicionado de janela ou split: qual escolher",
   "updated_at": "2026-12-09",
   "verdict": {
-    "text": "Se você já tem um nicho na parede ou quer uma instalação mais simples, sem grandes obras, considere um ar-condicionado de janela, segundo a Consul. Se prioriza pouco ruído no quarto e um aparelho discreto, considere um split, também segundo a Consul.",
+    "text": "Se o quarto já tem o nicho na parede, o de janela é a opção de instalação mais simples, sem grandes obras, segundo a Consul. Se o quarto não tem esse buraco na parede ou se você busca mais silêncio interno, considere o split: a condensadora fica fora da casa e a Consul o descreve como mais silencioso.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_6334060a99f3",
@@ -22,7 +22,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Segundo a Consul, o ar-condicionado de janela é ideal para quem mora em prédios com nicho na parede, e todo o sistema fica em uma única peça.",
+          "text": "O ar-condicionado de janela concentra todo o sistema em uma única peça; a Consul o indica para quem mora em prédio que já tem o nicho na parede ou quer instalar sem grandes obras.",
           "basis": "evidence",
           "claim_ids": [
             "clm_6334060a99f3"
@@ -165,7 +165,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Se você já tem um nicho na parede ou quer uma instalação mais simples, sem grandes obras, escolha um ar-condicionado de janela, segundo a Consul.",
+          "text": "Se o quarto já tem o nicho na parede ou você quer instalar sem grandes obras, escolha o de janela, que a Consul indica para esse caso.",
           "basis": "evidence",
           "claim_ids": [
             "clm_6334060a99f3"
@@ -173,7 +173,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "Se prioriza pouco ruído no quarto e um aparelho discreto, escolha um ar-condicionado split, segundo a Consul. A separação entre a condensadora externa e a evaporadora interna faz com que a maioria dos barulhos fique fora do ambiente, segundo a Consul.",
+          "text": "Segundo a Consul, se não há buraco na parede ou você quer pouco ruído dentro do quarto, escolha o split: com a condensadora do lado de fora, a maior parte do barulho fica fora do ambiente.",
           "basis": "evidence",
           "claim_ids": [
             "clm_f3b0eb12a8e1",
@@ -186,17 +186,17 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261209T070635_autopilot_7796+edit:20261209T070635_autopilot_7796",
+    "run_id": "20261209T070635_autopilot_7796+edit:20261209T070635_autopilot_7796+editor:20261209T122753_ar-condicionado-de-janela-ou-split-qual-escolher-editor_c54e",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
     "review": {
       "answers_primary_query": "yes",
       "concrete_guidance": true,
-      "reader_fit": true,
-      "quick_answer": true,
       "filler_ratio": 0.05263157894736842,
       "criteria": 7,
+      "reader_fit": true,
+      "quick_answer": true,
       "rule_publishable": true
     }
   }
