@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "ruido-comparacao#0",
+      "problem": "A seção promete explicar o nível de ruído de cada tipo, mas o primeiro bloco compara janela e portátil com inverter e não informa o nível de ruído do split em relação aos tipos da página.",
+      "fix": "Mudar o título da seção para algo como “Relação entre ruído, tipo de aparelho e potência”, que corresponde ao que os blocos trazem."
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "conforto-regulagens#0",
+      "problem": "A seção promete apresentar conforto e regulagens de cada tipo, mas os blocos tratam apenas de modelos e funções de ar-condicionado split, sem abordar o tipo janela.",
+      "fix": "Mudar o título para “Conforto e regulagens do ar-condicionado split”."
+    }
+  ],
+  "usage": {
+    "input_tokens": 31852,
+    "output_tokens": 5916,
+    "calls": 3
+  }
+}

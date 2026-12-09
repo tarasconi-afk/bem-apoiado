@@ -1,0 +1,429 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Se você já tem um nicho na parede ou quer uma instalação mais simples, sem grandes obras, considere um ar-condicionado de janela, segundo a Consul. Se prioriza pouco ruído no quarto e um aparelho discreto, considere um split, também segundo a Consul.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_6334060a99f3",
+        "clm_f3b0eb12a8e1",
+        "clm_b3390758a2eb"
+      ]
+    },
+    {
+      "ref": "requisitos-instalacao#0",
+      "action": "replace",
+      "text": "Segundo a Consul, o ar-condicionado de janela é ideal para quem mora em prédios com nicho na parede, e todo o sistema fica em uma única peça.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_6334060a99f3"
+      ]
+    },
+    {
+      "ref": "requisitos-instalacao#1",
+      "action": "replace",
+      "text": "Segundo a Consul, o ar-condicionado split é dividido em duas partes: a evaporadora fica dentro do quarto e a condensadora fica fora da casa.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_f3b0eb12a8e1"
+      ]
+    },
+    {
+      "ref": "ruido-comparacao#0",
+      "action": "replace",
+      "text": "Segundo a Consul, o ar-condicionado de janela e o portátil têm as unidades interna e externa no mesmo local, o que os torna mais barulhentos que o ar-condicionado inverter.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_bb8df3274e84"
+      ]
+    },
+    {
+      "ref": "requisitos-eletricos#0",
+      "action": "replace",
+      "text": "A Midea informa que nos modelos Split Inverter 12000 BTU Black Q/F e Split Inverter 12000 BTUs AI Ecomaster, a voltagem é de 220V. No catálogo da Philco, consta tensão de 220V.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0466d0db5c15",
+        "clm_34ee5f488be8",
+        "clm_1918c1741df0"
+      ]
+    },
+    {
+      "ref": "requisitos-eletricos#1",
+      "action": "replace",
+      "text": "O catálogo da Philco informa disjuntor de 16 A.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_d741934df168"
+      ]
+    },
+    {
+      "ref": "conforto-regulagens#1",
+      "action": "replace",
+      "text": "Em modelos split inverter citados da Philco e da Midea, há funções como Dormir, que ajusta automaticamente a condição ou a temperatura durante a noite, e Turbo, que opera em capacidade máxima para atingir a temperatura programada em menos tempo.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_10d1c380e4b0",
+        "clm_1d8d7e8c79b9",
+        "clm_3eff5d809c1e"
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Instalação",
+          "claim_ids": []
+        },
+        {
+          "text": "Oferece facilidade na instalação, sem necessidade de grandes obras",
+          "claim_ids": [
+            "clm_6334060a99f3"
+          ]
+        },
+        {
+          "text": "Dividido em duas partes, com a evaporadora dentro e a condensadora fora da casa",
+          "claim_ids": [
+            "clm_f3b0eb12a8e1"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Aparência",
+          "claim_ids": []
+        },
+        {
+          "text": "Aparelho compacto com todo o sistema em uma única peça",
+          "claim_ids": [
+            "clm_6334060a99f3"
+          ]
+        },
+        {
+          "text": "Esteticamente mais discreto, com evaporadora interna e condensadora externa",
+          "claim_ids": [
+            "clm_f3b0eb12a8e1"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "replace",
+      "text": "Se prioriza pouco ruído no quarto e um aparelho discreto, escolha um ar-condicionado split, segundo a Consul. A separação entre a condensadora externa e a evaporadora interna faz com que a maioria dos barulhos fique fora do ambiente, segundo a Consul.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_f3b0eb12a8e1",
+        "clm_b3390758a2eb",
+        "clm_a1245eaff6be"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Ar-condicionado de janela ou split: qual escolher",
+    "description": "Escolha entre janela e split pela instalação necessária, nível de ruído e espaço disponível. Confira medidas, voltagem e requisitos de cada tipo.",
+    "verdict": {
+      "text": "Se você já tem um nicho na parede ou quer uma instalação mais simples, sem grandes obras, considere um ar-condicionado de janela, segundo a Consul. Se prioriza pouco ruído no quarto e um aparelho discreto, considere um split, também segundo a Consul.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_6334060a99f3",
+        "clm_f3b0eb12a8e1",
+        "clm_b3390758a2eb"
+      ]
+    },
+    "sections": [
+      {
+        "id": "requisitos-instalacao",
+        "heading": "Requisitos de instalação de cada tipo",
+        "blocks": [
+          {
+            "text": "Segundo a Consul, o ar-condicionado de janela é ideal para quem mora em prédios com nicho na parede, e todo o sistema fica em uma única peça.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_6334060a99f3"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Consul, o ar-condicionado split é dividido em duas partes: a evaporadora fica dentro do quarto e a condensadora fica fora da casa.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_f3b0eb12a8e1"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "ruido-comparacao",
+        "heading": "Nível de ruído em cada tipo",
+        "blocks": [
+          {
+            "text": "Segundo a Consul, o ar-condicionado de janela e o portátil têm as unidades interna e externa no mesmo local, o que os torna mais barulhentos que o ar-condicionado inverter.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_bb8df3274e84"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O nível de ruído produzido por um ar-condicionado depende também da sua potência: quanto mais BTU, maior o barulho produzido pelo aparelho, segundo a Consul.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_43e05bc4757a"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "requisitos-eletricos",
+        "heading": "Requisitos elétricos",
+        "blocks": [
+          {
+            "text": "A Midea informa que nos modelos Split Inverter 12000 BTU Black Q/F e Split Inverter 12000 BTUs AI Ecomaster, a voltagem é de 220V. No catálogo da Philco, consta tensão de 220V.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0466d0db5c15",
+              "clm_34ee5f488be8",
+              "clm_1918c1741df0"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O catálogo da Philco informa disjuntor de 16 A.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_d741934df168"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "limpeza-manutencao",
+        "heading": "Limpeza e manutenção do filtro",
+        "blocks": [
+          {
+            "text": "No Split Inverter 12000 BTU Black Q/F da Midea, o filtro deve ser limpo após 240 horas de uso e substituído após 2.880 horas de uso, quando a unidade interna indica essa necessidade.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_15d4077789a2"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Para limpeza geral do ar-condicionado split, a Daikin recomenda remover e limpar o filtro de ar, limpar as lâminas de ventilação e parte externa com pano úmido e detergente neutro, nunca álcool. O filtro deve secar naturalmente na sombra ou ser seco com pano. Para o condensador, use escova de pelos ou aspirador de pó, tomando cuidado para não encostar na fiação elétrica.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_36008a060785",
+              "clm_2ae70494c80b"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Elgin recomenda limpar o filtro do ar-condicionado a cada duas semanas. Os filtros devem ser lavados com água morna ou detergente neutro e um pano, e deixados secar naturalmente. Nunca utilize álcool ou solvente, pois pode danificar o aparelho.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_370744563c6a",
+              "clm_d5222b3fceaf",
+              "clm_59efb7bfb4bc"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A frequência de limpeza sugerida pela Daikin no manual de operação é geralmente semanal para os filtros e mensal para o condensador.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_8a87814675d8"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "conforto-regulagens",
+        "heading": "Conforto e regulagens de cada tipo",
+        "blocks": [
+          {
+            "text": "O ar-condicionado split inverter oferece resfriamento e aquecimento rápidos, sem oscilações bruscas de temperatura, segundo a Daikin. Segundo a Daikin, equipamentos inverter ajustam a velocidade do compressor conforme a necessidade do ambiente, garantindo mais economia e estabilidade de temperatura. A Daikin também informa que o compressor inverter garante conforto térmico constante, elimina as variações de temperatura e reduz os ruídos.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3b1ebb283d46",
+              "clm_e33b1737328b",
+              "clm_ecc56204b9f4"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Em modelos split inverter citados da Philco e da Midea, há funções como Dormir, que ajusta automaticamente a condição ou a temperatura durante a noite, e Turbo, que opera em capacidade máxima para atingir a temperatura programada em menos tempo.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_10d1c380e4b0",
+              "clm_1d8d7e8c79b9",
+              "clm_3eff5d809c1e"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O ar-condicionado split oferece controle de ventilação com opções de alta, baixa, média e automática, segundo a Philco.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0c2120063803"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Comparação entre ar-condicionado de janela e split (segundo a Consul)",
+            "columns": [
+              "Característica",
+              "Ar-condicionado de janela",
+              "Ar-condicionado split"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Instalação",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Oferece facilidade na instalação, sem necessidade de grandes obras",
+                    "claim_ids": [
+                      "clm_6334060a99f3"
+                    ]
+                  },
+                  {
+                    "text": "Dividido em duas partes, com a evaporadora dentro e a condensadora fora da casa",
+                    "claim_ids": [
+                      "clm_f3b0eb12a8e1"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Ruído",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Mais barulhento, pois concentra condensadora e evaporadora no mesmo local",
+                    "claim_ids": [
+                      "clm_bb8df3274e84"
+                    ]
+                  },
+                  {
+                    "text": "Mais silencioso, com unidades separadas mantendo maioria dos barulhos fora do ambiente",
+                    "claim_ids": [
+                      "clm_a1245eaff6be",
+                      "clm_b3390758a2eb"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Aparência",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Aparelho compacto com todo o sistema em uma única peça",
+                    "claim_ids": [
+                      "clm_6334060a99f3"
+                    ]
+                  },
+                  {
+                    "text": "Esteticamente mais discreto, com evaporadora interna e condensadora externa",
+                    "claim_ids": [
+                      "clm_f3b0eb12a8e1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Se você já tem um nicho na parede ou quer uma instalação mais simples, sem grandes obras, escolha um ar-condicionado de janela, segundo a Consul.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_6334060a99f3"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se prioriza pouco ruído no quarto e um aparelho discreto, escolha um ar-condicionado split, segundo a Consul. A separação entre a condensadora externa e a evaporadora interna faz com que a maioria dos barulhos fique fora do ambiente, segundo a Consul.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_f3b0eb12a8e1",
+              "clm_b3390758a2eb",
+              "clm_a1245eaff6be"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "MISATTRIBUTED. Os trechos citados são todos da Consul; nenhum trecho da Daikin foi apresentado. Portanto, a atribuição da recomendação à Consul e à Daikin não é sustentada. Além disso, as fontes dizem que os modelos são indicados para esses perfis, não formulam necessariamente uma escolha obrigatória. Versão sustentável: Se você já tem um nicho na parede ou quer uma instalação mais simples, sem grandes obras, considere um ar-condicionado de janela, segundo a Consul. Se prioriza pouco ruído no quarto e um aparelho discreto, considere um split, também segundo a Consul."
+    },
+    {
+      "ref": "requisitos-instalacao#0",
+      "msg": "MISATTRIBUTED. A descrição de que o sistema fica em uma única peça é apresentada como fato geral na segunda frase, embora o trecho citado seja uma afirmação da Consul. Além disso, o trecho não diz literalmente que essa peça é instalada no nicho. Versão sustentável: Segundo a Consul, o ar-condicionado de janela é ideal para quem mora em prédios com nicho na parede, e todo o sistema fica em uma única peça."
+    },
+    {
+      "ref": "requisitos-instalacao#1",
+      "msg": "OVERSTATED. Os trechos dizem que a condensadora fica fora da casa e que o aparelho é dividido em duas partes, mas não afirmam expressamente que o split exige espaço externo. Também especificam que a evaporadora fica dentro do quarto, não genericamente em qualquer ambiente. Versão sustentável: Segundo a Consul, o ar-condicionado split é dividido em duas partes: a evaporadora fica dentro do quarto e a condensadora fica fora da casa."
+    },
+    {
+      "ref": "ruido-comparacao#0",
+      "msg": "UNSUPPORTED. O trecho citado afirma que modelos de janela e portáteis são mais barulhentos que o ar-condicionado inverter, mas não compara especificamente o modelo de janela ao split. A explicação sobre as unidades no mesmo local é sustentada apenas para a comparação apresentada no trecho. Versão sustentável: A Consul afirma que o ar-condicionado de janela e o portátil têm as unidades interna e externa no mesmo local, o que os torna mais barulhentos que o ar-condicionado inverter."
+    },
+    {
+      "ref": "requisitos-eletricos#0",
+      "msg": "MISATTRIBUTED. Os trechos são especificações dos fabricantes Midea e Philco, mas o bloco as apresenta como fatos gerais, sem atribuição. Além disso, o trecho literal da Philco apenas informa “TENSÃO V 220” e não mostra que se trata especificamente de modelos de 9.000 e 12.000 BTUs. Versão sustentável: A Midea informa que os dois modelos citados têm voltagem de 220 V. No catálogo da Philco, consta tensão de 220 V; não atribua essa informação a modelos de 9.000 e 12.000 BTUs sem um trecho que mostre essa correspondência."
+    },
+    {
+      "ref": "requisitos-eletricos#1",
+      "msg": "MISATTRIBUTED. O trecho é uma especificação da Philco (“DISJUNTORES A 16”), mas o bloco apresenta o valor como exigência factual sem atribuí-lo ao fabricante. O trecho literal também não mostra, isoladamente, a identificação do aparelho portátil de 12.000 BTUs. Versão sustentável: O catálogo da Philco informa disjuntor de 16 A; use essa formulação atribuída ao catálogo e só vincule o valor ao aparelho portátil de 12.000 BTUs se o trecho citado mostrar essa identificação."
+    },
+    {
+      "ref": "conforto-regulagens#1",
+      "msg": "OVERSTATED. Os trechos sustentam essas funções em um catálogo da Philco e em um modelo específico da Midea, mas não permitem generalizar que todos os aparelhos split inverter contam com elas. Versão sustentável: Em modelos split inverter citados da Philco e da Midea, há funções como Dormir, que ajusta automaticamente a condição ou a temperatura durante a noite, e Turbo, que opera em capacidade máxima para atingir a temperatura programada em menos tempo."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "MISATTRIBUTED. Os trechos citados sustentam que o aparelho de janela é compacto e facilita a instalação sem grandes obras, e que o split tem condensadora externa. Porém, não dizem que o split exige maior espaço externo nem que pode requerer obras para passagem de tubulação; essas afirmações foram apresentadas como sendo da Consul. Versão sustentável: Substitua a descrição do split por: \"Dividido em duas partes, com a evaporadora dentro e a condensadora fora da casa, segundo a Consul.\""
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "msg": "MISATTRIBUTED. Os trechos sustentam que o modelo de janela reúne todo o sistema em uma única peça e que o split é esteticamente mais discreto, com evaporadora interna e condensadora externa. Não sustentam, porém, que a unidade interna do split seja menor nem que a unidade externa fique especificamente na fachada; essas características foram atribuídas à Consul sem aparecer nos trechos. Versão sustentável: Use: \"Ar-condicionado de janela: aparelho compacto com todo o sistema em uma única peça. Ar-condicionado split: esteticamente mais discreto, com evaporadora interna e condensadora externa, segundo a Consul.\""
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "MISATTRIBUTED. Os trechos da Consul sustentam que o split é mais silencioso, esteticamente mais discreto e que a separação entre as unidades deixa a maioria dos barulhos fora do ambiente. Não há trecho da Daikin citado; portanto, a atribuição conjunta à Consul e à Daikin excede as evidências apresentadas. Versão sustentável: Remova a referência à Daikin: \"Se prioriza pouco ruído no quarto e um aparelho discreto, escolha um ar-condicionado split, segundo a Consul. A separação entre a condensadora externa e a evaporadora interna faz com que a maioria dos barulhos fique fora do ambiente, segundo a Consul.\""
+    }
+  ],
+  "usage": {
+    "input_tokens": 19402,
+    "output_tokens": 1382
+  }
+}

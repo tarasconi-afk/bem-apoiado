@@ -1,0 +1,66 @@
+{
+  "score_before": 3,
+  "score_after": 4,
+  "kept": true,
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A regra para evitar bolinhas depende principalmente da afirmação da Karsten sobre algodão egípcio e fibras longas, sem explicar como comparar outras composições e tecidos disponíveis no anúncio.",
+      "A página cita várias marcas, mas a seção “Como decidir” se apoia em uma marca só, o que dificulta generalizar a recomendação para outros lençóis."
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Priorize lençóis cuja ficha ou etiqueta declare fibras longas, como algodão egípcio, quando o fabricante associar essa característica à prevenção de bolinhas.",
+      "Confira as instruções de conservação e prefira ciclos suaves ou delicados quando essa orientação aparecer na etiqueta.",
+      "Verifique a composição e os percentuais de fibras na etiqueta, em ordem decrescente.",
+      "Confira na ficha o tipo de tecido e a contagem de fios, como percal, cetim ou malha.",
+      "Confirme as medidas do lençol e a altura das abas conforme o tamanho do colchão.",
+      "Siga os limites informados para lavagem, alvejante, secagem e passadoria."
+    ],
+    "missing": [
+      "Para o leitor leigo: A regra para evitar bolinhas depende principalmente da afirmação da Karsten sobre algodão egípcio e fibras longas, sem explicar como comparar outras composições e tecidos disponíveis no anúncio.",
+      "Para o leitor leigo: A página cita várias marcas, mas a seção “Como decidir” se apoia em uma marca só, o que dificulta generalizar a recomendação para outros lençóis.",
+      "Uma comparação, em fontes primárias de fabricantes, entre composições e tipos de tecido que explique quais opções têm menor tendência à formação de bolinhas, além do exemplo do algodão egípcio da Karsten.",
+      "Orientação do fabricante para relacionar a escolha da composição, do percal, do cetim, da malha ou da contagem de fios especificamente à resistência a bolinhas.",
+      "Medidas completas e comparáveis para todos os tamanhos, incluindo largura, comprimento e altura das abas quando o produto for com elástico."
+    ],
+    "publishable": false,
+    "summary": "A página dá uma resposta curta e uma ação concreta: procurar fibras longas associadas pelo fabricante à prevenção de bolinhas e seguir ciclos delicados. Porém, a decisão depende quase toda da Karsten, embora a página apresente várias outras marcas, e não ensina o leitor a comparar composições e tecidos de forma geral; por isso, não atende plenamente ao padrão de compra para leigos.",
+    "filler_ratio": 0,
+    "model_opinion": false
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "como-decidir#1",
+      "como-decidir#2"
+    ],
+    "decision_criteria": [
+      "Para reduzir a formação de bolinhas, priorize lençol de algodão egípcio com fibras longas, conforme a recomendação da Karsten.",
+      "Confira na composição da etiqueta quais fibras aparecem e seus percentuais em massa.",
+      "Prefira produtos com instruções de lavagem em ciclo suave ou delicado para preservar as fibras e o acabamento.",
+      "Verifique na etiqueta as instruções de lavagem, alvejamento, secagem e passadoria antes da compra.",
+      "Compare o tipo de tecido e a contagem de fios declarados, como percal, cetim ou malha, conforme a textura e o acabamento desejados.",
+      "Confira a medida do colchão e a altura das abas do lençol com elástico na ficha do produto."
+    ],
+    "missing": [
+      "Uma comparação de fontes primárias sobre quais composições, tipos de fibra ou construções têxteis reduzem mais a formação de bolinhas, além do algodão egípcio citado pela Karsten.",
+      "Uma orientação do fabricante sobre como identificar fibras longas na ficha do produto ou na etiqueta.",
+      "Medidas completas e comparáveis para todos os tamanhos, incluindo largura, comprimento e altura das abas quando o produto for com elástico.",
+      "Uma distinção mais clara entre os critérios ligados à formação de bolinhas e os critérios ligados apenas à textura, ao acabamento ou ao tamanho."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: dá uma escolha direta — priorizar algodão egípcio com fibras longas — e orienta o leitor a conferir composição, cuidados de lavagem, tecido, contagem de fios e medidas. A resposta curta resolve a dúvida rapidamente e há caminho prático para a compra. Os blocos sobre a recomendação do algodão egípcio e sobre a composição e conservação se repetem parcialmente e podem ser enxugados.",
+    "filler_ratio": 0.125,
+    "model_opinion": true
+  }
+}

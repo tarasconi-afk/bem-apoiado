@@ -1,0 +1,160 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos citados são todos da Consul; nenhum trecho da Daikin foi apresentado. Portanto, a atribuição da recomendação à Consul e à Daikin não é sustentada. Além disso, as fontes dizem que os modelos são indicados para esses perfis, não formulam necessariamente uma escolha obrigatória.",
+      "fix": "Se você já tem um nicho na parede ou quer uma instalação mais simples, sem grandes obras, considere um ar-condicionado de janela, segundo a Consul. Se prioriza pouco ruído no quarto e um aparelho discreto, considere um split, também segundo a Consul."
+    },
+    {
+      "ref": "requisitos-instalacao#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A descrição de que o sistema fica em uma única peça é apresentada como fato geral na segunda frase, embora o trecho citado seja uma afirmação da Consul. Além disso, o trecho não diz literalmente que essa peça é instalada no nicho.",
+      "fix": "Segundo a Consul, o ar-condicionado de janela é ideal para quem mora em prédios com nicho na parede, e todo o sistema fica em uma única peça."
+    },
+    {
+      "ref": "requisitos-instalacao#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos dizem que a condensadora fica fora da casa e que o aparelho é dividido em duas partes, mas não afirmam expressamente que o split exige espaço externo. Também especificam que a evaporadora fica dentro do quarto, não genericamente em qualquer ambiente.",
+      "fix": "Segundo a Consul, o ar-condicionado split é dividido em duas partes: a evaporadora fica dentro do quarto e a condensadora fica fora da casa."
+    },
+    {
+      "ref": "ruido-comparacao#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado afirma que modelos de janela e portáteis são mais barulhentos que o ar-condicionado inverter, mas não compara especificamente o modelo de janela ao split. A explicação sobre as unidades no mesmo local é sustentada apenas para a comparação apresentada no trecho.",
+      "fix": "A Consul afirma que o ar-condicionado de janela e o portátil têm as unidades interna e externa no mesmo local, o que os torna mais barulhentos que o ar-condicionado inverter."
+    },
+    {
+      "ref": "ruido-comparacao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "requisitos-eletricos#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos são especificações dos fabricantes Midea e Philco, mas o bloco as apresenta como fatos gerais, sem atribuição. Além disso, o trecho literal da Philco apenas informa “TENSÃO V 220” e não mostra que se trata especificamente de modelos de 9.000 e 12.000 BTUs.",
+      "fix": "A Midea informa que os dois modelos citados têm voltagem de 220 V. No catálogo da Philco, consta tensão de 220 V; não atribua essa informação a modelos de 9.000 e 12.000 BTUs sem um trecho que mostre essa correspondência."
+    },
+    {
+      "ref": "requisitos-eletricos#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho é uma especificação da Philco (“DISJUNTORES A 16”), mas o bloco apresenta o valor como exigência factual sem atribuí-lo ao fabricante. O trecho literal também não mostra, isoladamente, a identificação do aparelho portátil de 12.000 BTUs.",
+      "fix": "O catálogo da Philco informa disjuntor de 16 A; use essa formulação atribuída ao catálogo e só vincule o valor ao aparelho portátil de 12.000 BTUs se o trecho citado mostrar essa identificação."
+    },
+    {
+      "ref": "limpeza-manutencao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "limpeza-manutencao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "limpeza-manutencao#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "limpeza-manutencao#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "conforto-regulagens#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "conforto-regulagens#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam essas funções em um catálogo da Philco e em um modelo específico da Midea, mas não permitem generalizar que todos os aparelhos split inverter contam com elas.",
+      "fix": "Em modelos split inverter citados da Philco e da Midea, há funções como Dormir, que ajusta automaticamente a condição ou a temperatura durante a noite, e Turbo, que opera em capacidade máxima para atingir a temperatura programada em menos tempo."
+    },
+    {
+      "ref": "conforto-regulagens#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos citados sustentam que o aparelho de janela é compacto e facilita a instalação sem grandes obras, e que o split tem condensadora externa. Porém, não dizem que o split exige maior espaço externo nem que pode requerer obras para passagem de tubulação; essas afirmações foram apresentadas como sendo da Consul.",
+      "fix": "Substitua a descrição do split por: \"Dividido em duas partes, com a evaporadora dentro e a condensadora fora da casa, segundo a Consul.\""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos sustentam que o modelo de janela reúne todo o sistema em uma única peça e que o split é esteticamente mais discreto, com evaporadora interna e condensadora externa. Não sustentam, porém, que a unidade interna do split seja menor nem que a unidade externa fique especificamente na fachada; essas características foram atribuídas à Consul sem aparecer nos trechos.",
+      "fix": "Use: \"Ar-condicionado de janela: aparelho compacto com todo o sistema em uma única peça. Ar-condicionado split: esteticamente mais discreto, com evaporadora interna e condensadora externa, segundo a Consul.\""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos da Consul sustentam que o split é mais silencioso, esteticamente mais discreto e que a separação entre as unidades deixa a maioria dos barulhos fora do ambiente. Não há trecho da Daikin citado; portanto, a atribuição conjunta à Consul e à Daikin excede as evidências apresentadas.",
+      "fix": "Remova a referência à Daikin: \"Se prioriza pouco ruído no quarto e um aparelho discreto, escolha um ar-condicionado split, segundo a Consul. A separação entre a condensadora externa e a evaporadora interna faz com que a maioria dos barulhos fique fora do ambiente, segundo a Consul.\""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "MISATTRIBUTED. Os trechos citados são todos da Consul; nenhum trecho da Daikin foi apresentado. Portanto, a atribuição da recomendação à Consul e à Daikin não é sustentada. Além disso, as fontes dizem que os modelos são indicados para esses perfis, não formulam necessariamente uma escolha obrigatória. Versão sustentável: Se você já tem um nicho na parede ou quer uma instalação mais simples, sem grandes obras, considere um ar-condicionado de janela, segundo a Consul. Se prioriza pouco ruído no quarto e um aparelho discreto, considere um split, também segundo a Consul."
+    },
+    {
+      "ref": "requisitos-instalacao#0",
+      "msg": "MISATTRIBUTED. A descrição de que o sistema fica em uma única peça é apresentada como fato geral na segunda frase, embora o trecho citado seja uma afirmação da Consul. Além disso, o trecho não diz literalmente que essa peça é instalada no nicho. Versão sustentável: Segundo a Consul, o ar-condicionado de janela é ideal para quem mora em prédios com nicho na parede, e todo o sistema fica em uma única peça."
+    },
+    {
+      "ref": "requisitos-instalacao#1",
+      "msg": "OVERSTATED. Os trechos dizem que a condensadora fica fora da casa e que o aparelho é dividido em duas partes, mas não afirmam expressamente que o split exige espaço externo. Também especificam que a evaporadora fica dentro do quarto, não genericamente em qualquer ambiente. Versão sustentável: Segundo a Consul, o ar-condicionado split é dividido em duas partes: a evaporadora fica dentro do quarto e a condensadora fica fora da casa."
+    },
+    {
+      "ref": "ruido-comparacao#0",
+      "msg": "UNSUPPORTED. O trecho citado afirma que modelos de janela e portáteis são mais barulhentos que o ar-condicionado inverter, mas não compara especificamente o modelo de janela ao split. A explicação sobre as unidades no mesmo local é sustentada apenas para a comparação apresentada no trecho. Versão sustentável: A Consul afirma que o ar-condicionado de janela e o portátil têm as unidades interna e externa no mesmo local, o que os torna mais barulhentos que o ar-condicionado inverter."
+    },
+    {
+      "ref": "requisitos-eletricos#0",
+      "msg": "MISATTRIBUTED. Os trechos são especificações dos fabricantes Midea e Philco, mas o bloco as apresenta como fatos gerais, sem atribuição. Além disso, o trecho literal da Philco apenas informa “TENSÃO V 220” e não mostra que se trata especificamente de modelos de 9.000 e 12.000 BTUs. Versão sustentável: A Midea informa que os dois modelos citados têm voltagem de 220 V. No catálogo da Philco, consta tensão de 220 V; não atribua essa informação a modelos de 9.000 e 12.000 BTUs sem um trecho que mostre essa correspondência."
+    },
+    {
+      "ref": "requisitos-eletricos#1",
+      "msg": "MISATTRIBUTED. O trecho é uma especificação da Philco (“DISJUNTORES A 16”), mas o bloco apresenta o valor como exigência factual sem atribuí-lo ao fabricante. O trecho literal também não mostra, isoladamente, a identificação do aparelho portátil de 12.000 BTUs. Versão sustentável: O catálogo da Philco informa disjuntor de 16 A; use essa formulação atribuída ao catálogo e só vincule o valor ao aparelho portátil de 12.000 BTUs se o trecho citado mostrar essa identificação."
+    },
+    {
+      "ref": "conforto-regulagens#1",
+      "msg": "OVERSTATED. Os trechos sustentam essas funções em um catálogo da Philco e em um modelo específico da Midea, mas não permitem generalizar que todos os aparelhos split inverter contam com elas. Versão sustentável: Em modelos split inverter citados da Philco e da Midea, há funções como Dormir, que ajusta automaticamente a condição ou a temperatura durante a noite, e Turbo, que opera em capacidade máxima para atingir a temperatura programada em menos tempo."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "MISATTRIBUTED. Os trechos citados sustentam que o aparelho de janela é compacto e facilita a instalação sem grandes obras, e que o split tem condensadora externa. Porém, não dizem que o split exige maior espaço externo nem que pode requerer obras para passagem de tubulação; essas afirmações foram apresentadas como sendo da Consul. Versão sustentável: Substitua a descrição do split por: \"Dividido em duas partes, com a evaporadora dentro e a condensadora fora da casa, segundo a Consul.\""
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "msg": "MISATTRIBUTED. Os trechos sustentam que o modelo de janela reúne todo o sistema em uma única peça e que o split é esteticamente mais discreto, com evaporadora interna e condensadora externa. Não sustentam, porém, que a unidade interna do split seja menor nem que a unidade externa fique especificamente na fachada; essas características foram atribuídas à Consul sem aparecer nos trechos. Versão sustentável: Use: \"Ar-condicionado de janela: aparelho compacto com todo o sistema em uma única peça. Ar-condicionado split: esteticamente mais discreto, com evaporadora interna e condensadora externa, segundo a Consul.\""
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "MISATTRIBUTED. Os trechos da Consul sustentam que o split é mais silencioso, esteticamente mais discreto e que a separação entre as unidades deixa a maioria dos barulhos fora do ambiente. Não há trecho da Daikin citado; portanto, a atribuição conjunta à Consul e à Daikin excede as evidências apresentadas. Versão sustentável: Remova a referência à Daikin: \"Se prioriza pouco ruído no quarto e um aparelho discreto, escolha um ar-condicionado split, segundo a Consul. A separação entre a condensadora externa e a evaporadora interna faz com que a maioria dos barulhos fique fora do ambiente, segundo a Consul.\""
+    }
+  ]
+}

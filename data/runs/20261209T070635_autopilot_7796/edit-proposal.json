@@ -1,0 +1,39 @@
+{
+  "edits": [
+    {
+      "ref": "limpeza-manutencao#1",
+      "action": "rewrite",
+      "text": "Para limpar o split, a Daikin recomenda remover e lavar o filtro de ar, limpar as lâminas de ventilação e a parte externa com pano úmido e detergente neutro (nunca álcool), secando o filtro na sombra ou com pano seco. O condensador deve ser limpo com escova de pelos ou aspirador, evitando contato com a fiação elétrica. A frequência sugerida no manual é geralmente semanal para os filtros e mensal para o condensador.",
+      "claim_ids": [
+        "clm_36008a060785",
+        "clm_2ae70494c80b",
+        "clm_8a87814675d8"
+      ],
+      "absorbs": [
+        "limpeza-manutencao#3"
+      ],
+      "reason": "Junta as duas informações da Daikin sobre limpeza e frequência, evitando repetição."
+    },
+    {
+      "ref": "conforto-regulagens#0",
+      "action": "rewrite",
+      "text": "Segundo a Daikin, o split inverter ajusta a velocidade do compressor conforme a necessidade do ambiente, oferecendo resfriamento e aquecimento rápidos, sem oscilações de temperatura, mais economia e menos ruído.",
+      "claim_ids": [
+        "clm_3b1ebb283d46",
+        "clm_e33b1737328b",
+        "clm_ecc56204b9f4"
+      ],
+      "reason": "Reduz repetição entre as três frases da Daikin que dizem basicamente a mesma coisa sobre o inverter."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "action": "remove",
+      "reason": "Repete informação já detalhada em requisitos-instalacao#0 e #1."
+    }
+  ],
+  "refused": [],
+  "usage": {
+    "input_tokens": 21118,
+    "output_tokens": 7572
+  }
+}
