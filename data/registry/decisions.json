@@ -338,40 +338,40 @@
   {
     "host": "xn--garciaconstrues-qmb2v.com.br",
     "confidence": 0.95,
-    "reason": "Empresa de construção e reforma predial, não fabricante de produtos de sono/cama/banho/clima listados. Conteúdo sobre instalação de ar-condicionado é orientativo geral, não dados de teste ou especificação técnica de produtos.",
-    "at": "2026-12-08T19:02:21.098Z",
+    "reason": "Empresa de construção e reforma predial, não fabricante de produtos de sono/cama/banho/clima. Conteúdo sobre instalação de ar-condicionado é orientação de serviço, não fonte primária sobre o produto.",
+    "at": "2026-12-09T01:11:23.002Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "ftp.demec.ufpr.br",
-    "confidence": 0.95,
-    "reason": "Servidor FTP de universidade (UFPR) que hospeda documentos técnicos, não é fabricante, regulador, órgão normalizador ou laboratório independente de testes de produtos.",
-    "at": "2026-12-08T19:02:21.098Z",
+    "confidence": 0.9,
+    "reason": "Servidor FTP de universidade (UFPR) que hospeda documentos técnicos, não é fabricante, regulador, órgão de normalização ou laboratório independente de teste. É infraestrutura acadêmica.",
+    "at": "2026-12-09T01:11:23.002Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "es.scribd.com",
     "confidence": 0.95,
-    "reason": "Scribd é uma plataforma de compartilhamento de documentos (como um repositório digital), não um fabricante, regulador, órgão de normas ou laboratório independente de testes. Funciona como um intermediário para upload e armazenamento de cont",
-    "at": "2026-12-08T19:02:21.098Z",
+    "reason": "Scribd é uma plataforma de compartilhamento de documentos (similar a um repositório ou biblioteca digital), não é fabricante, regulador, órgão normalizador nem laboratório independente de testes. É um marketplace/repositório de conteúdo gen",
+    "at": "2026-12-09T01:11:23.002Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "pt.scribd.com",
     "confidence": 0.95,
-    "reason": "Scribd é uma plataforma de compartilhamento de documentos (similar a um repositório ou biblioteca digital), não uma fonte primária de fabricante, regulador, órgão de normatização ou laboratório de testes independente. É um serviço genérico ",
-    "at": "2026-12-08T19:02:21.098Z",
+    "reason": "Plataforma de compartilhamento de documentos genérica que hospeda conteúdo de terceiros, não é fabricante, regulador, órgão normativo ou laboratório independente de testes.",
+    "at": "2026-12-09T01:11:23.002Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "czjmachinery.com",
     "confidence": 0.95,
-    "reason": "Site de fabricante industrial de ventiladores centrífugos para aplicações comerciais/industriais, não produz ventiladores para uso residencial em quartos conforme escopo do guia de compra (ventilador de quarto, ar-condicionado, climatizador",
-    "at": "2026-12-08T19:02:21.098Z",
+    "reason": "Site de fabricante de ventiladores industriais, não produz ventiladores de ambiente para quarto conforme escopo do guia de compra (que inclui apenas ventiladores residenciais simples, ar-condicionado, climatizador e aquecedor de ambiente).",
+    "at": "2026-12-09T01:11:23.002Z",
     "by": "motor",
     "action": "block"
   }

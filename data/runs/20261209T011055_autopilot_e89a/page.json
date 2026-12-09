@@ -1,0 +1,60 @@
+{
+  "slug": "ventilador-de-mesa-ou-de-coluna-qual-escolher",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 201252,
+    "output_tokens": 30597,
+    "calls": 34
+  },
+  "credits": 20.1733236,
+  "review": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": false,
+    "reader_problems": [
+      "A seção promete tratar de modos, mas o bloco só apresenta velocidades; nenhum trecho informa modos de funcionamento (velocidades-e-modos#0); Mudar o título para algo como “Velocidades e oscilação”, retirando “modos” da promessa",
+      "O título promete ajudar a escolher entre ventilador de mesa e de coluna, mas a página orienta principalmente quando escolher um modelo de coluna e não entrega uma escolha equivalente para o ventilador de mesa (verdict); Ajustar a promessa para algo como “Quand"
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha um ventilador de coluna se precisar ajustar a altura do fluxo de ar.",
+      "Escolha um ventilador de coluna se quiser direcionar o ar para cima ou para baixo por meio da inclinação vertical regulável.",
+      "Para distribuir o ar por uma área maior, confira se o ventilador de coluna tem oscilação horizontal e verifique o ângulo ou a cobertura declarada.",
+      "Confira na ficha técnica a altura ajustável, as dimensões e o peso do ventilador de coluna.",
+      "Se considerar um ventilador de mesa, confira as dimensões e o peso do modelo para verificar se ele cabe no local de uso.",
+      "Compare na ficha técnica as velocidades, a oscilação e os modos disponíveis, pois eles variam entre os modelos.",
+      "Use a etiqueta ENCE para comparar o consumo mensal em kWh/mês e a classificação de eficiência entre modelos.",
+      "Confira os recursos de segurança e a construção da grade declarados para o modelo, como fusível térmico e grade de aço."
+    ],
+    "missing": [
+      "Para o leitor leigo: A seção promete tratar de modos, mas o bloco só apresenta velocidades; nenhum trecho informa modos de funcionamento (velocidades-e-modos#0); Mudar o título para algo como “Velocidades e oscilação”, retirando “modos” da promessa",
+      "Para o leitor leigo: O título promete ajudar a escolher entre ventilador de mesa e de coluna, mas a página orienta principalmente quando escolher um modelo de coluna e não entrega uma escolha equivalente para o ventilador de mesa (verdict); Ajustar a promessa para algo como “Quand",
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Uma regra clara para saber quando o ventilador de mesa é a melhor escolha, além de apenas conferir suas dimensões e peso.",
+      "Critérios comparáveis de uso para os dois tipos, como posição de uso, distância do usuário, estabilidade, ruído e facilidade de transporte.",
+      "Uma indicação do fabricante relacionando tamanho do ambiente ou área de cobertura à escolha entre ventilador de mesa e de coluna.",
+      "Dados completos e comparáveis de altura, diâmetro da hélice e peso para os modelos de mesa e de coluna apresentados."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável porque oferece critérios concretos para escolher um ventilador de coluna e ensina o que conferir na ficha técnica e na etiqueta ENCE. Porém, responde apenas parcialmente à comparação: a orientação para escolher o ventilador de mesa é limitada a dimensões e peso, sem explicar em que situação ele é a melhor opção. A resposta curta é rápida e compreensível, mas a página teria mais força com uma regra de decisão também para o modelo de mesa.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "secao_nao_entrega",
+        "ref": "velocidades-e-modos#0",
+        "problem": "A seção promete tratar de modos, mas o bloco só apresenta velocidades; nenhum trecho informa modos de funcionamento.",
+        "fix": "Mudar o título para algo como “Velocidades e oscilação”, retirando “modos” da promessa."
+      },
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título promete ajudar a escolher entre ventilador de mesa e de coluna, mas a página orienta principalmente quando escolher um modelo de coluna e não entrega uma escolha equivalente para o ventilador de mesa.",
+        "fix": "Ajustar a promessa para algo como “Quando escolher um ventilador de coluna: altura, direcionamento e cobertura de área”, ou incluir uma orientação sustentada pelos trechos sobre quando escolher o modelo de mesa."
+      }
+    ]
+  }
+}

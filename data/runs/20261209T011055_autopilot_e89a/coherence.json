@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "velocidades-e-modos#0",
+      "problem": "A seção promete tratar de modos, mas o bloco só apresenta velocidades; nenhum trecho informa modos de funcionamento.",
+      "fix": "Mudar o título para algo como “Velocidades e oscilação”, retirando “modos” da promessa."
+    },
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "O título promete ajudar a escolher entre ventilador de mesa e de coluna, mas a página orienta principalmente quando escolher um modelo de coluna e não entrega uma escolha equivalente para o ventilador de mesa.",
+      "fix": "Ajustar a promessa para algo como “Quando escolher um ventilador de coluna: altura, direcionamento e cobertura de área”, ou incluir uma orientação sustentada pelos trechos sobre quando escolher o modelo de mesa."
+    }
+  ],
+  "usage": {
+    "input_tokens": 22004,
+    "output_tokens": 3560,
+    "calls": 3
+  }
+}
