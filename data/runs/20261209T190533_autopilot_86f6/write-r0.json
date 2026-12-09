@@ -1,0 +1,113 @@
+{
+  "mode": "full",
+  "draft": {
+    "title": "Ar-condicionado quente e frio vale a pena",
+    "description": "Compare ar-condicionado quente e frio com modelo só frio pela capacidade em BTUs.",
+    "verdict": {
+      "text": "Vale a pena um modelo quente e frio se você precisa aquecer e refrigerar o ambiente com o mesmo aparelho; se só refrigera, um modelo só frio pode sair mais econômico porque você não paga por uma função não usada, segundo a Midea. Confira a tensão de 220 V antes de comprar e compare a classificação de eficiência na etiqueta ENCE do Inmetro, pois há modelos quente e frio de 18.000 e 24.000 BTUs com classificação A.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_63733a46caae",
+        "clm_6c1d0322aeec",
+        "clm_3ea9cae3b81e",
+        "clm_34ee5f488be8",
+        "clm_0729d8d97dea",
+        "clm_89c289c852b0",
+        "clm_8281fd209ea9",
+        "clm_2d6196a7bfc4",
+        "clm_e29820d5a4a0"
+      ]
+    },
+    "sections": [
+      {
+        "id": "quando-usar-quente-e-frio",
+        "heading": "Quando um modelo quente e frio faz sentido",
+        "blocks": [
+          {
+            "text": "Um ar-condicionado quente e frio é indicado quando você precisa aquecer e refrigerar o ambiente com o mesmo aparelho, segundo a Daikin. O ciclo reverso (que inverte o fluxo do gás refrigerante) permite que o equipamento funcione nos dois modos, segundo fabricantes como a Daikin.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3b1ebb283d46",
+              "clm_63733a46caae"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "capacidade-e-eficiencia",
+        "heading": "Capacidade em BTUs e classificação de eficiência",
+        "blocks": [
+          {
+            "text": "Fabricantes declaram a capacidade em BTUs e a classificação de eficiência energética na etiqueta ENCE do Inmetro. Modelos quente e frio de 18.000 e 24.000 BTUs podem ter classificação A, e modelos só frio da mesma capacidade também apresentam essas classificações, conforme especificações encontradas em editais públicos.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_89c289c852b0",
+              "clm_8281fd209ea9",
+              "clm_3bcb658f4941",
+              "clm_2d6196a7bfc4",
+              "clm_e29820d5a4a0"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A etiqueta ENCE do Inmetro informa consumo de energia baseado em ciclo normalizado de 1 hora por dia durante um mês, permitindo comparar aparelhos de mesma capacidade.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5dc116944998"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "text": "Se você precisa aquecer e refrigerar o ambiente com o mesmo aparelho, escolha um modelo quente e frio, segundo a Midea. Um ar-condicionado só frio, como o Split Teto 60.000 BTUs da Midea citado, não aquece.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_63733a46caae",
+              "clm_6c1d0322aeec"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você só precisa refrigerar e não pretende usar aquecimento, considere um modelo só frio em vez de pagar por uma função de aquecimento que não usará, segundo a Midea.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_6c1d0322aeec",
+              "clm_3ea9cae3b81e"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se a instalação elétrica do quarto não é de 220 V, não escolha modelos quente e frio ou só frio que exijam essa voltagem; confira a tensão antes da compra, segundo a Midea.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_34ee5f488be8",
+              "clm_0729d8d97dea"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se o consumo de energia é decisivo, confira a classificação e o consumo declarados na etiqueta ENCE do modelo escolhido em vez de presumir que todo aparelho quente e frio é econômico. Há modelos quente e frio de 18.000 e 24.000 BTUs especificados com classificação A.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_89c289c852b0",
+              "clm_8281fd209ea9"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [],
+  "usage": {
+    "input_tokens": 15079,
+    "output_tokens": 1857
+  },
+  "model": "claude-haiku-4.5"
+}

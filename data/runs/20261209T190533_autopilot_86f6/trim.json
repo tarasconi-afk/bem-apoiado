@@ -1,0 +1,62 @@
+{
+  "removed": [
+    "quando-usar-quente-e-frio#0"
+  ],
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "quando-usar-quente-e-frio#0"
+    ],
+    "decision_criteria": [
+      "Se você precisa aquecer e refrigerar o ambiente com o mesmo aparelho, escolha um modelo quente e frio.",
+      "Se quer apenas refrigerar, um modelo só frio atende à função necessária e pode ser considerado no lugar do quente e frio.",
+      "Confira se a tensão da instalação é compatível, especialmente se o aparelho anunciado é de 220 V.",
+      "Compare a classificação de eficiência e o consumo na etiqueta ENCE do Inmetro antes da compra.",
+      "Verifique os BTUs declarados e se a capacidade atende ao ambiente."
+    ],
+    "missing": [
+      "Comparação direta, na mesma capacidade, entre modelos quente e frio e só frio, incluindo preço, consumo em kWh e classificação ENCE.",
+      "Temperatura externa mínima de operação e capacidade de aquecimento declaradas pelo fabricante para indicar em quais condições o modo quente atende.",
+      "Amperagem, disjuntor e demais exigências elétricas declaradas para os modelos comparados.",
+      "Explicação mais clara sobre quando o custo adicional do modelo quente e frio compensa para quem usa aquecimento apenas ocasionalmente."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde à dúvida com uma regra simples — o quente e frio vale a pena para quem também precisa aquecer, enquanto o só frio atende quem quer apenas refrigerar — e orienta a conferir tensão, BTUs e etiqueta ENCE. Ela não traz uma comparação completa de preço, consumo e desempenho de modelos equivalentes, mas oferece critérios concretos suficientes para uma decisão inicial.",
+    "filler_ratio": 0.16666666666666666,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "quando-usar-quente-e-frio#0"
+    ],
+    "decision_criteria": [
+      "Se você precisa aquecer e refrigerar o ambiente com o mesmo aparelho, escolha um modelo quente e frio.",
+      "Se só precisa refrigerar, um modelo só frio atende à função e pode ser considerado.",
+      "Confira se a instalação elétrica disponível é de 220 V antes da compra.",
+      "Compare a classificação de eficiência e o consumo informados na etiqueta ENCE do Inmetro.",
+      "Confira os BTUs do aparelho na ficha técnica, embora a página não ensine a relacioná-los à área do ambiente."
+    ],
+    "missing": [
+      "Comparação direta entre modelos quente e frio e só frio de mesma capacidade, incluindo preço, consumo em kWh e classificação de eficiência.",
+      "Capacidade de aquecimento em BTUs/h e temperatura externa mínima de operação declaradas pelos fabricantes.",
+      "Regra para escolher a capacidade em BTUs conforme a área, incidência de sol, número de pessoas e eletrônicos do ambiente.",
+      "Informações sobre amperagem, disjuntor e demais exigências de instalação elétrica de cada modelo.",
+      "Critério de custo-benefício que indique quando o uso do aquecimento compensa o custo adicional do modelo quente e frio."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável porque dá uma regra simples de escolha: quente e frio para quem também precisa aquecer, só frio para quem apenas quer refrigerar, além de orientar a conferir 220 V e a etiqueta ENCE. Porém, responde de forma limitada ao aspecto “vale a pena”, pois não compara modelos equivalentes, consumo, preço ou desempenho do aquecimento; o bloco sobre um modelo de 9.000 BTUs apenas comprova disponibilidade e não ajuda na decisão.",
+    "filler_ratio": 0.16666666666666666,
+    "model_opinion": true
+  }
+}

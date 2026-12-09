@@ -374,5 +374,39 @@
     "at": "2026-12-09T07:07:21.129Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "directindustry.com",
+    "confidence": 0.95,
+    "reason": "DirectIndustry é um marketplace B2B que conecta compradores com múltiplos fabricantes industriais, não fabrica produtos; funciona como plataforma intermediária de listagem de fornecedores.",
+    "at": "2026-12-09T19:06:00.404Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "abcpcertificacao.com.br",
+    "confidence": 0.92,
+    "reason": "Laboratório acreditado pela CGCRE/INMETRO (OCP nº 161) que testa e certifica produtos conforme normas técnicas, incluindo ventiladores. Atua como organismo de certificação de produto, não como regulador público.",
+    "at": "2026-12-09T19:06:00.404Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "independent_test",
+    "publisher": "ABCP"
+  },
+  {
+    "host": "confea.org.br",
+    "confidence": 0.95,
+    "reason": "CONFEA é conselho profissional de engenheiros e agrônomos, não fabrica produtos nem cria/fiscaliza regras técnicas do setor de sono, cama, banho e clima do quarto. A página vista trata de ventilador pulmonar (médico), não ventilador de ambi",
+    "at": "2026-12-09T19:06:00.404Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "inovide.com.br",
+    "confidence": 0.95,
+    "reason": "Empresa de consultoria em saúde, não é fabricante, órgão regulador, órgão de normas técnicas ou laboratório de testes independentes. O PDF é apenas um documento hospedado no servidor, não evidencia autoridade primária sobre produtos de sono",
+    "at": "2026-12-09T19:06:00.404Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
