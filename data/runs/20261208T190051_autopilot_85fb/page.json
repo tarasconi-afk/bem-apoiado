@@ -1,0 +1,59 @@
+{
+  "slug": "ar-condicionado-portatil-vale-a-pena",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 3,
+  "usage": {
+    "input_tokens": 162668,
+    "output_tokens": 22121,
+    "calls": 38
+  },
+  "credits": 18.08168639999998,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O título promete orientação para drenar o reservatório, mas o bloco apenas informa que alguns modelos podem parar quando o reservatório fica cheio e não explica como fazer a drenagem (manutencao-drenagem-filtro#0); Mudar o título para “Manutenção: reservatório",
+      "O título promete a capacidade em BTU/h dos modelos portáteis, mas o bloco traz apenas uma associação geral entre ambientes de 12 a 15 m² e aparelhos de 9.000 a 12.000 BTUs, sem listar capacidades de modelos portáteis (capacidade-modelos#0); Mudar o título para"
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha o portátil se você mora de aluguel, muda com frequência ou não pode fazer uma instalação permanente.",
+      "Verifique se há espaço perto de uma janela para direcionar a mangueira e o ar quente.",
+      "Se silêncio para dormir ou trabalhar for prioridade, prefira um split inverter em vez do portátil.",
+      "Confira se a capacidade em BTU atende à área, à incidência de sol, ao número de pessoas e aos aparelhos eletrônicos do ambiente.",
+      "Considere que alguns modelos podem parar quando o reservatório de água enche.",
+      "Confira a necessidade de drenar o reservatório e a frequência de limpeza dos filtros antes da compra.",
+      "Para ambientes de 12 a 15 m², a página associa a faixa de 9.000 a 12.000 BTUs, conforme a Consul."
+    ],
+    "missing": [
+      "Para o leitor leigo: O título promete orientação para drenar o reservatório, mas o bloco apenas informa que alguns modelos podem parar quando o reservatório fica cheio e não explica como fazer a drenagem (manutencao-drenagem-filtro#0); Mudar o título para “Manutenção: reservatório",
+      "Para o leitor leigo: O título promete a capacidade em BTU/h dos modelos portáteis, mas o bloco traz apenas uma associação geral entre ambientes de 12 a 15 m² e aparelhos de 9.000 a 12.000 BTUs, sem listar capacidades de modelos portáteis (capacidade-modelos#0); Mudar o título para",
+      "Comparação de consumo e classificação na etiqueta ENCE entre modelos portáteis e splits.",
+      "Dados de ficha técnica com capacidade, área atendida e nível de ruído de modelos portáteis específicos.",
+      "Orientação primária mais detalhada sobre a instalação da mangueira de exaustão e a distância ou tipo de janela.",
+      "Comparação mais completa de conforto, estabilidade de temperatura, regulagens e facilidade de uso entre portátil e split.",
+      "Uma regra de decisão mais direta para situações intermediárias, como quem pode instalar um split, mas usa o aparelho poucas horas por dia."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde diretamente quando o ar-condicionado portátil vale a pena, diferencia o perfil de quem deve escolhê-lo e oferece critérios práticos de compra, como janela disponível, BTUs, ruído, reservatório e limpeza. A resposta curta resolve a dúvida em poucas frases, embora a página pudesse ficar mais completa com consumo ENCE e dados comparáveis de modelos específicos.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "secao_nao_entrega",
+        "ref": "manutencao-drenagem-filtro#0",
+        "problem": "O título promete orientação para drenar o reservatório, mas o bloco apenas informa que alguns modelos podem parar quando o reservatório fica cheio e não explica como fazer a drenagem.",
+        "fix": "Mudar o título para “Manutenção: reservatório e filtro” ou tirar da promessa a drenagem."
+      },
+      {
+        "check": "secao_nao_entrega",
+        "ref": "capacidade-modelos#0",
+        "problem": "O título promete a capacidade em BTU/h dos modelos portáteis, mas o bloco traz apenas uma associação geral entre ambientes de 12 a 15 m² e aparelhos de 9.000 a 12.000 BTUs, sem listar capacidades de modelos portáteis.",
+        "fix": "Mudar o título para “Faixa de BTUs para ambientes de 12 a 15 m²” ou tirar do título a promessa de listar a capacidade dos modelos portáteis."
+      }
+    ]
+  }
+}

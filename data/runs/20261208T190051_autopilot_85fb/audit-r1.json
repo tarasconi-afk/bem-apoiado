@@ -1,0 +1,78 @@
+{
+  "findings": [
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "dimensionamento-btu#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "dimensionamento-btu#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao-drenagem-filtro#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que a Philco informa que alguns modelos podem interromper o funcionamento quando o reservatório atinge a capacidade máxima e orientam verificar se ele está cheio. Não sustentam a instrução adicional de seguir as instruções do modelo para drená-lo.",
+      "fix": "A Philco informa que alguns modelos podem interromper o funcionamento quando o reservatório de água atinge sua capacidade máxima; verifique se ele está cheio."
+    },
+    {
+      "ref": "manutencao-drenagem-filtro#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-modelos#0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho apresenta a faixa e o modelo de 12.000 BTUs, mas não diz explicitamente que a Consul “recomenda” esses aparelhos.",
+      "fix": "A Consul associa ambientes de 12 a 15 m² à faixa de 9.000 a 12.000 BTUs, incluindo ar-condicionado de 12.000 BTUs."
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que alguns modelos podem interromper o funcionamento quando o reservatório atinge a capacidade máxima e que os filtros devem ser limpos periodicamente, mas não dizem que o reservatório precisa ser esvaziado nem apresentam isso como um procedimento a ser enfrentado.",
+      "fix": "Se não quer lidar com a possibilidade de interrupção quando o reservatório atingir a capacidade máxima e com a limpeza periódica dos filtros, considere esses procedimentos antes de escolher o portátil: alguns modelos podem interromper o funcionamento nessa situação, e Philco e Elgin indicam a limpeza periódica do filtro."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "manutencao-drenagem-filtro#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam que a Philco informa que alguns modelos podem interromper o funcionamento quando o reservatório atinge a capacidade máxima e orientam verificar se ele está cheio. Não sustentam a instrução adicional de seguir as instruções do modelo para drená-lo. Versão sustentável: A Philco informa que alguns modelos podem interromper o funcionamento quando o reservatório de água atinge sua capacidade máxima; verifique se ele está cheio."
+    },
+    {
+      "ref": "capacidade-modelos#0",
+      "msg": "OVERSTATED. O trecho apresenta a faixa e o modelo de 12.000 BTUs, mas não diz explicitamente que a Consul “recomenda” esses aparelhos. Versão sustentável: A Consul associa ambientes de 12 a 15 m² à faixa de 9.000 a 12.000 BTUs, incluindo ar-condicionado de 12.000 BTUs."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "UNSUPPORTED. Os trechos sustentam que alguns modelos podem interromper o funcionamento quando o reservatório atinge a capacidade máxima e que os filtros devem ser limpos periodicamente, mas não dizem que o reservatório precisa ser esvaziado nem apresentam isso como um procedimento a ser enfrentado. Versão sustentável: Se não quer lidar com a possibilidade de interrupção quando o reservatório atingir a capacidade máxima e com a limpeza periódica dos filtros, considere esses procedimentos antes de escolher o portátil: alguns modelos podem interromper o funcionamento nessa situação, e Philco e Elgin indicam a limpeza periódica do filtro."
+    }
+  ]
+}

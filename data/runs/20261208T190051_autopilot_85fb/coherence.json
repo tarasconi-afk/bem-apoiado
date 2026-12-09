@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "manutencao-drenagem-filtro#0",
+      "problem": "O título promete orientação para drenar o reservatório, mas o bloco apenas informa que alguns modelos podem parar quando o reservatório fica cheio e não explica como fazer a drenagem.",
+      "fix": "Mudar o título para “Manutenção: reservatório e filtro” ou tirar da promessa a drenagem."
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "capacidade-modelos#0",
+      "problem": "O título promete a capacidade em BTU/h dos modelos portáteis, mas o bloco traz apenas uma associação geral entre ambientes de 12 a 15 m² e aparelhos de 9.000 a 12.000 BTUs, sem listar capacidades de modelos portáteis.",
+      "fix": "Mudar o título para “Faixa de BTUs para ambientes de 12 a 15 m²” ou tirar do título a promessa de listar a capacidade dos modelos portáteis."
+    }
+  ],
+  "usage": {
+    "input_tokens": 21049,
+    "output_tokens": 3865,
+    "calls": 3
+  }
+}

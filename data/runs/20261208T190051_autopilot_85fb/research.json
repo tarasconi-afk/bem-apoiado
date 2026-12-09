@@ -1,0 +1,190 @@
+{
+  "run_id": "20261208T190051_autopilot_85fb",
+  "topic": "ar-condicionado-portatil-vale-a-pena",
+  "accepted": [
+    {
+      "claim_id": "clm_f762ad2f23d2",
+      "question_id": "q_metragem_btu",
+      "source_id": "src_a5b6c422d482",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a2626408e99c",
+      "question_id": "q_manutencao_reservatorio",
+      "source_id": "src_a5b6c422d482",
+      "new": true
+    },
+    {
+      "claim_id": "clm_035a9f8e9512",
+      "question_id": "q_manutencao_reservatorio",
+      "source_id": "src_a5b6c422d482",
+      "new": true
+    },
+    {
+      "claim_id": "clm_df6510714f9c",
+      "question_id": "q_uso_leitor",
+      "source_id": "src_a5b6c422d482",
+      "new": true
+    },
+    {
+      "claim_id": "clm_467ba287f66a",
+      "question_id": "q_uso_leitor",
+      "source_id": "src_a5b6c422d482",
+      "new": true
+    },
+    {
+      "claim_id": "clm_8016ccd24e02",
+      "question_id": "q_ruido_declarado",
+      "source_id": "src_85ffaeeeaddd",
+      "new": true
+    },
+    {
+      "claim_id": "clm_8ec9576f201f",
+      "question_id": "q_ruido_declarado",
+      "source_id": "src_85ffaeeeaddd",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f995b606bc4c",
+      "question_id": "q_ruido_declarado",
+      "source_id": "src_85ffaeeeaddd",
+      "new": true
+    },
+    {
+      "claim_id": "clm_406fd668907a",
+      "question_id": "q_manutencao_reservatorio",
+      "source_id": "src_e64531189b8a",
+      "new": true
+    },
+    {
+      "claim_id": "clm_732020e33c67",
+      "question_id": "q_capacidade_declarada",
+      "source_id": "src_80bb5fda34a6",
+      "new": true
+    },
+    {
+      "claim_id": "clm_e92e96c81ffa",
+      "question_id": "q_capacidade_declarada",
+      "source_id": "src_80bb5fda34a6",
+      "new": true
+    },
+    {
+      "claim_id": "clm_e555011acd15",
+      "question_id": "q_metragem_btu",
+      "source_id": "src_91b7df9e35a8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_b0ae5bd609f4",
+      "question_id": "q_metragem_btu",
+      "source_id": "src_91b7df9e35a8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_6f342dc54a5f",
+      "question_id": "q_instalacao_mangueira",
+      "source_id": "src_91b7df9e35a8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_14aedad57c7c",
+      "question_id": "q_instalacao_mangueira",
+      "source_id": "src_91b7df9e35a8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_9be6a323bd02",
+      "question_id": "q_manutencao_reservatorio",
+      "source_id": "src_91b7df9e35a8",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_a5b6c422d482",
+      "question_id": "q_metragem_btu",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Como referência, veja a capacidade indicada por metragem.\n\nCapacidade indicada por metragem\nMetragem do ambiente\nCapacidade indicada\n\nAté 15 m²\n9.000 BTUs\n\nDe 15 a 20 m²\n12.000 BTUs\n\nDe 20 a 30 m²\n18."
+    },
+    {
+      "source_id": "src_e64531189b8a",
+      "question_id": "q_instalacao_mangueira",
+      "reason": "CLAIM_SOURCE_CLASS_NOT_ALLOWED",
+      "quote": "Certifique-se de que o tubo de descarga (exaustão) esteja corretamente instalado."
+    },
+    {
+      "source_id": "src_e64531189b8a",
+      "question_id": "q_instalacao_mangueira",
+      "reason": "CLAIM_SOURCE_CLASS_NOT_ALLOWED",
+      "quote": "Para o funcionamento adequado do ar-condicionado portátil, a instalação do tubo de descarga é indispensável."
+    },
+    {
+      "source_id": "src_e64531189b8a",
+      "question_id": "q_manutencao_reservatorio",
+      "reason": "CLAIM_SOURCE_CLASS_NOT_ALLOWED",
+      "quote": "Verifique as condições dos filtros de ar e realize a limpeza regularmente."
+    }
+  ],
+  "coverage": {
+    "q_metragem_btu": 3,
+    "q_capacidade_declarada": 2,
+    "q_instalacao_mangueira": 2,
+    "q_ruido_declarado": 3,
+    "q_ence_informacoes": 0,
+    "q_manutencao_reservatorio": 4,
+    "q_uso_leitor": 2
+  },
+  "unanswered": [
+    "q_ence_informacoes"
+  ],
+  "usage": {
+    "input_tokens": 15608,
+    "output_tokens": 3020,
+    "calls": 5
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_36cf5b6e5958",
+    "src_2f8ea7423678",
+    "src_784367cd72de"
+  ],
+  "triage": [
+    {
+      "source_id": "src_a5b6c422d482",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.86
+    },
+    {
+      "source_id": "src_2f8ea7423678",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.34
+    },
+    {
+      "source_id": "src_85ffaeeeaddd",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.53
+    },
+    {
+      "source_id": "src_e64531189b8a",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.84
+    },
+    {
+      "source_id": "src_80bb5fda34a6",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.74
+    },
+    {
+      "source_id": "src_91b7df9e35a8",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.84
+    }
+  ],
+  "credits": 10.835770799999993
+}
