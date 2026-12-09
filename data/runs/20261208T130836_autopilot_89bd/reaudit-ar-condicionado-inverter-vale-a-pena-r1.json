@@ -1,0 +1,22 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Inverter pode valer a pena para quem usa o aparelho por várias horas: segundo a Midea, mantém a temperatura estável, consome menos e faz menos ruído, enquanto o convencional liga e desliga em potência máxima; a Daikin também descreve ajuste do compressor, economia e estabilidade de temperatura. Como a eficiência varia entre modelos, confira a classificação energética e o consumo informados para cada aparelho.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_5bb55b466e9f",
+        "clm_fa2489599422",
+        "clm_e33b1737328b",
+        "clm_fa8ef56b91db"
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "UNSUPPORTED. Os trechos sustentam as afirmações atribuídas à Midea e à Daikin, além da existência de uma classificação de eficiência energética. Porém, não dizem que a eficiência varia entre modelos nem que cada aparelho informa seu consumo; o trecho do Inmetro apenas mostra o título da classificação. Versão sustentável: Inverter pode valer a pena para quem usa o aparelho por várias horas: segundo a Midea, mantém a temperatura estável, consome menos e faz menos ruído, enquanto o convencional liga e desliga em potência máxima; a Daikin também descreve ajuste do compressor, economia e estabilidade de temperatura. Confira a classificação de eficiência energética de cada aparelho."
+    }
+  ]
+}

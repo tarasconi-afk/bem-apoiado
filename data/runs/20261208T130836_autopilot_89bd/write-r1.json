@@ -1,0 +1,451 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Nos exemplos citados, fabricantes apresentam toalhas de praia de algodão com 320 ou 440 g/m² e medidas de 76 a 86 cm por cerca de 1,50 m; um modelo de microfibra de 250 g/m² é anunciado para praia e piscina e o fabricante afirma que seca mais rápido que fibras naturais. Se pretende usar a mesma toalha nos dois ambientes, procure um modelo que indique explicitamente ambos os usos na ficha.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_1ea43b32b0a8",
+        "clm_a5831e87d003",
+        "clm_6fd49c95dbf5",
+        "clm_223d67bf58a9",
+        "clm_e3538dd9bccd",
+        "clm_d593228b6d32"
+      ]
+    },
+    {
+      "ref": "gramaturas-e-materiais#0",
+      "action": "replace",
+      "text": "Nos exemplos citados, a toalha Velour da Döhler tem 320 g/m² e a toalha Angra Piscina da Karsten tem 430 g/m²; ambas são de 100% algodão.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_1ea43b32b0a8",
+        "clm_8d26fa7af652",
+        "clm_e5408e5fe080",
+        "clm_f84619c589d8"
+      ]
+    },
+    {
+      "ref": "gramaturas-e-materiais#1",
+      "action": "replace",
+      "text": "A Appel informa que o Toalhão de Praia Coral é feito de microfibra 100% poliéster e tem gramatura de 250 g/m², com medidas de 76 cm × 1,50 m.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_223d67bf58a9",
+        "clm_71da6a05de38"
+      ]
+    },
+    {
+      "ref": "absorcao-e-secagem#0",
+      "action": "replace",
+      "text": "Toalhas de praia em algodão são associadas a boa absorção, segundo a Karsten e a Döhler. Na Toalha de Praia Angra Piscina, a Karsten declara ótima absorção e secagem rápida. Na Toalha de Praia Velour, da Döhler, o fabricante afirma que o tecido de algodão garante ótima absorção e secagem eficiente.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_e5408e5fe080",
+        "clm_ae109e954730",
+        "clm_006eba124926"
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "action": "replace",
+      "text": "",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_1ea43b32b0a8",
+        "clm_8d26fa7af652",
+        "clm_223d67bf58a9"
+      ],
+      "cells": [
+        {
+          "text": "Material",
+          "claim_ids": []
+        },
+        {
+          "text": "Nos modelos citados, Döhler e Karsten informam 100% algodão",
+          "claim_ids": [
+            "clm_1ea43b32b0a8",
+            "clm_8d26fa7af652"
+          ]
+        },
+        {
+          "text": "Appel informa microfibra 100% poliéster (anunciado para praia e piscina)",
+          "claim_ids": [
+            "clm_223d67bf58a9"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "action": "replace",
+      "text": "",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_1ea43b32b0a8",
+        "clm_a5831e87d003",
+        "clm_223d67bf58a9"
+      ],
+      "cells": [
+        {
+          "text": "Gramatura (g/m²)",
+          "claim_ids": []
+        },
+        {
+          "text": "Segundo modelos da Döhler e Atlântica: 320 a 440 g/m²",
+          "claim_ids": [
+            "clm_1ea43b32b0a8",
+            "clm_a5831e87d003"
+          ]
+        },
+        {
+          "text": "Segundo modelo da Appel: 250 g/m²",
+          "claim_ids": [
+            "clm_223d67bf58a9"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "action": "replace",
+      "text": "",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_006eba124926",
+        "clm_ae109e954730",
+        "clm_e3538dd9bccd"
+      ],
+      "cells": [
+        {
+          "text": "Secagem",
+          "claim_ids": []
+        },
+        {
+          "text": "Segundo Karsten e Döhler, secagem rápida ou eficiente",
+          "claim_ids": [
+            "clm_006eba124926",
+            "clm_ae109e954730"
+          ]
+        },
+        {
+          "text": "Segundo Appel (microfibra), secagem rápida",
+          "claim_ids": [
+            "clm_e3538dd9bccd"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "replace",
+      "text": "Se sua prioridade é uma toalha leve e de secagem rápida, o Toalhão de Praia Coral da Appel é um exemplo: o fabricante o descreve como leve e de secagem rápida, e afirma que a microfibra seca mais rápido que fibras naturais.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_2f06a1456aea",
+        "clm_e3538dd9bccd"
+      ]
+    },
+    {
+      "ref": "como-decidir#4",
+      "action": "replace",
+      "text": "Na identificação do produto têxtil, devem constar o nome e o percentual das fibras, uma indicação de tamanho e pelo menos os cinco principais tratamentos de conservação, conforme a norma NM-ISO 3758:2013.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_28e1007029ee"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Toalha de praia ou piscina: qual a diferença",
+    "description": "Veja as diferenças em gramatura, material e medidas entre toalhas de praia e piscina, e o que conferir na etiqueta antes de comprar.",
+    "verdict": {
+      "text": "Nos exemplos citados, fabricantes apresentam toalhas de praia de algodão com 320 ou 440 g/m² e medidas de 76 a 86 cm por cerca de 1,50 m; um modelo de microfibra de 250 g/m² é anunciado para praia e piscina e o fabricante afirma que seca mais rápido que fibras naturais, segundo fabricantes como Döhler, Atlântica e Karsten. Se pretende usar a mesma toalha nos dois ambientes, procure um modelo que indique explicitamente ambos os usos na ficha.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_1ea43b32b0a8",
+        "clm_a5831e87d003",
+        "clm_6fd49c95dbf5",
+        "clm_223d67bf58a9",
+        "clm_e3538dd9bccd",
+        "clm_d593228b6d32"
+      ]
+    },
+    "sections": [
+      {
+        "id": "gramaturas-e-materiais",
+        "heading": "Gramaturas e materiais declarados na ficha",
+        "blocks": [
+          {
+            "text": "Nos exemplos citados, a toalha Velour da Döhler tem 320 g/m² e a toalha Angra Piscina da Karsten tem 430 g/m²; ambas são de 100% algodão.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1ea43b32b0a8",
+              "clm_8d26fa7af652",
+              "clm_e5408e5fe080",
+              "clm_f84619c589d8"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Appel informa que o Toalhão de Praia Coral é feito de microfibra 100% poliéster e tem gramatura de 250 g/m², com medidas de 76 cm × 1,50 m.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_223d67bf58a9",
+              "clm_71da6a05de38"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Teka, gramatura é a quantidade de matéria-prima presente em um metro quadrado de tecido, expressa em g/m². Em geral, quanto maior a gramatura, mais encorpada tende a ser a toalha.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2cd6231a4731",
+              "clm_e9694a0aa7ea"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "absorcao-e-secagem",
+        "heading": "Absorção e tempo de secagem",
+        "blocks": [
+          {
+            "text": "Toalhas de praia em algodão são associadas a boa absorção, segundo a Karsten e a Döhler. Na Toalha de Praia Angra Piscina, a Karsten declara ótima absorção e secagem rápida. Na Toalha de Praia Velour, da Döhler, o fabricante afirma que o tecido de algodão garante ótima absorção e secagem eficiente.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_e5408e5fe080",
+              "clm_ae109e954730",
+              "clm_006eba124926"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Toalhas de microfibra, embora sintéticas, secam mais rapidamente que fibras naturais, segundo a Appel. No Toalhão de Praia Coral da Appel, o fabricante descreve o material como leve e de secagem rápida, e informa que a microfibra tem boa capacidade de absorção e seca mais rápido que fibras naturais.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2f06a1456aea",
+              "clm_e3538dd9bccd"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "etiqueta-e-cuidados",
+        "heading": "O que a etiqueta deve informar",
+        "blocks": [
+          {
+            "text": "As fibras devem ser informadas em ordem decrescente e em igual destaque na etiqueta, conforme o Inmetro. A composição têxtil deve estar em maior destaque que a marca ou razão social do fabricante.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_055cf59ece8e",
+              "clm_31e7cc641114"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No Toalhão de Praia Coral da Appel, o fabricante recomenda evitar o uso de amaciante, que pode reduzir a absorção do produto.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_a73d6b424c1a"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Na Toalha de Rosto Karsten Grace, o fabricante recomenda secar à sombra ou em secadora com temperatura baixa para evitar desbotamento e conservar a suavidade, segundo a Casa nova toalhas.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_6f3203bfa5e6"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Diferenças entre toalha de praia e piscina",
+            "columns": [
+              "Características",
+              "Toalha de praia",
+              "Toalha de piscina"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Material",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Nos modelos citados, Döhler e Karsten informam 100% algodão",
+                    "claim_ids": [
+                      "clm_1ea43b32b0a8",
+                      "clm_8d26fa7af652"
+                    ]
+                  },
+                  {
+                    "text": "Appel informa microfibra 100% poliéster (anunciado para praia e piscina)",
+                    "claim_ids": [
+                      "clm_223d67bf58a9"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Gramatura (g/m²)",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo modelos da Döhler e Atlântica: 320 a 440 g/m²",
+                    "claim_ids": [
+                      "clm_1ea43b32b0a8",
+                      "clm_a5831e87d003"
+                    ]
+                  },
+                  {
+                    "text": "Segundo modelo da Appel: 250 g/m²",
+                    "claim_ids": [
+                      "clm_223d67bf58a9"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Medida aproximada",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo fabricantes como Döhler, Karsten e Atlântica, 76 a 86 cm × 1,50 m",
+                    "claim_ids": [
+                      "clm_1ea43b32b0a8",
+                      "clm_6fd49c95dbf5",
+                      "clm_a5831e87d003"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Appel, 76 cm × 1,50 m",
+                    "claim_ids": [
+                      "clm_71da6a05de38"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Secagem",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo Karsten e Döhler, secagem rápida ou eficiente",
+                    "claim_ids": [
+                      "clm_006eba124926",
+                      "clm_ae109e954730"
+                    ]
+                  },
+                  {
+                    "text": "Segundo Appel (microfibra), secagem rápida",
+                    "claim_ids": [
+                      "clm_e3538dd9bccd"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Se você pretende usar a mesma toalha na praia e na piscina, procure um modelo cuja ficha indique explicitamente os dois usos, segundo a Appel. No Toalhão de Praia Coral da Appel, que é de microfibra 100% poliéster com 250 g/m², o fabricante declara que é indicado tanto para praia quanto para piscina, com secagem rápida.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_223d67bf58a9",
+              "clm_2f06a1456aea",
+              "clm_ef84c7042bea"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se sua prioridade é uma toalha leve e de secagem rápida, o Toalhão de Praia Coral da Appel é um exemplo: o fabricante o descreve como leve e de secagem rápida, e afirma que a microfibra seca mais rápido que fibras naturais.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2f06a1456aea",
+              "clm_e3538dd9bccd"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você precisa secar o corpo inteiro e também cobrir uma cadeira ou canga na areia, escolha uma toalha de praia maior de algodão, segundo a Appel. A Toalha de Praia Banhão Algodão Beach da Appel tem 78 cm × 1,50 m com 400 g/m², uma gramatura que permite absorver bem após sair da água e ainda sobra tecido para estender.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_43dbbd98d092",
+              "clm_86100e69106c"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Na identificação do produto têxtil, devem constar o nome e o percentual das fibras, uma indicação de tamanho e pelo menos os cinco principais tratamentos de conservação, conforme a norma NM-ISO 3758:2013.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_28e1007029ee"
+            ],
+            "kind": "callout",
+            "tone": "info"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos mostram exemplos de toalhas de praia de algodão com 320 g/m², 440 g/m² e medidas entre 76 e 86 cm por cerca de 1,50 m, além de um modelo de microfibra de 250 g/m² anunciado para praia e piscina, mas não sustentam a generalização de que essas são faixas que as toalhas de praia costumam ter nem que toalhas de piscina, em geral, têm secagem mais rápida. A recomendação final é compatível com o trecho que indica uso para praia e piscina. Versão sustentável: Nos exemplos citados, fabricantes apresentam toalhas de praia de algodão com 320 ou 440 g/m² e medidas de 76 a 86 cm por cerca de 1,50 m; um modelo de microfibra de 250 g/m² é anunciado para praia e piscina e o fabricante afirma que seca mais rápido que fibras naturais. Se pretende usar a mesma toalha nos dois ambientes, procure um modelo que indique explicitamente ambos os usos na ficha."
+    },
+    {
+      "ref": "gramaturas-e-materiais#0",
+      "msg": "OVERSTATED. Os trechos mostram apenas dois produtos específicos, com 320 g/m² e 430 g/m²; não sustentam a generalização de que toalhas de praia de algodão costumam ficar entre 320 e 440 g/m² nem atribuem explicitamente essa faixa à Döhler e à Karsten. Versão sustentável: Nos exemplos citados, a toalha Velour da Döhler tem 320 g/m² e a toalha Angra Piscina da Karsten tem 430 g/m²; ambas são de 100% algodão."
+    },
+    {
+      "ref": "gramaturas-e-materiais#1",
+      "msg": "OVERSTATED. O trecho sustenta que o produto da Appel é de microfibra, 100% poliéster e tem 250 g/m², mas não fornece comparação que permita dizer que essa gramatura é menor nem sustenta a generalização sobre toalhas de piscina em geral. Também não há, no trecho literal citado, indicação de uso para praia e piscina. Versão sustentável: A Appel informa que o Toalhão de Praia Coral é feito de microfibra 100% poliéster e tem gramatura de 250 g/m², com medidas de 76 cm × 1,50 m."
+    },
+    {
+      "ref": "absorcao-e-secagem#0",
+      "msg": "OVERSTATED. Os trechos não informam as gramaturas de 430 g/m² da toalha Karsten nem de 320 g/m² da toalha Döhler. As alegações de absorção e secagem estão apoiadas, mas esses números excedem as evidências citadas. Versão sustentável: Toalhas de praia em algodão são associadas a boa absorção, segundo a Karsten e a Döhler. Na Toalha de Praia Angra Piscina, a Karsten declara ótima absorção e secagem rápida. Na Toalha de Praia Velour, da Döhler, o fabricante afirma que o tecido de algodão garante ótima absorção e secagem eficiente."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "OVERSTATED. Os trechos sustentam a composição de modelos específicos, mas não que esses sejam os materiais mais comuns de toalhas de praia ou de piscina. Além disso, o produto da Appel é apresentado para praia e piscina, não exclusivamente como toalha de piscina. Versão sustentável: Exemplo: “Nos modelos citados, a Döhler e a Karsten informam 100% algodão, enquanto a Appel informa microfibra 100% poliéster para um produto indicado para praia e piscina.”"
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "MISATTRIBUTED. A faixa de 320 a 440 g/m² é demonstrada pelos trechos da Döhler e da Atlântica, mas o trecho da Karsten citado não informa gramatura. Portanto, não é correto dizer que a faixa é segundo Döhler, Atlântica e Karsten. Versão sustentável: Dizer: “Segundo os modelos citados da Döhler e da Atlântica, a gramatura informada é de 320 a 440 g/m²; a Appel informa 250 g/m² para seu modelo de microfibra.”"
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "msg": "UNSUPPORTED. Os trechos dizem que os modelos da Karsten e da Döhler têm boa absorção e secagem rápida ou eficiente, mas não sustentam a expressão “secagem normal”. Versão sustentável: Dizer: “Segundo a Karsten e a Döhler, os modelos citados absorvem bem e têm secagem rápida ou eficiente; segundo a Appel, o modelo de microfibra tem secagem rápida.”"
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "OVERSTATED. A leveza é declarada para o Toalhão de Praia Coral específico, não para modelos de microfibra em geral. A comparação de secagem mais rápida é atribuída pela Appel à microfibra em relação às fibras naturais. Versão sustentável: Dizer: “Se sua prioridade é uma toalha leve e de secagem rápida, o Toalhão de Praia Coral da Appel é um exemplo: o fabricante o descreve como leve e de secagem rápida e afirma que a microfibra seca mais rápido que fibras naturais.”"
+    },
+    {
+      "ref": "como-decidir#4",
+      "msg": "OVERSTATED. O Inmetro citado exige nome e percentual das fibras, indicação de tamanho e pelo menos cinco tratamentos principais de conservação. O trecho não especifica “dimensões” nem restringe os cuidados a lavagem e secagem. Versão sustentável: Dizer: “Na identificação do produto têxtil, devem constar o nome e o percentual das fibras, uma indicação de tamanho e pelo menos os cinco principais tratamentos de conservação, conforme a norma NM-ISO 3758:2013.”"
+    }
+  ],
+  "usage": {
+    "input_tokens": 20607,
+    "output_tokens": 1760
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "run_id": "20261208T130836_autopilot_89bd-dirigida",
+  "topic": "toalha-de-praia-ou-de-piscina-qual-a-diferenca",
+  "accepted": [
+    {
+      "claim_id": "clm_e5408e5fe080",
+      "question_id": "q_dado_que_decide",
+      "source_id": "src_4f1fb386c6fb",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f84619c589d8",
+      "question_id": "q_opcao_piscina",
+      "source_id": "src_4f1fb386c6fb",
+      "new": true
+    },
+    {
+      "claim_id": "clm_8d26fa7af652",
+      "question_id": "q_opcao_piscina",
+      "source_id": "src_4f1fb386c6fb",
+      "new": true
+    },
+    {
+      "claim_id": "clm_6fd49c95dbf5",
+      "question_id": "q_opcao_piscina",
+      "source_id": "src_4f1fb386c6fb",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f84619c589d8",
+      "question_id": "q_opcao_praia",
+      "source_id": "src_4f1fb386c6fb",
+      "new": false
+    },
+    {
+      "claim_id": "clm_8d26fa7af652",
+      "question_id": "q_opcao_praia",
+      "source_id": "src_4f1fb386c6fb",
+      "new": false
+    },
+    {
+      "claim_id": "clm_6fd49c95dbf5",
+      "question_id": "q_opcao_praia",
+      "source_id": "src_4f1fb386c6fb",
+      "new": false
+    },
+    {
+      "claim_id": "clm_006eba124926",
+      "question_id": "q_uso_absorcao_secagem",
+      "source_id": "src_4f1fb386c6fb",
+      "new": true
+    },
+    {
+      "claim_id": "clm_062160a774a3",
+      "question_id": "q_restricao_propriedades_declaradas",
+      "source_id": "src_4f1fb386c6fb",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_4f1fb386c6fb",
+      "question_id": "q_restricao_propriedades_declaradas",
+      "reason": "SCHEMA: Too small: expected string to have >=12 characters",
+      "quote": "Antipilling"
+    }
+  ],
+  "coverage": {
+    "q_dado_que_decide": 1,
+    "q_opcao_praia": 3,
+    "q_opcao_piscina": 3,
+    "q_cuidado_lavagem": 0,
+    "q_uso_absorcao_secagem": 1,
+    "q_restricao_propriedades_declaradas": 1,
+    "q_restricao_leitor": 0
+  },
+  "unanswered": [
+    "q_cuidado_lavagem",
+    "q_restricao_leitor"
+  ],
+  "usage": {
+    "input_tokens": 2892,
+    "output_tokens": 860,
+    "calls": 1
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_decb95083023"
+  ],
+  "triage": [
+    {
+      "source_id": "src_4f1fb386c6fb",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    },
+    {
+      "source_id": "src_decb95083023",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.2
+    }
+  ],
+  "credits": 12.414083280000003
+}

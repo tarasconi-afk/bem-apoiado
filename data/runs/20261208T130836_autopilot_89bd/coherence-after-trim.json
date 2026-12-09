@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "O título promete explicar a diferença entre toalha de praia e toalha de piscina, mas a página apenas reúne características e exemplos de produtos, sem estabelecer uma diferença entre essas duas categorias.",
+      "fix": "Reescrever a promessa para algo que a página entrega, como “Veja gramaturas, materiais, medidas e informações da etiqueta em toalhas para praia e piscina”."
+    },
+    {
+      "check": "caso_sem_orientacao",
+      "ref": "como-decidir#0",
+      "problem": "A resposta curta orienta quem quer usar a mesma toalha nos dois ambientes a procurar indicação explícita de praia e piscina, mas a seção “Como decidir” não manda conferir essa indicação nem diz o que escolher nesse caso.",
+      "fix": "Acrescentar, usando o trecho sobre identificação do produto, que quem pretende usar a mesma toalha nos dois ambientes deve conferir na ficha ou na etiqueta a indicação de uso para praia e piscina, além da composição, tamanho e cuidados."
+    }
+  ],
+  "usage": {
+    "input_tokens": 21198,
+    "output_tokens": 5485,
+    "calls": 3
+  }
+}
