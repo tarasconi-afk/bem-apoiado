@@ -5,7 +5,7 @@
   "title": "Lençol que não faz bolinha: como escolher",
   "description": "A Karsten afirma que o algodão egípcio de fibras longas impede bolinhas. Veja composição, tecido e a lavagem em ciclo delicado que preserva o lençol.",
   "primary_query": "lençol que não faz bolinha: como escolher",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-03",
   "verdict": {
     "text": "Se a prioridade é reduzir bolinhas, considere um lençol de algodão egípcio com fibras longas, pois a Karsten afirma que essas fibras impedem a formação de bolinhas. Seguindo a recomendação da Karsten, prefira ciclos leves ou delicados para ajudar a preservar as fibras e o acabamento.",
     "basis": "reasoning",
@@ -213,7 +213,7 @@
       "blocks": [
         {
           "kind": "table",
-          "caption": "O que conferir na etiqueta do lençol: instruções de conservação e ciclo de lavagem",
+          "caption": "O que conferir na etiqueta do lençol para evitar bolinhas",
           "columns": [
             "O que procurar",
             "Por quê",
@@ -223,21 +223,22 @@
             {
               "cells": [
                 {
-                  "text": "Ciclo de lavagem (símbolos ou instruções)",
+                  "text": "Instruções de conservação: ciclo de lavagem",
                   "claim_ids": [
-                    "clm_e1cfe9872384"
+                    "clm_1ed51f1b07b3"
                   ]
                 },
                 {
-                  "text": "Ciclos leves ou delicados ajudam a preservar as fibras e o acabamento, segundo a Karsten.",
+                  "text": "Ciclos leves ou delicados ajudam a preservar as fibras e o acabamento, segundo a Karsten; confira na etiqueta as instruções de lavagem, secagem e passadoria",
                   "claim_ids": [
-                    "clm_e1cfe9872384"
+                    "clm_e1cfe9872384",
+                    "clm_1ed51f1b07b3"
                   ]
                 },
                 {
-                  "text": "Procure símbolos ou instruções de ciclo suave ou delicado na etiqueta.",
+                  "text": "Segundo a Karsten, procure símbolos ou instruções de ciclo suave ou delicado",
                   "claim_ids": [
-                    "clm_c0fe779a519f"
+                    "clm_e1cfe9872384"
                   ]
                 }
               ]
@@ -246,7 +247,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "Segundo a Karsten, o algodão egípcio tem fibras longas que impedem a formação de bolinhas e criam um tecido mais suave.",
+          "text": "Se você quer evitar bolinhas, procure na ficha técnica e na etiqueta a declaração de fibras longas, como algodão egípcio, que o fabricante associe à prevenção de pilling, segundo a Karsten. Segundo Karsten, essas fibras impedem a formação de bolinhas e criam um tecido mais suave.",
           "basis": "evidence",
           "claim_ids": [
             "clm_3b58b95388a9"
@@ -267,7 +268,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261109T010649_autopilot_3f71+edit:20261109T010649_autopilot_3f71+snippet:20261126T190753_autopilot_3a8e+editor:20261203T123806_lencol-que-nao-faz-bolinha-como-escolher-editor_193f+reaudit:20261209T070635_autopilot_7796",
+    "run_id": "20261109T010649_autopilot_3f71+edit:20261109T010649_autopilot_3f71+snippet:20261126T190753_autopilot_3a8e+editor:20261203T123806_lencol-que-nao-faz-bolinha-como-escolher-editor_193f",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
