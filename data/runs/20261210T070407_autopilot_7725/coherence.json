@@ -1,0 +1,27 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "fibra-siliconizada#0",
+      "problem": "O título promete características de ventilação da fibra siliconizada, mas o bloco só informa composição, maciez, conforto e propriedade antialérgica; não traz ventilação nem dissipação de calor.",
+      "fix": "Mudar o título da seção para algo como \"Fibra siliconizada: composição e características informadas pelo fabricante\"."
+    },
+    {
+      "check": "produto_como_solucao",
+      "ref": "verdict",
+      "problem": "A fibra siliconizada aparece como uma opção para escolher conforme a ventilação, mas o trecho citado sobre esse tipo apenas informa maciez, conforto e propriedade antialérgica; não declara ventilação nem ajuda a dissipar o calor.",
+      "fix": "Tirar a fibra siliconizada das opções para o calor ou apresentá-la apenas com as características que o trecho sustenta, sem associá-la à ventilação ou ao frescor."
+    },
+    {
+      "check": "resposta_abre_pela_fonte",
+      "ref": "verdict",
+      "problem": "a resposta curta abre creditando a fonte (marca ou fabricante) em vez de responder a dúvida do leitor",
+      "fix": "comece pela resposta prática para quem vai comprar (o que escolher em cada caso), usando só o que os trechos sustentam; a atribuição à fonte vem depois, na mesma frase ou na seguinte"
+    }
+  ],
+  "usage": {
+    "input_tokens": 23193,
+    "output_tokens": 3704,
+    "calls": 3
+  }
+}

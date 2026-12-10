@@ -1,0 +1,534 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "O Probel Zone e o Plenitude Visco Gel têm gel regulador de temperatura que, segundo a Probel, dissipa o calor ativamente; o Duoflex Natural Látex e o Gold Star Látex da Castor mantêm ventilação interna; capas de bambu (Castor Visco Soft) ou algodão Percal (Ortobom King Premium) oferecem toque mais fresco ao toque, segundo as páginas dos fabricantes. Confira as instruções de cuidado do seu modelo antes de lavar em casa.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_33d0a06be3a2",
+        "clm_3ac873e29869",
+        "clm_040d170f6500",
+        "clm_3eb43af13801",
+        "clm_02d358ac6c72",
+        "clm_7370485c5807",
+        "clm_0e61133bf32b",
+        "clm_1e349a2ab65b"
+      ]
+    },
+    {
+      "ref": "espuma-viscoelastica-gel#0",
+      "action": "replace",
+      "text": "Segundo a Probel, o gel integrado trabalha para dissipar o calor e manter uma sensação de frescor contínuo durante toda a noite.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_33d0a06be3a2"
+      ]
+    },
+    {
+      "ref": "espuma-viscoelastica-gel#2",
+      "action": "replace",
+      "text": "A Ortobom declara que a espuma não absorve calor e mantém a temperatura agradável durante toda a noite. Em outro documento, a mesma marca informa que uma capa não retém calor, proporcionando sensação fresca.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_1bace378211f",
+        "clm_228b498dfe13",
+        "clm_662d4822ada2",
+        "clm_27b07fb3fc2e"
+      ]
+    },
+    {
+      "ref": "latex-ventilacao#0",
+      "action": "replace",
+      "text": "No Travesseiro Natural Látex da Duoflex, o fabricante informa que o material \"mantém a ventilação interna, ajudando a dissipar o calor\" e declara o modelo hipoalergênico; o Inmetro não avalia essa propriedade.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_040d170f6500"
+      ]
+    },
+    {
+      "ref": "fibra-siliconizada#0",
+      "action": "replace",
+      "text": "Nos travesseiros de fibra siliconizada consultados, a Ortobom descreve a fibra siliconizada 100% poliéster como proporcionando \"alta maciez\" e \"conforto\", e declara a propriedade antialérgica. O Inmetro não avalia essa propriedade. O trecho não menciona ventilação do enchimento.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_1f913a20798b"
+      ]
+    },
+    {
+      "ref": "capa-ventilacao#0",
+      "action": "replace",
+      "text": "Segundo a Castor, a capa do Visco Soft, feita com fibras naturais de bambu, ajuda na ventilação, regula a umidade e oferece uma sensação mais fresca ao toque.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_02d358ac6c72"
+      ]
+    },
+    {
+      "ref": "firmeza-ventilacao-junto#0",
+      "action": "replace",
+      "text": "Na Probel, o Probel Zone é descrito com nível de firmeza \"Firme\" e complementado pela sensação de frescor do gel regulador de temperatura. O Plenitude Visco Gel também é descrito com espuma viscoelástica D40, suporte firme e gel regulador de temperatura.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_4b9a96cc9f75",
+        "clm_0ac826b0739a",
+        "clm_588fb7d029ba",
+        "clm_3ac873e29869"
+      ]
+    },
+    {
+      "ref": "firmeza-ventilacao-junto#1",
+      "action": "replace",
+      "text": "No Travesseiro Nasa Paz da Probel, o nível de firmeza é \"Firme\" e a capa oferece \"toque fresco\", segundo a ficha do produto.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_3a51338889be",
+        "clm_c0827a28b975"
+      ]
+    },
+    {
+      "ref": "lavar-secar-etiqueta#3",
+      "action": "replace",
+      "text": "No Conforto Regulável da Ortobom, as instruções de cuidado indicadas informam: lavagem a no máximo 40 °C em processo suave, sem alvejamento, secagem em tambor a no máximo 60 °C, sem passadoria e sem limpeza a seco.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_31be19f1a8d6"
+      ]
+    },
+    {
+      "ref": "lavar-secar-etiqueta#4",
+      "action": "replace",
+      "text": "Confira as instruções do seu travesseiro antes de lavar: no Viscopur da Ortobom, a lavagem é proibida e é permitida limpeza profissional a úmido muito suave. No Anatomic Visco da mesma marca, a lavagem é permitida até 40 °C.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_1e349a2ab65b",
+        "clm_0e61133bf32b"
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Látex",
+          "claim_ids": []
+        },
+        {
+          "text": "Segundo a Duoflex, mantém ventilação interna e ajuda a dissipar o calor; segundo a Castor, circulação ativa em toda a composição",
+          "claim_ids": [
+            "clm_040d170f6500",
+            "clm_3eb43af13801"
+          ]
+        },
+        {
+          "text": "Se a ficha menciona 'ventilação interna' ou 'circulação de ar'",
+          "claim_ids": []
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Capa de fibras naturais",
+          "claim_ids": []
+        },
+        {
+          "text": "Segundo a Castor, bambu ajuda na ventilação e oferece toque mais fresco; segundo a Ortobom, algodão Percal oferece toque fresco",
+          "claim_ids": [
+            "clm_02d358ac6c72",
+            "clm_7370485c5807"
+          ]
+        },
+        {
+          "text": "Se a ficha menciona 'bambu' ou 'algodão Percal'",
+          "claim_ids": []
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "replace",
+      "text": "Se você quer priorizar a dissipação ativa do calor, escolha um modelo cuja ficha informe gel regulador de temperatura ou tecnologia de controle térmico, como o Probel Zone ou o Probel Plenitude Visco Gel, segundo a Probel.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_33d0a06be3a2",
+        "clm_3ac873e29869"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Travesseiro para o calor: como escolher",
+    "description": "Escolha entre espuma viscoelástica com gel, fibra siliconizada ou látex conforme a ventilação declarada pelo fabricante.",
+    "verdict": {
+      "text": "O Probel Zone e o Plenitude Visco Gel têm gel regulador de temperatura que, segundo a Probel, dissipa o calor ativamente; o Duoflex Natural Látex e o Gold Star Látex da Castor mantêm ventilação interna; capas de bambu (Castor Visco Soft) ou algodão Percal (Ortobom King Premium) oferecem toque mais fresco ao toque, segundo as páginas dos fabricantes. Confira as instruções de cuidado do seu modelo antes de lavar em casa.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_33d0a06be3a2",
+        "clm_3ac873e29869",
+        "clm_040d170f6500",
+        "clm_3eb43af13801",
+        "clm_02d358ac6c72",
+        "clm_7370485c5807",
+        "clm_0e61133bf32b",
+        "clm_1e349a2ab65b"
+      ]
+    },
+    "sections": [
+      {
+        "id": "espuma-viscoelastica-gel",
+        "heading": "Espuma viscoelástica com gel: como o fabricante declara o 'toque fresco'",
+        "blocks": [
+          {
+            "text": "Segundo a Probel, o gel integrado trabalha para dissipar o calor e manter uma sensação de frescor contínuo durante toda a noite.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_33d0a06be3a2"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Na Castor, o Viscoelastic Visco Soft Hot & Cold usa a tecnologia Temperature Control – Hot & Cold com partículas de gel DOW que 'regulam continuamente a temperatura do corpo': quando a pele aquece, o calor é absorvido; quando esfria, o calor é liberado.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_f868c78c9e6f"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Ortobom declara que a espuma não absorve calor e mantém a temperatura agradável durante toda a noite. Em outro documento, a mesma marca informa que uma capa não retém calor, proporcionando sensação fresca.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1bace378211f",
+              "clm_228b498dfe13",
+              "clm_662d4822ada2",
+              "clm_27b07fb3fc2e"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "latex-ventilacao",
+        "heading": "Látex: o que o fabricante informa sobre circulação de ar",
+        "blocks": [
+          {
+            "text": "No Travesseiro Natural Látex da Duoflex, o fabricante informa que o material \"mantém a ventilação interna, ajudando a dissipar o calor\" e declara o modelo hipoalergênico; o Inmetro não avalia essa propriedade.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_040d170f6500"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No Gold Star Látex da Castor, o fabricante declara que o travesseiro 'possui uma circulação de ar ativa em toda a sua composição, o que garante que o material se mantenha arejado constantemente, especialmente durante o uso'.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3eb43af13801"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "fibra-siliconizada",
+        "heading": "Fibra siliconizada: características de ventilação",
+        "blocks": [
+          {
+            "text": "Nos travesseiros de fibra siliconizada consultados, a Ortobom descreve a fibra siliconizada 100% poliéster como proporcionando \"alta maciez\" e \"conforto\", e declara a propriedade antialérgica. O Inmetro não avalia essa propriedade. O trecho não menciona ventilação do enchimento.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1f913a20798b"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "capa-ventilacao",
+        "heading": "Capa: como o toque fresco aparece na ficha",
+        "blocks": [
+          {
+            "text": "Segundo a Castor, a capa do Visco Soft, feita com fibras naturais de bambu, ajuda na ventilação, regula a umidade e oferece uma sensação mais fresca ao toque.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_02d358ac6c72"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No King Premium da Ortobom, a capa em 'tecido Percal 200 Fios 100% algodão' oferece 'suavidade e frescura em cada toque'. No Viscopur da mesma marca, o 'tecido não absorve calor, proporcionando uma sensação agradável e fresca durante toda a noite'.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_7370485c5807",
+              "clm_d3581c30993a"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Na Probel, o Travesseiro Nasa Paz de espuma viscoelástica tem uma 'Camada Protetora: Malha suave e respirável com toque fresco'.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_c0827a28b975"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "firmeza-ventilacao-junto",
+        "heading": "Firmeza e ventilação: como aparecem juntas na ficha",
+        "blocks": [
+          {
+            "text": "Na Probel, o Probel Zone é descrito com nível de firmeza \"Firme\" e complementado pela sensação de frescor do gel regulador de temperatura. O Plenitude Visco Gel também é descrito com espuma viscoelástica D40, suporte firme e gel regulador de temperatura, segundo a Probel.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_4b9a96cc9f75",
+              "clm_0ac826b0739a",
+              "clm_588fb7d029ba",
+              "clm_3ac873e29869"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No Travesseiro Nasa Paz da Probel, o nível de firmeza é \"Firme\" e a capa oferece \"toque fresco\", segundo a ficha do produto.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3a51338889be",
+              "clm_c0827a28b975"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Na Ortobom, o King Premium com nível de conforto 'Médio' traz a capa de Percal que oferece 'frescura', enquanto o Viscopur com nível 'Firme' tem a capa que 'não absorve calor'.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0b863a35393c",
+              "clm_7370485c5807",
+              "clm_b04af1bd8c2d",
+              "clm_d3581c30993a"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "lavar-secar-etiqueta",
+        "heading": "Lavar e secar: o que a etiqueta de conservação do Inmetro informa",
+        "blocks": [
+          {
+            "text": "A etiqueta têxtil do travesseiro deve informar pelo menos os cinco principais cuidados de conservação conforme a norma NM-ISO 3758:2013: lavagem, alvejamento, secagem, passadoria e limpeza profissional a seco.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1ed51f1b07b3",
+              "clm_28e1007029ee",
+              "clm_d4deb5834cee"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No Anatomic Visco da Ortobom, a etiqueta informa: lavagem permitida até 40°C, sem alvejamento, secagem em tambor até 60°C, sem passadoria, sem limpeza a seco.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0e61133bf32b"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No Viscopur da Ortobom, a etiqueta proíbe lavagem e alvejamento, permite secagem na horizontal à sombra, proíbe passadoria e permite limpeza profissional muito suave a úmido.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1e349a2ab65b",
+              "clm_23b4ce77fb76",
+              "clm_29be3027542c"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No Conforto Regulável da Ortobom, as instruções de cuidado indicadas informam: lavagem a no máximo 40 °C em processo suave, sem alvejamento, secagem em tambor a no máximo 60 °C, sem passadoria e sem limpeza a seco.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_31be19f1a8d6"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Confira as instruções do seu travesseiro antes de lavar: no Viscopur da Ortobom, a lavagem é proibida e é permitida limpeza profissional a úmido muito suave. No Anatomic Visco da mesma marca, a lavagem é permitida até 40 °C, segundo a Ortobom.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1e349a2ab65b",
+              "clm_0e61133bf32b"
+            ],
+            "kind": "callout",
+            "tone": "info"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Características de ventilação por tipo de núcleo",
+            "columns": [
+              "Material do núcleo",
+              "Característica declarada pelo fabricante",
+              "O que confira na ficha"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Espuma viscoelástica com gel",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Probel, gel regulador de temperatura dissipa calor ativamente; manutenção de sensação de frescor contínuo",
+                    "claim_ids": [
+                      "clm_33d0a06be3a2",
+                      "clm_3ac873e29869",
+                      "clm_0ac826b0739a"
+                    ]
+                  },
+                  {
+                    "text": "Se a ficha menciona 'gel regulador de temperatura', 'dissipação de calor' ou 'sensação de frescor contínuo'",
+                    "claim_ids": []
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Látex",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Duoflex, mantém ventilação interna e ajuda a dissipar o calor; segundo a Castor, circulação ativa em toda a composição",
+                    "claim_ids": [
+                      "clm_040d170f6500",
+                      "clm_3eb43af13801"
+                    ]
+                  },
+                  {
+                    "text": "Se a ficha menciona 'ventilação interna' ou 'circulação de ar'",
+                    "claim_ids": []
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Capa de fibras naturais",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Castor, bambu ajuda na ventilação e oferece toque mais fresco; segundo a Ortobom, algodão Percal oferece toque fresco",
+                    "claim_ids": [
+                      "clm_02d358ac6c72",
+                      "clm_7370485c5807"
+                    ]
+                  },
+                  {
+                    "text": "Se a ficha menciona 'bambu' ou 'algodão Percal'",
+                    "claim_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Se você quer priorizar a dissipação ativa do calor, escolha um modelo cuja ficha informe gel regulador de temperatura ou tecnologia de controle térmico, como no Probel Zone ou Probel Plenitude Visco Gel.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_33d0a06be3a2",
+              "clm_3ac873e29869",
+              "clm_f868c78c9e6f"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se o seu critério é ter uma superfície mais fresca ao toque, confira a capa: escolha modelos cuja ficha mencione bambu, algodão Percal ou tecido que não absorva calor, segundo a Castor e a Ortobom.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_02d358ac6c72",
+              "clm_7370485c5807",
+              "clm_d3581c30993a"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você pretende lavar o travesseiro em casa, escolha um modelo cuja etiqueta permita lavagem e confira também as regras de secagem, segundo a Ortobom. O Anatomic Visco da Ortobom permite lavagem até 40°C, enquanto o Viscopur da mesma marca não deve ser lavado.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0e61133bf32b",
+              "clm_1e349a2ab65b",
+              "clm_1ed51f1b07b3"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "MISATTRIBUTED. As afirmações sobre dissipar calor, manter o enchimento arejado e oferecer toque fresco são declarações dos fabricantes, mas o bloco as apresenta como fatos gerais, sem atribuí-las às marcas. Além disso, “confira sempre” generaliza a partir de instruções de cuidado de apenas alguns modelos citados. Versão sustentável: O Probel Zone e o Plenitude Visco Gel são descritos como modelos cujo gel dissipa ou ajuda a controlar o calor; o Duoflex Natural Látex e o modelo da Castor citado são descritos como ventilados; e as capas dos modelos mencionados são descritas como mais frescas ao toque, segundo as páginas dos fabricantes. Verifique a instrução de cuidado do modelo antes de lavá-lo em casa."
+    },
+    {
+      "ref": "espuma-viscoelastica-gel#0",
+      "msg": "OVERSTATED. Os trechos sustentam a declaração da Probel sobre o gel dissipar calor e manter sensação de frescor, mas não dizem que o fabricante usa “dois termos principais” nem apresentam uma caracterização geral da ventilação. Versão sustentável: Segundo a Probel, o gel integrado trabalha para dissipar o calor e manter uma sensação de frescor contínuo durante toda a noite."
+    },
+    {
+      "ref": "espuma-viscoelastica-gel#2",
+      "msg": "MISATTRIBUTED. O trecho sobre a espuma é de uma página de produto da Ortobom, enquanto o trecho sobre a capa vem de outro documento e não mostra que se refere ao mesmo travesseiro. O bloco combina as duas afirmações como se fossem propriedades do mesmo produto. Além disso, “contribuindo para a sensação de frescor” é uma consequência não declarada literalmente. Versão sustentável: A Ortobom declara, em uma página de produto, que a espuma não absorve calor e mantém a temperatura agradável durante toda a noite. Em outro documento, declara que uma capa não retém calor."
+    },
+    {
+      "ref": "latex-ventilacao#0",
+      "msg": "SAFETY_CLAIM. O bloco atribui ao fabricante a propriedade “hipoalergênica”, mas não informa que o Inmetro não avalia essa propriedade, como exige a regra do site. A afirmação sobre ventilação e dissipação de calor está sustentada pelo trecho. Versão sustentável: No Travesseiro Natural Látex da Duoflex, o fabricante informa que o material “mantém a ventilação interna, ajudando a dissipar o calor” e declara o modelo hipoalergênico; o Inmetro não avalia essa propriedade."
+    },
+    {
+      "ref": "fibra-siliconizada#0",
+      "msg": "SAFETY_CLAIM. O bloco reproduz a alegação de que a fibra é “antialérgica” sem acrescentar que o Inmetro não avalia essa propriedade, como exige a regra do site. Além disso, a afirmação sobre “travesseiros” e “furos de circulação de ar no núcleo” é mais ampla que o único trecho citado, que trata de um produto e apenas não menciona ventilação. Versão sustentável: No trecho citado, a Ortobom descreve a fibra siliconizada 100% poliéster como proporcionando “alta maciez”, “antialérgico” e “conforto exclusivo”; o trecho não menciona ventilação do enchimento. A Ortobom declara essa propriedade como antialérgica, mas o Inmetro não avalia essa propriedade."
+    },
+    {
+      "ref": "capa-ventilacao#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam que a capa merece destaque e ajuda na ventilação, mas não dizem que ela é separada do núcleo. Também não afirmam explicitamente que é uma característica importante de ventilação. Versão sustentável: Segundo a Castor, a capa do Visco Soft, feita com fibras naturais de bambu, ajuda na ventilação, regula a umidade e oferece uma sensação mais fresca ao toque."
+    },
+    {
+      "ref": "firmeza-ventilacao-junto#0",
+      "msg": "UNSUPPORTED. Os trechos citados não dizem que o Probel Zone tem espuma viscoelástica D40; essa composição só aparece no trecho do Plenitude Visco Gel. Versão sustentável: Na Probel, o Probel Zone é descrito com nível de firmeza “Firme” e sensação de frescor do gel regulador de temperatura; o Plenitude Visco Gel é descrito com espuma viscoelástica D40 e suporte firme."
+    },
+    {
+      "ref": "firmeza-ventilacao-junto#1",
+      "msg": "SAFETY_CLAIM. “Alinhamento vertebral ideal” é uma alegação relacionada à postura/coluna, que não pode ser reproduzida pelo site, mesmo sendo atribuída à Probel. Versão sustentável: No Travesseiro Nasa Paz da Probel, o nível de firmeza é “Firme”, e a fabricante descreve distribuição uniforme do peso e capa com toque fresco."
+    },
+    {
+      "ref": "lavar-secar-etiqueta#3",
+      "msg": "MISATTRIBUTED. O trecho citado informa instruções de cuidado na página do produto, mas não diz que essas informações estão em uma etiqueta. Versão sustentável: No Conforto Regulável da Ortobom, as instruções de cuidado informam lavagem a no máximo 40 °C em processo suave, sem alvejamento, secagem em tambor a no máximo 60 °C, sem passadoria e sem limpeza a seco."
+    },
+    {
+      "ref": "lavar-secar-etiqueta#4",
+      "msg": "OVERSTATED. Os trechos sustentam que o Viscopur não pode ser lavado e permite limpeza profissional a úmido muito suave, mas não dizem que ele é de espuma viscoelástica, que a limpeza profissional é a única alternativa nem que a proibição se refere especificamente a lavar em casa. Versão sustentável: Confira as instruções do seu travesseiro antes de lavar: no Viscopur da Ortobom, a lavagem é proibida e é permitida limpeza profissional a úmido muito suave; no Anatomic Visco, a lavagem é permitida até 40 °C."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "UNSUPPORTED. O trecho da Duoflex fala em ventilação interna, mas não em circulação de ar ativa em toda a composição nem em manutenção constante do arejamento. Além disso, os trechos não sustentam a instrução para não confundir essas expressões com 'fresco' ou 'toque fresco'. Versão sustentável: Para látex, confira se a ficha declara ventilação interna ou circulação de ar. A Castor afirma, em um produto, circulação ativa em toda a composição e arejamento constante; a Duoflex afirma que o Natural Látex mantém a ventilação interna."
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "msg": "UNSUPPORTED. Os trechos sustentam que o bambu ajuda na ventilação e oferece toque mais fresco, e que o Percal 200 fios de algodão oferece frescor ao toque. Nenhum trecho citado sustenta o critério adicional 'não absorve calor'. Versão sustentável: O que conferir na ficha: se a capa menciona bambu ou algodão Percal e, conforme as alegações citadas, oferece frescor ao toque."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "UNSUPPORTED. O trecho da Duoflex identifica o Natural Látex e declara ventilação interna, mas não identifica o Gold Star Látex da Castor. O trecho da Castor declara circulação ativa e arejamento constante, porém o excerto citado não informa que se trata do Gold Star Látex. A advertência sobre a palavra 'fresco' também não aparece nos trechos. Versão sustentável: Os trechos sustentam que a Duoflex declara ventilação interna no Natural Látex e que a Castor declara circulação ativa e arejamento constante em um produto. Não atribua essa última alegação ao Gold Star Látex sem um trecho que identifique o modelo."
+    }
+  ],
+  "usage": {
+    "input_tokens": 48006,
+    "output_tokens": 4075
+  }
+}

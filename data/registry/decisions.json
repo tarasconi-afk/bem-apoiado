@@ -378,16 +378,16 @@
   {
     "host": "directindustry.com",
     "confidence": 0.95,
-    "reason": "DirectIndustry é um marketplace B2B que conecta compradores com múltiplos fabricantes industriais, não é fabricante nem fonte primária autorizada para guias de compra de produtos de consumo residencial.",
-    "at": "2026-12-10T01:03:02.997Z",
+    "reason": "DirectIndustry é um marketplace B2B que agrega múltiplos fabricantes industriais, não é fabricante de produtos. Funciona como plataforma de listagem de fornecedores, não como fonte primária de um fabricante específico.",
+    "at": "2026-12-10T07:04:16.163Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "abcpcertificacao.com.br",
     "confidence": 0.92,
-    "reason": "ABCP é laboratório acreditado pela Cgcre/INMETRO (OCP nº 161) e designado pela ANATEL para testar e certificar produtos, incluindo ventiladores, conforme método publicado por órgão regulador.",
-    "at": "2026-12-10T01:03:02.997Z",
+    "reason": "Laboratório de certificação acreditado pela INMETRO (OCP nº 161) e designado pela ANATEL, que testa e certifica produtos conforme normas técnicas, incluindo ventiladores que são produtos do escopo do site.",
+    "at": "2026-12-10T07:04:16.163Z",
     "by": "motor",
     "action": "allow",
     "source_class": "independent_test",
@@ -396,16 +396,16 @@
   {
     "host": "confea.org.br",
     "confidence": 0.95,
-    "reason": "Órgão de classe profissional (conselho de engenharia e agronomia), não é regulador que cria/fiscaliza regras técnicas de produtos de sono/cama/banho/clima. Página vista é sobre ventilador pulmonar (equipamento médico), fora do escopo do sit",
-    "at": "2026-12-10T01:03:02.997Z",
+    "reason": "CONFEA é conselho profissional (ordem de engenheiros e agrônomos), não cria nem fiscaliza regras técnicas de produtos de sono, cama, banho e clima. Artigo visto é sobre ventilador pulmonar (equipamento médico), fora do escopo do site de gui",
+    "at": "2026-12-10T07:04:16.163Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "inovide.com.br",
     "confidence": 0.95,
-    "reason": "Inovide é consultoria em saúde, não fabricante, regulador ou órgão de normalização. O PDF encontrado é apenas um documento hospedado sobre norma ABNT, não indica que a empresa seja fonte primária de produtos de sono/cama/banho/clima/home of",
-    "at": "2026-12-10T01:03:02.997Z",
+    "reason": "Inovide é consultoria em saúde, não fabricante, regulador ou órgão de testes. O PDF de norma ABNT é apenas conteúdo hospedado, não origem legítima de fonte primária para guias de compra de produtos de sono/quarto.",
+    "at": "2026-12-10T07:04:16.163Z",
     "by": "motor",
     "action": "block"
   }
