@@ -1,0 +1,61 @@
+{
+  "at": "2026-12-10T13:15:24.341Z",
+  "instruction": "Reescreva a resposta curta e o Como decidir com estas regras, que as fontes já sustentam: 1) Se o ambiente tem de 20 m² a 60 m², confira o Ventisol CLI45 PRO-02, cuja fabricante indica essa faixa de cobertura 2) Se você prioriza maior vazão de ar entre os modelos citados, confira o Ventisol CLIN120 IND-02, declarado com 23.000 m³/h; para uma vazão declarada menor, há modelos como o Ventisol CLIN16, com 4.000 m³/h 3) Se você quer passar mais tempo sem reabastecer o reservatório, confira modelos com tanque maior, como o Ventisol CLIN120 IND-02, de 120 litros, ou o Britânia BCL70, de 70 litros 4)",
+  "diffs": [
+    {
+      "where": "Descrição",
+      "before": "Escolha climatizador pela metragem do ambiente, capacidade do reservatório, velocidades e nível de ruído.",
+      "after": "Escolha climatizador pelo tamanho do ambiente, vazão de ar, capacidade do reservatório e facilidade de limpeza."
+    },
+    {
+      "where": "Resposta curta",
+      "before": "A Ventisol informa que o CLI45 PRO-02 tem cobertura indicada de 20 m² a 60 m² e reservatório de 45 litros; o CLIN120 IND-02 tem capacidade de 120 litros; e o CLIN16 tem vazão de 4.000 m³/h.",
+      "after": "Escolha pelo tamanho do ambiente e pela vazão de ar que busca: para 20 m² a 60 m², o Ventisol CLI45 PRO-02 é indicado pela fabricante; se prioriza maior vazão de ar, o Ventisol CLIN120 IND-02 oferece 23.000 m³/h, enquanto modelos menores como o Ventisol CLIN16 têm 4.000 m³/h. Se quer passar mais tempo sem reabastecer o reservatório, confira modelos com tanque maior, como o Ventisol CLIN120 IND-02 com 120 litros ou o Britânia BCL70 com 70 litros."
+    },
+    {
+      "where": "Velocidades de ventilação e nível de ruído (em dB) · bloco 2",
+      "before": "Segundo a Consul, a indicação do nível de ruído pode aparecer como [dB(A)]39/33/25/19, em ordem classificada como alto, médio, baixo e mínimo.",
+      "after": "Segundo a Consul, o nível de ruído pode ser mostrado como [dB(A)]39/33/25/19, em ordem classificada como alto, médio, baixo e mínimo."
+    },
+    {
+      "where": "Ventilação do ambiente (climatizadores) · bloco 1",
+      "before": "Segundo a Elgin, o ar-condicionado portátil retira a umidade do ar e pode acumular água; para funcionar, usa uma extensão que conduz o ar quente para fora do ambiente.",
+      "after": "Segundo a Elgin, modelos de ar-condicionado portátil com reservatório precisam ser esvaziados a cada 24 a 48 horas porque há produção de umidade no processo térmico. A empresa também afirma que alguns modelos com tecnologia inteligente reutilizam a água acumulada, evitando a preocupação com seu descarte."
+    },
+    {
+      "where": "Limpeza do reservatório, troca de água e manutenção do filtro · bloco 3",
+      "before": "A Midea informa, em um de seus climatizadores, que o tanque é removível para facilitar o abastecimento e a limpeza e que a rede de filtragem é lavável.",
+      "after": "Confira as orientações de limpeza citadas pelos fabricantes. Segundo a Daikin, a frequência sugerida no manual de operação é geralmente semanal para os filtros e mensal para o condensador. A Philco orienta limpar o filtro a cada uma ou duas semanas em ambientes com muita poeira e pelo menos uma vez por mês nos demais casos. No climatizador Midea citado, o tanque é removível e a rede de filtragem é lavável, características que tornam a limpeza mais prática."
+    },
+    {
+      "where": "Como decidir · bloco 2",
+      "before": "Se seu ambiente tem entre 20 m² e 60 m², o Ventisol CLI45 PRO-02 é indicado pela fabricante para essa faixa, com 45 litros de capacidade.",
+      "after": "Se seu ambiente tem entre 20 m² e 60 m², confira o Ventisol CLI45 PRO-02, indicado pela fabricante para essa faixa de cobertura com reservatório de 45 litros."
+    },
+    {
+      "where": "Como decidir · bloco 3",
+      "before": "Se você prioriza maior vazão de ar, o Ventisol CLIN16 oferece 4.000 m³/h, segundo a fabricante.",
+      "after": "Se você prioriza vazão de ar, confira o Ventisol CLIN16, que declara 4.000 m³/h."
+    },
+    {
+      "where": "Como decidir · bloco 4",
+      "before": "Se você busca um reservatório maior, considere, segundo a Ventisol, o CLIN120 IND-02 com 120 litros, ou, segundo a Britânia, o BCL70 com 70 litros.",
+      "after": "Se você prioriza a capacidade do reservatório, confira o Ventisol CLIN120 IND-02, com 120 litros, ou o Britânia BCL70, com 70 litros."
+    },
+    {
+      "where": "Como decidir · bloco 5",
+      "before": "Se a facilidade de limpeza é prioridade, confira se o modelo tem tanque removível e rede de filtragem lavável, como o climatizador Midea citado pela fabricante.",
+      "after": "Se a facilidade de limpeza é prioridade, confira o climatizador Midea citado: a fabricante informa tanque removível de fácil abastecimento e limpeza e rede de filtragem lavável."
+    },
+    {
+      "where": "Metragem do ambiente e vazão de ar · bloco 1",
+      "before": "No climatizador Ventisol CLI45 PRO-02, a fabricante indica cobertura para ambientes de 20 m² a 60 m².",
+      "after": "(removido)"
+    },
+    {
+      "where": "Como decidir · bloco 6",
+      "before": "Antes de comprar, consulte a documentação do modelo escolhido para verificar o nível de ruído em dB, as orientações de saída de ar e a frequência recomendada para limpeza do filtro.",
+      "after": "(removido)"
+    }
+  ]
+}

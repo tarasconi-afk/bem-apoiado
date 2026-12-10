@@ -1,0 +1,210 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam a cobertura de 20 m² a 60 m² do CLI45 PRO-02, seu reservatório de 45 litros, a capacidade de 120 litros do CLIN120 e a vazão de 4.000 m³/h do CLIN16. Porém, não citam a vazão de 7.000 m³/h do CLI45, a vazão de 23.000 m³/h do CLIN120, a capacidade de 16 litros do CLIN16, nem as recomendações sobre ruído, ventilação e frequência de limpeza.",
+      "fix": "A Ventisol informa que o CLI45 PRO-02 tem cobertura indicada de 20 m² a 60 m² e reservatório de 45 litros; o CLIN120 IND-02 tem capacidade de 120 litros; e o CLIN16 tem vazão de 4.000 m³/h. Consulte as fichas técnicas para outras especificações."
+    },
+    {
+      "ref": "metragem-e-vazao#0",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "Embora a base seja framing, o bloco afirma fatos sobre climatizadores e sobre as fichas técnicas, mas não há trechos citados que os sustentem.",
+      "fix": "A seguir, veja informações sobre metragem e vazão conforme as fontes citadas."
+    },
+    {
+      "ref": "metragem-e-vazao#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado sustenta apenas que a Ventisol indica cobertura de 20 m² a 60 m² para o modelo CLI45 PRO-02. Não sustenta que a vazão seja declarada em m³/h nem que a ficha traga valores que variam conforme o modelo.",
+      "fix": "No climatizador Ventisol CLI45 PRO-02, a fabricante indica cobertura para ambientes de 20 m² a 60 m²."
+    },
+    {
+      "ref": "reservatorio-autonomia#0",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "O bloco, embora baseado em framing, afirma fatos sobre a ficha técnica, a capacidade do reservatório e a autonomia sem citar qualquer evidência.",
+      "fix": "A seguir, veja informações sobre reservatórios e autonomia conforme as fontes citadas."
+    },
+    {
+      "ref": "reservatorio-autonomia#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que há modelos cujo reservatório precisa ser esvaziado em 24 a 48 horas e modelos que reutilizam a água acumulada, mas não dizem que a ficha técnica deve informar qual regra se aplica nem que ela indique um sistema inteligente de reuso.",
+      "fix": "Segundo a Elgin, há modelos cujo reservatório precisa ser esvaziado em 24 a 48 horas e modelos com tecnologia que reutiliza a água acumulada."
+    },
+    {
+      "ref": "velocidades-ruido#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que os modelos citados têm três velocidades, mas não sustentam que isso ocorra na maioria dos climatizadores nem que o nível de ruído seja informado em decibéis para cada velocidade quando disponível.",
+      "fix": "Ventisol, Philco e Cadence informam três velocidades de ventilação em seus respectivos produtos ou catálogos. Os trechos citados não permitem concluir como o ruído é informado."
+    },
+    {
+      "ref": "velocidades-ruido#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho da Consul sustenta o formato [dB(A)]39/33/25/19 e a classificação, em ordem, como alto, médio, baixo e mínimo. Ele não afirma que fabricantes, de modo geral, declaram níveis em diferentes velocidades.",
+      "fix": "Segundo a Consul, a indicação pode aparecer como [dB(A)]39/33/25/19, em ordem classificada como alto, médio, baixo e mínimo."
+    },
+    {
+      "ref": "velocidades-ruido#2",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos informam apenas que os produtos têm baixo nível de ruído. Não demonstram que as fichas informam apenas isso, que não apresentam valores em decibéis ou que trazem valores numéricos para cada velocidade.",
+      "fix": "Philco e Midea descrevem os produtos citados como tendo baixo nível de ruído. Para saber se há valores numéricos, é preciso consultar a ficha ou o manual do modelo."
+    },
+    {
+      "ref": "ventilacao-ambiente-umidade#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos citados sustentam apenas que, segundo a Elgin, o ar-condicionado portátil retira umidade e pode acumular água, além de exigir uma extensão para conduzir o ar quente para fora. Eles não dizem que o climatizador evaporativo refresca o ar por evaporação, aumenta a umidade, é diferente do ar-condicionado nesse sentido, nem que o manual deve informar sobre manter janelas ou portas abertas. Portanto, essas afirmações são atribuídas à Elgin sem apoio nos trechos.",
+      "fix": "Segundo a Elgin, o ar-condicionado portátil retira a umidade do ar e pode acumular água; para funcionar, ele usa uma extensão que conduz o ar quente para fora do ambiente."
+    },
+    {
+      "ref": "ventilacao-ambiente-umidade#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho sustenta que o ar-condicionado portátil retira a umidade e pode acumular água, mas não menciona climatizador evaporativo, adição de umidade, distinção entre os aparelhos nem a necessidade de consultar o manual sobre ventilação.",
+      "fix": "A Elgin informa que o ar-condicionado portátil retira a umidade do ar a ponto de acumular água."
+    },
+    {
+      "ref": "manutencao-limpeza#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos citados são de um guia da Philco e não mostram uma ficha técnica nem um manual. A frequência está sustentada, mas a atribuição a esses dois tipos de documento não está.",
+      "fix": "A Philco informa, em seu guia, que o filtro deve ser limpo a cada uma ou duas semanas em ambientes com muita poeira e pelo menos uma vez por mês nos demais casos."
+    },
+    {
+      "ref": "manutencao-limpeza#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao-limpeza#2",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos mostram apenas um modelo da Midea, não que algumas marcas ofereçam modelos com tanque removível. Também não dizem expressamente que uma rede de filtragem lavável simplifica a manutenção.",
+      "fix": "A Midea informa, em um de seus climatizadores, que o tanque é removível para facilitar o abastecimento e a limpeza e que a rede de filtragem é lavável. Confira essas características na ficha do modelo."
+    },
+    {
+      "ref": "manutencao-limpeza#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r4",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado do CLIN120 informa apenas capacidade de 120 litros; não informa vazão de 23.000 m³/h nem permite concluir que ele tem a maior vazão entre os modelos citados. Apenas a vazão de 4.000 m³/h do CLIN16 está explicitamente sustentada.",
+      "fix": "O CLIN16 oferece vazão de 4.000 m³/h, segundo a Ventisol; para o CLIN120, o trecho citado informa capacidade de 120 litros."
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "MISATTRIBUTED",
+      "problem": "As capacidades de 120 litros e 70 litros vêm de trechos de fabricantes, mas o bloco as apresenta como fatos sem atribuí-las à Ventisol e à Britânia. Além disso, os trechos não informam diretamente quanto tempo cada tanque permite operar sem reabastecimento.",
+      "fix": "Se você busca um reservatório maior, considere, segundo a Ventisol, o CLIN120 IND-02, com 120 litros, ou, segundo a Britânia, o BCL70, com 70 litros."
+    },
+    {
+      "ref": "como-decidir#4",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#5",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam verificar níveis de ruído, orientações de saída de ar e frequência de limpeza do filtro em exemplos específicos, mas não sustentam generalizar que todo modelo terá nível em decibéis para cada velocidade, necessidade de ventilação do ambiente ou frequência de limpeza de filtros ou placas evaporativas. As placas evaporativas também não aparecem nos trechos.",
+      "fix": "Antes de comprar, consulte a documentação do modelo escolhido para verificar o nível de ruído em dB, as orientações de saída de ar e a frequência recomendada para limpeza do filtro."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "UNSUPPORTED. Os trechos sustentam a cobertura de 20 m² a 60 m² do CLI45 PRO-02, seu reservatório de 45 litros, a capacidade de 120 litros do CLIN120 e a vazão de 4.000 m³/h do CLIN16. Porém, não citam a vazão de 7.000 m³/h do CLI45, a vazão de 23.000 m³/h do CLIN120, a capacidade de 16 litros do CLIN16, nem as recomendações sobre ruído, ventilação e frequência de limpeza. Versão sustentável: A Ventisol informa que o CLI45 PRO-02 tem cobertura indicada de 20 m² a 60 m² e reservatório de 45 litros; o CLIN120 IND-02 tem capacidade de 120 litros; e o CLIN16 tem vazão de 4.000 m³/h. Consulte as fichas técnicas para outras especificações."
+    },
+    {
+      "ref": "metragem-e-vazao#0",
+      "msg": "FACT_IN_FRAMING. Embora a base seja framing, o bloco afirma fatos sobre climatizadores e sobre as fichas técnicas, mas não há trechos citados que os sustentem. Versão sustentável: A seguir, veja informações sobre metragem e vazão conforme as fontes citadas."
+    },
+    {
+      "ref": "metragem-e-vazao#1",
+      "msg": "UNSUPPORTED. O trecho citado sustenta apenas que a Ventisol indica cobertura de 20 m² a 60 m² para o modelo CLI45 PRO-02. Não sustenta que a vazão seja declarada em m³/h nem que a ficha traga valores que variam conforme o modelo. Versão sustentável: No climatizador Ventisol CLI45 PRO-02, a fabricante indica cobertura para ambientes de 20 m² a 60 m²."
+    },
+    {
+      "ref": "reservatorio-autonomia#0",
+      "msg": "FACT_IN_FRAMING. O bloco, embora baseado em framing, afirma fatos sobre a ficha técnica, a capacidade do reservatório e a autonomia sem citar qualquer evidência. Versão sustentável: A seguir, veja informações sobre reservatórios e autonomia conforme as fontes citadas."
+    },
+    {
+      "ref": "reservatorio-autonomia#1",
+      "msg": "UNSUPPORTED. Os trechos sustentam que há modelos cujo reservatório precisa ser esvaziado em 24 a 48 horas e modelos que reutilizam a água acumulada, mas não dizem que a ficha técnica deve informar qual regra se aplica nem que ela indique um sistema inteligente de reuso. Versão sustentável: Segundo a Elgin, há modelos cujo reservatório precisa ser esvaziado em 24 a 48 horas e modelos com tecnologia que reutiliza a água acumulada."
+    },
+    {
+      "ref": "velocidades-ruido#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam que os modelos citados têm três velocidades, mas não sustentam que isso ocorra na maioria dos climatizadores nem que o nível de ruído seja informado em decibéis para cada velocidade quando disponível. Versão sustentável: Ventisol, Philco e Cadence informam três velocidades de ventilação em seus respectivos produtos ou catálogos. Os trechos citados não permitem concluir como o ruído é informado."
+    },
+    {
+      "ref": "velocidades-ruido#1",
+      "msg": "OVERSTATED. O trecho da Consul sustenta o formato [dB(A)]39/33/25/19 e a classificação, em ordem, como alto, médio, baixo e mínimo. Ele não afirma que fabricantes, de modo geral, declaram níveis em diferentes velocidades. Versão sustentável: Segundo a Consul, a indicação pode aparecer como [dB(A)]39/33/25/19, em ordem classificada como alto, médio, baixo e mínimo."
+    },
+    {
+      "ref": "velocidades-ruido#2",
+      "msg": "OVERSTATED. Os trechos informam apenas que os produtos têm baixo nível de ruído. Não demonstram que as fichas informam apenas isso, que não apresentam valores em decibéis ou que trazem valores numéricos para cada velocidade. Versão sustentável: Philco e Midea descrevem os produtos citados como tendo baixo nível de ruído. Para saber se há valores numéricos, é preciso consultar a ficha ou o manual do modelo."
+    },
+    {
+      "ref": "ventilacao-ambiente-umidade#0",
+      "msg": "MISATTRIBUTED. Os trechos citados sustentam apenas que, segundo a Elgin, o ar-condicionado portátil retira umidade e pode acumular água, além de exigir uma extensão para conduzir o ar quente para fora. Eles não dizem que o climatizador evaporativo refresca o ar por evaporação, aumenta a umidade, é diferente do ar-condicionado nesse sentido, nem que o manual deve informar sobre manter janelas ou portas abertas. Portanto, essas afirmações são atribuídas à Elgin sem apoio nos trechos. Versão sustentável: Segundo a Elgin, o ar-condicionado portátil retira a umidade do ar e pode acumular água; para funcionar, ele usa uma extensão que conduz o ar quente para fora do ambiente."
+    },
+    {
+      "ref": "ventilacao-ambiente-umidade#1",
+      "msg": "UNSUPPORTED. O trecho sustenta que o ar-condicionado portátil retira a umidade e pode acumular água, mas não menciona climatizador evaporativo, adição de umidade, distinção entre os aparelhos nem a necessidade de consultar o manual sobre ventilação. Versão sustentável: A Elgin informa que o ar-condicionado portátil retira a umidade do ar a ponto de acumular água."
+    },
+    {
+      "ref": "manutencao-limpeza#0",
+      "msg": "MISATTRIBUTED. Os trechos citados são de um guia da Philco e não mostram uma ficha técnica nem um manual. A frequência está sustentada, mas a atribuição a esses dois tipos de documento não está. Versão sustentável: A Philco informa, em seu guia, que o filtro deve ser limpo a cada uma ou duas semanas em ambientes com muita poeira e pelo menos uma vez por mês nos demais casos."
+    },
+    {
+      "ref": "manutencao-limpeza#2",
+      "msg": "OVERSTATED. Os trechos mostram apenas um modelo da Midea, não que algumas marcas ofereçam modelos com tanque removível. Também não dizem expressamente que uma rede de filtragem lavável simplifica a manutenção. Versão sustentável: A Midea informa, em um de seus climatizadores, que o tanque é removível para facilitar o abastecimento e a limpeza e que a rede de filtragem é lavável. Confira essas características na ficha do modelo."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "UNSUPPORTED. O trecho citado do CLIN120 informa apenas capacidade de 120 litros; não informa vazão de 23.000 m³/h nem permite concluir que ele tem a maior vazão entre os modelos citados. Apenas a vazão de 4.000 m³/h do CLIN16 está explicitamente sustentada. Versão sustentável: O CLIN16 oferece vazão de 4.000 m³/h, segundo a Ventisol; para o CLIN120, o trecho citado informa capacidade de 120 litros."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "MISATTRIBUTED. As capacidades de 120 litros e 70 litros vêm de trechos de fabricantes, mas o bloco as apresenta como fatos sem atribuí-las à Ventisol e à Britânia. Além disso, os trechos não informam diretamente quanto tempo cada tanque permite operar sem reabastecimento. Versão sustentável: Se você busca um reservatório maior, considere, segundo a Ventisol, o CLIN120 IND-02, com 120 litros, ou, segundo a Britânia, o BCL70, com 70 litros."
+    },
+    {
+      "ref": "como-decidir#5",
+      "msg": "OVERSTATED. Os trechos sustentam verificar níveis de ruído, orientações de saída de ar e frequência de limpeza do filtro em exemplos específicos, mas não sustentam generalizar que todo modelo terá nível em decibéis para cada velocidade, necessidade de ventilação do ambiente ou frequência de limpeza de filtros ou placas evaporativas. As placas evaporativas também não aparecem nos trechos. Versão sustentável: Antes de comprar, consulte a documentação do modelo escolhido para verificar o nível de ruído em dB, as orientações de saída de ar e a frequência recomendada para limpeza do filtro."
+    }
+  ]
+}

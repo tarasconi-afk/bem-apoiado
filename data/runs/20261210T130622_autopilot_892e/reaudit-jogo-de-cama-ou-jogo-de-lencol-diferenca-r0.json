@@ -1,0 +1,101 @@
+{
+  "model": "gpt-5.6-luna",
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "composicao-e-cuidados#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "composicao-e-cuidados#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "composicao-e-cuidados#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "composicao-e-cuidados#3",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O único trecho citado é de um fabricante e informa apenas uma instrução específica de lavagem. Ele não sustenta que os cinco tipos de cuidado sejam obrigatórios, que devam aparecer nessa sequência, nem que essa seja uma exigência do Inmetro.",
+      "fix": "A Döhler informa: lavar em processo suave da máquina, com temperatura máxima de 60 °C."
+    },
+    {
+      "ref": "tamanhos-disponiveis#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "tamanhos-disponiveis#1.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "tamanhos-disponiveis#1.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "tamanhos-disponiveis#1.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "tamanhos-disponiveis#2.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "tamanhos-disponiveis#2.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-conservacao#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2.r0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho da Sultan diz que o lençol de baixo é geralmente com elástico, mas a tabela afirma de forma categórica que ele tem elástico. O exemplo da Trussardi, por sua vez, sustenta especificamente essa composição para o produto Novoli Metallo.",
+      "fix": "Tipo: Jogo de cama | Itens inclusos: Segundo a Sultan, 1 lençol de baixo geralmente com elástico, 1 lençol de cima e 2 fronhas | Exemplo: no Novoli Metallo da Trussardi (King), 1 lençol de cima, 1 lençol de baixo com elástico e 2 fronhas."
+    },
+    {
+      "ref": "como-decidir#2.r1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos mostram dois exemplos da Döhler, um com 3 peças e outro com 2 peças, mas não dizem que a quantidade varia como regra geral nem orientam a conferir a embalagem. A afirmação sobre a quantidade pode ser apresentada apenas como comparação entre esses exemplos.",
+      "fix": "Tipo: Jogo de lençol | Itens inclusos: Nos exemplos citados da Döhler, há produtos com 2 ou 3 peças | Exemplo: no Mael da Döhler (Solteiro), 1 lençol de solteiro com elástico e 1 fronha."
+    }
+  ]
+}

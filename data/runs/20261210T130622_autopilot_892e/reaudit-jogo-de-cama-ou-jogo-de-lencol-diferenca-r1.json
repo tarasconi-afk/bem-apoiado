@@ -1,0 +1,69 @@
+{
+  "patches": [
+    {
+      "ref": "composicao-e-cuidados#3",
+      "action": "replace",
+      "text": "A Döhler informa que o jogo de lençol deve ser lavado em processo suave da máquina, com temperatura máxima de 60 °C.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_5e5684a05ad0"
+      ]
+    },
+    {
+      "ref": "como-decidir#2.r0",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Jogo de cama",
+          "claim_ids": [
+            "clm_4571b01f12ee"
+          ]
+        },
+        {
+          "text": "Segundo a Sultan, 1 lençol de baixo geralmente com elástico, 1 lençol de cima e 2 fronhas",
+          "claim_ids": [
+            "clm_4571b01f12ee"
+          ]
+        },
+        {
+          "text": "No Novoli Metallo da Trussardi (King): 1 lençol de cima, 1 lençol de baixo com elástico e 2 fronhas",
+          "claim_ids": [
+            "clm_b088124c11de"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#2.r1",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Jogo de lençol",
+          "claim_ids": [
+            "clm_44c1def4d9ff"
+          ]
+        },
+        {
+          "text": "Nos exemplos citados da Döhler, há produtos com 2 ou 3 peças",
+          "claim_ids": [
+            "clm_44c1def4d9ff",
+            "clm_6fb70e4146d3",
+            "clm_9801dcac6f57"
+          ]
+        },
+        {
+          "text": "No Mael da Döhler (Solteiro): 1 lençol de solteiro com elástico e 1 fronha",
+          "claim_ids": [
+            "clm_6fb70e4146d3"
+          ]
+        }
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": null,
+      "msg": "a última seção tem de ser \"Como decidir\", com 2 a 4 orientações condicionais (\"se você..., ...\") sustentadas pelas evidências."
+    }
+  ]
+}

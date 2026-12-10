@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "produto_como_solucao",
+      "ref": "como-decidir#2",
+      "problem": "O leitor pode entender que o CLIN16 é a escolha para quem quer maior vazão, mas o trecho só informa que esse modelo tem vazão de 4.000 m³/h e não mostra que ela é maior que a de outras opções.",
+      "fix": "Reescrever para: \"Se você busca um modelo com vazão de 4.000 m³/h, o Ventisol CLIN16 tem essa especificação, segundo a fabricante.\""
+    },
+    {
+      "check": "resposta_abre_pela_fonte",
+      "ref": "verdict",
+      "problem": "a resposta curta abre creditando a fonte (marca ou fabricante) em vez de responder a dúvida do leitor",
+      "fix": "comece pela resposta prática para quem vai comprar (o que escolher em cada caso), usando só o que os trechos sustentam; a atribuição à fonte vem depois, na mesma frase ou na seguinte"
+    }
+  ],
+  "usage": {
+    "input_tokens": 24072,
+    "output_tokens": 3864,
+    "calls": 2
+  }
+}
