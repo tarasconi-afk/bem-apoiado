@@ -1,0 +1,374 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "consumo-energia-eficiencia#0",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "9000 BTUs",
+          "claim_ids": [
+            "clm_6842578abb3f"
+          ]
+        },
+        {
+          "text": "900 W, segundo a Philco",
+          "claim_ids": [
+            "clm_6842578abb3f"
+          ]
+        },
+        {
+          "text": "396,4 kWh/ano, segundo a Midea",
+          "claim_ids": [
+            "clm_8d7268847c54"
+          ]
+        }
+      ],
+      "caption": "Consumo declarado por capacidade",
+      "columns": [
+        "Capacidade",
+        "Potência em refrigeração (W)",
+        "Consumo anual (kWh)"
+      ]
+    },
+    {
+      "ref": "consumo-energia-eficiencia#0",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "12000 BTUs",
+          "claim_ids": [
+            "clm_67c0226d398d"
+          ]
+        },
+        {
+          "text": "1100 W, segundo a Philco",
+          "claim_ids": [
+            "clm_67c0226d398d"
+          ]
+        },
+        {
+          "text": "Não informado",
+          "claim_ids": []
+        }
+      ],
+      "caption": "Consumo declarado por capacidade",
+      "columns": [
+        "Capacidade",
+        "Potência em refrigeração (W)",
+        "Consumo anual (kWh)"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Ar-condicionado para quarto: 9000 ou 12000 BTUs",
+    "description": "Compare 9000 e 12000 BTUs pela metragem do quarto, fatores como sol e pessoas, consumo de energia e exigências de instalação elétrica.",
+    "verdict": {
+      "text": "Para um quarto de 12 m² com sombra ou sol da manhã, 9000 BTUs são suficientes; com sol da tarde ou carga térmica alta, escolha 12000 BTUs, segundo a Consul e a Daikin. Quartos de 12 a 15 m² podem usar ambas as capacidades dependendo da incidência solar e outros fatores do ambiente, conforme a Consul e a Daikin.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_7aa40f664fc4",
+        "clm_9fc8a612a4f1",
+        "clm_68ce44277e60"
+      ]
+    },
+    "sections": [
+      {
+        "id": "capacidade-recomendada",
+        "heading": "Capacidade recomendada por metragem",
+        "blocks": [
+          {
+            "text": "A Daikin indica o aparelho de 9000 BTUs para ambientes de até 12 m² em média, e até 15 m² em condições normais.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5696b9b3b9da",
+              "clm_24e8f6d842e5"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Para quartos de 12 a 15 m², a Consul recomenda 9000 a 12000 BTUs com sombra ou sol da manhã, e 12000 BTUs quando há sol da tarde forte.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_9fc8a612a4f1"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Philco informa que o cálculo correto depende também de fatores como número de pessoas, eletrônicos ligados e ventilação com portas abertas, sendo recomendável considerar orientação de profissional qualificado.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_b0ae5bd609f4",
+              "clm_702967e2c6ad"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "fatores-ambiente",
+        "heading": "Fatores do ambiente que ajustam a escolha",
+        "blocks": [
+          {
+            "text": "Segundo a Consul, o cálculo de BTUs começa com 600 BTUs por metro quadrado, somando 600 BTUs para cada pessoa adicional, 600 BTUs para cada eletrônico ligado (como TV ou computador), e aumentando para 800 BTUs por m² se o ambiente recebe sol direto.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_8de1a3fcdb7a"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Midea recomenda considerar tamanho do cômodo, incidência de sol, número de pessoas e eletrônicos para determinar a capacidade necessária.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3d1ed2c95004",
+              "clm_5355737c6192"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você comprar capacidade insuficiente, o compressor fica sempre ligado, o aparelho superaquece e o gasto de energia sobe, segundo a Consul. Se comprar capacidade excessiva, o ambiente esfria rápido demais sem remover a umidade do ar, deixando a sensação úmida, segundo a Consul.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5dbdb54f7281"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "consumo-energia-eficiencia",
+        "heading": "Consumo de energia e classificação",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Consumo declarado por capacidade",
+            "columns": [
+              "Capacidade",
+              "Potência em refrigeração (W)",
+              "Consumo anual (kWh)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "9000 BTUs",
+                    "claim_ids": [
+                      "clm_6842578abb3f"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Philco, 900 W",
+                    "claim_ids": [
+                      "clm_6842578abb3f"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Midea, 396,4 kWh/ano",
+                    "claim_ids": [
+                      "clm_8d7268847c54"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Segundo a Midea, modelos com tecnologia inverter mantêm a temperatura estável e consomem menos em quem usa o aparelho várias horas ao dia, comparado aos convencionais que ligam e desligam em potência máxima.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5bb55b466e9f",
+              "clm_fa2489599422"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Os aparelhos de 9000 BTUs da Philco e Midea recebem classificação energética A do Inmetro.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_8ed3249373d3",
+              "clm_7e2409aa0593"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "instalacao-eletrica",
+        "heading": "O que verificar na instalação elétrica",
+        "blocks": [
+          {
+            "text": "Os aparelhos de 9000 e 12000 BTUs da Philco funcionam em tensão 220V.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1918c1741df0",
+              "clm_2b412564bc51"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Na Philco, o aparelho de 12000 BTUs exige disjuntor de 16 amperes.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_d741934df168"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Consulte a ficha técnica do modelo específico que pretende comprar para verificar exigências de disjuntor e tomada. A instalação elétrica deve estar de acordo com as especificações do fabricante.",
+            "basis": "framing",
+            "claim_ids": [],
+            "kind": "callout",
+            "tone": "info"
+          }
+        ]
+      },
+      {
+        "id": "funcionalidades",
+        "heading": "Funcionalidades e comportamento em uso",
+        "blocks": [
+          {
+            "text": "A Daikin declara que o aparelho de 9000 BTUs oferece resfriamento e aquecimento rápidos sem oscilações bruscas de temperatura, sendo ideal para ambientes compactos com eficiência e economia.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3b1ebb283d46"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Daikin, o compressor inverter garante conforto térmico constante, elimina variações de temperatura, reduz ruídos e economiza energia.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_ecc56204b9f4"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Daikin informa que o aparelho de 9000 BTUs opera com baixíssimo nível de ruído, sendo ideal para ambientes que exigem concentração e tranquilidade.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_c1eaf63caa8b"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Philco, os aparelhos oferecem controle de ventilação com opções alta, baixa, média e automática, e função dormir que ajusta automaticamente a melhor condição para o ambiente à noite.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0c2120063803",
+              "clm_10d1c380e4b0"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Capacidade recomendada pela Consul e Daikin conforme tamanho e incidência solar",
+            "columns": [
+              "Metragem",
+              "Sol da manhã ou sombra",
+              "Sol da tarde ou dia todo"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Até 12 m²",
+                    "claim_ids": [
+                      "clm_7aa40f664fc4"
+                    ]
+                  },
+                  {
+                    "text": "9000 BTUs",
+                    "claim_ids": [
+                      "clm_7aa40f664fc4"
+                    ]
+                  },
+                  {
+                    "text": "12000 BTUs",
+                    "claim_ids": [
+                      "clm_7aa40f664fc4"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "12 a 15 m²",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1"
+                    ]
+                  },
+                  {
+                    "text": "9000 a 12000 BTUs",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1"
+                    ]
+                  },
+                  {
+                    "text": "12000 BTUs",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Se o quarto recebe sol da tarde ou tem muitos eletrônicos ligados, número elevado de pessoas ou outras fontes de calor, opte pelos 12000 BTUs mesmo em áreas menores, segundo a Consul e a Daikin.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_234d239892eb",
+              "clm_68ce44277e60",
+              "clm_b0ae5bd609f4"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se o quarto tem sombra ou recebe apenas sol da manhã, 9000 BTUs são adequados para ambientes de até 15 m², conforme a Daikin.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_24e8f6d842e5",
+              "clm_5696b9b3b9da"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você dorme sozinho e quer economizar energia, o aparelho de 9000 BTUs consome menos, segundo a Midea e a Consul. Modelos inverter reduzem o consumo em comparação aos convencionais, segundo a Midea e a Consul.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_5bb55b466e9f",
+              "clm_5092a85c7d3f"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se o quarto é pequeno e você busca operação silenciosa, o aparelho de 9000 BTUs produz menos ruído que o de 12000 BTUs, segundo a Consul.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_43e05bc4757a"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "consumo-energia-eficiencia#0",
+      "msg": "tabela com uma linha só não compara nada: traga uma linha por opção (com o dado de cada uma) ou passe o dado para o texto."
+    }
+  ],
+  "usage": {
+    "input_tokens": 33852,
+    "output_tokens": 1193
+  }
+}
