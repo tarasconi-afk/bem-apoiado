@@ -190,12 +190,22 @@ export function setOfOwnKind(title: string, kind: string): boolean {
 }
 
 // Captura do anúncio via Tavily; falha de UM anúncio vira motivo de pulo, nunca derruba a execução.
+// 10/12/2026 (PM, do FC): a Tavily guarda a leitura RUIM de "/dp/ASIN" (vazia ou a página genérica de 1,4 KB) e a
+// devolve a cada ciclo; pela "/gp/product/ASIN" ou "?th=1&psc=1" a mesma página vem inteira.
+export const paginaGenerica = (text: string) => text.length < 3000 && /devolu[cç][aã]o em at[eé] 7 dias|alimentos e bebidas/i.test(text);
+export const urlsDoAnuncio = (asin: string) => [`https://www.amazon.com.br/dp/${asin}`, `https://www.amazon.com.br/gp/product/${asin}`, `https://www.amazon.com.br/dp/${asin}?th=1&psc=1`];
 export async function captureListing(asin: string): Promise<Source | string> {
-  try {
-    return (await snapshot({ url: `https://www.amazon.com.br/dp/${asin}`, publisher: 'Amazon.com.br', sourceClass: 'retailer_listing', via: 'tavily' })).source;
-  } catch (e) {
-    return `anúncio não capturado: ${(e as Error).message.slice(0, 80)}`;
+  let falha = '';
+  for (const url of urlsDoAnuncio(asin)) {
+    try {
+      const s = (await snapshot({ url, publisher: 'Amazon.com.br', sourceClass: 'retailer_listing', via: 'tavily' })).source;
+      if (!paginaGenerica(sourceText(s.id) ?? '')) return s;
+      falha = 'página genérica sem o anúncio';
+    } catch (e) {
+      falha = (e as Error).message.slice(0, 80);
+    }
   }
+  return `anúncio não capturado: ${falha}`;
 }
 
 // Confirma que ficha e anúncio são o mesmo modelo e cadastra o produto com as duas provas.

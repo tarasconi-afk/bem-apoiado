@@ -209,7 +209,9 @@ export const REATIVAR_DESDE = '2026-11-01';
 const reativavel = (reason = '') => reason === 'trecho do anúncio mudou' || reason === 'anúncio sem oferta disponível' || reason.startsWith('sem estoque') || reason.startsWith('prova vencida e anúncio não capturado');
 // 08/12 (tarde, do FC): só leitura CONCLUSIVA (página com a marca) gasta a tentativa; leitura falha conta em
 // "reativar-falhas:" e desiste depois de REATIVAR_MAX_FALHAS. No FC a 1ª rodada perdeu a Makita DF333DZ assim.
-const REATIVAR_MAX_FALHAS = 6;
+// 10/12: no FC, 6 falhas em 1,5 dia esgotaram a reativação durante um bloqueio. Uma tentativa a cada 20 h, até 14.
+const REATIVAR_MAX_FALHAS = 14;
+const REATIVAR_INTERVALO_H = 20;
 async function reativarAposentadosPorEngano(report: RefreshReport, tried: Record<string, string>, now: Date, runId: string, capture: Capture, idx: ReturnType<typeof buildIndex>, labels: Map<string, string>, forbidden: string[]): Promise<void> {
   if (!existsSync(RETIRED_DIR)) return;
   for (const n of readdirSync(RETIRED_DIR).filter((x) => x.endsWith('.json'))) {
@@ -219,6 +221,8 @@ async function reativarAposentadosPorEngano(report: RefreshReport, tried: Record
     if (!reativavel(r.reason) || (r.retired_at ?? '') < REATIVAR_DESDE || tried[`reativar:${r.asin}`] || falhas >= REATIVAR_MAX_FALHAS) continue;
     // Aposentado neste mesmo ciclo: acabou de ser lido; tenta no próximo.
     if ((r.retired_at ?? '') === now.toISOString()) continue;
+    const ultima = tried[`reativar-ultima:${r.asin}`];
+    if (ultima && ageDays(ultima, now) * 24 < REATIVAR_INTERVALO_H) continue;
     if (existsSync(join(PRODUCTS_DIR, `${r.asin}.json`))) continue;
     const old = idx.claims.get(r.availability_claim_id ?? '');
     if (!old) continue;
@@ -226,6 +230,8 @@ async function reativarAposentadosPorEngano(report: RefreshReport, tried: Record
     const text = typeof fresh === 'string' ? '' : (sourceText(fresh.id) ?? '');
     if (typeof fresh === 'string' || capturaSemAnuncio(text, r.brand) || tituloCortado(old.quote, text)) {
       tried[`reativar-falhas:${r.asin}`] = String(falhas + 1);
+      tried[`reativar-ultima:${r.asin}`] = now.toISOString();
+      report.kept.push({ asin: r.asin, reason: `reativação adiada: leitura do anúncio falhou (${falhas + 1}/${REATIVAR_MAX_FALHAS})` });
       continue;
     }
     tried[`reativar:${r.asin}`] = now.toISOString();

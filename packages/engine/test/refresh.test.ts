@@ -159,8 +159,20 @@ describe('título cortado, título reescrito e reativação que não gasta tenta
     unlinkSync(productFile(a));
     await refreshProducts('run_r1', { now: later }, async (asin: string) => source(asin, '#### Alimentos e Bebidas\nDevolução em até 7 dias\n' + 'política '.repeat(50)), async () => null);
     expect(existsSync(productFile(a))).toBe(false);
-    const r = await refreshProducts('run_r2', { now: new Date(later.getTime() + 3_600_000) }, async (asin: string) => source(asin, LISTING()), async () => null);
+    const cedo = await refreshProducts('run_r2a', { now: new Date(later.getTime() + 3_600_000) }, async (asin: string) => source(asin, LISTING()), async () => null);
+    expect(existsSync(productFile(a))).toBe(false);
+    expect(cedo.kept.some((k) => k.asin === a)).toBe(false);
+    const r = await refreshProducts('run_r2', { now: new Date(later.getTime() + 21 * 3_600_000) }, async (asin: string) => source(asin, LISTING()), async () => null);
     expect(existsSync(productFile(a))).toBe(true);
     expect(r.kept.some((k) => k.asin === a && /reativado/.test(k.reason))).toBe(true);
+  });
+});
+
+describe('leitura do anúncio por outra URL (10/12)', async () => {
+  const { paginaGenerica, urlsDoAnuncio } = await import('../src/stages/products.ts');
+  it('página genérica é reconhecida; há URLs alternativas do mesmo ASIN', () => {
+    expect(paginaGenerica('#### Alimentos e Bebidas\n\n##### Devolução em até 7 dias\n' + 'x'.repeat(1300))).toBe(true);
+    expect(paginaGenerica('# Colchão Emma\n' + 'x'.repeat(40000))).toBe(false);
+    expect(urlsDoAnuncio('B0X')[1]).toBe('https://www.amazon.com.br/gp/product/B0X');
   });
 });
