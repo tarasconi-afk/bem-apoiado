@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "O título promete dizer se o ar-condicionado quente e frio vale a pena, mas a página apenas informa que ele tem duas funções e orienta comparar função, tensão e eficiência, sem concluir quando essa opção compensa.",
+      "fix": "Trocar a promessa para algo que a página entrega, como: \"Como comparar ar-condicionado quente e frio e só frio pela capacidade em BTUs e pela eficiência\"."
+    }
+  ],
+  "usage": {
+    "input_tokens": 14044,
+    "output_tokens": 3467,
+    "calls": 3
+  }
+}

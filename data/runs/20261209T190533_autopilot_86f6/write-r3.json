@@ -1,0 +1,114 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "como-decidir#2",
+      "action": "replace",
+      "text": "Se a instalação elétrica do quarto não é de 220 V, confira a tensão antes de escolher. Modelos quente e frio de 18.000, 24.000 e 60.000 BTUs exigem voltagem de 220 V conforme especificações técnicas.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_27df291fae95",
+        "clm_65c17cdd3041"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Ar-condicionado quente e frio vale a pena",
+    "description": "Compare ar-condicionado quente e frio com modelo só frio pela capacidade em BTUs.",
+    "verdict": {
+      "text": "Ar-condicionados quente e frio oferecem duas funções num só aparelho, mas modelos só frio também existem no mercado, segundo a Midea. Escolha pela função que você precisa, confira se a instalação elétrica suporta 220 V e compare a classificação de eficiência na etiqueta ENCE do Inmetro antes de comprar.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_63733a46caae",
+        "clm_6c1d0322aeec",
+        "clm_27df291fae95",
+        "clm_89c289c852b0"
+      ]
+    },
+    "sections": [
+      {
+        "id": "quando-usar-quente-e-frio",
+        "heading": "Quando um modelo quente e frio faz sentido",
+        "blocks": [
+          {
+            "text": "Segundo a Daikin, um split inverter oferece resfriamento e aquecimento. Um modelo quente e frio de 9.000 BTUs existe no mercado, conforme especificado em edital público, segundo a Daikin.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3b1ebb283d46",
+              "clm_63733a46caae"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "capacidade-e-eficiencia",
+        "heading": "Capacidade em BTUs e classificação de eficiência",
+        "blocks": [
+          {
+            "text": "Os editais citados especificam aparelhos quente e frio de 18.000 e 24.000 BTUs com etiqueta ENCE do Inmetro e classificação A. Também especificam um aparelho só frio de 60.000 BTUs com classificação A.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_89c289c852b0",
+              "clm_8281fd209ea9",
+              "clm_2d6196a7bfc4",
+              "clm_e29820d5a4a0"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O consumo de energia na etiqueta ENCE é baseado nos resultados de um ciclo normalizado pelo Inmetro, de 1 hora por dia durante um mês.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5dc116944998"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "text": "Se você precisa aquecer e refrigerar o ambiente com o mesmo aparelho, um modelo quente e frio é compatível com essas duas funções, segundo a Midea. O Split Teto 60.000 BTUs da Midea é de ciclo só frio e, portanto, não oferece aquecimento.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_63733a46caae",
+              "clm_6c1d0322aeec"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se a instalação elétrica do quarto não é de 220 V, confira a tensão antes de escolher, segundo a Midea. Os modelos Midea citados são anunciados com 220 V.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_34ee5f488be8",
+              "clm_0729d8d97dea"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se a instalação elétrica do quarto não é de 220 V, confira a tensão antes de escolher. Modelos quente e frio de 18.000, 24.000 e 60.000 BTUs exigem voltagem de 220 V conforme especificações técnicas.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_27df291fae95",
+              "clm_65c17cdd3041"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "como-decidir#2",
+      "msg": "repete a condição de como-decidir#1 (\"se a instalacao eletrica do quarto e de 220 v…\"): junte os dois blocos ou diga a outra situação."
+    }
+  ],
+  "usage": {
+    "input_tokens": 12734,
+    "output_tokens": 164
+  }
+}

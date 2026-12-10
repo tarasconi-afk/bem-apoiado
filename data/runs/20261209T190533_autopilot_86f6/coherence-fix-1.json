@@ -1,0 +1,23 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Ar-condicionados quente e frio têm duas funções num só aparelho, enquanto modelos só frio resfriam apenas. Escolha pela função que você precisa, confira se a instalação elétrica suporta 220 V e compare a classificação de eficiência na etiqueta ENCE do Inmetro antes de comprar.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_63733a46caae",
+        "clm_6c1d0322aeec",
+        "clm_27df291fae95",
+        "clm_89c289c852b0"
+      ]
+    }
+  ],
+  "kept": false,
+  "audited": [
+    "verdict"
+  ],
+  "still": [
+    "verdict: MISATTRIBUTED"
+  ]
+}

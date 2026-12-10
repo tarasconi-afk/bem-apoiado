@@ -1,0 +1,216 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Há modelos quente e frio e modelos só frio no mercado. Confira se a tensão é 220 V e compare a classificação de eficiência na etiqueta ENCE do Inmetro antes de comprar. Os trechos citados mostram modelos quente e frio de 18.000 e 24.000 BTUs com classificação A.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_89c289c852b0",
+        "clm_8281fd209ea9",
+        "clm_6c1d0322aeec",
+        "clm_34ee5f488be8",
+        "clm_0729d8d97dea"
+      ]
+    },
+    {
+      "ref": "quando-usar-quente-e-frio#0",
+      "action": "replace",
+      "text": "Segundo a Daikin, um split inverter oferece resfriamento e aquecimento. Um modelo quente e frio de 9.000 BTUs existe no mercado, conforme especificado em edital público.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_3b1ebb283d46",
+        "clm_63733a46caae"
+      ]
+    },
+    {
+      "ref": "capacidade-e-eficiencia#0",
+      "action": "replace",
+      "text": "Os editais citados especificam aparelhos quente e frio de 18.000 e 24.000 BTUs com etiqueta ENCE do Inmetro e classificação A. Também especificam um aparelho só frio de 60.000 BTUs com classificação A.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_89c289c852b0",
+        "clm_8281fd209ea9",
+        "clm_2d6196a7bfc4",
+        "clm_e29820d5a4a0"
+      ]
+    },
+    {
+      "ref": "capacidade-e-eficiencia#1",
+      "action": "replace",
+      "text": "O consumo de energia na etiqueta ENCE é baseado nos resultados de um ciclo normalizado pelo Inmetro, de 1 hora por dia durante um mês.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_5dc116944998"
+      ]
+    },
+    {
+      "ref": "como-decidir#0",
+      "action": "replace",
+      "text": "Se você precisa aquecer e refrigerar o ambiente com o mesmo aparelho, um modelo quente e frio é compatível com essas duas funções. O Split Teto 60.000 BTUs da Midea é de ciclo só frio e, portanto, não oferece aquecimento.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_63733a46caae",
+        "clm_6c1d0322aeec"
+      ]
+    },
+    {
+      "ref": "como-decidir#1",
+      "action": "replace",
+      "text": "Se você não precisa de aquecimento, pode considerar um modelo de ciclo só frio. A Midea identifica o Split Teto 60.000 BTUs como ciclo só frio.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_6c1d0322aeec"
+      ]
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "replace",
+      "text": "Se a instalação elétrica do quarto não é de 220 V, confira a tensão antes de escolher. Os modelos Midea citados são anunciados com 220 V.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_34ee5f488be8",
+        "clm_0729d8d97dea"
+      ]
+    },
+    {
+      "ref": "como-decidir#3",
+      "action": "replace",
+      "text": "Se o consumo de energia é decisivo, confira a ENCE e a classificação do modelo escolhido. Os trechos citam modelos quente e frio de 18.000 e 24.000 BTUs com classificação A.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_89c289c852b0",
+        "clm_8281fd209ea9"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Ar-condicionado quente e frio vale a pena",
+    "description": "Compare ar-condicionado quente e frio com modelo só frio pela capacidade em BTUs.",
+    "verdict": {
+      "text": "Há modelos quente e frio e modelos só frio no mercado, segundo a Midea. Confira se a tensão é 220 V e compare a classificação de eficiência na etiqueta ENCE do Inmetro antes de comprar. Os trechos citados mostram modelos quente e frio de 18.000 e 24.000 BTUs com classificação A, conforme a Midea.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_89c289c852b0",
+        "clm_8281fd209ea9",
+        "clm_6c1d0322aeec",
+        "clm_34ee5f488be8",
+        "clm_0729d8d97dea"
+      ]
+    },
+    "sections": [
+      {
+        "id": "quando-usar-quente-e-frio",
+        "heading": "Quando um modelo quente e frio faz sentido",
+        "blocks": [
+          {
+            "text": "Segundo a Daikin, um split inverter oferece resfriamento e aquecimento. Um modelo quente e frio de 9.000 BTUs existe no mercado, conforme especificado em edital público, segundo a Daikin.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3b1ebb283d46",
+              "clm_63733a46caae"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "capacidade-e-eficiencia",
+        "heading": "Capacidade em BTUs e classificação de eficiência",
+        "blocks": [
+          {
+            "text": "Os editais citados especificam aparelhos quente e frio de 18.000 e 24.000 BTUs com etiqueta ENCE do Inmetro e classificação A. Também especificam um aparelho só frio de 60.000 BTUs com classificação A.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_89c289c852b0",
+              "clm_8281fd209ea9",
+              "clm_2d6196a7bfc4",
+              "clm_e29820d5a4a0"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O consumo de energia na etiqueta ENCE é baseado nos resultados de um ciclo normalizado pelo Inmetro, de 1 hora por dia durante um mês.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5dc116944998"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "text": "Se você precisa aquecer e refrigerar o ambiente com o mesmo aparelho, um modelo quente e frio é compatível com essas duas funções, segundo a Midea. O Split Teto 60.000 BTUs da Midea é de ciclo só frio e, portanto, não oferece aquecimento.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_63733a46caae",
+              "clm_6c1d0322aeec"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se a instalação elétrica do quarto não é de 220 V, confira a tensão antes de escolher, segundo a Midea. Os modelos Midea citados são anunciados com 220 V.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_34ee5f488be8",
+              "clm_0729d8d97dea"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se o consumo de energia é decisivo, confira a ENCE e a classificação do modelo escolhido. Os trechos citam modelos quente e frio de 18.000 e 24.000 BTUs com classificação A.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_89c289c852b0",
+              "clm_8281fd209ea9"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "MISATTRIBUTED. Os trechos da Midea apenas mostram um modelo de ciclo só frio, sua capacidade e tensão; não dizem que um modelo quente e frio vale a pena, que um modelo só frio pode ser mais econômico ou que a economia ocorre por não pagar por uma função não usada. Portanto, essa justificativa foi atribuída à Midea sem apoio. Os trechos sustentam conferir a tensão de 220 V, consultar a etiqueta ENCE e que há especificações de 18.000 e 24.000 BTUs quente e frio com classificação A. Versão sustentável: Há modelos quente e frio e modelos só frio; confira se a tensão é 220 V e compare a classificação de eficiência na etiqueta ENCE do Inmetro. Os trechos citados mostram modelos quente e frio de 18.000 e 24.000 BTUs com classificação A."
+    },
+    {
+      "ref": "quando-usar-quente-e-frio#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam que o aparelho oferece resfriamento e aquecimento, mas não dizem que ele é indicado quando se precisa dessas duas funções, nem explicam um ciclo reverso ou a inversão do fluxo do gás refrigerante. Também não há, no trecho do Comprasnet, menção a esse mecanismo. Versão sustentável: Segundo a Daikin, o aparelho oferece resfriamento e aquecimento. O trecho do Comprasnet identifica um modelo de ar-condicionado split quente/frio inverter de 9.000 BTUs."
+    },
+    {
+      "ref": "capacidade-e-eficiencia#0",
+      "msg": "MISATTRIBUTED. Os trechos são especificações de um edital do Comprasnet, não declarações de fabricantes. Além disso, eles mostram modelos quente e frio de 18.000 e 24.000 BTUs com classificação A e um modelo só frio de 60.000 BTUs, mas não sustentam que modelos só frio de 18.000 e 24.000 BTUs tenham essa classificação nem que a capacidade seja declarada na etiqueta ENCE. Versão sustentável: Os editais citados especificam aparelhos quente e frio de 18.000 e 24.000 BTUs com etiqueta ENCE e classificação A; também especificam um aparelho só frio de 60.000 BTUs com classificação A."
+    },
+    {
+      "ref": "capacidade-e-eficiencia#1",
+      "msg": "UNSUPPORTED. O trecho sustenta o cálculo do consumo com base em um ciclo normalizado de 1 hora por dia durante um mês, mas não afirma que a etiqueta ENCE permite comparar aparelhos de mesma capacidade nem mostra, nesse excerto, que se trata de uma etiqueta ENCE do Inmetro. Versão sustentável: O consumo de energia é baseado nos resultados de um ciclo normalizado pelo Inmetro, de 1 hora por dia durante um mês."
+    },
+    {
+      "ref": "como-decidir#0",
+      "msg": "MISATTRIBUTED. Os trechos sustentam que há um modelo quente/frio e que o modelo Split Teto citado é de ciclo só frio, mas não mostram a Midea recomendando escolher um modelo quente e frio quando se deseja aquecer e refrigerar. A atribuição “segundo a Midea” excede o que a fonte disse. Versão sustentável: Se você precisa aquecer e refrigerar o ambiente com o mesmo aparelho, um modelo quente e frio é compatível com essas duas funções. O Split Teto 60.000 BTUs citado pela Midea é de ciclo só frio e, portanto, não oferece aquecimento."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "UNSUPPORTED. Os trechos mostram apenas que o modelo é de ciclo só frio e tem 60.000 BTUs. Eles não dizem que o consumidor deve considerar esse modelo para evitar pagar por uma função de aquecimento que não usará. Versão sustentável: Se você não precisa de aquecimento, pode considerar um modelo de ciclo só frio; a Midea identifica o modelo citado como “Ciclo Só Frio”."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "OVERSTATED. Os trechos mostram dois modelos Midea anunciados com 220 V, mas não sustentam a referência geral a modelos quente e frio. A recomendação de conferir a tensão é uma conclusão prática válida para os modelos citados, não uma regra demonstrada para todas essas categorias. Versão sustentável: Se a instalação elétrica do quarto não é de 220 V, confira a tensão antes de escolher os modelos Midea citados, que são anunciados com 220 V."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "OVERSTATED. Os trechos mostram modelos quente e frio de 18.000 e 24.000 BTUs com ENCE e classificação A, mas não sustentam a generalização sobre todo aparelho quente e frio nem afirmam expressamente que o consumo deve ser conferido na etiqueta. Os exemplos permitem recomendar a consulta da classificação e das informações de energia do modelo, sem afirmar mais que isso. Versão sustentável: Se o consumo de energia é decisivo, confira a ENCE e a classificação do modelo escolhido. Os trechos citam modelos quente e frio de 18.000 e 24.000 BTUs com classificação A."
+    }
+  ],
+  "usage": {
+    "input_tokens": 14943,
+    "output_tokens": 1126
+  }
+}
