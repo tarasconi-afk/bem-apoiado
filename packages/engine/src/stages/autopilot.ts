@@ -310,7 +310,64 @@ export const PRODUCTS_MIN_CREDITS = 20;
 
 export const PRODUCTS_PER_PAGE = 3;
 
-export function pagesNeedingProducts(pages: PageSpec[], topics: TopicBrief[], products: Product[], attempts: Record<string, string>, now = new Date()): string[] {
+// CICLO SÓ DE MANUTENÇÃO (10/12/2026, PM, autorizado pelo dono; do FC ea90a473): o BA está parado em ~1.500 impressões
+// por semana na posição 13 apesar das páginas novas. 1 dos 4 ciclos (22h, BEM_CICLO_SO_MANUTENCAO) não escreve página
+// nova: produtos para até 3 páginas (ordem de impressões), manutenção pesada e 1 ajuste guiado pelo GSC.
+export function cicloSoManutencao(now = new Date(), env = process.env.BEM_CICLO_SO_MANUTENCAO, manual = process.env.BEM_MANUAL_RUN): boolean {
+  if (manual === '1') return false;
+  const horas = (env ?? '22').split(',').map((h) => Number(h.trim())).filter((h) => Number.isInteger(h));
+  const h = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'America/Sao_Paulo', hour: '2-digit', hourCycle: 'h23' }).format(now));
+  return horas.includes(h);
+}
+let modoManutencao = false;
+export const GSC_AJUSTE_FILE = 'gsc-ajuste.json';
+export const GSC_AJUSTE_DIAS = 28;
+export const GSC_AJUSTE_CREDITOS = 15;
+export function escolherAjusteGsc(pages: PageSpec[], stats: Map<string, { impressions: number; position: number; queries: { query: string; impressions: number; position: number }[] }>, feitos: Record<string, string>, now = new Date()): { slug: string; buscas: { query: string; impressions: number }[] } | null {
+  const cands = pages
+    .filter((p) => p.status !== 'draft')
+    .map((p) => ({ p, st: stats.get(p.slug) }))
+    .filter((x) => x.st && x.st.impressions >= 50 && x.st.position >= 4 && x.st.position <= 15)
+    .filter((x) => !(feitos[x.p.slug] && now.getTime() - Date.parse(feitos[x.p.slug]!) < GSC_AJUSTE_DIAS * 86_400_000))
+    .sort((a, b) => b.st!.impressions - a.st!.impressions);
+  for (const { p, st } of cands) {
+    const buscas = [...st!.queries].filter((q) => q.impressions >= 3).sort((a, b) => b.impressions - a.impressions).slice(0, 6).map((q) => ({ query: q.query, impressions: q.impressions }));
+    if (buscas.length >= 2) return { slug: p.slug, buscas };
+  }
+  return null;
+}
+export function pedidoAjusteGsc(buscas: { query: string; impressions: number }[]): string {
+  return (`Leitores chegam a esta página pelo Google com estas buscas: ${buscas.map((b) => `"${b.query}" (${b.impressions})`).join('; ')}. ` +
+    'Para cada busca que a página ainda não responde de forma direta, ajuste ou acrescente UMA frase curta, no bloco mais adequado, ' +
+    'que responda com o que as fontes da página já sustentam. Não mude o título nem a descrição. Não acrescente número, modelo ou ' +
+    'fato que as fontes não trazem; se a fonte não sustenta a resposta, não faça.').slice(0, 1000);
+}
+async function maintainGscAjuste(steps: string[]): Promise<boolean> {
+  if (!modoManutencao || creditsLeft() < GSC_AJUSTE_CREDITOS) return false;
+  const snap = latestSnapshot();
+  if (!snap) return false;
+  const { pageStats } = await import('../gsc.ts');
+  const feitos = readState<Record<string, string>>(GSC_AJUSTE_FILE, {});
+  const alvo = escolherAjusteGsc(loadPages(), pageStats(snap), feitos);
+  if (!alvo) return false;
+  writeState(GSC_AJUSTE_FILE, { ...feitos, [alvo.slug]: new Date().toISOString() });
+  try {
+    const msg = await adjustWithResearch(alvo.slug, pedidoAjusteGsc(alvo.buscas), newRunId(`${alvo.slug}-ajuste-gsc`), undefined, { research: false, learn: false });
+    steps.push(`ajuste pelo GSC em ${alvo.slug} (${alvo.buscas.length} buscas): ${String(msg).slice(0, 160)}`);
+    return !/NÃO salvo/.test(String(msg));
+  } catch (e) {
+    steps.push(`ajuste pelo GSC em ${alvo.slug}: falhou (${(e as Error).message.slice(0, 80)})`);
+    return false;
+  }
+}
+const impressoesGsc = async (): Promise<Map<string, number>> => {
+  const snap = latestSnapshot();
+  if (!snap) return new Map();
+  const { pageStats } = await import('../gsc.ts');
+  return new Map([...pageStats(snap)].map(([slug, st]) => [slug, st.impressions] as [string, number]));
+};
+
+export function pagesNeedingProducts(pages: PageSpec[], topics: TopicBrief[], products: Product[], attempts: Record<string, string>, now = new Date(), impressoes?: Map<string, number>): string[] {
   const kindsOf = new Map(topics.map((t) => [t.slug, t.product_kinds]));
   return pages
     .filter((p) => p.status !== 'draft')
@@ -321,6 +378,7 @@ export function pagesNeedingProducts(pages: PageSpec[], topics: TopicBrief[], pr
       const last = attempts[p.slug];
       return !last || now.getTime() - new Date(last).getTime() >= PRODUCTS_RETRY_DAYS * 86_400_000;
     })
+    .sort((a, b) => (impressoes?.get(b.slug) ?? 0) - (impressoes?.get(a.slug) ?? 0))
     .map((p) => p.slug);
 }
 
@@ -698,8 +756,8 @@ async function maintainProducts(runId: string, steps: string[], only?: string): 
     }
   }
   const attempts = readState<Record<string, string>>('products-attempts.json', {});
-  const needy = pagesNeedingProducts(loadPages(), loadTopics(), loadProducts(), attempts).filter((s) => !only || s === only);
-  for (const slug of needy.slice(0, 1)) {
+  const needy = pagesNeedingProducts(loadPages(), loadTopics(), loadProducts(), attempts, new Date(), await impressoesGsc().catch(() => undefined)).filter((s) => !only || s === only);
+  for (const slug of needy.slice(0, modoManutencao ? 3 : 1)) {
     if (creditsLeft() < PRODUCTS_MIN_CREDITS) {
       steps.push(`produtos para ${slug}: adiado (orçamento do ciclo)`);
       break;
@@ -765,8 +823,11 @@ export async function runCycle(runId: string): Promise<CycleResult> {
   // fila, roda DEPOIS da página, com o que sobrar. 02–05/11: 12 ciclos seguidos sem página nova; em vários, a pesada
   // gastou primeiro (re-auditoria de 26 créditos às 22h de 04/11; enriquecimento + re-auditoria + lacuna = o ciclo
   // inteiro às 4h de 05/11) e a página ficou sem orçamento ou parou no meio da redação.
+  modoManutencao = cicloSoManutencao();
+  if (modoManutencao) steps.push('ciclo de manutenção (sem página nova): produtos para até 3 páginas, manutenção pesada e ajuste pelo GSC');
   const m1 = await maintainProducts(runId, steps);
   const m5 = await maintainGsc(steps);
+  const m1g = await maintainGscAjuste(steps);
   // Título/descrição de página no topo do Google com pouco clique (< 1 crédito; 1 página por ciclo, 28 dias por página).
   const m5b = await maintainSnippet(runId, steps);
   const m6 = await maintainIdeas(steps);
@@ -775,20 +836,20 @@ export async function runCycle(runId: string): Promise<CycleResult> {
   const m10 = await maintainDomains(steps);
   const pausa = pausaDePaginasNovas(pendentesNoAmbiente());
   if (pausa) steps.push(pausa);
-  const escolha = !pausa && creditsLeft() >= PAGE_MIN_CREDITS ? proximaPauta() : { query: null, adiada: null };
+  const escolha = !pausa && !modoManutencao && creditsLeft() >= PAGE_MIN_CREDITS ? proximaPauta() : { query: null, adiada: null };
   const pending = escolha.query;
   const heavyFirst = pending ? false : await heavyMaintenance(runId, steps);
   heavyLater = !!pending;
-  const maintained = m1 || m5 || m5b || m6 || m7 || m9 || m10 || heavyFirst;
+  const maintained = m1 || m1g || m5 || m5b || m6 || m7 || m9 || m10 || heavyFirst;
 
   // Página nova custa ~8–12 créditos com o Haiku (até ~25 se escalar para o Sonnet): sem isso sobrando, deixa para o próximo ciclo em vez de parar no
   // meio da redação (gasto perdido). A manutenção já feita sai normalmente.
-  const escolha2 = pending || pausa ? escolha : creditsLeft() >= PAGE_MIN_CREDITS ? proximaPauta() : { query: null, adiada: null };
+  const escolha2 = pending || pausa || modoManutencao ? escolha : creditsLeft() >= PAGE_MIN_CREDITS ? proximaPauta() : { query: null, adiada: null };
   const query = escolha2.query;
   if (query && escolha2.adiada) steps.push(`pauta "${escolha2.adiada}" fica para depois: mesmo assunto da anterior (${ultimoAssunto().join(', ')}); vai "${query}"`);
   if (!query && !pausa && creditsLeft() < PAGE_MIN_CREDITS) steps.push(`página nova adiada para o próximo ciclo (restam ${creditsLeft().toFixed(0)} créditos no teto)`);
   if (!query) {
-    const why = pausa ? 'página nova em pausa: ramos esperando você' : creditsLeft() < PAGE_MIN_CREDITS ? 'sem orçamento para página nova neste ciclo' : 'fila sem pauta pendente';
+    const why = modoManutencao ? 'ciclo de manutenção: sem página nova por regra' : pausa ? 'página nova em pausa: ramos esperando você' : creditsLeft() < PAGE_MIN_CREDITS ? 'sem orçamento para página nova neste ciclo' : 'fila sem pauta pendente';
     if (maintained) return done({ status: 'MAINTENANCE', slug: 'manutencao', steps: [...steps, why] });
     recordCredits(creditsSpent()); // tentativa de produtos sem resultado também gasta
     return { status: 'NOTHING_TO_DO', steps: [...steps, 'fila vazia ou todas as pautas resolvidas/esgotadas'], credits: creditsSpent() };

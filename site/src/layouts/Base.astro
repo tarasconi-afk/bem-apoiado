@@ -160,7 +160,9 @@ const liveCats = CATEGORIES.filter((c) => live.some((p) => categoryOf(p)?.id ===
         // Contador próprio, sem cookie: página vista e clique na Amazon (cartão de produto ou busca). Nada sai do navegador além disso.
         (function () { var U = 'https://t.bemapoiado.com/c'; function s(o) { try { navigator.sendBeacon(U, new Blob([JSON.stringify(o)], { type: 'text/plain' })); } catch (e) {} }
           s({ e: 'pv', p: location.pathname, r: document.referrer });
-          document.addEventListener('click', function (ev) { var a = ev.target.closest && ev.target.closest('a[rel~="sponsored"]'); if (!a) return; var m = /\/dp\/([A-Z0-9]{10})/.exec(a.href); s({ e: 'aff', p: location.pathname, a: m ? m[1] : '', k: m ? 'produto' : /\/s\?/.test(a.href) ? 'busca' : 'outro' }); }, true);
+          function aff(ev) { if (ev.type === 'auxclick' && ev.button !== 1) return; var a = ev.target.closest && ev.target.closest('a[rel~="sponsored"]'); if (!a) return; var m = /\/dp\/([A-Z0-9]{10})/.exec(a.href); s({ e: 'aff', p: location.pathname, a: m ? m[1] : '', k: m ? 'produto' : /\/s\?/.test(a.href) ? 'busca' : 'outro' }); }
+          // 10/12: clique do meio (nova aba) não dispara 'click'; era clique na Amazon que o contador perdia.
+          document.addEventListener('click', aff, true); document.addEventListener('auxclick', aff, true);
         })();
       </script>
     )}

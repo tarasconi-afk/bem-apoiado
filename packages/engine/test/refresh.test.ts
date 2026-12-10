@@ -176,3 +176,24 @@ describe('leitura do anúncio por outra URL (10/12)', async () => {
     expect(urlsDoAnuncio('B0X')[1]).toBe('https://www.amazon.com.br/gp/product/B0X');
   });
 });
+
+describe('ciclo de manutenção, ajuste pelo GSC e produtos por tráfego (10/12)', async () => {
+  const { cicloSoManutencao, escolherAjusteGsc, pedidoAjusteGsc, pagesNeedingProducts: pnp } = await import('../src/stages/autopilot.ts');
+  it('só o ciclo das 22h é de manutenção; manual nunca', () => {
+    expect(cicloSoManutencao(new Date('2026-12-11T01:05:00Z'), undefined, '')).toBe(true);
+    expect(cicloSoManutencao(new Date('2026-12-10T13:14:00Z'), undefined, '')).toBe(false);
+    expect(cicloSoManutencao(new Date('2026-12-11T01:05:00Z'), undefined, '1')).toBe(false);
+  });
+  it('escolhe a página com mais impressões fora do topo e pede resposta às buscas sem mudar título', () => {
+    const st = (impressions: number, position: number, qs: [string, number][]) => ({ impressions, position, queries: qs.map(([query, i]) => ({ query, impressions: i, position })) });
+    const stats = new Map([['misto', st(300, 7, [['o que é colchão misto', 66], ['colchão misto o que é', 34]])], ['lencol', st(290, 2, [['a', 9], ['b', 5]])]]);
+    const alvo = escolherAjusteGsc([{ slug: 'misto', status: 'approved' }, { slug: 'lencol', status: 'approved' }] as never, stats, {}, new Date('2026-12-10T12:00:00Z'));
+    expect(alvo?.slug).toBe('misto');
+    expect(pedidoAjusteGsc(alvo!.buscas)).toMatch(/"o que é colchão misto" \(66\).*Não mude o título/);
+  });
+  it('produtos: página com mais impressões primeiro', () => {
+    const pages = [{ slug: 'a', status: 'approved' }, { slug: 'b', status: 'approved' }] as never;
+    const topics = [{ slug: 'a', product_kinds: ['x'] }, { slug: 'b', product_kinds: ['y'] }] as never;
+    expect(pnp(pages, topics, [], {}, new Date(), new Map([['b', 100], ['a', 5]]))).toEqual(['b', 'a']);
+  });
+});
