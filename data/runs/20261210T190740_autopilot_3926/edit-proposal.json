@@ -1,0 +1,31 @@
+{
+  "edits": [
+    {
+      "ref": "comportamento-uso#3",
+      "action": "remove",
+      "reason": "Repete informações já cobertas pelos blocos comportamento-uso#0 (microfibra seca rápido, prática) e comportamento-uso#1 (algodão respirável e macio), sem acrescentar dado novo."
+    },
+    {
+      "ref": "medidas-densidade#2",
+      "action": "remove",
+      "reason": "Praticamente idêntico ao bloco como-decidir#3, que já orienta o leitor a comparar contagem de fios (algodão) e gramatura (microfibra) na hora de decidir."
+    },
+    {
+      "ref": "propriedades-declaradas#0",
+      "action": "rewrite",
+      "text": "A Karsten declara que o algodão é hipoalergênico e suave ao contato com a pele; essa é uma afirmação do fabricante, não avaliada pelo Inmetro. Se isso importar na sua escolha, verifique essa informação na ficha do produto.",
+      "claim_ids": [
+        "clm_07da92eefe2c"
+      ],
+      "absorbs": [
+        "propriedades-declaradas#1"
+      ],
+      "reason": "Une evidência e orientação que repetiam a mesma informação sobre hipoalergenicidade e a ausência de avaliação do Inmetro, deixando o texto mais direto."
+    }
+  ],
+  "refused": [],
+  "usage": {
+    "input_tokens": 8020,
+    "output_tokens": 2851
+  }
+}

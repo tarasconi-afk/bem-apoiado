@@ -1,0 +1,89 @@
+{
+  "model": "gpt-5.6-luna",
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "MISATTRIBUTED",
+      "problem": "As medidas dos colchões são sustentadas, mas a afirmação sobre alturas não é atribuída corretamente a Appel, Camesa e Altenburg: Appel não informa essas alturas no trecho, Camesa informa 30 cm para solteiro, 35 cm para casal e queen e 40 cm para king, e Altenburg informa 30 cm para solteiro e casal, 38 cm para queen e 40 cm para king. Os 40 cm para queen aparecem apenas no trecho da Plumasul, com medidas de queen diferentes.",
+      "fix": "Escolha o tamanho conforme as medidas citadas por Appel, Camesa e Altenburg: solteiro 0,88 m × 1,88 m, casal 1,38 m × 1,88 m, queen 1,58 m × 1,98 m e king 1,93 m × 2,03 m. Nos trechos da Camesa, as alturas são 30 cm para solteiro, 35 cm para casal e queen e 40 cm para king; na Altenburg, 30 cm para solteiro e casal, 38 cm para queen e 40 cm para king."
+    },
+    {
+      "ref": "numero-de-pecas#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "numero-de-pecas#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "composicao-e-etiqueta#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que os nomes genéricos das fibras e seus percentuais em massa devem aparecer em ordem decrescente e com igual destaque, mas não dizem que essa informação deve constar especificamente na etiqueta nem mencionam expressamente jogos de cama.",
+      "fix": "A composição deve informar o nome genérico das fibras e seus percentuais em massa, em ordem decrescente e com igual destaque, conforme o Inmetro."
+    },
+    {
+      "ref": "composicao-e-etiqueta#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "composicao-e-etiqueta#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "composicao-e-etiqueta#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "diferenca-medidas#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "diferenca-medidas#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ]
+}

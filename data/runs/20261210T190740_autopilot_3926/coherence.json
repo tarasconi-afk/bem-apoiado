@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "propriedades-declaradas#0",
+      "problem": "A seção promete propriedades antialérgicas e antibacterianas, mas os blocos só trazem a declaração de que o algodão é hipoalergênico; não há informação sobre ação antibacteriana.",
+      "fix": "Mudar o título da seção para algo como \"Propriedade hipoalergênica declarada\" ou retirar a promessa de propriedades antibacterianas."
+    }
+  ],
+  "usage": {
+    "input_tokens": 20007,
+    "output_tokens": 1873,
+    "calls": 3
+  }
+}
