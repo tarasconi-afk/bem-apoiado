@@ -1,0 +1,26 @@
+{
+  "rules": [
+    {
+      "rule": "Se o quarto tem 12 m² e recebe sombra ou sol da manhã, escolha um aparelho de 9.000 BTUs.",
+      "claim_ids": [
+        "clm_7aa40f664fc4"
+      ]
+    },
+    {
+      "rule": "Se o quarto tem 12 m² e recebe sol da tarde ou tem carga térmica alta, escolha um aparelho de 12.000 BTUs.",
+      "claim_ids": [
+        "clm_7aa40f664fc4"
+      ]
+    },
+    {
+      "rule": "Se o quarto tem entre 12 e 15 m² e recebe sol forte da tarde, escolha 12.000 BTUs; com sombra ou sol da manhã, a faixa indicada é de 9.000 a 12.000 BTUs e a decisão deve considerar os demais fatores do ambiente.",
+      "claim_ids": [
+        "clm_9fc8a612a4f1",
+        "clm_68ce44277e60"
+      ]
+    }
+  ],
+  "ready": true,
+  "missing": [],
+  "queries": []
+}

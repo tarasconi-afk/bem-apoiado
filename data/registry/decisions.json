@@ -374,5 +374,39 @@
     "at": "2026-12-09T07:07:21.129Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "directindustry.com",
+    "confidence": 0.95,
+    "reason": "DirectIndustry é um marketplace B2B que conecta compradores com múltiplos fabricantes industriais, não é fabricante nem fonte primária autorizada para guias de compra de produtos de consumo residencial.",
+    "at": "2026-12-10T01:03:02.997Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "abcpcertificacao.com.br",
+    "confidence": 0.92,
+    "reason": "ABCP é laboratório acreditado pela Cgcre/INMETRO (OCP nº 161) e designado pela ANATEL para testar e certificar produtos, incluindo ventiladores, conforme método publicado por órgão regulador.",
+    "at": "2026-12-10T01:03:02.997Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "independent_test",
+    "publisher": "ABCP"
+  },
+  {
+    "host": "confea.org.br",
+    "confidence": 0.95,
+    "reason": "Órgão de classe profissional (conselho de engenharia e agronomia), não é regulador que cria/fiscaliza regras técnicas de produtos de sono/cama/banho/clima. Página vista é sobre ventilador pulmonar (equipamento médico), fora do escopo do sit",
+    "at": "2026-12-10T01:03:02.997Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "inovide.com.br",
+    "confidence": 0.95,
+    "reason": "Inovide é consultoria em saúde, não fabricante, regulador ou órgão de normalização. O PDF encontrado é apenas um documento hospedado sobre norma ABNT, não indica que a empresa seja fonte primária de produtos de sono/cama/banho/clima/home of",
+    "at": "2026-12-10T01:03:02.997Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
