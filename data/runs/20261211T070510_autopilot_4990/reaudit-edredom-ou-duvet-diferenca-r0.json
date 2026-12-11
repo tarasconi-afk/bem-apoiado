@@ -1,0 +1,101 @@
+{
+  "model": "gpt-5.6-luna",
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "estrutura-edredom#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam apenas que o produto da Altenburg tem 1 peça e que há 1 edredom na embalagem. Eles não dizem que capa e enchimento são costurados juntos, que o produto chega pronto para usar ou que não há partes removíveis.",
+      "fix": "A página da Altenburg informa que a embalagem contém 1 edredom e que o produto tem 1 peça."
+    },
+    {
+      "ref": "estrutura-edredom#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos mostram, em produtos específicos, enchimento de poliéster e de plumas de ganso, além de revestimento 100% algodão em um produto da Plumasul. Não sustentam que a capa seja geralmente 100% algodão, não mencionam fibra siliconizada nem afirmam que gramaturas indicam o peso do enchimento. A composição 100% algodão da Altenburg também não é identificada no trecho como sendo da capa.",
+      "fix": "Em produtos citados, os fabricantes informam enchimento de poliéster ou de plumas de ganso; a Plumasul informa revestimento de tecido 100% algodão e enchimento de 100% plumas de ganso."
+    },
+    {
+      "ref": "estrutura-duvet#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos mostram que um produto Altenburg tem fechamento por zíper, facilita a troca e mantém o enchimento fixo, e que um produto Trussardi inclui 1 capa de duvet. Eles não estabelecem como regra geral que todo duvet seja composto por capa e enchimento como peças separáveis, nem dizem que a capa é ligada ao enchimento por zíper em ambos os produtos.",
+      "fix": "A Altenburg informa que seu duvet tem fechamento por zíper, que facilita a troca e mantém o enchimento fixo; a Trussardi informa que seu produto inclui 1 capa de duvet."
+    },
+    {
+      "ref": "estrutura-duvet#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "Embora os trechos sustentem que a ficha da Trussardi informa a inclusão de 1 capa de duvet (e, em outro produto, 1 capa de edredom), nenhum trecho citado diz que o enchimento ou a manta vem junto nem que fica fixo por uma abertura de zíper.",
+      "fix": "Na ficha citada, a Trussardi informa que os itens inclusos incluem 1 capa de duvet."
+    },
+    {
+      "ref": "gramatura-estacao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "gramatura-estacao#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho da Altenburg informa literalmente “120g/m”, não “120 g/m²”. Os valores de 180 g/m² da Karsten e da Döhler estão apoiados.",
+      "fix": "Exemplos de gramaturas em produtos de fabricantes: 120 g/m segundo a Altenburg e 180 g/m² segundo a Karsten e a Döhler."
+    },
+    {
+      "ref": "gramatura-estacao#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-peso-embalado#0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho informa apenas as dimensões de 2,80 m x 2,50 m; não diz que elas representam o tamanho completo da peça pronta.",
+      "fix": "Na ficha da Döhler, o edredom Memfis é informado com dimensões de 2,80 m x 2,50 m."
+    },
+    {
+      "ref": "medidas-peso-embalado#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho informa apenas “Medida: 2,90m x 2,70m”; não afirma que se trata da medida total da peça.",
+      "fix": "A ficha da Trussardi informa para o duvet King a medida de 2,90 m x 2,70 m."
+    },
+    {
+      "ref": "medidas-peso-embalado#2",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "O bloco de framing afirma um fato sobre as fichas dos fabricantes, mas não cita nenhum trecho que permita concluir que elas não informam o peso embalado.",
+      "fix": "As evidências citadas não permitem concluir se as fichas informam ou não o peso embalado."
+    },
+    {
+      "ref": "etiqueta-conservacao#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos mostram instruções diferentes para os produtos Plumasul e Karsten, mas não dizem que a diferença ocorre conforme o tipo de enchimento. Além disso, o trecho da Karsten não informa que as instruções estão na etiqueta.",
+      "fix": "As instruções de conservação diferem entre os produtos citados, segundo a Plumasul e a Karsten. O modelo Plumasul Chateau Versailles indica lavagem a 30 °C, lavagem a seco, sem alvejante, sem secagem em tambor e secagem à sombra. O modelo Karsten Queen indica lavagem a 40 °C e secagem em tambor até 60 °C."
+    },
+    {
+      "ref": "etiqueta-conservacao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "etiqueta-conservacao#2",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "Embora o bloco esteja em framing, ele afirma fatos sobre produtos — que a capa pode ter instruções diferentes do enchimento — e recomenda conferir ambas as etiquetas. Não há trechos citados que sustentem essa diferença ou a existência de duas etiquetas.",
+      "fix": "A seguir, veja as instruções de conservação disponíveis para o produto."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam apenas que a embalagem contém 1 edredom e que há 1 peça. Não dizem que ele chega costurado, sem partes separadas, nem que a Altenburg recomenda preferi-lo para cobrir a cama.",
+      "fix": "A ficha da Altenburg informa que o produto inclui 1 edredom e corresponde a 1 peça."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho da Trussardi informa apenas 1 capa de duvet; não menciona fechamento por zíper nem manter o enchimento fixo. Essas informações aparecem somente no trecho da Altenburg, portanto não podem ser atribuídas às duas marcas. Além disso, os trechos são específicos dos produtos citados, não de todo duvet.",
+      "fix": "A Trussardi informa que seu produto inclui 1 capa de duvet. Em um produto da Altenburg, a fabricante afirma que o fechamento com zíper facilita a troca e mantém o enchimento fixo."
+    }
+  ]
+}

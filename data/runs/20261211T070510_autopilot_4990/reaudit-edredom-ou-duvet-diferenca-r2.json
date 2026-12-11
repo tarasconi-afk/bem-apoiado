@@ -1,0 +1,35 @@
+{
+  "patches": [
+    {
+      "ref": "estrutura-duvet#0",
+      "action": "remove"
+    },
+    {
+      "ref": "estrutura-duvet#1",
+      "action": "replace",
+      "text": "Segundo a Altenburg, o duvet tem fechamento por zíper que facilita a troca e mantém o enchimento fixo. A Trussardi informa que seu duvet inclui 1 capa.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_9cc2ee52da80",
+        "clm_b4c8fb5b8e1c"
+      ]
+    },
+    {
+      "ref": "medidas-peso-embalado#2",
+      "action": "replace",
+      "text": "",
+      "basis": "framing",
+      "claim_ids": []
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "medidas-peso-embalado#2",
+      "msg": "não escreva \"trecho\" (nem \"trechos citados\"), \"fichas citadas\" ou \"evidência citada\" (é termo do motor): diga quem afirma (\"segundo a Ortobom\", \"na ficha da Probel\"). Não escreva o que a fonte deixa de informar: ausência não se prova."
+    },
+    {
+      "ref": "estrutura-duvet#0",
+      "msg": "repete o bloco como-decidir#1 (100% das palavras): corte este bloco ou diga só o que ele acrescenta."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "patches": [
+    {
+      "ref": "estrutura-edredom#0",
+      "action": "replace",
+      "text": "A página da Altenburg informa que a embalagem contém 1 edredom e que o produto tem 1 peça.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_69524f16006d",
+        "clm_3856b70ebb42"
+      ]
+    },
+    {
+      "ref": "estrutura-edredom#1",
+      "action": "replace",
+      "text": "Em produtos citados, os fabricantes informam enchimento de poliéster ou de plumas de ganso; a Plumasul informa revestimento de tecido 100% algodão e enchimento de 100% plumas de ganso.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0e195d1a8adf",
+        "clm_0e86ea4ea87b"
+      ]
+    },
+    {
+      "ref": "estrutura-duvet#0",
+      "action": "replace",
+      "text": "A Altenburg informa que seu duvet tem fechamento por zíper, que facilita a troca e mantém o enchimento fixo; a Trussardi informa que seu produto inclui 1 capa de duvet.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_3adfe861f0fe",
+        "clm_9cc2ee52da80",
+        "clm_b4c8fb5b8e1c"
+      ]
+    },
+    {
+      "ref": "estrutura-duvet#1",
+      "action": "replace",
+      "text": "Na ficha citada, a Trussardi informa que os itens inclusos incluem 1 capa de duvet.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_b4c8fb5b8e1c"
+      ]
+    },
+    {
+      "ref": "gramatura-estacao#1",
+      "action": "replace",
+      "text": "Exemplos de gramaturas em produtos de fabricantes: 120 g/m segundo a Altenburg e 180 g/m² segundo a Karsten e a Döhler.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0f1f97f3af40",
+        "clm_036690964084",
+        "clm_9deae5accb6c"
+      ]
+    },
+    {
+      "ref": "medidas-peso-embalado#0",
+      "action": "replace",
+      "text": "Na ficha da Döhler, o edredom Memfis é informado com dimensões de 2,80 m x 2,50 m.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_3fd982b9b2f6"
+      ]
+    },
+    {
+      "ref": "medidas-peso-embalado#1",
+      "action": "replace",
+      "text": "A ficha da Trussardi informa para o duvet King a medida de 2,90 m x 2,70 m.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_34e2a7aef509"
+      ]
+    },
+    {
+      "ref": "medidas-peso-embalado#2",
+      "action": "replace",
+      "text": "As evidências citadas não permitem concluir se as fichas informam ou não o peso embalado.",
+      "basis": "framing",
+      "claim_ids": []
+    },
+    {
+      "ref": "etiqueta-conservacao#0",
+      "action": "replace",
+      "text": "As instruções de conservação diferem entre os produtos citados, segundo a Plumasul e a Karsten. O modelo Plumasul Chateau Versailles indica lavagem a 30 °C, lavagem a seco, sem alvejante, sem secagem em tambor e secagem à sombra. O modelo Karsten Queen indica lavagem a 40 °C e secagem em tambor até 60 °C.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_47854f171f99",
+        "clm_a1ffbe788f28"
+      ]
+    },
+    {
+      "ref": "etiqueta-conservacao#2",
+      "action": "remove"
+    },
+    {
+      "ref": "como-decidir#0",
+      "action": "replace",
+      "text": "A ficha da Altenburg informa que o produto inclui 1 edredom e corresponde a 1 peça.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_69524f16006d",
+        "clm_3856b70ebb42"
+      ]
+    },
+    {
+      "ref": "como-decidir#1",
+      "action": "replace",
+      "text": "A Trussardi informa que seu produto inclui 1 capa de duvet. Em um produto da Altenburg, a fabricante afirma que o fechamento com zíper facilita a troca e mantém o enchimento fixo.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_b4c8fb5b8e1c",
+        "clm_9cc2ee52da80"
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "estrutura-duvet#1",
+      "msg": "não escreva \"trecho\" (nem \"trechos citados\"), \"fichas citadas\" ou \"evidência citada\" (é termo do motor): diga quem afirma (\"segundo a Ortobom\", \"na ficha da Probel\"). Não escreva o que a fonte deixa de informar: ausência não se prova."
+    },
+    {
+      "ref": "medidas-peso-embalado#2",
+      "msg": "não escreva \"trecho\" (nem \"trechos citados\"), \"fichas citadas\" ou \"evidência citada\" (é termo do motor): diga quem afirma (\"segundo a Ortobom\", \"na ficha da Probel\"). Não escreva o que a fonte deixa de informar: ausência não se prova."
+    },
+    {
+      "ref": "estrutura-duvet#0",
+      "msg": "repete o bloco como-decidir#1 (100% das palavras): corte este bloco ou diga só o que ele acrescenta."
+    }
+  ]
+}

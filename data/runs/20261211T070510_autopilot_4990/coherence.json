@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "verdict",
+      "problem": "O leitor pode entender que todo protetor de travesseiro mede 50 × 70 cm, tem zíper e é 100% impermeável, mas os trechos descrevem um modelo específico da Appel.",
+      "fix": "Reescrever atribuindo todas as características ao modelo: “O Protetor/Capa de Travesseiro Impermeável 50 × 70 Comfort, da Appel, mede 50 × 70 cm, tem fechamento em zíper e é declarado 100% impermeável...”"
+    },
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "O título promete responder se o protetor vale a pena, mas a página apenas apresenta características, cuidados e a alegação da Appel de que a impermeabilidade protege o travesseiro e aumenta sua vida útil; não conclui quando o produto vale a pena.",
+      "fix": "Trocar o título para algo que a página entrega, como “Como escolher protetor de travesseiro: medida, fechamento e barreira”, retirando a promessa de avaliar se vale a pena."
+    }
+  ],
+  "usage": {
+    "input_tokens": 15822,
+    "output_tokens": 3726,
+    "calls": 3
+  }
+}
