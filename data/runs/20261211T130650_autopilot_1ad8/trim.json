@@ -1,0 +1,73 @@
+{
+  "removed": [
+    "etiqueta-inmetro-eficiencia#1"
+  ],
+  "before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": false,
+    "purchase_path": false,
+    "reader_problems": [
+      "A página usa termos como “vazão média de ar”, “eficiência” e “classificação” sem explicar em linguagem simples como interpretá-los.",
+      "Não relaciona o tamanho do quarto ou a distância até a cama ao tipo de ventilador e à capacidade necessária.",
+      "Não oferece uma regra clara para escolher entre ventilador de coluna, teto e parede."
+    ],
+    "filler_refs": [
+      "etiqueta-inmetro-eficiencia#1"
+    ],
+    "decision_criteria": [
+      "Para dormir ou se incomodar com ruído, procurar ficha que informe baixo ruído ou recursos declarados para reduzi-lo.",
+      "Para direcionar o vento para a cama ou cobrir uma área maior, procurar altura ajustável, inclinação vertical e oscilação automática.",
+      "Comparar o consumo mensal em kWh/mês junto com a vazão, a velocidade e a eficiência informadas na etiqueta do Inmetro.",
+      "Em ventiladores de coluna, conferir o ajuste de altura e a vazão declarada.",
+      "Usar os dados de potência, vazão e eficiência da etiqueta para comparar modelos.",
+      "Considerar modelos com função Dormir ou outros recursos noturnos declarados pelo fabricante."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Para o leitor leigo: A página usa termos como “vazão média de ar”, “eficiência” e “classificação” sem explicar em linguagem simples como interpretá-los.",
+      "Para o leitor leigo: Não relaciona o tamanho do quarto ou a distância até a cama ao tipo de ventilador e à capacidade necessária.",
+      "Para o leitor leigo: Não oferece uma regra clara para escolher entre ventilador de coluna, teto e parede.",
+      "Uma regra relacionando tamanho do quarto ou distância até a cama à vazão, ao diâmetro das pás ou ao alcance de ar.",
+      "Orientação clara sobre quando escolher ventilador de coluna, de teto ou de parede para diferentes quartos e usos.",
+      "Dados de ficha técnica de ventiladores de teto e de parede, incluindo diâmetro das pás, vazão, alcance e oscilação.",
+      "Valores de ruído em decibéis ou uma forma objetiva de comparar o ruído entre modelos.",
+      "Explicação simples de como interpretar vazão, eficiência e consumo para um comprador leigo.",
+      "Critérios de estabilidade, facilidade de instalação e adequação de cada tipo ao uso no quarto."
+    ],
+    "publishable": false,
+    "summary": "A página reúne critérios úteis para comparar ruído, direcionamento, consumo e eficiência, mas não responde plenamente como escolher o ventilador ideal para o quarto. Falta principalmente uma regra que relacione o tamanho e o uso do ambiente à escolha entre coluna, teto e parede, além de explicações simples para os termos técnicos; por isso, não é publicável sem revisão.",
+    "filler_ratio": 0.1,
+    "model_opinion": false
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para dormir ou se você é sensível a ruído, priorize modelos cuja fabricante declare redução de ruído, baixo nível de ruído ou função noturna.",
+      "Para direcionar o vento para a cama, confira ajuste de altura e inclinação vertical.",
+      "Para cobrir uma área maior, procure oscilação horizontal, de preferência automática, e confira a vazão de ar declarada.",
+      "Para comparar o consumo, confira na etiqueta do Inmetro o consumo mensal em kWh/mês, a potência, a vazão e a eficiência.",
+      "Em ventiladores de coluna, confira a faixa de ajuste de altura e a vazão declarada em m³/s.",
+      "Compare também o número de velocidades e os modos de operação informados na ficha técnica."
+    ],
+    "missing": [
+      "Uma regra relacionando o tamanho do quarto ou a distância até a cama com o diâmetro das pás, a vazão ou o alcance de ar.",
+      "Orientação clara sobre quando escolher ventilador de coluna, teto ou parede para cada tipo de quarto e uso.",
+      "Dados comparáveis de diâmetro das pás, alcance de ar e vazão para os modelos citados, especialmente nos ventiladores de teto e parede.",
+      "Níveis de ruído em decibéis para permitir uma comparação objetiva entre modelos.",
+      "Informações de estabilidade, facilidade de uso e indicação de capacidade ou área atendida declarada pelos fabricantes."
+    ],
+    "publishable": true,
+    "summary": "A página é útil e publicável porque oferece critérios concretos para escolher pelo ruído, direcionamento do vento e consumo, além de indicar o que conferir na ficha técnica e na etiqueta do Inmetro. Porém, responde apenas parcialmente à dúvida principal: não relaciona o tamanho do quarto ou a distância até a cama às especificações e não explica claramente quando escolher ventilador de coluna, teto ou parede.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}
