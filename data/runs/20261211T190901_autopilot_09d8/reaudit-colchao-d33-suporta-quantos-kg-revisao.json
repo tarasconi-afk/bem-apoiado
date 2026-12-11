@@ -1,0 +1,56 @@
+{
+  "score_before": 4,
+  "score_after": 4,
+  "kept": true,
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Não trate D33 como um peso máximo universal: a capacidade varia conforme o modelo.",
+      "Nos modelos citados, confira a capacidade declarada por pessoa: 100 kg no Probel Guarda Costas e 120 kg no Probel PróIntense e no Ortobom Pró Saúde Extra.",
+      "Se o peso estiver entre 71 e 80 kg, a Castor indica D33; entre 81 e 100 kg, indica D33 a D45 conforme a preferência por firmeza; acima de 100 kg, indica D45 ou maior.",
+      "Na ficha ou etiqueta, confira a densidade nominal da espuma em kg/m³ e, em colchões compostos ou mistos, a espessura de cada lâmina.",
+      "Não use apenas o selo ou a certificação do Inmetro para descobrir o peso suportado, pois a página informa que a capacidade deve ser verificada na ficha do modelo."
+    ],
+    "missing": [
+      "Uma tabela mais ampla de fabricantes relacionando cada modelo D33 ao peso máximo por pessoa ou total do colchão.",
+      "Informação primária esclarecendo, para mais modelos, se a capacidade declarada muda entre solteiro, casal, queen e king."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: responde diretamente que D33 não tem uma capacidade universal e mostra valores concretos de 100 a 120 kg por pessoa nos modelos citados. Também oferece uma regra de escolha por faixa de peso e orienta o leitor a conferir a capacidade e a densidade na ficha do modelo, sem confundir a exigência do Inmetro com um limite de peso.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "peso-varia-por-modelo#0"
+    ],
+    "decision_criteria": [
+      "Considere o peso da pessoa: de 71 a 80 kg, a Castor indica D33; de 81 a 100 kg, indica D33 a D45 conforme a preferência por firmeza; acima de 100 kg, indica D45 ou maior.",
+      "Não trate D33 como um limite único: nos modelos citados, a capacidade declarada varia de 100 a 120 kg por pessoa.",
+      "Confira no anúncio ou na ficha técnica o peso suportado especificamente pelo modelo escolhido, pois ele pode ser diferente mesmo com a mesma densidade.",
+      "Confira a densidade nominal da espuma em kg/m³ e, em colchões compostos ou mistos, a espessura de cada lâmina.",
+      "Verifique se o produto declara o peso suportado por pessoa, e não apenas uma capacidade total do colchão."
+    ],
+    "missing": [
+      "Uma tabela mais ampla dos fabricantes relacionando cada modelo D33 ao peso máximo por pessoa e ao tamanho do colchão.",
+      "Informação primária sobre se a capacidade declarada muda entre versões solteiro, casal, queen e king do mesmo modelo.",
+      "Uma distinção mais explícita entre a faixa de peso recomendada pela densidade e o limite máximo de peso declarado para um modelo específico."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: responde que não existe um peso único para todo colchão D33, traz exemplos concretos de 100 e 120 kg por pessoa e oferece uma regra de escolha por peso, além de orientar o leitor a conferir a ficha do modelo. O bloco sobre variação entre modelos repete o veredito e pode ser removido.",
+    "filler_ratio": 0.07692307692307693,
+    "model_opinion": true
+  }
+}
