@@ -1,0 +1,27 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "mecanismo-estrutura#0",
+      "problem": "A seção promete explicar o mecanismo de abertura e a união dos módulos, mas os blocos trazem apenas informações sobre os pés e uma orientação de montagem.",
+      "fix": "Mudar o título para algo como “Pés e orientação de montagem”, que corresponde ao conteúdo disponível."
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "materiais#0.r0",
+      "problem": "A seção promete informações sobre materiais de estrado e revestimento, mas os blocos informam revestimentos e, em outro trecho, a estrutura; não há dado sobre o estrado.",
+      "fix": "Mudar o título para “Materiais de revestimento e estrutura”, sem prometer informações sobre o estrado."
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "garantia-montagem#0.r0",
+      "problem": "A seção promete informar os itens inclusos na compra, mas os blocos tratam de garantia e montagem e não dizem o que vem incluso.",
+      "fix": "Mudar o título para “Garantia e montagem”, retirando a promessa de informar os itens inclusos."
+    }
+  ],
+  "usage": {
+    "input_tokens": 20922,
+    "output_tokens": 3927,
+    "calls": 3
+  }
+}

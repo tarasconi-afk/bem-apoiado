@@ -1,0 +1,35 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Escolha o tamanho conforme as medidas citadas por Appel, Camesa e Altenburg: solteiro 0,88 m × 1,88 m, casal 1,38 m × 1,88 m, queen 1,58 m × 1,98 m e king 1,93 m × 2,03 m. Nos trechos da Camesa, as alturas do lençol com elástico são 30 cm para solteiro, 35 cm para casal e queen e 40 cm para king; na Altenburg, 30 cm para solteiro e casal, 38 cm para queen e 40 cm para king.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_117a9fbc38fc",
+        "clm_1e0279a51aff",
+        "clm_087a7f33bba2",
+        "clm_b3400b6274df",
+        "clm_f8e2bfaa695c",
+        "clm_373bb7eb8778",
+        "clm_81b6414ab95a"
+      ]
+    },
+    {
+      "ref": "composicao-e-etiqueta#0",
+      "action": "replace",
+      "text": "A composição deve informar o nome genérico das fibras e seus percentuais em massa, em ordem decrescente e com igual destaque, conforme o Inmetro.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_055cf59ece8e",
+        "clm_14318594c448"
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "não escreva \"trecho\" (nem \"trechos citados\"), \"fichas citadas\" ou \"evidência citada\" (é termo do motor): diga quem afirma (\"segundo a Ortobom\", \"na ficha da Probel\"). Não escreva o que a fonte deixa de informar: ausência não se prova."
+    }
+  ]
+}

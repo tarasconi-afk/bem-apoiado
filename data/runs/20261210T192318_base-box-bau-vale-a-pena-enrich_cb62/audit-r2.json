@@ -1,0 +1,162 @@
+{
+  "findings": [
+    {
+      "ref": "peso-suportado#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-tamanhos#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-tamanhos#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "materiais#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "materiais#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "materiais#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "materiais#0.r3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "garantia-montagem#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A ideia de guardar objetos sob a cama aparece no trecho da Probel, mas o trecho da Castor citado só informa medidas internas. Portanto, não é sustentado dizer que essa conclusão é “segundo a Castor e a Probel”.",
+      "fix": "Uma base box baú pode ser interessante se você precisa guardar objetos sob a cama, conforme a descrição da Probel. Confira as medidas internas — em um modelo citado, largura e comprimento são 10 cm menores que as externas, com profundidade de 25 cm —, o limite de peso específico do produto (há modelos com suporte de 120 kg ou de 150 kg por pessoa, sendo o de 150 kg condicionado a colchão sobre a base) e se o mecanismo usa pistões pneumáticos que mantêm a tampa aberta sem precisar segurá-la."
+    },
+    {
+      "ref": "peso-suportado#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-tamanhos#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "mecanismo-estrutura#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "mecanismo-estrutura#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "materiais#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "garantia-montagem#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "garantia-montagem#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "garantia-montagem#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "garantia-montagem#0.r3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "garantia-montagem#0.r4",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "garantia-montagem#2",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "O bloco afirma, sem trecho citado, que a documentação do produto permite verificar os itens inclusos e contém orientações sobre montagem.",
+      "fix": "A seguir, veja a documentação do produto."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho da Simmons informa que os pistões facilitam a abertura e o fechamento, mas não diz que a tampa se mantém aberta. Essa característica é sustentada apenas pelo trecho da Probel, embora o bloco a atribua à Probel e à Simmons.",
+      "fix": "Se você quer abrir o compartimento sem precisar segurar a tampa, considere, segundo a Probel, um modelo cuja tampa se mantenha aberta. No Box Baú Casal Bipartido Probel com suede, os pistões pneumáticos facilitam o manuseio e a tampa se mantém aberta sem precisar segurá-la. A Simmons informa que seus pistões a gás facilitam a abertura e o fechamento sem lubrificação adicional."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "MISATTRIBUTED. A ideia de guardar objetos sob a cama aparece no trecho da Probel, mas o trecho da Castor citado só informa medidas internas. Portanto, não é sustentado dizer que essa conclusão é “segundo a Castor e a Probel”. Versão sustentável: Uma base box baú pode ser interessante se você precisa guardar objetos sob a cama, conforme a descrição da Probel. Confira as medidas internas, em um modelo citado, largura e comprimento são 10 cm menores que as externas, com profundidade de 25 cm, , o limite de peso específico do produto (há modelos com suporte de 120 kg ou de 150 kg por pessoa, sendo o de 150 kg condicionado a colchão sobre a base) e se o mecanismo usa pistões pneumáticos que mantêm a tampa aberta sem precisar segurá-la."
+    },
+    {
+      "ref": "garantia-montagem#2",
+      "msg": "FACT_IN_FRAMING. O bloco afirma, sem trecho citado, que a documentação do produto permite verificar os itens inclusos e contém orientações sobre montagem. Versão sustentável: A seguir, veja a documentação do produto."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "MISATTRIBUTED. O trecho da Simmons informa que os pistões facilitam a abertura e o fechamento, mas não diz que a tampa se mantém aberta. Essa característica é sustentada apenas pelo trecho da Probel, embora o bloco a atribua à Probel e à Simmons. Versão sustentável: Se você quer abrir o compartimento sem precisar segurar a tampa, considere, segundo a Probel, um modelo cuja tampa se mantenha aberta. No Box Baú Casal Bipartido Probel com suede, os pistões pneumáticos facilitam o manuseio e a tampa se mantém aberta sem precisar segurá-la. A Simmons informa que seus pistões a gás facilitam a abertura e o fechamento sem lubrificação adicional."
+    }
+  ]
+}

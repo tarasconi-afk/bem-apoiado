@@ -1,0 +1,219 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Se busca respirabilidade, a Altenburg descreve algodão e malha como respiráveis; se busca frescor em dias quentes, a Appel descreve o percal de algodão como fresco. A microfibra é descrita pela Appel como de secagem rápida, que amassa pouco, macia desde o primeiro uso e com maior retenção de calor que o algodão, sendo apresentada como adequada no inverno.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_2e20b69d952a",
+        "clm_502980c76ee2",
+        "clm_c2af28b1bfcc",
+        "clm_cec33385758b",
+        "clm_c595862be78f"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Lençol de microfibra ou algodão: qual escolher",
+    "description": "Diferenças entre microfibra e algodão na composição, medidas de densidade, maciez, respirabilidade e cuidados. Confira o que cada tipo oferece.",
+    "verdict": {
+      "text": "Se busca respirabilidade, a Altenburg descreve algodão e malha como respiráveis; se busca frescor em dias quentes, a Appel descreve o percal de algodão como fresco. A microfibra é descrita pela Appel como de secagem rápida, que amassa pouco, macia desde o primeiro uso e com maior retenção de calor que o algodão, sendo apresentada como adequada no inverno.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_2e20b69d952a",
+        "clm_502980c76ee2",
+        "clm_c2af28b1bfcc",
+        "clm_cec33385758b",
+        "clm_c595862be78f"
+      ]
+    },
+    "sections": [
+      {
+        "id": "composicao-fibra",
+        "heading": "O que muda na composição entre os dois tipos",
+        "blocks": [
+          {
+            "text": "Segundo o Inmetro, o nome de cada fibra deve vir acompanhado de seu percentual em massa, informado em ordem decrescente e com igual destaque.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_055cf59ece8e",
+              "clm_0e5f8661d994"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Altenburg informa um produto de percal 200 fios 100% algodão e outro de cetim 300 fios; a Karsten informa um produto de percal 160 fios 100% algodão; e a Teka informa um produto 100% algodão com 200 fios.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0e47e3881cb5",
+              "clm_0eb47d1c20ae",
+              "clm_9142ab2e782a",
+              "clm_164c85e5fbfb"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Appel informa, para um jogo de cama de microfibra, tecido pré-lavado 100% poliéster.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_58597b9e67bb"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "medidas-densidade",
+        "heading": "Como medir a qualidade: contagem de fios vs. gramatura",
+        "blocks": [
+          {
+            "text": "No algodão, a contagem de fios indica quantos fios cabem em uma polegada do tecido, segundo a Appel; a empresa diz que essa medida faz sentido nesse material.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_b0b0d7c4159e",
+              "clm_df5a51ce428b"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Na microfibra, não se usa contagem de fios porque o fio é muito fino, segundo a Appel. A medida apropriada é a gramatura, o peso por metro quadrado. Segundo a Appel, em microfibra a gramatura é de 85 g/m², por exemplo.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_b0b0d7c4159e",
+              "clm_df5a51ce428b"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Ao comparar fichas técnicas, confira a contagem de fios em algodão e a gramatura em microfibra; usar a contagem de fios para avaliar microfibra não funciona, segundo a Appel.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_b0b0d7c4159e",
+              "clm_df5a51ce428b",
+              "clm_0a7ab867747c",
+              "clm_055cf59ece8e"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "comportamento-uso",
+        "heading": "Como cada tipo se comporta no uso",
+        "blocks": [
+          {
+            "text": "Segundo a Appel, microfibra oferece maciez imediata no primeiro uso, pesa pouco, seca rápido no varal e quase não marca dobra. É adequada para quem busca praticidade.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_cec33385758b",
+              "clm_c2af28b1bfcc"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O algodão é respirável e mantém temperatura equilibrada, segundo a Appel e a Teka. Segundo a Appel, o percal de algodão mantém-se fresco em dias quentes e aconchegante em noites mais frias.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_502980c76ee2",
+              "clm_2663cd94eefa"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Microfibra retém mais calor que algodão, segundo a Appel. A Appel informa que isso é bom no inverno e que, no verão, a microfibra pede uma coberta mais leve.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_c595862be78f"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Altenburg, o algodão e a malha têm toque macio e respirável, enquanto a microfibra seca rápido com bom custo-benefício.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2e20b69d952a"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "propriedades-declaradas",
+        "heading": "Propriedades antialérgicas e antibacterianas",
+        "blocks": [
+          {
+            "text": "A Karsten declara que o algodão é hipoalergênico e suave ao entrar em contato com a pele. O Inmetro não avalia essa propriedade.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_07da92eefe2c"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se a declaração de hipoalergenicidade pesar na escolha, verifique as informações fornecidas pelo fabricante na ficha do produto, segundo a Karsten. A Karsten declara essa propriedade; o Inmetro não a avalia.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_07da92eefe2c"
+            ],
+            "kind": "callout",
+            "tone": "info"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "text": "Se você sente calor durante o sono ou dorme em quarto quente, pode considerar algodão: a Appel diz que ele se mantém fresco em dias quentes, e a Teka descreve o tecido como respirável.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_502980c76ee2",
+              "clm_2663cd94eefa"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você dorme em quarto frio ou busca retenção de calor, escolha microfibra, segundo a Appel. A Appel informa que microfibra retém mais calor que algodão, sendo melhor para noites frias.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_c595862be78f"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você prioriza praticidade, pode considerar a microfibra: a Appel diz que ela seca rápido e amassa pouco, e que o acabamento pré-lavado do modelo Duo deixa o tecido macio; a Altenburg também afirma que a microfibra seca rápido.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_c2af28b1bfcc",
+              "clm_cec33385758b",
+              "clm_2e20b69d952a"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você compara fichas técnicas, confira a contagem de fios no algodão e a gramatura na microfibra, que corresponde ao peso por metro quadrado, segundo a Appel. Não use contagem de fios para medir microfibra.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_b0b0d7c4159e",
+              "clm_df5a51ce428b"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos sustentam que o percal de algodão é fresco em dias quentes, mas o bloco generaliza essa característica para o algodão em geral. Além disso, o trecho da Altenburg citado não menciona poucos amassados nem maciez imediata da microfibra, embora a frase possa sugerir que ambas as fontes sustentam toda a lista. Versão sustentável: Se busca respirabilidade, a Altenburg descreve algodão e malha como respiráveis; se busca frescor em dias quentes, a Appel descreve o percal de algodão como fresco. A microfibra é descrita pela Appel como de secagem rápida, que amassa pouco, macia desde o primeiro uso e com maior retenção de calor que o algodão, sendo apresentada como boa no inverno."
+    }
+  ],
+  "usage": {
+    "input_tokens": 17619,
+    "output_tokens": 248
+  }
+}
