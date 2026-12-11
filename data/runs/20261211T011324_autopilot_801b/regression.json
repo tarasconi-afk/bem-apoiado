@@ -1,0 +1,68 @@
+{
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para colchões casal ou menores, considerar uma base conjugada, de um volume, conforme a orientação da Ortobom.",
+      "Para colchões queen, king e superking, considerar uma base bipartida, com dois módulos.",
+      "Se o transporte e a instalação forem uma preocupação, preferir um modelo bipartido, que facilita levar a base até o quarto.",
+      "Se não houver limitação de passagem e o comprador preferir uma peça única, procurar na ficha os termos “inteira” ou “inteiriça” e a indicação de um volume.",
+      "No modelo bipartido, conferir na ficha ou no manual como os módulos são unidos; a Ortobom informa o uso de chapa e dois parafusos.",
+      "Conferir no anúncio se o modelo é descrito como conjugado ou bipartido e verificar as medidas informadas."
+    ],
+    "missing": [
+      "Uma tabela completa e consistente do fabricante com largura, comprimento e altura de bases conjugadas e bipartidas em cada tamanho, especialmente para evitar a aparente classificação de 138 × 188 cm como queen.",
+      "Orientação explícita do fabricante sobre a passagem da base por portas, escadas, corredores e elevadores.",
+      "Informação do suporte de peso total da base, além do limite de 150 kg por pessoa.",
+      "Detalhamento, por modelo, da estrutura, dos travamentos e da forma de união dos dois módulos."
+    ],
+    "publishable": true,
+    "summary": "A página responde diretamente à diferença e dá uma regra prática de escolha: base conjugada para casal ou menores e bipartida para queen, king e superking, além de orientar o que conferir no anúncio e no manual. A resposta curta é rápida e concreta, e o conteúdo leva à compra sem pressão. Há uma aparente inconsistência na tabela ao chamar 138 × 188 cm de queen; ela deve ser revisada para não confundir o leitor, mas não impede a publicação se corrigida.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A tabela apresenta informações conflitantes: trata a base Queen de 138 × 188 cm como conjugada e a de 158 × 198 cm como bipartida, sem explicar que podem ser tamanhos diferentes.",
+      "A regra por tamanho não é apresentada de forma consistente entre as marcas nem cobre claramente casal, queen, king e superking.",
+      "A orientação de transporte é útil, mas não informa medidas mínimas ou um procedimento concreto para conferir portas, escadas, corredores e elevadores."
+    ],
+    "filler_refs": [
+      "estrutura-peso#2"
+    ],
+    "decision_criteria": [
+      "Se a passagem até o quarto for estreita, escolher uma base bipartida ou descrita como tendo dois volumes, porque os módulos facilitam o transporte e a instalação.",
+      "Se a passagem não for um problema e a preferência for por uma peça única, procurar uma base inteira, conjugada ou de um volume.",
+      "Conferir no anúncio ou na ficha se a base é bipartida, inteira, conjugada ou composta por dois volumes.",
+      "Em uma base bipartida, verificar como os módulos são unidos; o exemplo citado usa uma chapa de união com dois parafusos.",
+      "Comparar a capacidade de suporte declarada por pessoa ou por lado e a altura estrutural antes da compra.",
+      "Verificar as dimensões da base e medir portas, corredores, escadas e elevadores do trajeto até o quarto."
+    ],
+    "missing": [
+      "Para o leitor leigo: A tabela apresenta informações conflitantes: trata a base Queen de 138 × 188 cm como conjugada e a de 158 × 198 cm como bipartida, sem explicar que podem ser tamanhos diferentes.",
+      "Para o leitor leigo: A regra por tamanho não é apresentada de forma consistente entre as marcas nem cobre claramente casal, queen, king e superking.",
+      "Para o leitor leigo: A orientação de transporte é útil, mas não informa medidas mínimas ou um procedimento concreto para conferir portas, escadas, corredores e elevadores.",
+      "Tabela de fonte primária que relacione claramente cada tamanho — casal, queen, king e superking — ao tipo de base, inteira ou bipartida.",
+      "Medidas completas e corretamente identificadas de largura, comprimento e altura para cada tamanho e configuração.",
+      "Orientação do fabricante sobre conferir portas, corredores, escadas e elevadores, idealmente com a medida do volume a ser transportado.",
+      "Esclarecimento sobre se a capacidade de 150 kg é por pessoa, por lado ou total, e se depende do uso de colchão.",
+      "Explicação sobre a compatibilidade entre as dimensões citadas e os nomes dos tamanhos, especialmente nos exemplos de 138 × 188 cm e 158 × 198 cm."
+    ],
+    "publishable": true,
+    "summary": "A página oferece uma regra útil — bipartida para facilitar o transporte e inteira quando se prefere um único volume — e orienta o que procurar na ficha. Porém, a tabela mistura dimensões e tamanhos de forma conflitante, inclusive tratando medidas diferentes como Queen, e a regra por tamanho não é consistente entre as fontes. Como essa contradição pode levar o leitor a comprar a configuração errada, a página não deve ser publicada sem corrigir a tabela e completar as medidas e orientações de passagem.",
+    "filler_ratio": 0.09090909090909091,
+    "model_opinion": false
+  },
+  "score_before": 4,
+  "score_after": 3.5
+}
