@@ -1,0 +1,66 @@
+{
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para priorizar a dissipação do calor, procurar gel regulador de temperatura ou tecnologia de controle térmico na ficha do enchimento.",
+      "Para buscar uma superfície mais fresca ao toque, conferir se a capa menciona bambu, algodão percal ou tecido que não absorve calor.",
+      "Para buscar ventilação interna, considerar modelos cuja ficha declare circulação de ar ou ventilação do látex.",
+      "Conferir o nível de firmeza ou conforto junto da característica térmica para escolher entre modelos firmes e médios.",
+      "Se pretende lavar o travesseiro em casa, verificar na etiqueta se a lavagem é permitida e quais são as regras de secagem."
+    ],
+    "missing": [
+      "Uma comparação direta, em fonte primária, entre espuma viscoelástica com gel, látex e fibra siliconizada quanto à ventilação e à sensação de frescor.",
+      "Uma declaração do fabricante de travesseiro de fibra siliconizada sobre ventilação, estrutura ou comportamento específico no calor.",
+      "Informação de fabricante sobre odor inicial, tempo de ventilação antes do uso ou comportamento ao calor da espuma viscoelástica."
+    ],
+    "publishable": true,
+    "summary": "Publicável. A página responde diretamente como escolher um travesseiro para o calor: o leitor pode procurar gel ou tecnologia de controle térmico no enchimento, ventilação declarada no látex e materiais de capa associados a toque fresco, além de conferir firmeza e cuidados de lavagem. A resposta curta é rápida e orienta a compra; faltam apenas comparações primárias mais diretas entre os materiais e dados específicos sobre fibra siliconizada e odor da espuma.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": false,
+    "reader_problems": [
+      "A resposta curta não orienta qual material ou característica escolher para dormir com menos calor; ela se concentra em lavagem e secagem.",
+      "A seção \"Como decidir\" também trata principalmente de conservação e embalagem, sem transformar as informações sobre gel, látex, fibras e capas em uma regra de escolha."
+    ],
+    "filler_refs": [
+      "verdict"
+    ],
+    "decision_criteria": [
+      "Prefira um travesseiro cuja ficha declare gel integrado ou tecnologia de controle de temperatura, pois o fabricante associa esses recursos à dissipação ou absorção do calor.",
+      "Considere látex quando a ficha declarar ventilação interna, circulação de ar ou estrutura arejada que ajude a dissipar o calor.",
+      "Observe se a capa declara ser respirável, ajudar na ventilação, regular a umidade ou oferecer toque fresco.",
+      "Não trate a fibra siliconizada como opção comprovadamente mais fresca apenas porque ela oferece maciez: a ficha citada não declara ventilação ou resfriamento.",
+      "Compare também a firmeza declarada: há opções firmes com gel ou toque fresco e opções médias ou firmes com capas associadas à sensação de frescor.",
+      "Confira na etiqueta a temperatura máxima de lavagem e as formas permitidas de secagem, especialmente se a manutenção em casa for importante.",
+      "Se o produto vier comprimido a vácuo, verifique o prazo indicado para retirá-lo da embalagem e recuperar a altura."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Para o leitor leigo: A resposta curta não orienta qual material ou característica escolher para dormir com menos calor; ela se concentra em lavagem e secagem.",
+      "Para o leitor leigo: A seção \"Como decidir\" também trata principalmente de conservação e embalagem, sem transformar as informações sobre gel, látex, fibras e capas em uma regra de escolha.",
+      "Uma regra comparativa e direta dizendo qual material ou combinação de material, capa e tecnologia é mais indicada para quem sente calor.",
+      "Uma orientação que relacione a escolha do travesseiro fresco à preferência de firmeza e à posição de dormir, quando houver informação do fabricante.",
+      "Informação primária comparável sobre ventilação ou retenção de calor da fibra siliconizada, ou uma declaração explícita de que ela não é indicada para resfriamento.",
+      "Uma resposta curta que reúna os critérios de gel, látex, capa respirável e manutenção em uma recomendação de compra."
+    ],
+    "publishable": false,
+    "summary": "A página reúne várias especificações úteis sobre gel, látex, capas e cuidados, mas não responde rapidamente o que escolher para o calor. Como a resposta curta é sobre lavagem e a seção de decisão não transforma os dados em uma regra de compra, ela só responde parcialmente e não deve ser publicada sem uma recomendação comparativa explícita.",
+    "filler_ratio": 0.05263157894736842,
+    "model_opinion": false
+  },
+  "score_before": 4,
+  "score_after": 1.5
+}
