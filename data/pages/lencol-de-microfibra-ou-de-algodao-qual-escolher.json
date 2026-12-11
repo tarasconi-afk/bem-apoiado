@@ -3,11 +3,11 @@
   "page_type": "decision_compare",
   "status": "approved",
   "title": "Lençol de microfibra ou algodão: qual escolher",
-  "description": "Diferenças entre microfibra e algodão na composição, medidas de densidade, maciez, respirabilidade e cuidados. Confira o que cada tipo oferece.",
+  "description": "Algodão é mais fresco e respirável; microfibra seca rápido, amassa pouco e esquenta mais. Veja qual escolher pelo calor do quarto e como ler a ficha.",
   "primary_query": "lençol de microfibra ou de algodão: qual escolher",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "verdict": {
-    "text": "Se busca respirabilidade, a Altenburg descreve algodão e malha como respiráveis; se busca frescor em dias quentes, a Appel descreve o percal de algodão como fresco. A microfibra é descrita pela Appel como de secagem rápida, que amassa pouco, macia desde o primeiro uso e com maior retenção de calor que o algodão, sendo apresentada como adequada no inverno.",
+    "text": "Escolha percal de algodão se você sente calor à noite: a Appel o descreve como fresco em dias quentes. Escolha microfibra se quer um lençol que seca rápido e amassa pouco, ou que retém mais calor no inverno, segundo a Appel.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_2e20b69d952a",
@@ -167,17 +167,17 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261210T190740_autopilot_3926+edit:20261210T190740_autopilot_3926",
+    "run_id": "20261210T190740_autopilot_3926+edit:20261210T190740_autopilot_3926+editor:20261211T124101_lencol-de-microfibra-ou-de-algodao-qual-escolher-editor_7fde",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
     "review": {
       "answers_primary_query": "yes",
       "concrete_guidance": true,
-      "reader_fit": true,
-      "quick_answer": true,
       "filler_ratio": 0.058823529411764705,
       "criteria": 6,
+      "reader_fit": true,
+      "quick_answer": true,
       "rule_publishable": true
     }
   }
