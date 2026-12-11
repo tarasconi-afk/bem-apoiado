@@ -1,0 +1,90 @@
+{
+  "findings": [
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho do Inmetro sustenta vazão, número de velocidades, consumo mensal e classificação, mas o bloco diz que esses dados são “segundo a Arno”. Além disso, os trechos não informam um nível de ruído; apenas a Arno declara que um design diminui o ruído.",
+      "fix": "Escolha considerando a vazão média de ar, o número de velocidades e os dados de consumo e classificação informados na ficha do Inmetro. Para dormir, priorize modelos com recursos que a fabricante declare como destinados a diminuir o ruído. Consulte a etiqueta do Inmetro para o consumo mensal em kWh/mês e a classificação de eficiência."
+    },
+    {
+      "ref": "tipos-ventilador-quarto#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "As quatro afirmações correspondem aos trechos, mas os trechos são declarações dos fabricantes Mallory e Ventisol. O bloco as apresenta como fatos, sem atribuí-las explicitamente às respectivas marcas.",
+      "fix": "Escreva, por exemplo: “A Mallory informa que o ventilador de coluna Éolo tem altura ajustável entre 1,12 m e 1,30 m; que o Chronos Preto/Grafite atinge vazão de 1,21 m³/s; e que o Max Control tem inclinação vertical para direcionar o fluxo de ar. A Ventisol informa que o New 50cm oferece oscilação automática e distribui o ar de forma uniforme pelo ambiente.”"
+    },
+    {
+      "ref": "velocidades-ruido-modos#0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho da Ventisol sustenta até 3 níveis de velocidade para o modelo citado, não para todos os seus ventiladores de coluna. As demais afirmações estão atribuídas às respectivas fabricantes e correspondem aos trechos, embora a expressão da Philco sobre “alguns modelos” não seja identificada no trecho apresentado.",
+      "fix": "A Ventisol declara até 3 níveis de velocidade regulável no ventilador de coluna citado. A Mallory declara funcionamento silencioso, e a Philco informa baixo nível de ruído. A Arno declara que a grade Chevron Zone diminui o ruído e a indica para momentos de concentração e sono tranquilo. A Philco descreve uma função Dormir que ajusta automaticamente a melhor condição para o ambiente durante a noite."
+    },
+    {
+      "ref": "ajustes-direcao-ar#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "etiqueta-inmetro-eficiencia#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "etiqueta-inmetro-eficiencia#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A redução de ruído pela grade Chevron Zone é uma declaração da Arno, mas o bloco a apresenta diretamente como fato ao dar o exemplo. Além disso, os trechos não mencionam medição em decibéis nem sustentam que ela deva ser conferida.",
+      "fix": "A Arno declara que a grade Chevron Zone diminui o ruído. A ficha da Philco citada informa apenas “baixo nível de ruído”; os trechos não permitem acrescentar uma recomendação sobre medição em decibéis."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos mostram campos de dados no documento do Inmetro, mas não dizem que esses dados estão em uma “etiqueta Inmetro”. Essa localização específica não aparece nos trechos citados.",
+      "fix": "Para comparar o consumo, confira no documento do Inmetro o consumo mensal em kWh/mês e compare também os dados informados de vazão, velocidade e eficiência."
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "OVERSTATED",
+      "problem": "A faixa de 1,12 m a 1,30 m é apresentada para um modelo específico da Mallory. O bloco generaliza isso para “alguns modelos”, embora os trechos não sustentem que essa mesma faixa se aplique a mais de um modelo.",
+      "fix": "No modelo Mallory citado, confira o ajuste de altura, que vai de 1,12 m a 1,30 m. Verifique também a vazão declarada de 1,21 m³/s."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "MISATTRIBUTED. O trecho do Inmetro sustenta vazão, número de velocidades, consumo mensal e classificação, mas o bloco diz que esses dados são “segundo a Arno”. Além disso, os trechos não informam um nível de ruído; apenas a Arno declara que um design diminui o ruído. Versão sustentável: Escolha considerando a vazão média de ar, o número de velocidades e os dados de consumo e classificação informados na ficha do Inmetro. Para dormir, priorize modelos com recursos que a fabricante declare como destinados a diminuir o ruído. Consulte a etiqueta do Inmetro para o consumo mensal em kWh/mês e a classificação de eficiência."
+    },
+    {
+      "ref": "tipos-ventilador-quarto#0",
+      "msg": "MISATTRIBUTED. As quatro afirmações correspondem aos trechos, mas os trechos são declarações dos fabricantes Mallory e Ventisol. O bloco as apresenta como fatos, sem atribuí-las explicitamente às respectivas marcas. Versão sustentável: Escreva, por exemplo: “A Mallory informa que o ventilador de coluna Éolo tem altura ajustável entre 1,12 m e 1,30 m; que o Chronos Preto/Grafite atinge vazão de 1,21 m³/s; e que o Max Control tem inclinação vertical para direcionar o fluxo de ar. A Ventisol informa que o New 50cm oferece oscilação automática e distribui o ar de forma uniforme pelo ambiente.”"
+    },
+    {
+      "ref": "velocidades-ruido-modos#0",
+      "msg": "OVERSTATED. O trecho da Ventisol sustenta até 3 níveis de velocidade para o modelo citado, não para todos os seus ventiladores de coluna. As demais afirmações estão atribuídas às respectivas fabricantes e correspondem aos trechos, embora a expressão da Philco sobre “alguns modelos” não seja identificada no trecho apresentado. Versão sustentável: A Ventisol declara até 3 níveis de velocidade regulável no ventilador de coluna citado. A Mallory declara funcionamento silencioso, e a Philco informa baixo nível de ruído. A Arno declara que a grade Chevron Zone diminui o ruído e a indica para momentos de concentração e sono tranquilo. A Philco descreve uma função Dormir que ajusta automaticamente a melhor condição para o ambiente durante a noite."
+    },
+    {
+      "ref": "como-decidir#0",
+      "msg": "MISATTRIBUTED. A redução de ruído pela grade Chevron Zone é uma declaração da Arno, mas o bloco a apresenta diretamente como fato ao dar o exemplo. Além disso, os trechos não mencionam medição em decibéis nem sustentam que ela deva ser conferida. Versão sustentável: A Arno declara que a grade Chevron Zone diminui o ruído. A ficha da Philco citada informa apenas “baixo nível de ruído”; os trechos não permitem acrescentar uma recomendação sobre medição em decibéis."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "MISATTRIBUTED. Os trechos mostram campos de dados no documento do Inmetro, mas não dizem que esses dados estão em uma “etiqueta Inmetro”. Essa localização específica não aparece nos trechos citados. Versão sustentável: Para comparar o consumo, confira no documento do Inmetro o consumo mensal em kWh/mês e compare também os dados informados de vazão, velocidade e eficiência."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "OVERSTATED. A faixa de 1,12 m a 1,30 m é apresentada para um modelo específico da Mallory. O bloco generaliza isso para “alguns modelos”, embora os trechos não sustentem que essa mesma faixa se aplique a mais de um modelo. Versão sustentável: No modelo Mallory citado, confira o ajuste de altura, que vai de 1,12 m a 1,30 m. Verifique também a vazão declarada de 1,21 m³/s."
+    }
+  ]
+}

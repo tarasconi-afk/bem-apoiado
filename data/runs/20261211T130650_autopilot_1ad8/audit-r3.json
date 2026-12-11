@@ -1,0 +1,74 @@
+{
+  "findings": [
+    {
+      "ref": "ajustes-direcao-ar#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "etiqueta-inmetro-eficiencia#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "etiqueta-inmetro-eficiencia#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "tipos-ventilador-quarto#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "velocidades-ruido-modos#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho da Philco apenas informa “Baixo nível de ruído”; não mostra que isso ocorre “em alguns modelos” nem que se trata de um recurso específico para reduzir ruído. A Arno, por outro lado, declara especificamente que a grade Chevron Zone diminui o ruído.",
+      "fix": "Se você pretende dormir com o ventilador ligado ou é sensível a ruído, procure uma ficha que informe características de ruído. A Arno declara que a grade Chevron Zone diminui o ruído; a Philco informa “baixo nível de ruído”."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos citados mostram campos da tabela do Inmetro, não documentação técnica do fabricante. Portanto, a atribuição das informações sobre consumo, vazão, velocidade e eficiência à documentação do fabricante não é sustentada.",
+      "fix": "Se quer comparar o consumo de energia, confira o consumo mensal em kWh/mês e compare os modelos considerando também a vazão, a velocidade e a eficiência informadas na tabela do Inmetro."
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "como-decidir#0",
+      "msg": "OVERSTATED. O trecho da Philco apenas informa “Baixo nível de ruído”; não mostra que isso ocorre “em alguns modelos” nem que se trata de um recurso específico para reduzir ruído. A Arno, por outro lado, declara especificamente que a grade Chevron Zone diminui o ruído. Versão sustentável: Se você pretende dormir com o ventilador ligado ou é sensível a ruído, procure uma ficha que informe características de ruído. A Arno declara que a grade Chevron Zone diminui o ruído; a Philco informa “baixo nível de ruído”."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "MISATTRIBUTED. Os trechos citados mostram campos da tabela do Inmetro, não documentação técnica do fabricante. Portanto, a atribuição das informações sobre consumo, vazão, velocidade e eficiência à documentação do fabricante não é sustentada. Versão sustentável: Se quer comparar o consumo de energia, confira o consumo mensal em kWh/mês e compare os modelos considerando também a vazão, a velocidade e a eficiência informadas na tabela do Inmetro."
+    }
+  ]
+}
