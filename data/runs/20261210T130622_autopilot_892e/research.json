@@ -1,0 +1,93 @@
+{
+  "run_id": "20261210T130622_autopilot_892e",
+  "topic": "como-escolher-climatizador",
+  "accepted": [
+    {
+      "claim_id": "clm_90846d293190",
+      "question_id": "q_metragem_vazao",
+      "source_id": "src_45a33007b6cd",
+      "new": true
+    },
+    {
+      "claim_id": "clm_7626794ebc8c",
+      "question_id": "q_velocidades_ruido",
+      "source_id": "src_45a33007b6cd",
+      "new": true
+    },
+    {
+      "claim_id": "clm_3f6bd53588b8",
+      "question_id": "q_reservatorio_autonomia",
+      "source_id": "src_45a33007b6cd",
+      "new": true
+    },
+    {
+      "claim_id": "clm_2255a6216463",
+      "question_id": "q_velocidades_ruido",
+      "source_id": "src_89c8cb6482fa",
+      "new": true
+    },
+    {
+      "claim_id": "clm_97b72143f751",
+      "question_id": "q_metragem_vazao",
+      "source_id": "src_89c8cb6482fa",
+      "new": true
+    },
+    {
+      "claim_id": "clm_c5bcc1b0c5a6",
+      "question_id": "q_reservatorio_autonomia",
+      "source_id": "src_89c8cb6482fa",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_metragem_vazao": 2,
+    "q_reservatorio_autonomia": 2,
+    "q_velocidades_ruido": 2,
+    "q_umidade_ventilacao": 0,
+    "q_limpeza_troca_agua": 0,
+    "q_ence_climatizador": 0
+  },
+  "unanswered": [
+    "q_umidade_ventilacao",
+    "q_limpeza_troca_agua",
+    "q_ence_climatizador"
+  ],
+  "usage": {
+    "input_tokens": 3194,
+    "output_tokens": 555,
+    "calls": 2
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_2eb1cf74fb55",
+    "src_aeaf28cdec6f"
+  ],
+  "triage": [
+    {
+      "source_id": "src_45a33007b6cd",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    },
+    {
+      "source_id": "src_2eb1cf74fb55",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.35
+    },
+    {
+      "source_id": "src_89c8cb6482fa",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    },
+    {
+      "source_id": "src_aeaf28cdec6f",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.35
+    }
+  ],
+  "credits": 2.0278934399999997
+}

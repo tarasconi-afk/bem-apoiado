@@ -1,0 +1,83 @@
+{
+  "status": "EDITOR_ADJUST",
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [
+      "A resposta curta e o bloco Como decidir usam “vazão de ar” sem explicar que é o volume de ar movimentado por hora.",
+      "Há uma contradição: o veredito recomenda o CLIN120 como opção de maior vazão, mas o bloco como-decidir#2 indica o CLIN16, de 4.000 m³/h, para quem prioriza vazão.",
+      "Blocos sobre ar-condicionado portátil, condensador e filtros de ar-condicionado não respondem diretamente à escolha e à manutenção de um climatizador.",
+      "Faltam regras práticas para interpretar a necessidade de janela ou porta aberta, o aumento da umidade e a autonomia do reservatório."
+    ],
+    "filler_refs": [
+      "ventilacao-ambiente-umidade#0"
+    ],
+    "decision_criteria": [
+      "Para ambientes de 20 m² a 60 m², conferir o Ventisol CLI45 PRO-02, indicado pela fabricante para essa faixa.",
+      "Para buscar mais vazão de ar, conferir a ficha técnica e comparar os números em m³/h; o veredito cita 23.000 m³/h para o Ventisol CLIN120 IND-02 e 4.000 m³/h para o Ventisol CLIN16.",
+      "Para reabastecer o reservatório com menos frequência, preferir maior capacidade, como 120 litros no Ventisol CLIN120 IND-02 ou 70 litros no Britânia BCL70.",
+      "Para facilitar a limpeza, conferir se o modelo tem tanque removível e rede de filtragem lavável, como informado para o climatizador Midea citado.",
+      "Conferir a quantidade de velocidades e o nível de ruído declarados pelo fabricante na ficha técnica.",
+      "Conferir no manual a frequência de limpeza do filtro, do tanque e das placas evaporativas."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Para o leitor leigo: A resposta curta e o bloco Como decidir usam “vazão de ar” sem explicar que é o volume de ar movimentado por hora.",
+      "Para o leitor leigo: Há uma contradição: o veredito recomenda o CLIN120 como opção de maior vazão, mas o bloco como-decidir#2 indica o CLIN16, de 4.000 m³/h, para quem prioriza vazão.",
+      "Para o leitor leigo: Blocos sobre ar-condicionado portátil, condensador e filtros de ar-condicionado não respondem diretamente à escolha e à manutenção de um climatizador.",
+      "Para o leitor leigo: Faltam regras práticas para interpretar a necessidade de janela ou porta aberta, o aumento da umidade e a autonomia do reservatório.",
+      "Uma tabela de fabricantes relacionando cada modelo à área ou volume recomendado e à vazão de ar correspondente.",
+      "A autonomia do reservatório cheio, em horas, para cada modelo de climatizador.",
+      "Orientação específica do manual de climatizadores sobre manter janela ou porta aberta e sobre o aumento da umidade do ambiente.",
+      "Níveis de ruído em dB por velocidade para os modelos comparados.",
+      "Frequência específica de limpeza, troca da água e manutenção das placas evaporativas ou do filtro em cada climatizador.",
+      "Informação de etiqueta do Inmetro sobre consumo e eficiência energética, quando aplicável aos modelos.",
+      "Explicação simples do termo “vazão de ar” e correção da indicação contraditória entre o CLIN120 e o CLIN16."
+    ],
+    "publishable": false,
+    "summary": "A página tem uma regra útil de escolha por área, vazão, capacidade do reservatório e facilidade de limpeza, portanto responde à dúvida principal e oferece caminho de compra. Porém, não está pronta para publicação: a resposta rápida usa “vazão” sem explicar o termo, há contradição sobre qual modelo tem maior vazão e vários blocos misturam climatizador com ar-condicionado portátil e condensador. É preciso corrigir a recomendação de vazão e substituir ou contextualizar os trechos de manutenção, umidade, autonomia e ventilação com informações específicas de climatizadores.",
+    "filler_ratio": 0.058823529411764705,
+    "model_opinion": false
+  },
+  "review_before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [
+      "A página mistura climatizador com ar-condicionado portátil no bloco sobre ventilação e umidade, o que pode levar o leitor a aplicar orientações de outro tipo de aparelho.",
+      "Termos como vazão de ar, dB e autonomia aparecem sem explicação suficiente e, em vários casos, não estão relacionados a um modelo específico.",
+      "A resposta curta lista capacidades e modelos, mas não apresenta claramente uma regra geral para comparar climatizadores pelo tamanho do ambiente, vazão e consumo."
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para ambientes de 20 m² a 60 m², o Ventisol CLI45 PRO-02 é o modelo citado com cobertura indicada nessa faixa e reservatório de 45 litros.",
+      "Se a prioridade for maior vazão de ar, o Ventisol CLIN16 é citado com 4.000 m³/h.",
+      "Se a prioridade for um reservatório maior, o CLIN120 IND-02 tem 120 litros e o Britânia BCL70 tem 70 litros, segundo as fabricantes.",
+      "Para facilitar a manutenção, vale conferir se o tanque é removível e se a rede de filtragem é lavável.",
+      "Antes da compra, o leitor deve conferir na documentação do modelo o nível de ruído, as orientações de uso e a frequência de limpeza do filtro.",
+      "Filtros podem exigir limpeza a cada 15 dias ou uma vez por mês, conforme o ambiente e a recomendação do fabricante."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Para o leitor leigo: A página mistura climatizador com ar-condicionado portátil no bloco sobre ventilação e umidade, o que pode levar o leitor a aplicar orientações de outro tipo de aparelho.",
+      "Para o leitor leigo: Termos como vazão de ar, dB e autonomia aparecem sem explicação suficiente e, em vários casos, não estão relacionados a um modelo específico.",
+      "Para o leitor leigo: A resposta curta lista capacidades e modelos, mas não apresenta claramente uma regra geral para comparar climatizadores pelo tamanho do ambiente, vazão e consumo.",
+      "Uma tabela de fabricante relacionando cada modelo à área recomendada, à vazão de ar e, quando disponível, ao volume do ambiente.",
+      "Autonomia do reservatório cheio ou consumo de água de cada climatizador, em vez de apenas a capacidade em litros.",
+      "Nível de ruído em dB associado a cada modelo e velocidade, com explicação simples para comparação.",
+      "Orientação específica dos manuais de climatizadores sobre manter portas ou janelas abertas e sobre o aumento da umidade do ambiente.",
+      "Frequência de troca da água e limpeza do reservatório, do filtro e das placas evaporativas para cada modelo.",
+      "Consumo de energia e classificação de eficiência do modelo quando houver etiqueta do Inmetro.",
+      "Uma explicação que diferencie claramente climatizador evaporativo de ar-condicionado portátil."
+    ],
+    "publishable": false,
+    "summary": "A página traz critérios práticos sobre área, reservatório, vazão e manutenção, mas responde apenas parcialmente à dúvida. A mistura entre climatizador e ar-condicionado portátil, a resposta curta sem uma regra clara de escolha e a falta de dados essenciais como autonomia, ruído por modelo, ventilação e consumo impedem a publicação no padrão editorial do site.",
+    "filler_ratio": 0,
+    "model_opinion": false
+  }
+}
