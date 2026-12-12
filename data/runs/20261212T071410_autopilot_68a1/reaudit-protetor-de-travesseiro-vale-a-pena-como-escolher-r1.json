@@ -1,0 +1,36 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Vale a pena se você quer proteger o travesseiro contra umidade: a Appel declara que o protetor faz isso e aumenta a vida útil do travesseiro. Na compra, confira se a medida é 50 × 70 cm, se há fechamento em zíper e quais são as instruções de lavagem — o trecho citado indica lavagem até 40 °C, sem alvejante ou secadora.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_32955f9912db",
+        "clm_52394dd96f0b",
+        "clm_16ba99873be3",
+        "clm_14543cf52980"
+      ]
+    },
+    {
+      "ref": "barreira-liquidos#0",
+      "action": "replace",
+      "text": "A Appel declara que o protetor é \"100% impermeável\" e que a barreira fica na camada inferior. Segundo a Appel, a base é um laminado de 85% poliéster e 15% poliuretano, e o poliuretano bloqueia a passagem de líquido.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_c7e52f3798e1",
+        "clm_fe0606ed2a0a"
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "remova o travessão (—)."
+    },
+    {
+      "ref": "verdict",
+      "msg": "não escreva \"trecho\" (nem \"trechos citados\"), \"fichas citadas\" ou \"evidência citada\" (é termo do motor): diga quem afirma (\"segundo a Ortobom\", \"na ficha da Probel\"). Não escreva o que a fonte deixa de informar: ausência não se prova."
+    }
+  ]
+}

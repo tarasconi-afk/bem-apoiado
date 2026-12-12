@@ -1,0 +1,44 @@
+{
+  "slug": "suporte-para-notebook-qual-escolher",
+  "status": "PASS",
+  "rounds": 3,
+  "usage": {
+    "input_tokens": 118981,
+    "output_tokens": 24666,
+    "calls": 31
+  },
+  "credits": 11.070776160000001,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "Há uma inconsistência entre o modelo indicado no veredito e em como decidir: o veredito cita o ELG NTB8520W, enquanto a orientação para transporte cita o NTB8520B, sem explicar se são modelos diferentes ou corrigir a referência.",
+      "A página não informa critérios de compatibilidade e capacidade para todos os suportes, o que limita a comparação para quem já tem um notebook específico."
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para transportar o notebook com frequência, escolher um suporte dobrável e portátil com bolsa, conferindo a compatibilidade de tamanho e o peso máximo suportado.",
+      "Para usar monitor externo e guardar o notebook fechado na vertical, conferir se a espessura do notebook está entre 1 e 3,2 cm e escolher o suporte vertical da INPRO.",
+      "Para ajustar a altura frequentemente, comparar a quantidade de níveis de regulagem: 20 níveis, 14 níveis ou 5 níveis, conforme o modelo da Reliza.",
+      "Para girar a tela e mostrá-la a outras pessoas, escolher um suporte com rotação de 360° e conferir se o peso do notebook não ultrapassa 8 kg.",
+      "No suporte ABS Preto da Reliza, conferir o peso de 0,16 kg, as dimensões, as cinco alturas disponíveis e a regulagem de largura.",
+      "Para notebooks de 10 a 17,3 polegadas e até 8 kg, considerar o suporte ergonômico rotativo da INPRO."
+    ],
+    "missing": [
+      "Para o leitor leigo: Há uma inconsistência entre o modelo indicado no veredito e em como decidir: o veredito cita o ELG NTB8520W, enquanto a orientação para transporte cita o NTB8520B, sem explicar se são modelos diferentes ou corrigir a referência.",
+      "Para o leitor leigo: A página não informa critérios de compatibilidade e capacidade para todos os suportes, o que limita a comparação para quem já tem um notebook específico.",
+      "Tabela relacionando cada modelo às faixas de tamanho de tela, espessura e peso máximo suportado, especialmente para os suportes ajustáveis e o suporte ABS.",
+      "Altura máxima de elevação e faixa de inclinação de cada suporte, com comparação objetiva à referência da NR-17, sem tratar isso como certificação.",
+      "Medidas do suporte dobrável fechado e peso do próprio suporte para avaliar a facilidade de transporte.",
+      "Informação sobre montagem, peças incluídas e ferramentas necessárias em cada modelo.",
+      "Esclarecimento sobre a diferença entre os modelos ELG NTB8520B e NTB8520W, ou correção da referência inconsistente."
+    ],
+    "publishable": true,
+    "summary": "A página responde diretamente à dúvida ao separar a escolha por transporte, uso com monitor externo, frequência de ajuste e necessidade de rotação. Ela oferece critérios concretos para a compra, mas deve corrigir a inconsistência entre NTB8520B e NTB8520W e, se possível, ampliar os dados de compatibilidade e transporte de cada modelo.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}
