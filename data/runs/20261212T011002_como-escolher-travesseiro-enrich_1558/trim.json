@@ -1,0 +1,79 @@
+{
+  "removed": [
+    "certificacoes-selos#1",
+    "como-decidir#1",
+    "como-decidir#2"
+  ],
+  "before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": false,
+    "reader_problems": [],
+    "filler_refs": [
+      "certificacoes-selos#1",
+      "como-decidir#1",
+      "como-decidir#2"
+    ],
+    "decision_criteria": [
+      "Confira na etiqueta ou ficha a composição, a origem, as dimensões e os cuidados de conservação.",
+      "Compare os tipos de enchimento: viscoelástico, látex natural, poliuretano e fibra siliconada.",
+      "Use a altura informada pelo fabricante para comparar modelos; os exemplos variam de 10 a 16 cm.",
+      "Escolha a firmeza conforme a preferência por mais afundamento ou mais sustentação: a Duoflex classifica os modelos como macio, médio ou firme.",
+      "Se busca ventilação e sensação de frescor, considere o látex natural, descrito pela Duoflex com essas características.",
+      "Confira as instruções de lavagem, pois elas variam conforme o enchimento e alguns modelos não podem ser lavados.",
+      "Verifique o prazo de garantia informado pelo fabricante, que nos exemplos varia de 90 dias a 3 meses."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Uma regra de escolha da altura com base na posição de dormir, largura dos ombros ou distância entre cabeça e colchão.",
+      "Uma regra que relacione firmeza e material ao perfil do comprador, em vez de apenas descrever as categorias.",
+      "As dimensões completas dos modelos, incluindo comprimento e largura, e a compatibilidade com fronhas.",
+      "Uma comparação de pelo menos dois fabricantes com altura, firmeza, material, tamanho e possibilidade de lavagem na mesma tabela.",
+      "Informação sobre vida útil recomendada dos travesseiros e quando substituí-los.",
+      "Critérios técnicos usados pelos fabricantes para definir macio, médio e firme."
+    ],
+    "publishable": false,
+    "summary": "A página reúne informações úteis para comparar materiais, alturas, firmeza, cuidados e garantia, mas não responde de forma suficientemente direta a “como escolher travesseiro”. A resposta curta apenas diz que a firmeza depende do gosto e cita um modelo de 16 cm; falta uma regra prática para relacionar altura, firmeza e material ao caso do comprador. Como não há uma orientação clara sobre qual opção serve para cada perfil, a página não deve ser publicada sem revisão.",
+    "filler_ratio": 0.10344827586206896,
+    "model_opinion": false
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": false,
+    "reader_problems": [],
+    "filler_refs": [
+      "como-decidir#0"
+    ],
+    "decision_criteria": [
+      "Compare o material do enchimento: a página cita espuma viscoelástica, látex natural, poliuretano e fibra siliconada, com diferenças de sustentação, ventilação e adaptação descritas pelos fabricantes.",
+      "Confira a altura informada na ficha: os exemplos variam de 10 a 16 cm, e não há padronização geral de tamanhos pelo Inmetro.",
+      "Compare a firmeza declarada pela marca: há categorias macia, média e firme; espumas firmes tendem a sustentar mais, enquanto as macias afundam mais a cabeça.",
+      "Se a prioridade for ventilação e sensação de frescor, o látex natural é apresentado pela Duoflex como uma opção mais ventilada.",
+      "Leia as instruções de conservação específicas do enchimento e do modelo, pois alguns travesseiros podem ser lavados e outros não.",
+      "Confira na etiqueta a composição, a origem, as dimensões quando aplicáveis e os cuidados de conservação.",
+      "Trate as declarações de produto hipoalergênico como alegações do fabricante, e não como uma propriedade avaliada pelo Inmetro.",
+      "Compare o prazo de garantia informado pelo fabricante e preserve a etiqueta e as instruções de conservação."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Uma regra de escolha que relacione a altura do travesseiro à posição de dormir, largura dos ombros ou preferência de suporte, baseada em ficha ou orientação primária do fabricante.",
+      "Uma tabela com comprimento e largura dos modelos, além da altura, para comparar a medida com a fronha disponível.",
+      "A indicação explícita de quais modelos servem para cada perfil de comprador, como quem dorme de lado, de costas ou de bruços.",
+      "Informação sobre compatibilidade entre as dimensões do travesseiro e os tamanhos de fronhas comercializados.",
+      "Comparação, por modelo, entre firmeza, altura, material, dimensões e possibilidade de lavagem.",
+      "Critério mais objetivo para interpretar as classificações macio, médio e firme entre fabricantes diferentes.",
+      "Informação de vida útil recomendada por modelo ou fabricante, já que a página cita garantia, mas não duração esperada."
+    ],
+    "publishable": false,
+    "summary": "A página reúne informações úteis para conferir na etiqueta e compara materiais, alturas, firmeza, cuidados e garantia, mas não responde rapidamente como escolher um travesseiro para cada caso. A resposta curta é genérica e o bloco “Como decidir” oferece apenas um critério concreto — látex para maior ventilação — sem relacionar altura, firmeza, material e dimensões ao perfil do comprador. Deve ser revisada antes da publicação para incluir uma regra de escolha e uma tabela de medidas e usos.",
+    "filler_ratio": 0.038461538461538464,
+    "model_opinion": false
+  }
+}

@@ -5,7 +5,7 @@
   "title": "Fio cardado ou penteado: qual é melhor na toalha",
   "description": "Entenda a diferença entre os fios, compare maciez e resistência, e veja as gramaturas para escolher a toalha certa.",
   "primary_query": "fio penteado ou cardado: diferença na toalha",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-12",
   "verdict": {
     "text": "O fio penteado passa por uma etapa adicional de penteação que remove fibras curtas, resultando em um fio mais suave e uniforme; o fio cardado mantém essas fibras e confere ao tecido um toque mais encorpado, segundo a Karsten. A Karsten apresenta gramaturas de 350 a 500 g/m² para fio cardado, enquanto a Appel menciona toalhas 100% algodão com fio penteado acima de 500 g/m² como opção para quem busca extremo conforto, maciez e alta absorção.",
     "basis": "reasoning",
@@ -44,12 +44,11 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "O fio penteado remove as fibras mais curtas, resultando em um fio mais suave e uniforme, segundo a Karsten. O fio cardado mantém essas fibras mais curtas, conferindo ao tecido um toque mais encorpado com visual mais rústico, também segundo a Karsten. Na Döhler, uma toalha com fio penteado é descrita como de toque macio.",
+          "text": "O fio penteado remove as fibras mais curtas, resultando em um fio mais suave e uniforme, segundo a Karsten. O fio cardado mantém essas fibras mais curtas, conferindo ao tecido um toque mais encorpado com visual mais rústico, também segundo a Karsten.",
           "basis": "evidence",
           "claim_ids": [
             "clm_634c96d244f5",
-            "clm_ed119a7df05b",
-            "clm_9aa423c2ee52"
+            "clm_ed119a7df05b"
           ]
         }
       ]
@@ -120,12 +119,12 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Se você prioriza toque mais suave e uniforme, a toalha de fio penteado pode ser uma boa escolha. Segundo a Karsten, esse fio é mais suave e uniforme; segundo a Döhler, tem toque macio, remove impurezas e resulta em fio mais uniforme; segundo a Appel, proporciona toque mais macio e elimina impurezas.",
+          "text": "Se você prioriza toque mais suave e uniforme, a toalha de fio penteado pode ser uma boa escolha, segundo a Karsten e a Döhler. Segundo a Karsten, esse fio é mais suave e uniforme; segundo a Döhler, tem toque macio e remove impurezas. Se você prefere uma toalha com toque mais encorpado e visual mais rústico, escolha a de fio cardado, segundo a Karsten.",
           "basis": "reasoning",
           "claim_ids": [
             "clm_634c96d244f5",
             "clm_338c699450a2",
-            "clm_00313cced45a"
+            "clm_ed119a7df05b"
           ]
         },
         {
@@ -151,7 +150,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261101T010159_autopilot_47b6+edit:20261101T010159_autopilot_47b6+editor:20261105T081832_fio-penteado-ou-cardado-diferenca-na-toalha-ajuste_6ec9+snippet:20261119T071436_autopilot_d8fd+snippet:20261203T071450_autopilot_df4b+reaudit:20261205T131441_autopilot_2864",
+    "run_id": "20261101T010159_autopilot_47b6+edit:20261101T010159_autopilot_47b6+editor:20261105T081832_fio-penteado-ou-cardado-diferenca-na-toalha-ajuste_6ec9+snippet:20261119T071436_autopilot_d8fd+snippet:20261203T071450_autopilot_df4b+reaudit:20261205T131441_autopilot_2864+editor:20261212T010827_fio-penteado-ou-cardado-diferenca-na-toalha-ajuste-gsc_d1d9",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
