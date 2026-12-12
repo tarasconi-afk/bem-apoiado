@@ -1,0 +1,102 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam a consideração da vazão, do número de velocidades, do nível de ruído, do consumo mensal e da classificação/eficiência. Porém, não citam altura ajustável, modos noturnos nem a faixa específica de classificação de A a E. Além disso, a recomendação é atribuída genericamente à Arno e à Philco, embora os dados de consumo, vazão e eficiência venham do Inmetro.",
+      "fix": "Escolha considerando a vazão média de ar, o número de velocidades e o nível de ruído informados nas fontes. Para dormir, priorize modelos com recursos declarados para diminuir o ruído. Consulte a etiqueta do Inmetro para o consumo mensal e a classificação de eficiência."
+    },
+    {
+      "ref": "tipos-ventilador-quarto#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "A afirmação de que o ventilador de teto é suspenso e cobre uma área maior não aparece em nenhum trecho citado. Além disso, o trecho que relaciona inclinação a direcionar o fluxo menciona explicitamente o modelo Max Control, enquanto o texto atribui essa combinação ao Éolo.",
+      "fix": "Remova a afirmação sobre o ventilador de teto. Uma versão mais estreita seria: \"O ventilador de coluna Éolo da Mallory tem altura ajustável entre 1,12 m e 1,30 m e inclui inclinação vertical. No Chronos Preto/Grafite da Mallory, a vazão chega a 1,21 m³/s. O ventilador de parede New 50cm da Ventisol oferece oscilação automática, que a marca descreve como distribuição uniforme do ar.\""
+    },
+    {
+      "ref": "velocidades-ruido-modos#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O bloco generaliza declarações de fabricantes: os trechos citados comprovam até 3 níveis reguláveis apenas para modelos da Ventisol, não para Arno e Philco; a função Dormir aparece em um catálogo da Philco, não como característica geral de climatizadores. Além disso, os trechos não mostram que as velocidades sejam especificamente baixa, média e alta nem sustentam a afirmação de que não há informação em decibéis.",
+      "fix": "A Ventisol declara até 3 níveis de velocidade regulável. A Mallory declara funcionamento silencioso, e a Philco informa baixo nível de ruído. A Arno declara que a grade Chevron Zone diminui o ruído e a indica para momentos de concentração e sono tranquilo. A Philco descreve uma função Dormir que ajusta automaticamente a condição do ambiente durante a noite."
+    },
+    {
+      "ref": "ajustes-direcao-ar#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam esses recursos em produtos ou materiais específicos da Mallory, a oscilação automática em um ventilador de parede da Ventisol e a abertura de 80 graus na Arno, mas o bloco generaliza para ventiladores de coluna e de parede em geral. Também afirma que o ajuste de altura direciona o ar para a cama, embora o trecho só diga que ele permite direcionar o fluxo para onde for necessário; atribui a oscilação de 80 graus a fabricantes como Mallory, Ventisol e Arno, embora o trecho citado sobre 80 graus seja apenas da Arno.",
+      "fix": "A Mallory lista, em seus ventiladores de coluna, ajuste de altura, inclinação vertical regulável e oscilação; a empresa também afirma que a inclinação e a coluna ajustável permitem direcionar o fluxo, e que a oscilação horizontal cobre uma ampla área. A Ventisol informa que um de seus ventiladores de parede tem oscilação automática e distribui o ar uniformemente pelo ambiente. A Arno declara oscilação horizontal de 80 graus em sua linha X-treme."
+    },
+    {
+      "ref": "etiqueta-inmetro-eficiencia#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos citados não sustentam que ventiladores de mesa e coluna tenham classificação de A a E: o trecho de mesa apenas mostra “Classificação”, enquanto a escala A–E aparece no trecho sobre ventiladores de teto. Além disso, a combinação dos campos de maior velocidade e de cada velocidade é apresentada como se valesse indistintamente para todos os tipos.",
+      "fix": "Nos trechos citados, o material do Inmetro mostra, para ventiladores de mesa, consumo mensal, classificação, vazão média, potência e eficiência; para ventiladores de teto, indica consumo mensal com duas casas decimais, vazão na maior velocidade e classe de eficiência de A a E."
+    },
+    {
+      "ref": "etiqueta-inmetro-eficiencia#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos apenas mostram os campos de potência, vazão e eficiência. Não dizem que a classe A significa maior eficiência ou menor consumo para a mesma vazão, nem estabelecem que esses dados representem o “desempenho real” entre modelos.",
+      "fix": "A etiqueta apresenta a potência consumida (W), a vazão de ar (m³/s) e a eficiência (m³/s/W), dados que podem ser consultados na comparação entre modelos."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "A grade Chevron Zone é citada como recurso que diminui o ruído, mas nenhum trecho citado menciona um modo noturno chamado “Dormir”.",
+      "fix": "Se você pretende dormir com o ventilador ligado ou é sensível a ruído, procure uma ficha que informe um recurso específico para reduzir o ruído, como a grade Chevron Zone da Arno. Se a ficha disser apenas “baixo nível de ruído”, confira se há uma medição em decibéis antes de decidir."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos mostram que a etiqueta informa consumo mensal, classificação, vazão, velocidade e eficiência, mas não dizem que a classificação A deve ser priorizada para economizar energia. A recomendação específica sobre classificação A não é sustentada pelos trechos citados.",
+      "fix": "Se quer comparar o consumo, confira o consumo mensal em kWh/mês e compare modelos considerando também vazão, velocidade e eficiência informadas na etiqueta."
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam ajuste de altura e, em um modelo, os valores de 1,12 m a 1,30 m, mas não sustentam que essa faixa seja geral para ventiladores de coluna nem que o ajuste permita posicionar o aparelho conforme a cama. Também não há trecho citado sobre número de velocidades ou sobre esse número proporcionar controle do fluxo de ar.",
+      "fix": "No modelo Mallory citado, confira se há ajuste de altura; sua ficha informa altura mínima de 1,12 m e máxima de 1,30 m. Verifique também a vazão declarada quando ela estiver informada na ficha."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos sustentam a consideração da vazão, do número de velocidades, do nível de ruído, do consumo mensal e da classificação/eficiência. Porém, não citam altura ajustável, modos noturnos nem a faixa específica de classificação de A a E. Além disso, a recomendação é atribuída genericamente à Arno e à Philco, embora os dados de consumo, vazão e eficiência venham do Inmetro. Versão sustentável: Escolha considerando a vazão média de ar, o número de velocidades e o nível de ruído informados nas fontes. Para dormir, priorize modelos com recursos declarados para diminuir o ruído. Consulte a etiqueta do Inmetro para o consumo mensal e a classificação de eficiência."
+    },
+    {
+      "ref": "tipos-ventilador-quarto#0",
+      "msg": "UNSUPPORTED. A afirmação de que o ventilador de teto é suspenso e cobre uma área maior não aparece em nenhum trecho citado. Além disso, o trecho que relaciona inclinação a direcionar o fluxo menciona explicitamente o modelo Max Control, enquanto o texto atribui essa combinação ao Éolo. Versão sustentável: Remova a afirmação sobre o ventilador de teto. Uma versão mais estreita seria: \"O ventilador de coluna Éolo da Mallory tem altura ajustável entre 1,12 m e 1,30 m e inclui inclinação vertical. No Chronos Preto/Grafite da Mallory, a vazão chega a 1,21 m³/s. O ventilador de parede New 50cm da Ventisol oferece oscilação automática, que a marca descreve como distribuição uniforme do ar.\""
+    },
+    {
+      "ref": "velocidades-ruido-modos#0",
+      "msg": "MISATTRIBUTED. O bloco generaliza declarações de fabricantes: os trechos citados comprovam até 3 níveis reguláveis apenas para modelos da Ventisol, não para Arno e Philco; a função Dormir aparece em um catálogo da Philco, não como característica geral de climatizadores. Além disso, os trechos não mostram que as velocidades sejam especificamente baixa, média e alta nem sustentam a afirmação de que não há informação em decibéis. Versão sustentável: A Ventisol declara até 3 níveis de velocidade regulável. A Mallory declara funcionamento silencioso, e a Philco informa baixo nível de ruído. A Arno declara que a grade Chevron Zone diminui o ruído e a indica para momentos de concentração e sono tranquilo. A Philco descreve uma função Dormir que ajusta automaticamente a condição do ambiente durante a noite."
+    },
+    {
+      "ref": "ajustes-direcao-ar#0",
+      "msg": "OVERSTATED. Os trechos sustentam esses recursos em produtos ou materiais específicos da Mallory, a oscilação automática em um ventilador de parede da Ventisol e a abertura de 80 graus na Arno, mas o bloco generaliza para ventiladores de coluna e de parede em geral. Também afirma que o ajuste de altura direciona o ar para a cama, embora o trecho só diga que ele permite direcionar o fluxo para onde for necessário; atribui a oscilação de 80 graus a fabricantes como Mallory, Ventisol e Arno, embora o trecho citado sobre 80 graus seja apenas da Arno. Versão sustentável: A Mallory lista, em seus ventiladores de coluna, ajuste de altura, inclinação vertical regulável e oscilação; a empresa também afirma que a inclinação e a coluna ajustável permitem direcionar o fluxo, e que a oscilação horizontal cobre uma ampla área. A Ventisol informa que um de seus ventiladores de parede tem oscilação automática e distribui o ar uniformemente pelo ambiente. A Arno declara oscilação horizontal de 80 graus em sua linha X-treme."
+    },
+    {
+      "ref": "etiqueta-inmetro-eficiencia#0",
+      "msg": "OVERSTATED. Os trechos citados não sustentam que ventiladores de mesa e coluna tenham classificação de A a E: o trecho de mesa apenas mostra “Classificação”, enquanto a escala A–E aparece no trecho sobre ventiladores de teto. Além disso, a combinação dos campos de maior velocidade e de cada velocidade é apresentada como se valesse indistintamente para todos os tipos. Versão sustentável: Nos trechos citados, o material do Inmetro mostra, para ventiladores de mesa, consumo mensal, classificação, vazão média, potência e eficiência; para ventiladores de teto, indica consumo mensal com duas casas decimais, vazão na maior velocidade e classe de eficiência de A a E."
+    },
+    {
+      "ref": "etiqueta-inmetro-eficiencia#1",
+      "msg": "UNSUPPORTED. Os trechos apenas mostram os campos de potência, vazão e eficiência. Não dizem que a classe A significa maior eficiência ou menor consumo para a mesma vazão, nem estabelecem que esses dados representem o “desempenho real” entre modelos. Versão sustentável: A etiqueta apresenta a potência consumida (W), a vazão de ar (m³/s) e a eficiência (m³/s/W), dados que podem ser consultados na comparação entre modelos."
+    },
+    {
+      "ref": "como-decidir#0",
+      "msg": "UNSUPPORTED. A grade Chevron Zone é citada como recurso que diminui o ruído, mas nenhum trecho citado menciona um modo noturno chamado “Dormir”. Versão sustentável: Se você pretende dormir com o ventilador ligado ou é sensível a ruído, procure uma ficha que informe um recurso específico para reduzir o ruído, como a grade Chevron Zone da Arno. Se a ficha disser apenas “baixo nível de ruído”, confira se há uma medição em decibéis antes de decidir."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "UNSUPPORTED. Os trechos mostram que a etiqueta informa consumo mensal, classificação, vazão, velocidade e eficiência, mas não dizem que a classificação A deve ser priorizada para economizar energia. A recomendação específica sobre classificação A não é sustentada pelos trechos citados. Versão sustentável: Se quer comparar o consumo, confira o consumo mensal em kWh/mês e compare modelos considerando também vazão, velocidade e eficiência informadas na etiqueta."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "UNSUPPORTED. Os trechos sustentam ajuste de altura e, em um modelo, os valores de 1,12 m a 1,30 m, mas não sustentam que essa faixa seja geral para ventiladores de coluna nem que o ajuste permita posicionar o aparelho conforme a cama. Também não há trecho citado sobre número de velocidades ou sobre esse número proporcionar controle do fluxo de ar. Versão sustentável: No modelo Mallory citado, confira se há ajuste de altura; sua ficha informa altura mínima de 1,12 m e máxima de 1,30 m. Verifique também a vazão declarada quando ela estiver informada na ficha."
+    }
+  ]
+}

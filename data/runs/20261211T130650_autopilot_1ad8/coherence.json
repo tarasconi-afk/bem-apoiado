@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "tipos-ventilador-quarto#0",
+      "problem": "A seção intitulada “Tipos de ventilador para quarto” não explica os tipos de ventilador; ela apenas reúne características de modelos específicos de coluna e parede.",
+      "fix": "Mudar o título para indicar que a seção reúne características de modelos de ventilador, sem prometer uma explicação dos tipos."
+    }
+  ],
+  "usage": {
+    "input_tokens": 19134,
+    "output_tokens": 3249,
+    "calls": 3
+  }
+}

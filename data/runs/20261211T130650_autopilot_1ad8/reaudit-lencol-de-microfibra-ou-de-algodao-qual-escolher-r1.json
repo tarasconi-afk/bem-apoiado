@@ -1,0 +1,36 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "A Appel descreve o percal de algodão como fresco em dias quentes. Segundo a Appel, a microfibra seca rápido, amassa pouco e retém mais calor que o algodão, o que pode ser vantajoso no inverno.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_502980c76ee2",
+        "clm_cec33385758b",
+        "clm_c595862be78f"
+      ]
+    },
+    {
+      "ref": "medidas-densidade#1",
+      "action": "replace",
+      "text": "Na microfibra, a Appel diz que não se usa contagem de fios e indica a gramatura, medida em peso por metro quadrado. Nos produtos citados, a empresa informa gramatura de 85 g/m².",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_b0b0d7c4159e",
+        "clm_df5a51ce428b"
+      ]
+    },
+    {
+      "ref": "comportamento-uso#1",
+      "action": "replace",
+      "text": "A Teka descreve seu tecido 100% algodão como respirável. Segundo a Appel, o percal de algodão se mantém fresco em dias quentes e aconchegante em noites mais frias.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_2663cd94eefa",
+        "clm_502980c76ee2"
+      ]
+    }
+  ],
+  "open_issues": []
+}
