@@ -1,0 +1,102 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "tipos-de-suporte#0",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "Embora a base seja “framing”, o bloco afirma fatos sobre categorias de suportes — características, regulagens, permanência na mesa, portabilidade e uso — sem qualquer trecho citado para sustentá-los.",
+      "fix": "A seguir, veja as informações disponíveis sobre os tipos de suporte para notebook."
+    },
+    {
+      "ref": "suporte-vertical#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos não dizem que o produto vem pronto para uso. Além disso, a melhora da ventilação e a indicação para setups com monitor externo aparecem como afirmações do fabricante, mas o bloco as apresenta sem atribuição explícita à INPRO.",
+      "fix": "Remova a afirmação de que vem pronto para uso e atribua as alegações ao fabricante: “Segundo a INPRO, o suporte é ideal para setups com monitor externo, permite guardar o notebook fechado na vertical e otimiza o espaço na mesa. A INPRO informa compatibilidade com notebooks de 1 a 3,2 cm, peso de 450 g, dimensões de 150 × 80 × 65 mm e que o suporte melhora o fluxo de ar ao redor do dispositivo.”"
+    },
+    {
+      "ref": "suporte-ajustavel#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "suporte-ajustavel#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "suporte-ajustavel#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "suporte-ajustavel#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos sustentam as características como declarações da Reliza, mas o texto apresenta como fatos gerais que o produto é leve, resistente e indicado para escritório e home office, além de deixar a atribuição 'segundo a Reliza' apenas no fim, ligada mais diretamente às regulagens.",
+      "fix": "Segundo a Reliza, o Suporte ABS Preto pesa 0,16 kg, é descrito como resistente e leve, e foi pensado para uso em escritório ou home office. Tem dimensões de 20,5 × 23 × 28 cm, cinco alturas e regulagem de largura para diferentes modelos e tamanhos de notebooks."
+    },
+    {
+      "ref": "suporte-ergonomico-rotativo#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam rotação de 360° e facilitação do trabalho colaborativo, mas não dizem que é possível mostrar a tela a outras pessoas sem levantar o notebook. Além disso, “segundo a INPRO” não cobre claramente a afirmação final sobre a construção em aço.",
+      "fix": "O Suporte Ergonômico para Notebook da INPRO tem rotação de 360° com base de duplo eixo e foi descrito pela fabricante como facilitador do trabalho colaborativo. É compatível com notebooks de 10 a 17,3 polegadas, suporta até 8 kg e é regulável em altura e inclinação, segundo a INPRO. A fabricante também o descreve como construído em aço de alta resistência."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam a compatibilidade de 10 a 17,3 polegadas, a bolsa e a carga máxima para o NTB8520B, e descrevem o design dobrável do NTB8520W. Eles não sustentam que ambos os modelos sejam dobráveis nem que ambos suportem até 14,5 kg.",
+      "fix": "Se você transporta o notebook com frequência e usa um modelo de 10 a 17,3 polegadas, considere o NTB8520B: a ELG informa que ele inclui bolsa para transporte e suporta até 14,5 kg. O NTB8520W é descrito pela ELG como dobrável e portátil, com bolsa para transporte."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos citados sustentam a rotação de 360° e o limite de 8 kg, mas não dizem que o suporte permite ajustar a altura e a inclinação.",
+      "fix": "Se você quer girar o notebook para mostrar a tela a outras pessoas, escolha o Suporte Ergonômico da INPRO, que tem rotação de 360°; confira se o peso do notebook não excede 8 kg."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "tipos-de-suporte#0",
+      "msg": "FACT_IN_FRAMING. Embora a base seja “framing”, o bloco afirma fatos sobre categorias de suportes — características, regulagens, permanência na mesa, portabilidade e uso — sem qualquer trecho citado para sustentá-los. Versão sustentável: A seguir, veja as informações disponíveis sobre os tipos de suporte para notebook."
+    },
+    {
+      "ref": "suporte-vertical#0",
+      "msg": "UNSUPPORTED. Os trechos não dizem que o produto vem pronto para uso. Além disso, a melhora da ventilação e a indicação para setups com monitor externo aparecem como afirmações do fabricante, mas o bloco as apresenta sem atribuição explícita à INPRO. Versão sustentável: Remova a afirmação de que vem pronto para uso e atribua as alegações ao fabricante: “Segundo a INPRO, o suporte é ideal para setups com monitor externo, permite guardar o notebook fechado na vertical e otimiza o espaço na mesa. A INPRO informa compatibilidade com notebooks de 1 a 3,2 cm, peso de 450 g, dimensões de 150 × 80 × 65 mm e que o suporte melhora o fluxo de ar ao redor do dispositivo.”"
+    },
+    {
+      "ref": "suporte-ajustavel#1",
+      "msg": "MISATTRIBUTED. Os trechos sustentam as características como declarações da Reliza, mas o texto apresenta como fatos gerais que o produto é leve, resistente e indicado para escritório e home office, além de deixar a atribuição 'segundo a Reliza' apenas no fim, ligada mais diretamente às regulagens. Versão sustentável: Segundo a Reliza, o Suporte ABS Preto pesa 0,16 kg, é descrito como resistente e leve, e foi pensado para uso em escritório ou home office. Tem dimensões de 20,5 × 23 × 28 cm, cinco alturas e regulagem de largura para diferentes modelos e tamanhos de notebooks."
+    },
+    {
+      "ref": "suporte-ergonomico-rotativo#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam rotação de 360° e facilitação do trabalho colaborativo, mas não dizem que é possível mostrar a tela a outras pessoas sem levantar o notebook. Além disso, “segundo a INPRO” não cobre claramente a afirmação final sobre a construção em aço. Versão sustentável: O Suporte Ergonômico para Notebook da INPRO tem rotação de 360° com base de duplo eixo e foi descrito pela fabricante como facilitador do trabalho colaborativo. É compatível com notebooks de 10 a 17,3 polegadas, suporta até 8 kg e é regulável em altura e inclinação, segundo a INPRO. A fabricante também o descreve como construído em aço de alta resistência."
+    },
+    {
+      "ref": "como-decidir#0",
+      "msg": "OVERSTATED. Os trechos sustentam a compatibilidade de 10 a 17,3 polegadas, a bolsa e a carga máxima para o NTB8520B, e descrevem o design dobrável do NTB8520W. Eles não sustentam que ambos os modelos sejam dobráveis nem que ambos suportem até 14,5 kg. Versão sustentável: Se você transporta o notebook com frequência e usa um modelo de 10 a 17,3 polegadas, considere o NTB8520B: a ELG informa que ele inclui bolsa para transporte e suporta até 14,5 kg. O NTB8520W é descrito pela ELG como dobrável e portátil, com bolsa para transporte."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "UNSUPPORTED. Os trechos citados sustentam a rotação de 360° e o limite de 8 kg, mas não dizem que o suporte permite ajustar a altura e a inclinação. Versão sustentável: Se você quer girar o notebook para mostrar a tela a outras pessoas, escolha o Suporte Ergonômico da INPRO, que tem rotação de 360°; confira se o peso do notebook não excede 8 kg."
+    }
+  ]
+}
