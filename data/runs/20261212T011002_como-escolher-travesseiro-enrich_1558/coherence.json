@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "O título e a descrição prometem ensinar como escolher um travesseiro pela altura, firmeza e material, mas a página apenas descreve exemplos e características, sem transformar essas informações em um critério de escolha.",
+      "fix": "Mudar a promessa para algo como “Altura, firmeza e materiais de travesseiros: informações dos fabricantes e da etiqueta”."
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "altura-e-dimensoes#0",
+      "problem": "A seção anuncia “Altura e dimensões padrão”, mas os blocos trazem apenas medidas de modelos específicos e afirmam que não há padronização de tamanhos.",
+      "fix": "Mudar o título da seção para “Exemplos de alturas e dimensões de modelos citados”."
+    }
+  ],
+  "usage": {
+    "input_tokens": 36415,
+    "output_tokens": 5661,
+    "calls": 3
+  }
+}
