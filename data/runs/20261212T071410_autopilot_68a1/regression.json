@@ -1,0 +1,71 @@
+{
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "como-decidir#0",
+      "como-decidir#1",
+      "como-decidir#2"
+    ],
+    "decision_criteria": [
+      "Se a prioridade é impedir que umidade ou líquidos cheguem ao travesseiro, escolher um protetor impermeável.",
+      "Para um travesseiro de 50 × 70 cm, conferir essa medida no anúncio e preferir o fechamento em zíper quando se quer cobrir o travesseiro inteiro.",
+      "Se pretende lavar o protetor na máquina, conferir se a ficha permite lavagem e respeitar o limite de até 40 °C, sem alvejante, secadora ou ferro no modelo indicado.",
+      "Para reduzir ruído, conferir se a ficha declara tecido superior 100% algodão e ausência de barulho.",
+      "Antes da compra, conferir na embalagem a composição, o país de origem, as dimensões, o número de unidades e os cuidados de conservação."
+    ],
+    "missing": [
+      "Tabela do fabricante com as medidas compatíveis, incluindo 50 × 70, 50 × 90 e tamanhos queen ou king.",
+      "Informação de fabricantes sobre a faixa de ajuste ou abertura dos diferentes fechamentos, como zíper, elástico e aba.",
+      "Comparação entre protetores impermeáveis e não impermeáveis quanto a calor, respirabilidade, maciez, ruído e conforto no uso.",
+      "Orientação do fabricante sobre para quais situações o protetor vale a pena além de líquidos, como suor, derramamentos ou uso de crianças."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde que o protetor vale a pena principalmente para proteger contra umidade e dá regras práticas de escolha por impermeabilidade, medida, fechamento, lavagem e ruído. A resposta é rápida e leva à conferência da ficha do produto, embora fique concentrada em modelos da Appel e não compare tamanhos ou características de outras opções.",
+    "filler_ratio": 0.1875,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "Um bloco recomenda medidas e garantia de um protetor de colchão Luuna, produto diferente do protetor de travesseiro e sem relação com a dúvida.",
+      "A orientação fica concentrada em um produto da Appel e não explica quando escolher opções não impermeáveis, outros tamanhos ou outros tipos de fechamento.",
+      "Termos como laminado impermeável e poliuretano aparecem sem explicar claramente o impacto prático para o comprador."
+    ],
+    "filler_refs": [
+      "como-decidir#1"
+    ],
+    "decision_criteria": [
+      "Se a prioridade é proteger contra umidade, escolher um protetor impermeável.",
+      "Conferir se a medida do protetor é 50 × 70 cm para o travesseiro correspondente.",
+      "Verificar se o fechamento é por zíper quando se quer cobrir o travesseiro inteiro.",
+      "Conferir na ficha ou na etiqueta se a lavagem é até 40 °C, sem alvejante, com secagem à sombra, sem secadora e sem passar.",
+      "Para reduzir ruído, conferir se o tecido superior é de algodão, segundo a especificação citada.",
+      "Verificar na embalagem a composição têxtil, o país de origem, as dimensões e a quantidade de unidades."
+    ],
+    "missing": [
+      "Para o leitor leigo: Um bloco recomenda medidas e garantia de um protetor de colchão Luuna, produto diferente do protetor de travesseiro e sem relação com a dúvida.",
+      "Para o leitor leigo: A orientação fica concentrada em um produto da Appel e não explica quando escolher opções não impermeáveis, outros tamanhos ou outros tipos de fechamento.",
+      "Para o leitor leigo: Termos como laminado impermeável e poliuretano aparecem sem explicar claramente o impacto prático para o comprador.",
+      "Tabela de medidas de travesseiros e protetores, incluindo 50 × 70, 50 × 90 e opções queen ou king.",
+      "Comparação entre zíper, aba e elástico, com indicação de quando cada fechamento é mais adequado.",
+      "Critérios para decidir se vale a pena usar um protetor impermeável ou um protetor comum, considerando calor, ruído, conforto e facilidade de lavagem.",
+      "Especificações primárias de mais opções ou fabricantes sobre maciez, retenção de calor, ruído, ajuste e comportamento durante o uso.",
+      "Explicação simples dos termos técnicos da composição e da camada impermeável, relacionando-os ao que o comprador deve observar."
+    ],
+    "publishable": false,
+    "summary": "A página oferece uma regra prática válida para quem quer proteger o travesseiro contra umidade e informa medida, fechamento e cuidados de um produto específico. Porém, responde apenas parcialmente a como escolher, inclui um bloco claramente errado sobre protetor de colchão e concentra a decisão na Appel, sem comparar medidas, fechamentos e características de uso de outras opções; precisa de revisão antes da publicação.",
+    "filler_ratio": 0.0625,
+    "model_opinion": false
+  },
+  "score_before": 4,
+  "score_after": 2.5
+}
