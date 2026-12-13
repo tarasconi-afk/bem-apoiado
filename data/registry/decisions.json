@@ -418,5 +418,13 @@
     "action": "allow",
     "source_class": "manufacturer",
     "publisher": "Tempur"
+  },
+  {
+    "host": "to.gov.br",
+    "confidence": 0.95,
+    "reason": "Site de governo estadual (TO) que publica notícias e orientações; não é fabricante, não cria/fiscaliza regra técnica específica do produto, não publica norma técnica, nem testa produtos. É mídia/comunicação oficial.",
+    "at": "2026-12-13T13:02:33.101Z",
+    "by": "motor",
+    "action": "block"
   }
 ]

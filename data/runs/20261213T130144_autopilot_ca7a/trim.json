@@ -1,0 +1,78 @@
+{
+  "removed": [
+    "como-decidir#1"
+  ],
+  "before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": false,
+    "purchase_path": false,
+    "reader_problems": [
+      "A resposta usa vazão em m³/s e outros dados técnicos sem explicar claramente o que significam para o uso cotidiano.",
+      "A página dá vários dados sobre ventiladores de coluna, mas não explica em que situação o ventilador de teto é a melhor escolha nem compara os dois tipos."
+    ],
+    "filler_refs": [
+      "como-decidir#1"
+    ],
+    "decision_criteria": [
+      "Se você precisa ajustar altura, oscilação e inclinação para direcionar o ar, escolha um ventilador de coluna com esses recursos; Chronos e Éolo são citados como exemplos.",
+      "Confira a faixa de ajuste de altura na ficha: o Éolo varia de 1,12 m a 1,30 m, e o Cadence Refresh Turbo Pro, de 1,14 m a 1,51 m.",
+      "Verifique o ângulo de oscilação e a inclinação quando quiser direcionar melhor o fluxo; o Arno X-treme declara oscilação horizontal de 80 graus.",
+      "Considere o alcance declarado pelo fabricante: o ventilador de torre Midea citado alcança até 7 m, enquanto modelos Arno X-treme declaram até 12 m.",
+      "Confira a vazão de ar em m³/s na ficha; o Mallory Chronos declara 1,21 m³/s, o Éolo 1,00 m³/s e o Ventisol Turbo 6P 40 cm, 0,81 m³/s.",
+      "Confira o número de velocidades; o Ventisol Turbo 6P 40 cm tem até três níveis.",
+      "Para ventiladores de teto, confira na etiqueta ENCE a vazão na maior velocidade, o consumo mensal em kWh e a eficiência nas velocidades baixa, média e alta.",
+      "Observe os avisos de montagem e segurança, como fixação correta, montagem de todas as peças e presença de fusível térmico.",
+      "Compare o nível de ruído informado na ficha; o Baumon Coluna declara 13 dB na velocidade mínima e 27 dB na máxima."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Para o leitor leigo: A resposta usa vazão em m³/s e outros dados técnicos sem explicar claramente o que significam para o uso cotidiano.",
+      "Para o leitor leigo: A página dá vários dados sobre ventiladores de coluna, mas não explica em que situação o ventilador de teto é a melhor escolha nem compara os dois tipos.",
+      "Uma regra direta comparando quando escolher ventilador de teto e quando escolher ventilador de coluna, considerando o perfil de uso.",
+      "Indicação primária de área do ambiente em m² e pé-direito para cada tipo de ventilador.",
+      "Altura mínima de instalação e demais requisitos de segurança declarados para ventiladores de teto.",
+      "Área de cobertura, altura ajustável e alcance declarados para um modelo de coluna comparável.",
+      "Dados equivalentes de vazão, ruído, consumo e eficiência para modelos de teto e de coluna, permitindo uma comparação justa.",
+      "Explicação simples de como vazão, número de velocidades, ruído e consumo afetam a decisão de compra.",
+      "Indicação dos fabricantes sobre conforto, estabilidade, facilidade de uso e perfil de usuário de cada tipo."
+    ],
+    "publishable": false,
+    "summary": "A página reúne especificações úteis, principalmente de ventiladores de coluna, mas não responde de forma direta à escolha entre teto e coluna. A resposta curta não recomenda uma opção para nenhum perfil de uso, usa termos técnicos sem explicação e não oferece uma comparação prática de área, instalação, consumo e desempenho entre os dois tipos.",
+    "filler_ratio": 0.08333333333333333,
+    "model_opinion": false
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": false,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se você precisa direcionar o vento, confira se o ventilador de coluna tem ajuste de altura, oscilação horizontal e inclinação vertical.",
+      "Compare a vazão de ar declarada na ficha técnica; os modelos de coluna citados informam 0,81 m³/s, 1,00 m³/s e 1,21 m³/s.",
+      "No ventilador de teto, confira na etiqueta do Inmetro a vazão em m³/s na maior velocidade.",
+      "Compare o consumo mensal em kWh e a classificação de eficiência da etiqueta ENCE do Inmetro.",
+      "Confira o nível de ruído declarado, especialmente se o ventilador será usado para dormir ou se concentrar.",
+      "Confira as dimensões de ajuste e o alcance de distribuição de ar: os modelos citados têm alturas ajustáveis de 1,12 m a 1,51 m e alcance declarado de até 7 m ou 12 m.",
+      "Verifique as orientações de segurança, como montagem correta, fixação adequada e presença de dispositivos de proteção do motor."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Uma regra direta dizendo quando escolher ventilador de teto e quando escolher ventilador de coluna conforme o uso do ambiente.",
+      "Indicação do fabricante relacionando área do cômodo, em m², e tipo ou capacidade do ventilador.",
+      "Altura mínima de pé-direito e requisitos de instalação declarados para os ventiladores de teto.",
+      "Regra prática para escolher entre os tipos com base em alcance, distribuição do vento, estabilidade e facilidade de uso.",
+      "Comparação equivalente de vazão, ruído, consumo e eficiência entre um ventilador de teto e um de coluna."
+    ],
+    "publishable": false,
+    "summary": "A página reúne especificações úteis para conferir no anúncio, como vazão, regulagens, ruído e consumo, mas não responde diretamente qual tipo escolher. Ela explica melhor como avaliar ventiladores de coluna e não oferece uma regra para relacionar cada opção ao ambiente ou ao perfil de uso; por isso, a resposta curta não resolve a dúvida principal e o texto não leva o leitor a uma decisão de compra.",
+    "filler_ratio": 0,
+    "model_opinion": false
+  }
+}

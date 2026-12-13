@@ -1,0 +1,82 @@
+{
+  "findings": [
+    {
+      "ref": "ventilador-de-coluna-regulagens#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ventilador-de-coluna-regulagens#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ventilador-de-coluna-regulagens#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "velocidades-e-vazao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "velocidades-e-vazao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ruido-e-seguranca#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ruido-e-seguranca#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "eficiencia-energetica#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam a vazão de 1,21 m³/s e os ajustes de altura, oscilação horizontal e inclinação vertical, mas não mencionam nível de ruído em dB nem que essa informação esteja na ficha.",
+      "fix": "No Chronos da Mallory, a ficha declara vazão de 1,21 m³/s e ajuste de altura, oscilação horizontal e inclinação vertical. Para comparar com outros modelos, confira na ficha a vazão em m³/s."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "UNSUPPORTED. Os trechos sustentam a vazão de 1,21 m³/s e os ajustes de altura, oscilação horizontal e inclinação vertical, mas não mencionam nível de ruído em dB nem que essa informação esteja na ficha. Versão sustentável: No Chronos da Mallory, a ficha declara vazão de 1,21 m³/s e ajuste de altura, oscilação horizontal e inclinação vertical. Para comparar com outros modelos, confira na ficha a vazão em m³/s."
+    }
+  ]
+}

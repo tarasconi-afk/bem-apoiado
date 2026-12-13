@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "A página promete escolher entre ventilador de teto e de coluna, mas a resposta e as seções só orientam principalmente sobre modelos de coluna; para ventiladores de teto, há apenas a indicação de conferir a vazão.",
+      "fix": "Reescrever o título, a descrição e a resposta curta para prometer uma comparação de modelos de coluna por ajustes e vazão, sem afirmar que a página ensina a escolher entre teto e coluna."
+    },
+    {
+      "check": "caso_sem_orientacao",
+      "ref": "como-decidir#0",
+      "problem": "Quem busca decidir entre ventilador de teto e de coluna não recebe, em Como decidir, uma orientação sobre qual tipo escolher; a seção apenas indica recursos dos modelos Chronos e Éolo.",
+      "fix": "Restringir o título e a resposta curta à decisão entre modelos de coluna por ajuste de altura, oscilação e inclinação, ou acrescentar uma orientação sustentada por fontes sobre quando escolher o ventilador de teto."
+    }
+  ],
+  "usage": {
+    "input_tokens": 14598,
+    "output_tokens": 3463,
+    "calls": 3
+  }
+}
