@@ -1,0 +1,148 @@
+{
+  "findings": [
+    {
+      "ref": "capacidade-e-area-indicada#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-e-area-indicada#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-e-area-indicada#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-de-energia#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "funcoes-e-conforto#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "funcoes-e-conforto#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "funcoes-e-conforto#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "funcoes-e-conforto#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos da Philco recomendam que a carga térmica seja dimensionada por profissional qualificado, considerando a área e outras condições do ambiente, mas não restringem essa orientação a quem esteja no limite entre duas capacidades. A conclusão sobre pedir dimensionamento especificamente nessa situação excede o texto citado.",
+      "fix": "Para escolher com mais precisão, considere também a insolação, o número de pessoas e os eletrônicos; a Philco informa que a carga térmica deve ser dimensionada por um profissional qualificado, considerando a área e as demais condições do ambiente."
+    },
+    {
+      "ref": "capacidade-e-area-indicada#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-de-energia#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-de-energia#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-de-energia#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos citados mostram os valores de 814 W e 1100 W, mas não mostram a quais capacidades, incluindo 9000 BTUs ou 12000 BTUs, esses valores correspondem.",
+      "fix": "Segundo a Philco, o catálogo declara potência de refrigeração de 814 W e 1100 W para duas capacidades, sem atribuir os valores a capacidades específicas."
+    },
+    {
+      "ref": "requisitos-eletricos#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "requisitos-eletricos#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que número de pessoas, aparelhos eletrônicos e portas abertas influenciam o BTU ideal, mas não mencionam a faixa de 12 a 15 m² nem a dúvida entre duas capacidades como condição para aplicar essa verificação.",
+      "fix": "O BTU ideal deve considerar, além da metragem, o número de pessoas, os aparelhos eletrônicos ligados e a ventilação ou a existência de portas abertas, segundo a Philco."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho sustenta que um profissional qualificado deve dimensionar a carga térmica considerando a área e as demais condições do ambiente, mas não especifica a situação de escolha entre 9000 e 12000 BTUs como gatilho para solicitar esse dimensionamento.",
+      "fix": "Peça a um profissional qualificado o dimensionamento da carga térmica, considerando a área e as demais condições do ambiente, segundo a Philco."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos da Philco recomendam que a carga térmica seja dimensionada por profissional qualificado, considerando a área e outras condições do ambiente, mas não restringem essa orientação a quem esteja no limite entre duas capacidades. A conclusão sobre pedir dimensionamento especificamente nessa situação excede o texto citado. Versão sustentável: Para escolher com mais precisão, considere também a insolação, o número de pessoas e os eletrônicos; a Philco informa que a carga térmica deve ser dimensionada por um profissional qualificado, considerando a área e as demais condições do ambiente."
+    },
+    {
+      "ref": "consumo-de-energia#2",
+      "msg": "UNSUPPORTED. Os trechos citados mostram os valores de 814 W e 1100 W, mas não mostram a quais capacidades, incluindo 9000 BTUs ou 12000 BTUs, esses valores correspondem. Versão sustentável: Segundo a Philco, o catálogo declara potência de refrigeração de 814 W e 1100 W para duas capacidades, sem atribuir os valores a capacidades específicas."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "OVERSTATED. Os trechos sustentam que número de pessoas, aparelhos eletrônicos e portas abertas influenciam o BTU ideal, mas não mencionam a faixa de 12 a 15 m² nem a dúvida entre duas capacidades como condição para aplicar essa verificação. Versão sustentável: O BTU ideal deve considerar, além da metragem, o número de pessoas, os aparelhos eletrônicos ligados e a ventilação ou a existência de portas abertas, segundo a Philco."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "OVERSTATED. O trecho sustenta que um profissional qualificado deve dimensionar a carga térmica considerando a área e as demais condições do ambiente, mas não especifica a situação de escolha entre 9000 e 12000 BTUs como gatilho para solicitar esse dimensionamento. Versão sustentável: Peça a um profissional qualificado o dimensionamento da carga térmica, considerando a área e as demais condições do ambiente, segundo a Philco."
+    }
+  ]
+}

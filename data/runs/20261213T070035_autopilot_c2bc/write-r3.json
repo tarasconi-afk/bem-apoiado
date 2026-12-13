@@ -1,0 +1,321 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Para 12 m², as tabelas citadas indicam 9000 ou 12000 BTUs, segundo a Consul e a Daikin. Entre 12 e 15 m², a Consul apresenta a faixa de 9000 a 12000 BTUs. Para escolher com mais precisão, considere também a insolação, o número de pessoas e os eletrônicos; a Philco informa que a carga térmica deve ser dimensionada por um profissional qualificado, considerando a área e as demais condições do ambiente.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_7aa40f664fc4",
+        "clm_5696b9b3b9da",
+        "clm_9fc8a612a4f1",
+        "clm_b0ae5bd609f4",
+        "clm_702967e2c6ad"
+      ]
+    },
+    {
+      "ref": "consumo-de-energia#2",
+      "action": "replace",
+      "text": "Segundo a Philco, o catálogo declara potência de refrigeração de 814 W e 1100 W para duas capacidades.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_54bc38025d92",
+        "clm_67c0226d398d"
+      ]
+    },
+    {
+      "ref": "como-decidir#1",
+      "action": "replace",
+      "text": "O BTU ideal deve considerar, além da metragem, o número de pessoas, os aparelhos eletrônicos ligados e a ventilação ou a existência de portas abertas, segundo a Philco.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_b0ae5bd609f4"
+      ]
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "replace",
+      "text": "Peça a um profissional qualificado o dimensionamento da carga térmica, considerando a área e as demais condições do ambiente, segundo a Philco.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_702967e2c6ad"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Ar-condicionado para quarto: 9000 ou 12000 BTUs",
+    "description": "Escolha entre 9000 e 12000 BTUs pela metragem do quarto, insolação, número de pessoas e eletrônicos.",
+    "verdict": {
+      "text": "Para 12 m², as tabelas citadas indicam 9000 ou 12000 BTUs, segundo a Consul e a Daikin. Entre 12 e 15 m², a Consul apresenta a faixa de 9000 a 12000 BTUs. Para escolher com mais precisão, considere também a insolação, o número de pessoas e os eletrônicos; a Philco informa que a carga térmica deve ser dimensionada por um profissional qualificado, considerando a área e as demais condições do ambiente.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_7aa40f664fc4",
+        "clm_5696b9b3b9da",
+        "clm_9fc8a612a4f1",
+        "clm_b0ae5bd609f4",
+        "clm_702967e2c6ad"
+      ]
+    },
+    "sections": [
+      {
+        "id": "capacidade-e-area-indicada",
+        "heading": "Capacidade e área indicada",
+        "blocks": [
+          {
+            "text": "No aparelho de 9000 BTUs da Philco, a capacidade de refrigeração é de 9000 BTU/h.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2b363980a651"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No aparelho de 12000 BTUs da Philco, a capacidade de refrigeração é de 12000 BTU/h.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_d9cf7d027d26"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Para o modelo de 12000 BTUs da Philco, a metragem recomendada é até 28 m² com sol da manhã, ou até 20 m² com sol da tarde ou o dia todo.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_f5bbc3ad7aaf"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Daikin informa que diversos fatores influenciam a escolha, incluindo exposição solar, número de pessoas e equipamentos eletrônicos no local.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_9f2332ae2cf8"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "consumo-de-energia",
+        "heading": "Consumo de energia",
+        "blocks": [
+          {
+            "text": "Segundo a Philco, o catálogo de seus produtos declara potência de refrigeração de 814 W para uma das capacidades.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_54bc38025d92"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Philco, o catálogo declara potência de refrigeração de 1100 W para uma das capacidades.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_67c0226d398d"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Philco, o catálogo declara potência de refrigeração de 814 W e 1100 W para duas capacidades.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_54bc38025d92",
+              "clm_67c0226d398d"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Modelos inverter, segundo a Midea, mantêm a temperatura estável e consomem menos para quem usa o aparelho várias horas ao dia.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5bb55b466e9f"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "requisitos-eletricos",
+        "heading": "Requisitos elétricos",
+        "blocks": [
+          {
+            "text": "Segundo a Philco, o catálogo indica tensão de 220 V.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2b412564bc51"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Philco, o catálogo indica disjuntor de 16 A.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_d741934df168"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "funcoes-e-conforto",
+        "heading": "Funções e conforto",
+        "blocks": [
+          {
+            "text": "Segundo a Philco, o controle de ventilação oferece opções de alta, baixa, média e automática.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0c2120063803"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A tecnologia inverter da Philco mantém a temperatura ideal de forma constante e econômica.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_882015a65151"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Daikin declara que o compressor inverter garante conforto térmico constante, elimina variações de temperatura, reduz ruídos e economiza energia.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_ecc56204b9f4"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Consul, escolher mais BTUs que o necessário resulta em ambiente frio mas úmido, pois o ciclo é curto demais para desumidificar; escolher menos BTUs deixa o compressor sempre ligado, com superaquecimento e gasto excessivo de energia.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5dbdb54f7281"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Recomendação de BTUs pela Consul e Daikin conforme metragem e insolação",
+            "columns": [
+              "Metragem",
+              "Capacidade recomendada"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Até 12 m²",
+                    "claim_ids": [
+                      "clm_7aa40f664fc4",
+                      "clm_5696b9b3b9da"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Consul e a Daikin, 9000 BTUs",
+                    "claim_ids": [
+                      "clm_7aa40f664fc4",
+                      "clm_5696b9b3b9da"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Até 12 m²",
+                    "claim_ids": [
+                      "clm_7aa40f664fc4"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Consul, 12000 BTUs",
+                    "claim_ids": [
+                      "clm_7aa40f664fc4"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "12 a 15 m²",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1",
+                      "clm_24e8f6d842e5"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Consul, 9000 a 12000 BTUs",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "12 a 15 m²",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Consul, 12000 BTUs",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "O BTU ideal deve considerar, além da metragem, o número de pessoas, os aparelhos eletrônicos ligados e a ventilação ou a existência de portas abertas, segundo a Philco.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_b0ae5bd609f4"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Peça a um profissional qualificado o dimensionamento da carga térmica, considerando a área e as demais condições do ambiente, segundo a Philco.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_702967e2c6ad"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos da Philco recomendam que a carga térmica seja dimensionada por profissional qualificado, considerando a área e outras condições do ambiente, mas não restringem essa orientação a quem esteja no limite entre duas capacidades. A conclusão sobre pedir dimensionamento especificamente nessa situação excede o texto citado. Versão sustentável: Para escolher com mais precisão, considere também a insolação, o número de pessoas e os eletrônicos; a Philco informa que a carga térmica deve ser dimensionada por um profissional qualificado, considerando a área e as demais condições do ambiente."
+    },
+    {
+      "ref": "consumo-de-energia#2",
+      "msg": "UNSUPPORTED. Os trechos citados mostram os valores de 814 W e 1100 W, mas não mostram a quais capacidades, incluindo 9000 BTUs ou 12000 BTUs, esses valores correspondem. Versão sustentável: Segundo a Philco, o catálogo declara potência de refrigeração de 814 W e 1100 W para duas capacidades, sem atribuir os valores a capacidades específicas."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "OVERSTATED. Os trechos sustentam que número de pessoas, aparelhos eletrônicos e portas abertas influenciam o BTU ideal, mas não mencionam a faixa de 12 a 15 m² nem a dúvida entre duas capacidades como condição para aplicar essa verificação. Versão sustentável: O BTU ideal deve considerar, além da metragem, o número de pessoas, os aparelhos eletrônicos ligados e a ventilação ou a existência de portas abertas, segundo a Philco."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "OVERSTATED. O trecho sustenta que um profissional qualificado deve dimensionar a carga térmica considerando a área e as demais condições do ambiente, mas não especifica a situação de escolha entre 9000 e 12000 BTUs como gatilho para solicitar esse dimensionamento. Versão sustentável: Peça a um profissional qualificado o dimensionamento da carga térmica, considerando a área e as demais condições do ambiente, segundo a Philco."
+    }
+  ],
+  "usage": {
+    "input_tokens": 17865,
+    "output_tokens": 615
+  }
+}
