@@ -1,0 +1,96 @@
+{
+  "findings": [
+    {
+      "ref": "ventilador-de-coluna-regulagens#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "velocidades-e-vazao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que alguns ventiladores Mallory têm ajuste de altura, oscilação e inclinação, e mostram uma vazão em m³/s. Porém, não dizem que o consumidor deve escolher um ventilador de coluna por valorizar esses ajustes, nem apresentam no trecho citado o nível de ruído em dB ou recomendam usá-lo para comparar modelos.",
+      "fix": "A Mallory informa que seus modelos podem ter ajuste de altura, oscilação horizontal e inclinação vertical. Para o Chronos, a ficha informa vazão de 1,21 m³/s."
+    },
+    {
+      "ref": "ventilador-de-coluna-regulagens#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ventilador-de-coluna-regulagens#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "velocidades-e-vazao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ruido-e-seguranca#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ruido-e-seguranca#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "eficiencia-energetica#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos citados apenas informam que o catálogo da Britânia lista três níveis de velocidade. Não sustentam a função de exaustão, nem a afirmação específica sobre o Cancun BVT01B operar em modo ventilação e exaustor.",
+      "fix": "A Britânia informa três níveis de velocidade — mínima, média e máxima. Para afirmar que o Cancun BVT01B tem modo exaustor, é preciso citar um trecho que indique essa função."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho da Arno afirma que a Grade Chevron Zone diminui o ruído e é indicada para concentração e sono tranquilo, mas não diz que se deve verificar o nível de ruído na ficha. Essa orientação foi atribuída à Arno sem apoio no trecho. Os valores de 13 dB e 27 dB são apresentados no trecho do Inmetro, não no da Arno.",
+      "fix": "Na tabela do Inmetro, o Baumon Coluna aparece com 13 dB na velocidade mínima e 27 dB na máxima. Segundo a Arno, a Grade Chevron Zone diminui o ruído e é indicada para momentos de concentração e sono tranquilo."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "UNSUPPORTED. Os trechos sustentam que alguns ventiladores Mallory têm ajuste de altura, oscilação e inclinação, e mostram uma vazão em m³/s. Porém, não dizem que o consumidor deve escolher um ventilador de coluna por valorizar esses ajustes, nem apresentam no trecho citado o nível de ruído em dB ou recomendam usá-lo para comparar modelos. Versão sustentável: A Mallory informa que seus modelos podem ter ajuste de altura, oscilação horizontal e inclinação vertical. Para o Chronos, a ficha informa vazão de 1,21 m³/s."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "UNSUPPORTED. Os trechos citados apenas informam que o catálogo da Britânia lista três níveis de velocidade. Não sustentam a função de exaustão, nem a afirmação específica sobre o Cancun BVT01B operar em modo ventilação e exaustor. Versão sustentável: A Britânia informa três níveis de velocidade — mínima, média e máxima. Para afirmar que o Cancun BVT01B tem modo exaustor, é preciso citar um trecho que indique essa função."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "MISATTRIBUTED. O trecho da Arno afirma que a Grade Chevron Zone diminui o ruído e é indicada para concentração e sono tranquilo, mas não diz que se deve verificar o nível de ruído na ficha. Essa orientação foi atribuída à Arno sem apoio no trecho. Os valores de 13 dB e 27 dB são apresentados no trecho do Inmetro, não no da Arno. Versão sustentável: Na tabela do Inmetro, o Baumon Coluna aparece com 13 dB na velocidade mínima e 27 dB na máxima. Segundo a Arno, a Grade Chevron Zone diminui o ruído e é indicada para momentos de concentração e sono tranquilo."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos da Mallory sustentam os ajustes de altura, oscilação e inclinação em ventiladores de coluna, e o Inmetro mostra dados de vazão e ruído. Porém, nenhum trecho diz que ventiladores de teto cobrem o ambiente inteiro ou têm função de exaustor; o trecho da Britânia citado apenas informa três níveis de velocidade. A atribuição dessas características à Britânia também não é sustentada.",
+      "fix": "Escolha um ventilador de coluna se valoriza ajustes de altura, oscilação e inclinação, características descritas pela Mallory. Para comparar modelos, consulte na ficha a vazão de ar e o nível de ruído; não inclua a recomendação sobre ventiladores de teto ou a função de exaustor sem evidência específica."
+    },
+    {
+      "ref": "ventilador-de-coluna-regulagens#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho da Cadence citado só informa ajuste de altura; não sustenta que a Cadence declare ajuste de inclinação e oscilação. Além disso, a evidência mostra essas funcionalidades em um modelo específico da Mallory, não em ventiladores de coluna em geral.",
+      "fix": "A Mallory declara, no modelo Éolo, ajuste de altura, oscilação horizontal e inclinação vertical. Nesse modelo, a altura varia de 1,12 m a 1,30 m; no Cadence Refresh Turbo Pro, o ajuste de altura vai de 1,14 m a 1,51 m."
+    },
+    {
+      "ref": "ventilador-de-coluna-regulagens#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam a inclinação vertical no Mallory Max Control e a possibilidade de direcionar o fluxo de ar, mas não demonstram que essa regulagem exista em modelos de coluna em geral nem dizem expressamente que permite apontar o ar para cima ou para baixo.",
+      "fix": "No Mallory Max Control, a fabricante declara função de inclinação vertical e coluna ajustável para direcionar o fluxo de ar. A Arno declara oscilação horizontal de 80 graus no X-treme, e a Midea, de 60 graus no ventilador de torre."
+    },
+    {
+      "ref": "ventilador-de-coluna-regulagens#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "velocidades-e-vazao#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que a Ventisol informa até 3 níveis no modelo Turbo 6P 40cm e que a tabela do Inmetro contém um campo de número de velocidades, mas não sustentam que ventiladores de coluna normalmente declarem 3 velocidades reguláveis. Essa generalização extrapola um produto específico.",
+      "fix": "A Ventisol informa que o Ventisol Turbo 6P 40cm tem velocidade regulável com até 3 níveis. A tabela do Inmetro apresenta um campo para o número de velocidades."
+    },
+    {
+      "ref": "velocidades-e-vazao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ruido-e-seguranca#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os valores 13 dB e 27 dB aparecem no trecho do Inmetro, não em uma declaração da Arno; portanto, “segundo a Arno” atribui a fonte errada. Além disso, o trecho citado do Inmetro não mostra a unidade dB nem identifica a tabela como ficha ENCE, e o trecho da Arno sobre o X-treme não menciona velocidade máxima. A afirmação sobre “modelos” com grade Chevron Zone também amplia uma declaração sobre a grade.",
+      "fix": "A tabela citada do Inmetro registra os valores 13 e 27 para o Baumon Coluna. Segundo a Arno, os ventiladores X-treme são divulgados como tendo o menor ruído do mercado, e a grade Chevron Zone é descrita pela marca como adequada para momentos de concentração e sono tranquilo."
+    },
+    {
+      "ref": "ruido-e-seguranca#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho da Mallory sustenta montagem correta e uso doméstico, mas o trecho da Ventisol citado trata apenas do fusível térmico; não há base para dizer que Mallory e Ventisol fazem conjuntamente os alertas de montagem e uso doméstico. Além disso, o trecho da Ventisol se refere a um produto, enquanto o bloco generaliza para “modelos Ventisol”.",
+      "fix": "A Mallory orienta a montagem correta de todas as partes e informa uso doméstico. Em uma página da Ventisol, o fusível térmico é descrito como dispositivo de segurança que garante a segurança do motor."
+    },
+    {
+      "ref": "eficiencia-energetica#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que há consumo mensal, classificação e categorias por velocidade, mas não dizem que quanto menor o consumo, mais eficiente é o aparelho, nem afirmam explicitamente que se trata da etiqueta ENCE.",
+      "fix": "A etiqueta apresenta o consumo de energia mensal em kWh/mês e a classificação, com dados separados para as velocidades baixa, média e alta."
+    },
+    {
+      "ref": "eficiencia-energetica#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho sustenta a fórmula e mostra a escala com 0,0040, 0,0035, 0,0030 e abaixo de 0,003, mas não afirma que valores acima de 0,004 m³/s/W sejam mais eficientes. A formulação transforma o limite exibido em uma faixa além do que o trecho mostra.",
+      "fix": "A Eficiência Energética Normalizada é calculada pela razão entre a vazão de ar e a potência consumida, multiplicada pelo diâmetro da hélice; a escala indicada vai de 0,0040 a abaixo de 0,003, com os extremos associados a mais e menos eficiência."
+    },
+    {
+      "ref": "eficiencia-energetica#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "O único trecho citado apenas menciona tabelas de consumo e eficiência energética. Ele não sustenta a recomendação de procurar o selo na ficha, a apresentação de dados para cada velocidade nem a conclusão de que a tabela permite comparar o gasto mensal de cada modelo.",
+      "fix": "As fontes citadas mencionam tabelas de consumo e eficiência energética."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam os ajustes nos modelos Mallory Chronos e Éolo, mas não uma regra geral para qualquer ventilador de coluna nem a recomendação geral de escolher essa categoria. A conclusão sobre direcionar o ar é uma inferência prática aceitável apenas para os modelos citados.",
+      "fix": "Se você precisa ajustar altura, inclinação e oscilação para direcionar o ar, os modelos Mallory Chronos e Éolo citados declaram esses recursos, segundo suas fichas."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado informa apenas que há três níveis de velocidade. Ele não menciona o modelo Cancun BVT01B nem as funções de ventilação e exaustão.",
+      "fix": "A ficha citada da Britânia informa três níveis de velocidade. Para afirmar que o Cancun BVT01B tem ventilação e exaustão, é necessário citar um trecho que declare essas funções."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os valores de vazão dos três modelos e a correspondência da vazão à maior velocidade estão nos trechos. Porém, o trecho do Inmetro diz para indicar a vazão correspondente à maior velocidade; não mostra que o Inmetro a 'registra' como afirmado.",
+      "fix": "Para ventiladores de teto, o documento do Inmetro orienta indicar a vazão, em m³/s, correspondente à maior velocidade, com duas casas decimais."
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os valores de 13 dB na velocidade mínima e 27 dB na máxima aparecem no trecho do Inmetro, não no trecho da Arno. Portanto, não podem ser apresentados como declarações da Arno. O trecho da Arno sustenta apenas a alegação sobre a grade que diminui o ruído e sua indicação para concentração e sono tranquilo.",
+      "fix": "Verifique o nível de ruído declarado na ficha. No caso do Baumon Coluna, a tabela do Inmetro mostra 13 dB na velocidade mínima e 27 dB na máxima. A Arno declara que sua Grade Chevron Zone diminui o ruído e é ideal para momentos de concentração e sono tranquilo."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "UNSUPPORTED. Os trechos da Mallory sustentam os ajustes de altura, oscilação e inclinação em ventiladores de coluna, e o Inmetro mostra dados de vazão e ruído. Porém, nenhum trecho diz que ventiladores de teto cobrem o ambiente inteiro ou têm função de exaustor; o trecho da Britânia citado apenas informa três níveis de velocidade. A atribuição dessas características à Britânia também não é sustentada. Versão sustentável: Escolha um ventilador de coluna se valoriza ajustes de altura, oscilação e inclinação, características descritas pela Mallory. Para comparar modelos, consulte na ficha a vazão de ar e o nível de ruído; não inclua a recomendação sobre ventiladores de teto ou a função de exaustor sem evidência específica."
+    },
+    {
+      "ref": "ventilador-de-coluna-regulagens#0",
+      "msg": "MISATTRIBUTED. O trecho da Cadence citado só informa ajuste de altura; não sustenta que a Cadence declare ajuste de inclinação e oscilação. Além disso, a evidência mostra essas funcionalidades em um modelo específico da Mallory, não em ventiladores de coluna em geral. Versão sustentável: A Mallory declara, no modelo Éolo, ajuste de altura, oscilação horizontal e inclinação vertical. Nesse modelo, a altura varia de 1,12 m a 1,30 m; no Cadence Refresh Turbo Pro, o ajuste de altura vai de 1,14 m a 1,51 m."
+    },
+    {
+      "ref": "ventilador-de-coluna-regulagens#1",
+      "msg": "OVERSTATED. Os trechos sustentam a inclinação vertical no Mallory Max Control e a possibilidade de direcionar o fluxo de ar, mas não demonstram que essa regulagem exista em modelos de coluna em geral nem dizem expressamente que permite apontar o ar para cima ou para baixo. Versão sustentável: No Mallory Max Control, a fabricante declara função de inclinação vertical e coluna ajustável para direcionar o fluxo de ar. A Arno declara oscilação horizontal de 80 graus no X-treme, e a Midea, de 60 graus no ventilador de torre."
+    },
+    {
+      "ref": "velocidades-e-vazao#0",
+      "msg": "OVERSTATED. Os trechos sustentam que a Ventisol informa até 3 níveis no modelo Turbo 6P 40cm e que a tabela do Inmetro contém um campo de número de velocidades, mas não sustentam que ventiladores de coluna normalmente declarem 3 velocidades reguláveis. Essa generalização extrapola um produto específico. Versão sustentável: A Ventisol informa que o Ventisol Turbo 6P 40cm tem velocidade regulável com até 3 níveis. A tabela do Inmetro apresenta um campo para o número de velocidades."
+    },
+    {
+      "ref": "ruido-e-seguranca#0",
+      "msg": "MISATTRIBUTED. Os valores 13 dB e 27 dB aparecem no trecho do Inmetro, não em uma declaração da Arno; portanto, “segundo a Arno” atribui a fonte errada. Além disso, o trecho citado do Inmetro não mostra a unidade dB nem identifica a tabela como ficha ENCE, e o trecho da Arno sobre o X-treme não menciona velocidade máxima. A afirmação sobre “modelos” com grade Chevron Zone também amplia uma declaração sobre a grade. Versão sustentável: A tabela citada do Inmetro registra os valores 13 e 27 para o Baumon Coluna. Segundo a Arno, os ventiladores X-treme são divulgados como tendo o menor ruído do mercado, e a grade Chevron Zone é descrita pela marca como adequada para momentos de concentração e sono tranquilo."
+    },
+    {
+      "ref": "ruido-e-seguranca#1",
+      "msg": "MISATTRIBUTED. O trecho da Mallory sustenta montagem correta e uso doméstico, mas o trecho da Ventisol citado trata apenas do fusível térmico; não há base para dizer que Mallory e Ventisol fazem conjuntamente os alertas de montagem e uso doméstico. Além disso, o trecho da Ventisol se refere a um produto, enquanto o bloco generaliza para “modelos Ventisol”. Versão sustentável: A Mallory orienta a montagem correta de todas as partes e informa uso doméstico. Em uma página da Ventisol, o fusível térmico é descrito como dispositivo de segurança que garante a segurança do motor."
+    },
+    {
+      "ref": "eficiencia-energetica#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam que há consumo mensal, classificação e categorias por velocidade, mas não dizem que quanto menor o consumo, mais eficiente é o aparelho, nem afirmam explicitamente que se trata da etiqueta ENCE. Versão sustentável: A etiqueta apresenta o consumo de energia mensal em kWh/mês e a classificação, com dados separados para as velocidades baixa, média e alta."
+    },
+    {
+      "ref": "eficiencia-energetica#1",
+      "msg": "OVERSTATED. O trecho sustenta a fórmula e mostra a escala com 0,0040, 0,0035, 0,0030 e abaixo de 0,003, mas não afirma que valores acima de 0,004 m³/s/W sejam mais eficientes. A formulação transforma o limite exibido em uma faixa além do que o trecho mostra. Versão sustentável: A Eficiência Energética Normalizada é calculada pela razão entre a vazão de ar e a potência consumida, multiplicada pelo diâmetro da hélice; a escala indicada vai de 0,0040 a abaixo de 0,003, com os extremos associados a mais e menos eficiência."
+    },
+    {
+      "ref": "eficiencia-energetica#2",
+      "msg": "UNSUPPORTED. O único trecho citado apenas menciona tabelas de consumo e eficiência energética. Ele não sustenta a recomendação de procurar o selo na ficha, a apresentação de dados para cada velocidade nem a conclusão de que a tabela permite comparar o gasto mensal de cada modelo. Versão sustentável: As fontes citadas mencionam tabelas de consumo e eficiência energética."
+    },
+    {
+      "ref": "como-decidir#0",
+      "msg": "OVERSTATED. Os trechos sustentam os ajustes nos modelos Mallory Chronos e Éolo, mas não uma regra geral para qualquer ventilador de coluna nem a recomendação geral de escolher essa categoria. A conclusão sobre direcionar o ar é uma inferência prática aceitável apenas para os modelos citados. Versão sustentável: Se você precisa ajustar altura, inclinação e oscilação para direcionar o ar, os modelos Mallory Chronos e Éolo citados declaram esses recursos, segundo suas fichas."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "UNSUPPORTED. O trecho citado informa apenas que há três níveis de velocidade. Ele não menciona o modelo Cancun BVT01B nem as funções de ventilação e exaustão. Versão sustentável: A ficha citada da Britânia informa três níveis de velocidade. Para afirmar que o Cancun BVT01B tem ventilação e exaustão, é necessário citar um trecho que declare essas funções."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "MISATTRIBUTED. Os valores de vazão dos três modelos e a correspondência da vazão à maior velocidade estão nos trechos. Porém, o trecho do Inmetro diz para indicar a vazão correspondente à maior velocidade; não mostra que o Inmetro a 'registra' como afirmado. Versão sustentável: Para ventiladores de teto, o documento do Inmetro orienta indicar a vazão, em m³/s, correspondente à maior velocidade, com duas casas decimais."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "MISATTRIBUTED. Os valores de 13 dB na velocidade mínima e 27 dB na máxima aparecem no trecho do Inmetro, não no trecho da Arno. Portanto, não podem ser apresentados como declarações da Arno. O trecho da Arno sustenta apenas a alegação sobre a grade que diminui o ruído e sua indicação para concentração e sono tranquilo. Versão sustentável: Verifique o nível de ruído declarado na ficha. No caso do Baumon Coluna, a tabela do Inmetro mostra 13 dB na velocidade mínima e 27 dB na máxima. A Arno declara que sua Grade Chevron Zone diminui o ruído e é ideal para momentos de concentração e sono tranquilo."
+    }
+  ]
+}

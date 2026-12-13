@@ -1,0 +1,39 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Ventiladores de coluna com ajuste de altura, oscilação horizontal e inclinação vertical permitem direcionar o ar com precisão. No Chronos da Mallory, a ficha declara vazão de 1,21 m³/s e essas funcionalidades; no Éolo da Mallory, 1,00 m³/s. Ao comparar modelos, confira a vazão em m³/s na ficha.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_4965017e0301",
+        "clm_64a27c1fc742",
+        "clm_35e05c913c9b",
+        "clm_227dba161675"
+      ]
+    },
+    {
+      "ref": "como-decidir#0",
+      "action": "replace",
+      "text": "Se você quer direcionar o ar para um local específico, busque um ventilador de coluna com ajuste de altura, oscilação horizontal e inclinação vertical. No Chronos e no Éolo da Mallory, esses recursos estão declarados na ficha; confira também a vazão em m³/s para comparar o desempenho entre modelos.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_4965017e0301",
+        "clm_227dba161675",
+        "clm_64a27c1fc742",
+        "clm_35e05c913c9b"
+      ]
+    }
+  ],
+  "kept": false,
+  "audited": [
+    "verdict",
+    "como-decidir#0",
+    "como-decidir#1",
+    "como-decidir#2"
+  ],
+  "still": [
+    "verdict: OVERSTATED",
+    "como-decidir#0: UNSUPPORTED"
+  ]
+}
