@@ -1,0 +1,168 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam apenas que, para 12 m², há indicação de 9.000 ou 12.000 BTUs, que entre 12 e 15 m² se considera uma faixa de 9.000 a 12.000 BTUs e que o dimensionamento deve considerar a área e outras condições do ambiente, com profissional qualificado. Eles não especificam sombra, sol da manhã ou da tarde, nem mencionam pessoas e eletrônicos; além disso, o trecho da Philco não sustenta essas recomendações específicas.",
+      "fix": "Para 12 m², as tabelas citadas indicam 9.000 ou 12.000 BTUs. Entre 12 e 15 m², a Consul apresenta a faixa de 9.000 a 12.000 BTUs. A Philco recomenda que o dimensionamento considere a área e as demais condições do ambiente e seja feito por profissional qualificado."
+    },
+    {
+      "ref": "capacidade-e-area-indicada#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-e-area-indicada#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-e-area-indicada#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-e-area-indicada#3",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho afirma que exposição solar, número de pessoas e equipamentos eletrônicos influenciam a questão, mas não diz explicitamente que a Daikin recomenda considerar esses fatores ao escolher entre capacidades nem que a metragem não deve ser o único critério.",
+      "fix": "A Daikin informa que diversos fatores influenciam essa questão, incluindo exposição solar, número de pessoas e equipamentos eletrônicos no local."
+    },
+    {
+      "ref": "consumo-de-energia#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho confirma apenas “POTÊNCIA REFRIG. W 814 814” e não mostra que o valor corresponde especificamente ao modelo de 9000 BTUs. A afirmação sobre o modelo e sua capacidade não está identificada no trecho citado.",
+      "fix": "A Philco declara potência de refrigeração de 814 W; o trecho citado não identifica a capacidade do modelo."
+    },
+    {
+      "ref": "consumo-de-energia#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho confirma apenas “POTÊNCIA REFRIG. W 1100 1100” e não mostra que o valor corresponde especificamente ao modelo de 12000 BTUs. A afirmação sobre o modelo e sua capacidade não está identificada no trecho citado.",
+      "fix": "A Philco declara potência de refrigeração de 1100 W; o trecho citado não identifica a capacidade do modelo."
+    },
+    {
+      "ref": "consumo-de-energia#2",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho mostra apenas “CLASSIFICAÇÃO INMETRO - A”, sem indicar que essa classificação se aplica aos aparelhos de 9000 e 12000 BTUs. Além disso, a evidência é uma declaração no catálogo da Philco, não um trecho do Inmetro confirmando diretamente esses dois modelos.",
+      "fix": "O catálogo da Philco indica classificação Inmetro A; o trecho citado não permite confirmar a quais modelos essa classificação se aplica."
+    },
+    {
+      "ref": "consumo-de-energia#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "requisitos-eletricos#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho é uma especificação da fabricante e não mostra, isoladamente, a associação entre os valores 220 e os modelos de 9000 e 12000 BTUs. O bloco também apresenta a informação como fato geral, sem atribuí-la à Philco.",
+      "fix": "Segundo a Philco, o catálogo indica tensão de 220 V nas duas entradas mostradas."
+    },
+    {
+      "ref": "requisitos-eletricos#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho é uma especificação da fabricante e, isoladamente, não mostra que o valor de 16 A corresponde especificamente ao modelo de 12000 BTUs. Além disso, o bloco apresenta a informação como exigência geral, sem atribuí-la à Philco.",
+      "fix": "Segundo a Philco, o catálogo indica disjuntor de 16 A."
+    },
+    {
+      "ref": "funcoes-e-conforto#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "funcoes-e-conforto#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "funcoes-e-conforto#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "funcoes-e-conforto#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho da Philco diz que esses fatores influenciam o BTU ideal e especifica que pessoas e aparelhos eletrônicos são fontes de calor, enquanto portas abertas fazem o ar escapar. Ele não afirma que todos os fatores mencionados aumentam a carga térmica, nem fala especificamente em pessoas que dormem no local.",
+      "fix": "Se o quarto tiver entre 12 e 15 m² e houver dúvida entre as duas capacidades, verifique também o número de pessoas no ambiente, os aparelhos eletrônicos ligados e se há portas abertas, pois esses fatores influenciam o BTU ideal, segundo a Philco."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho sustenta que o dimensionamento da carga térmica deve ser feito por profissional qualificado, considerando a área e as demais condições do ambiente. Porém, não enumera insolação, pessoas, eletrônicos e ventilação como fatores específicos a serem considerados.",
+      "fix": "Se a escolha ficar no limite entre 9000 e 12000 BTUs, peça o dimensionamento da carga térmica a um profissional qualificado, que deverá considerar a área e as demais condições do ambiente, segundo a Philco."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos sustentam apenas que, para 12 m², há indicação de 9.000 ou 12.000 BTUs, que entre 12 e 15 m² se considera uma faixa de 9.000 a 12.000 BTUs e que o dimensionamento deve considerar a área e outras condições do ambiente, com profissional qualificado. Eles não especificam sombra, sol da manhã ou da tarde, nem mencionam pessoas e eletrônicos; além disso, o trecho da Philco não sustenta essas recomendações específicas. Versão sustentável: Para 12 m², as tabelas citadas indicam 9.000 ou 12.000 BTUs. Entre 12 e 15 m², a Consul apresenta a faixa de 9.000 a 12.000 BTUs. A Philco recomenda que o dimensionamento considere a área e as demais condições do ambiente e seja feito por profissional qualificado."
+    },
+    {
+      "ref": "capacidade-e-area-indicada#3",
+      "msg": "OVERSTATED. O trecho afirma que exposição solar, número de pessoas e equipamentos eletrônicos influenciam a questão, mas não diz explicitamente que a Daikin recomenda considerar esses fatores ao escolher entre capacidades nem que a metragem não deve ser o único critério. Versão sustentável: A Daikin informa que diversos fatores influenciam essa questão, incluindo exposição solar, número de pessoas e equipamentos eletrônicos no local."
+    },
+    {
+      "ref": "consumo-de-energia#0",
+      "msg": "MISATTRIBUTED. O trecho confirma apenas “POTÊNCIA REFRIG. W 814 814” e não mostra que o valor corresponde especificamente ao modelo de 9000 BTUs. A afirmação sobre o modelo e sua capacidade não está identificada no trecho citado. Versão sustentável: A Philco declara potência de refrigeração de 814 W; o trecho citado não identifica a capacidade do modelo."
+    },
+    {
+      "ref": "consumo-de-energia#1",
+      "msg": "MISATTRIBUTED. O trecho confirma apenas “POTÊNCIA REFRIG. W 1100 1100” e não mostra que o valor corresponde especificamente ao modelo de 12000 BTUs. A afirmação sobre o modelo e sua capacidade não está identificada no trecho citado. Versão sustentável: A Philco declara potência de refrigeração de 1100 W; o trecho citado não identifica a capacidade do modelo."
+    },
+    {
+      "ref": "consumo-de-energia#2",
+      "msg": "MISATTRIBUTED. O trecho mostra apenas “CLASSIFICAÇÃO INMETRO - A”, sem indicar que essa classificação se aplica aos aparelhos de 9000 e 12000 BTUs. Além disso, a evidência é uma declaração no catálogo da Philco, não um trecho do Inmetro confirmando diretamente esses dois modelos. Versão sustentável: O catálogo da Philco indica classificação Inmetro A; o trecho citado não permite confirmar a quais modelos essa classificação se aplica."
+    },
+    {
+      "ref": "requisitos-eletricos#0",
+      "msg": "MISATTRIBUTED. O trecho é uma especificação da fabricante e não mostra, isoladamente, a associação entre os valores 220 e os modelos de 9000 e 12000 BTUs. O bloco também apresenta a informação como fato geral, sem atribuí-la à Philco. Versão sustentável: Segundo a Philco, o catálogo indica tensão de 220 V nas duas entradas mostradas."
+    },
+    {
+      "ref": "requisitos-eletricos#1",
+      "msg": "MISATTRIBUTED. O trecho é uma especificação da fabricante e, isoladamente, não mostra que o valor de 16 A corresponde especificamente ao modelo de 12000 BTUs. Além disso, o bloco apresenta a informação como exigência geral, sem atribuí-la à Philco. Versão sustentável: Segundo a Philco, o catálogo indica disjuntor de 16 A."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "OVERSTATED. O trecho da Philco diz que esses fatores influenciam o BTU ideal e especifica que pessoas e aparelhos eletrônicos são fontes de calor, enquanto portas abertas fazem o ar escapar. Ele não afirma que todos os fatores mencionados aumentam a carga térmica, nem fala especificamente em pessoas que dormem no local. Versão sustentável: Se o quarto tiver entre 12 e 15 m² e houver dúvida entre as duas capacidades, verifique também o número de pessoas no ambiente, os aparelhos eletrônicos ligados e se há portas abertas, pois esses fatores influenciam o BTU ideal, segundo a Philco."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "OVERSTATED. O trecho sustenta que o dimensionamento da carga térmica deve ser feito por profissional qualificado, considerando a área e as demais condições do ambiente. Porém, não enumera insolação, pessoas, eletrônicos e ventilação como fatores específicos a serem considerados. Versão sustentável: Se a escolha ficar no limite entre 9000 e 12000 BTUs, peça o dimensionamento da carga térmica a um profissional qualificado, que deverá considerar a área e as demais condições do ambiente, segundo a Philco."
+    }
+  ]
+}

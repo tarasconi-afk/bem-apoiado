@@ -1,0 +1,144 @@
+{
+  "run_id": "20261213T070427_cama-box-conjugada-ou-bipartida-diferenca-enrich_6afc",
+  "topic": "cama-box-conjugada-ou-bipartida-diferenca",
+  "accepted": [
+    {
+      "claim_id": "clm_2ea15bdaff6c",
+      "question_id": "q_estrutura",
+      "source_id": "src_f9fcf013c874",
+      "new": true
+    },
+    {
+      "claim_id": "clm_4a15ab9b71fd",
+      "question_id": "q_suporte_peso",
+      "source_id": "src_f9fcf013c874",
+      "new": true
+    },
+    {
+      "claim_id": "clm_37b758dbc316",
+      "question_id": "q_medidas_totais",
+      "source_id": "src_f9fcf013c874",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f265f5480377",
+      "question_id": "q_medidas_totais",
+      "source_id": "src_f9fcf013c874",
+      "new": true
+    },
+    {
+      "claim_id": "clm_11dc71758442",
+      "question_id": "q_medidas_totais",
+      "source_id": "src_f9fcf013c874",
+      "new": true
+    },
+    {
+      "claim_id": "clm_4d41b6f20f62",
+      "question_id": "q_estrutura",
+      "source_id": "src_f9fcf013c874",
+      "new": true
+    },
+    {
+      "claim_id": "clm_3dab0035004a",
+      "question_id": "q_base_inteira_ou_bipartida",
+      "source_id": "src_11246253c367",
+      "new": true
+    },
+    {
+      "claim_id": "clm_98ce3f56f4aa",
+      "question_id": "q_medidas_totais",
+      "source_id": "src_11246253c367",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f42c5cde22bb",
+      "question_id": "q_medidas_totais",
+      "source_id": "src_11246253c367",
+      "new": true
+    },
+    {
+      "claim_id": "clm_3dab0035004a",
+      "question_id": "q_medidas_totais",
+      "source_id": "src_11246253c367",
+      "new": false
+    },
+    {
+      "claim_id": "clm_d210c65e3c00",
+      "question_id": "q_estrutura",
+      "source_id": "src_11246253c367",
+      "new": true
+    },
+    {
+      "claim_id": "clm_6a2b56a18736",
+      "question_id": "q_estrutura",
+      "source_id": "src_11246253c367",
+      "new": true
+    },
+    {
+      "claim_id": "clm_362856a528f2",
+      "question_id": "q_estrutura",
+      "source_id": "src_11246253c367",
+      "new": true
+    },
+    {
+      "claim_id": "clm_907809ee5a8d",
+      "question_id": "q_medidas_totais",
+      "source_id": "src_a117187bcfc6",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_base_inteira_ou_bipartida": 1,
+    "q_medidas_totais": 7,
+    "q_aviso_passagem": 0,
+    "q_estrutura": 5,
+    "q_suporte_peso": 1
+  },
+  "unanswered": [
+    "q_aviso_passagem"
+  ],
+  "usage": {
+    "input_tokens": 9074,
+    "output_tokens": 1408,
+    "calls": 3
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_28a4ac865011",
+    "src_bac9786c7f90"
+  ],
+  "triage": [
+    {
+      "source_id": "src_f9fcf013c874",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.81
+    },
+    {
+      "source_id": "src_11246253c367",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.97
+    },
+    {
+      "source_id": "src_28a4ac865011",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.48
+    },
+    {
+      "source_id": "src_a117187bcfc6",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.54
+    },
+    {
+      "source_id": "src_bac9786c7f90",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.34
+    }
+  ],
+  "credits": 9.942463679999998
+}

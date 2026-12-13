@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "como-decidir#0.r0",
+      "problem": "O título da tabela promete recomendações conforme a insolação, mas as linhas não informam qual condição de sol corresponde a 9000 ou a 12000 BTUs.",
+      "fix": "Mudar o título para “Recomendação de BTUs conforme a metragem”, retirando a promessa de comparação pela insolação."
+    }
+  ],
+  "usage": {
+    "input_tokens": 24387,
+    "output_tokens": 5766,
+    "calls": 3
+  }
+}

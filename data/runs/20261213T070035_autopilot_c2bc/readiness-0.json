@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "rule": "Se o quarto tem 12 m², é um quarto de casal padrão e recebe sombra ou sol da manhã, escolha 9.000 BTUs; se recebe sol da tarde ou tem carga térmica alta, escolha 12.000 BTUs.",
+      "claim_ids": [
+        "clm_7aa40f664fc4"
+      ]
+    },
+    {
+      "rule": "Se o quarto tem entre 12 e 15 m² e recebe sol da tarde forte, escolha 12.000 BTUs; com sombra ou sol da manhã, a faixa indicada é de 9.000 a 12.000 BTUs, então confira também pessoas, eletrônicos e demais condições do ambiente.",
+      "claim_ids": [
+        "clm_9fc8a612a4f1",
+        "clm_68ce44277e60"
+      ]
+    },
+    {
+      "rule": "Se a escolha estiver no limite entre as duas capacidades, confira a carga térmica considerando área, insolação, pessoas, eletrônicos e ventilação; não escolha apenas pela metragem, e peça dimensionamento profissional quando necessário.",
+      "claim_ids": [
+        "clm_702967e2c6ad",
+        "clm_b0ae5bd609f4",
+        "clm_9f2332ae2cf8"
+      ]
+    }
+  ],
+  "ready": true,
+  "missing": [],
+  "queries": []
+}
