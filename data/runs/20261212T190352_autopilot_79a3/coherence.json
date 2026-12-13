@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "produto_como_solucao",
+      "ref": "verdict",
+      "problem": "O leitor pode entender que o Luuna Down Alternative é uma opção adequada para dormir de bruços, mas os trechos só comprovam que ele tem inserções removíveis e altura ajustável, sem dizer que atende essa posição ou que pode ficar bem baixo.",
+      "fix": "Retirar a indicação do Luuna como opção para quem dorme de bruços; manter apenas a orientação dos dois travesseiros bem baixos ou dizer que o modelo tem altura ajustável, sem apresentá-lo como solução para esse caso."
+    }
+  ],
+  "usage": {
+    "input_tokens": 15426,
+    "output_tokens": 2089,
+    "calls": 3
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "edits": [
+    {
+      "ref": "como-decidir#0",
+      "action": "remove",
+      "reason": "Repete quase palavra por palavra o conteúdo já apresentado no bloco 'verdict' sobre dormir de bruços."
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "remove",
+      "reason": "Repete a mesma recomendação já dada em 'altura-para-brucos#0' sobre o Ortobom Viscopur para quem dorme de bruços."
+    },
+    {
+      "ref": "firmeza-e-material#0",
+      "action": "rewrite",
+      "text": "Segundo a Castor, os tipos mais comuns de enchimento são espuma, pena de ganso e látex. Segundo a Duoflex, a espuma pode ser macia, média ou firme.",
+      "claim_ids": [
+        "clm_1007c26c1c1a",
+        "clm_05000c70e69b"
+      ],
+      "reason": "Frase mais curta e direta, sem perder nenhuma informação."
+    },
+    {
+      "ref": "firmeza-e-material#2",
+      "action": "rewrite",
+      "text": "Segundo a Duoflex, travesseiros de penas são confortáveis e macios, mas perdem a forma com facilidade. Já o látex natural é elástico, macio, resiliente, durável e hipoalergênico, segundo a fabricante; o Inmetro não avalia essa propriedade.",
+      "claim_ids": [
+        "clm_0297cb0cf150",
+        "clm_040d170f6500"
+      ],
+      "reason": "Remove repetições de frases e deixa a comparação entre penas e látex mais direta."
+    },
+    {
+      "ref": "propriedades-declaradas#0",
+      "action": "rewrite",
+      "text": "Alguns fabricantes declaram propriedades extras em suas páginas de produto: a Ortobom afirma que o Royal Pillow e o Premium têm tratamento antiácaro e antialérgico, e a Luuna afirma que o Grid Tech é hipoalergênico. O Inmetro não avalia essas propriedades.",
+      "claim_ids": [
+        "clm_1215aff38cfa",
+        "clm_19b9222c490b",
+        "clm_89d252f662dc"
+      ],
+      "reason": "Mesma informação, texto mais enxuto."
+    },
+    {
+      "ref": "etiqueta-composicao#0",
+      "action": "rewrite",
+      "text": "A etiqueta do travesseiro deve trazer nome do fabricante, CNPJ, país de origem, composição das fibras em porcentagem, tamanho e pelo menos cinco tratamentos de conservação, por símbolos e/ou texto.",
+      "claim_ids": [
+        "clm_28e1007029ee",
+        "clm_a9a01bbf8faf",
+        "clm_239219755069"
+      ],
+      "absorbs": [
+        "etiqueta-cuidados#0"
+      ],
+      "reason": "Junta informações repetidas sobre exigências de etiqueta e tratamentos de conservação em um único bloco mais claro."
+    },
+    {
+      "ref": "etiqueta-cuidados#0",
+      "action": "remove",
+      "reason": "Conteúdo absorvido pelo bloco reescrito em etiqueta-composicao#0, evitando repetição sobre os mesmos tratamentos de conservação."
+    },
+    {
+      "ref": "como-decidir#4",
+      "action": "rewrite",
+      "text": "Antes de comprar, confira na etiqueta a origem, a composição das fibras, o tamanho e os cuidados de conservação (lavagem, secagem, passadoria), conforme exigido pelo Inmetro.",
+      "claim_ids": [
+        "clm_28e1007029ee",
+        "clm_a9a01bbf8faf",
+        "clm_1dc2d877fb76",
+        "clm_239219755069"
+      ],
+      "reason": "Resume o que já foi detalhado nas seções de etiqueta, evitando repetição extensa na seção 'Como decidir'."
+    }
+  ],
+  "refused": [
+    "como-decidir#4: reescrita sem texto ou citando evidência que o bloco não tinha"
+  ],
+  "usage": {
+    "input_tokens": 16738,
+    "output_tokens": 7397
+  }
+}
