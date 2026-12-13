@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "produto_como_solucao",
+      "ref": "verdict",
+      "problem": "A resposta curta faz a regra de densidade parecer válida para qualquer colchão de solteiro, embora a Ortobom diga que esse critério se aplica apenas a colchões de espuma simples.",
+      "fix": "Reescrever para: “Se for um colchão de espuma simples, escolha a densidade conforme o peso; colchões de molas ou mistos não usam densidade como critério, segundo a Ortobom.”"
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "tipos-construcao#0",
+      "problem": "O título promete explicar espuma ou molas, mas o bloco descreve adaptação ao corpo e benefícios das molas ensacadas sem explicar a construção ou as características da espuma.",
+      "fix": "Mudar o título da seção para algo como “Características citadas sobre colchões e molas ensacadas” ou retirar da promessa a comparação entre espuma e molas."
+    }
+  ],
+  "usage": {
+    "input_tokens": 26888,
+    "output_tokens": 5545,
+    "calls": 2
+  }
+}

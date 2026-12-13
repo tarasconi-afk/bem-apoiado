@@ -1,0 +1,27 @@
+{
+  "findings": [
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "medidas-padrao#0.r2",
+      "problem": "A tabela apresenta 100 × 200 cm como medida de colchão solteiro, mas o trecho é a ficha de um modelo específico da Americanflex, não uma medida geral para a categoria.",
+      "fix": "Identificar o dado como medida do modelo citado da Americanflex ou retirar essa linha da tabela de medidas padrão."
+    },
+    {
+      "check": "caso_sem_orientacao",
+      "ref": "verdict",
+      "problem": "O título inclui a escolha do tipo de colchão, mas a seção “Como decidir” não orienta o leitor a escolher entre espuma simples e molas ensacadas nem diz o que conferir nessa escolha.",
+      "fix": "Tirar a promessa de escolha do tipo do título e da descrição, mantendo apenas densidade e medidas, ou incluir uma orientação sustentada pelos trechos sobre quando escolher cada construção."
+    },
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "A descrição promete comparar espuma com molas ensacadas, mas a página apenas apresenta a densidade da espuma e características declaradas das molas, sem comparação entre as duas opções.",
+      "fix": "Reescrever a promessa para o que a página entrega, por exemplo: “Escolha o colchão de solteiro pela densidade da espuma e pelas medidas; veja também características das molas ensacadas”."
+    }
+  ],
+  "usage": {
+    "input_tokens": 40898,
+    "output_tokens": 8407,
+    "calls": 3
+  }
+}
