@@ -189,17 +189,46 @@ export function categoryOf(page: PageSpec): (typeof CATEGORIES)[number] | undefi
 }
 
 // Guias relacionados: mesma categoria primeiro (mais tipos em comum antes), depois os demais; nunca a própria.
+// 14/12: escolhidos para o site inteiro de uma vez. As max-1 primeiras vagas vão para as mais parecidas (empate desfeito
+// por um embaralhamento fixo por par); a última vai para a relacionada que tem MENOS links até ali. Antes valia só a
+// pontuação e a ordem da lista, e páginas inteiras ficavam sem nenhum link interno (FC: esmerilhadeira-qual-a-melhor,
+// 1ª em impressões; BA: 17 de 77, entre elas lençol que não faz bolinha, 1ª em cliques).
+const relacionadosCache = new Map<number, Map<string, PageSpec[]>>();
 export function relatedPages(page: PageSpec, max = 4): PageSpec[] {
+  if (!relacionadosCache.has(max)) relacionadosCache.set(max, montarRelacionados(max));
+  return relacionadosCache.get(max)!.get(page.slug) ?? candidatosRelacionados(page, publicPages()).slice(0, max).map((x) => x.p);
+}
+function pontuacaoRelacionada(page: PageSpec): (p: PageSpec) => number {
   const kinds = new Set(loadTopics().find((t) => t.slug === page.slug)?.product_kinds ?? []);
   const cat = categoryOf(page);
-  const score = (p: PageSpec) => {
+  return (p: PageSpec) => {
     const k = loadTopics().find((t) => t.slug === p.slug)?.product_kinds ?? [];
     return (categoryOf(p)?.id === cat?.id ? 10 : 0) + k.filter((x) => kinds.has(x)).length;
   };
-  // Desempate (14/12): antes valia a ordem da lista, e as mesmas páginas de cada categoria levavam todos os links;
-  // 17 de 77 páginas no ar (lençol que não faz bolinha, a 1ª em cliques, e os travesseiros por posição) ficavam com
-  // 0 link interno. Agora o empate se desfaz por um embaralhamento fixo por par de páginas: estável e espalhado.
-  return publicPages().filter((p) => p.slug !== page.slug && p.status !== 'draft').map((p) => ({ p, s: score(p), t: desempate(page.slug, p.slug) })).filter((x) => x.s > 0).sort((a, b) => b.s - a.s || a.t - b.t).slice(0, max).map((x) => x.p);
+}
+function candidatosRelacionados(page: PageSpec, todas: PageSpec[]): { p: PageSpec; s: number; t: number }[] {
+  const score = pontuacaoRelacionada(page);
+  return todas.filter((p) => p.slug !== page.slug && p.status !== 'draft').map((p) => ({ p, s: score(p), t: desempate(page.slug, p.slug) })).filter((x) => x.s > 0).sort((a, b) => b.s - a.s || a.t - b.t);
+}
+export function montarRelacionados(max: number, todas: PageSpec[] = publicPages()): Map<string, PageSpec[]> {
+  const origem = todas.filter((p) => p.status !== 'draft').sort((a, b) => a.slug.localeCompare(b.slug));
+  const cand = new Map(origem.map((p) => [p.slug, candidatosRelacionados(p, todas)]));
+  const out = new Map<string, PageSpec[]>();
+  const entrada = new Map<string, number>();
+  for (const p of origem) {
+    const fixos = cand.get(p.slug)!.slice(0, Math.max(0, max - 1)).map((x) => x.p);
+    out.set(p.slug, fixos);
+    for (const f of fixos) entrada.set(f.slug, (entrada.get(f.slug) ?? 0) + 1);
+  }
+  if (max > 0) for (const p of origem) {
+    const ja = new Set(out.get(p.slug)!.map((x) => x.slug));
+    const resto = cand.get(p.slug)!.filter((x) => !ja.has(x.p.slug));
+    if (!resto.length) continue;
+    resto.sort((a, b) => (entrada.get(a.p.slug) ?? 0) - (entrada.get(b.p.slug) ?? 0) || b.s - a.s || a.t - b.t);
+    out.get(p.slug)!.push(resto[0]!.p);
+    entrada.set(resto[0]!.p.slug, (entrada.get(resto[0]!.p.slug) ?? 0) + 1);
+  }
+  return out;
 }
 
 // FNV-1a do par (origem, destino): número fixo para cada par, sem relação com a ordem dos arquivos.
