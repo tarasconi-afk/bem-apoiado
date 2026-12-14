@@ -1,0 +1,405 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Ventilador de torre pode ser considerado se você busca distribuir o ar pelo ambiente com oscilação horizontal de 70°, conforme declaração da Midea. Antes de comprar, confira a vazão de ar e os dados de consumo informados na tabela do Inmetro.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_53c82568bdc6",
+        "clm_0ec0db7decd5",
+        "clm_3a987d6d4cfc"
+      ]
+    },
+    {
+      "ref": "etiqueta-ence-consumo-eficiencia#0",
+      "action": "replace",
+      "text": "A etiqueta ENCE apresenta o consumo mensal em kWh/mês e a classificação de eficiência nas velocidades Baixa, Média e Alta.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0ec0db7decd5",
+        "clm_150bbd99b850"
+      ]
+    },
+    {
+      "ref": "etiqueta-ence-consumo-eficiencia#1",
+      "action": "replace",
+      "text": "Na tabela citada do Inmetro, as medições de eficiência de 0,0041 a 0,0042 m³/s/W aparecem associadas à classificação A, enquanto o consumo mensal apresentado varia de 2,29 a 3,90 kWh/mês conforme a velocidade.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_1841f460dfd2"
+      ]
+    },
+    {
+      "ref": "etiqueta-ence-consumo-eficiencia#2",
+      "action": "replace",
+      "text": "Confira na etiqueta ENCE o consumo e a classificação nas velocidades Baixa, Média e Alta, além da vazão média de ar em m³/s.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0ec0db7decd5",
+        "clm_3a987d6d4cfc"
+      ]
+    },
+    {
+      "ref": "velocidades-modos-oscilacao-vazao#3",
+      "action": "replace",
+      "text": "Na documentação do Inmetro citada, constam a vazão média de ar nas velocidades alta, média e baixa, o diâmetro da hélice, o número de pás e a velocidade.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0d2420bc8b88",
+        "clm_10c875243a09",
+        "clm_3a987d6d4cfc"
+      ]
+    },
+    {
+      "ref": "ruido-seguranca-eletrica#0",
+      "action": "replace",
+      "text": "Segundo as entradas do Inmetro citadas, o ventilador de coluna Baumon e o ventilador de pedestal Arno VU4C apresentam níveis de 13 dB nas três velocidades e de 27 dB nas três velocidades.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_72ff25b01333",
+        "clm_81ed00107564"
+      ]
+    },
+    {
+      "ref": "certificacao-inmetro-ence#1",
+      "action": "replace",
+      "text": "A tabela do Inmetro indica níveis de eficiência, com referências de 0,0040, 0,0035, 0,0030 e a categoria \"abaixo de 0,003\".",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_20594085d14a"
+      ]
+    },
+    {
+      "ref": "certificacao-inmetro-ence#2",
+      "action": "replace",
+      "text": "Procure na etiqueta o consumo de energia mensal (kWh/mês) e a classificação correspondente a cada velocidade; esses dados permitem comparar o consumo informado entre modelos.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_0ec0db7decd5",
+        "clm_150bbd99b850"
+      ]
+    },
+    {
+      "ref": "como-decidir#4",
+      "action": "replace",
+      "text": "Se você quer distribuição uniforme do ar, o ventilador de torre oferece oscilação horizontal: o Midea VTDP1 tem oscilação de 70° que, segundo a Midea, distribui o ar de forma mais uniforme pelo ambiente.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_53c82568bdc6"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Ventilador torre vale a pena: vazão, consumo e tamanho",
+    "description": "Saiba quando um ventilador de torre compensa, conferindo a vazão de ar declarada, o consumo de energia na etiqueta ENCE e as medidas que ocupam no piso.",
+    "verdict": {
+      "text": "Ventilador de torre pode ser considerado se você busca distribuir o ar pelo ambiente com oscilação horizontal de 70°, conforme declaração da Midea. Antes de comprar, confira a vazão de ar e os dados de consumo informados na tabela do Inmetro.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_53c82568bdc6",
+        "clm_0ec0db7decd5",
+        "clm_3a987d6d4cfc"
+      ]
+    },
+    "sections": [
+      {
+        "id": "etiqueta-ence-consumo-eficiencia",
+        "heading": "O que a etiqueta ENCE informa sobre consumo e eficiência",
+        "blocks": [
+          {
+            "text": "A etiqueta ENCE apresenta o consumo mensal em kWh/mês e a classificação de eficiência nas velocidades Baixa, Média e Alta.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0ec0db7decd5",
+              "clm_150bbd99b850"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Na tabela citada do Inmetro, as medições de eficiência de 0,0041 a 0,0042 m³/s/W aparecem associadas à classificação A, enquanto o consumo mensal apresentado varia de 2,29 a 3,90 kWh/mês conforme a velocidade.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1841f460dfd2"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "velocidades-modos-oscilacao-vazao",
+        "heading": "Velocidades, modos e vazão de ar declarados pelos fabricantes",
+        "blocks": [
+          {
+            "text": "No ventilador de torre digital Midea VTDP1, o fabricante declara 4 níveis de velocidade e modo TurboFlow para ventilação ajustada conforme a necessidade. O modelo também oferece 4 modos de funcionamento: normal, natural, dormir e TurboFlow, segundo a Midea.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1ef29bac0fb2",
+              "clm_60db7ceb36d7"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No ventilador de coluna Ventisol Turbo 6P (30 cm e 40 cm), o fabricante declara até 3 níveis de velocidade regulável. A vazão de ar é de 0,67 m³/s no modelo de 30 cm e 0,81 m³/s no de 40 cm, segundo a Ventisol.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5c0acbbb41cc",
+              "clm_a71a6a7fc117",
+              "clm_a63e6329cac8",
+              "clm_ff66bd1d23d4"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Na documentação do Inmetro citada, constam a vazão média de ar nas velocidades alta, média e baixa, o diâmetro da hélice, o número de pás e a velocidade.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0d2420bc8b88",
+              "clm_10c875243a09",
+              "clm_3a987d6d4cfc"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "ruido-seguranca-eletrica",
+        "heading": "Nível de ruído e avisos de segurança elétrica",
+        "blocks": [
+          {
+            "text": "Segundo as entradas do Inmetro citadas, o ventilador de coluna Baumon e o ventilador de pedestal Arno VU4C apresentam níveis de 13 dB nas três velocidades e de 27 dB nas três velocidades.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_72ff25b01333",
+              "clm_81ed00107564"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No ventilador de coluna Ventisol Turbo 6P (40 cm), o fabricante avisa que o aparelho possui fusível térmico como dispositivo de proteção que garante a segurança do motor.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_9f68d0096972"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No ventilador de coluna Mallory Chronos, o fabricante alerta para certificar a montagem correta de todas as partes e indica uso doméstico.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_536a022a53c0"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "medidas-peso",
+        "heading": "Medidas e peso declarados na ficha técnica",
+        "blocks": [
+          {
+            "text": "No ventilador de torre digital Midea VTDP1, o fabricante declara altura de 97 cm, largura de 32 cm, profundidade de 32 cm e peso de 3,7 kg.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_6319687e2dfd"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No ventilador de coluna Ventisol Turbo 6P de 30 cm, o fabricante declara comprimento de 40 cm, largura de 40 cm e altura de 116 cm. No modelo de 40 cm, as mesmas medidas horizontais (40 × 40 cm) e altura de 121 cm, segundo a Ventisol.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_997d9923fa55",
+              "clm_376736cddc72"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No ventilador de mesa Cadence Fresh Mini, o fabricante declara dimensões de 340 mm de largura, 490 mm de altura e 260 mm de profundidade, com peso de 1,5 kg.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_9d7168c7a19e",
+              "clm_c32d9b778699"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "certificacao-inmetro-ence",
+        "heading": "O que a certificação ENCE do Inmetro avalia",
+        "blocks": [
+          {
+            "text": "O Programa Brasileiro de Etiquetagem (ENCE) do Inmetro apresenta tabelas de consumo e eficiência energética para ventiladores. A etiqueta registra o consumo mensal em kWh/mês, a vazão de ar em m³/s, o diâmetro e número de pás da hélice, e a classificação de eficiência para cada velocidade.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0bfd7af536a5",
+              "clm_0d2420bc8b88",
+              "clm_0ec0db7decd5",
+              "clm_3a987d6d4cfc"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A tabela do Inmetro indica níveis de eficiência, com referências de 0,0040, 0,0035, 0,0030 e a categoria \"abaixo de 0,003\".",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_20594085d14a"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Procure na etiqueta o consumo de energia mensal (kWh/mês) e a classificação correspondente a cada velocidade; esses dados permitem comparar o consumo informado entre modelos.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_0ec0db7decd5",
+              "clm_150bbd99b850"
+            ],
+            "kind": "callout",
+            "tone": "info"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Medidas do ventilador de torre Midea VTDP1 e ventilador de coluna Ventisol Turbo 6P (40 cm)",
+            "columns": [
+              "Modelo",
+              "Altura",
+              "Base (cm)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Midea VTDP1 (torre)",
+                    "claim_ids": [
+                      "clm_6319687e2dfd"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Midea, 97 cm",
+                    "claim_ids": [
+                      "clm_6319687e2dfd"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Midea, 32 × 32",
+                    "claim_ids": [
+                      "clm_6319687e2dfd"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Ventisol Turbo 6P 40 cm (coluna)",
+                    "claim_ids": [
+                      "clm_376736cddc72"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Ventisol, 121 cm",
+                    "claim_ids": [
+                      "clm_376736cddc72"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Ventisol, 40 × 40",
+                    "claim_ids": [
+                      "clm_376736cddc72"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Se o espaço disponível no piso é limitado, escolha um ventilador de torre: o Midea VTDP1 ocupa base de 32 × 32 cm, enquanto o ventilador de coluna Ventisol Turbo 6P de 40 cm precisa de 40 × 40 cm.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_6319687e2dfd",
+              "clm_376736cddc72"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você precisa ajustar a altura do aparelho ou direcionar o fluxo verticalmente, prefira um ventilador de coluna como o Mallory Chronos em vez de escolher a torre apenas pelo formato: o Chronos tem ajuste de altura, oscilação horizontal, inclinação vertical e grade removível.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_4965017e0301",
+              "clm_2d8e97e502c6"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você quer temporizador e modos de ventilação predefinidos, confira o Ventilador de Torre Digital Midea VTDP1: o modelo tem timer de 2 horas, quatro modos (normal, natural, dormir e TurboFlow) e quatro velocidades.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_163e1c5fe583",
+              "clm_1ef29bac0fb2",
+              "clm_60db7ceb36d7"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você quer distribuição uniforme do ar, o ventilador de torre oferece oscilação horizontal: o Midea VTDP1 tem oscilação de 70° que, segundo a Midea, distribui o ar de forma mais uniforme pelo ambiente.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_53c82568bdc6"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos da Midea sustentam a oscilação horizontal de 70° e a distribuição mais uniforme do ar, mas não dizem que o aparelho não tem ajuste de altura nem que é indicado para espaço limitado no piso. As tabelas sustentam a existência de dados de vazão e consumo, mas não mostram explicitamente a etiqueta ENCE. Versão sustentável: Ventilador de torre pode ser considerado se você busca distribuir o ar pelo ambiente com oscilação horizontal de 70°, conforme declaração da Midea. Antes de comprar, confira a vazão de ar e os dados de consumo informados na tabela do Inmetro."
+    },
+    {
+      "ref": "etiqueta-ence-consumo-eficiencia#0",
+      "msg": "OVERSTATED. Os trechos sustentam que a etiqueta apresenta consumo mensal e classificação para as velocidades Baixa, Média e Alta, mas não dizem que a classificação varia especificamente de A a B nem que essa classificação é determinada pela vazão de ar e pela potência do modelo. Versão sustentável: A etiqueta ENCE apresenta o consumo mensal em kWh/mês e a classificação de eficiência nas velocidades Baixa, Média e Alta, conforme indicado nos trechos do Inmetro."
+    },
+    {
+      "ref": "etiqueta-ence-consumo-eficiencia#1",
+      "msg": "OVERSTATED. O trecho mostra uma tabela específica em que as medições de eficiência de 0,0041 e 0,0042 aparecem associadas à classificação A, e os consumos vão de 2,29 a 3,90 kWh/mês. Porém, ele não sustenta a generalização de que ventiladores em geral dentro desse intervalo sempre recebem classificação A. Versão sustentável: Na tabela citada do Inmetro, as medições de eficiência de 0,0041 a 0,0042 m³/s/W aparecem associadas à classificação A, enquanto o consumo mensal apresentado varia de 2,29 a 3,90 kWh/mês conforme a velocidade."
+    },
+    {
+      "ref": "etiqueta-ence-consumo-eficiencia#2",
+      "msg": "UNSUPPORTED. Os trechos sustentam a existência de campos para consumo e classificação por velocidade e mencionam a vazão média de ar, mas não dizem que a vazão é informada para cada modo nem explicam que maior eficiência normalizada significa menor consumo por unidade de ar movimentado. Versão sustentável: Confira na etiqueta ENCE o consumo e a classificação nas velocidades Baixa, Média e Alta, além da vazão média de ar em m³/s."
+    },
+    {
+      "ref": "velocidades-modos-oscilacao-vazao#3",
+      "msg": "OVERSTATED. Os trechos mostram que a documentação do Inmetro registra vazão média nas velocidades alta, média e baixa, além de diâmetro da hélice, número de pás e velocidade, mas não sustentam a generalização de que ventiladores em geral declaram esses dados nem explicitam, nos trechos citados, a expressão \"etiqueta ENCE\". Versão sustentável: Na documentação do Inmetro citada, constam a vazão média de ar nas velocidades alta, média e baixa, o diâmetro da hélice, o número de pás e a velocidade."
+    },
+    {
+      "ref": "ruido-seguranca-eletrica#0",
+      "msg": "OVERSTATED. Os trechos mostram os valores 13 e 27 dB para três velocidades nos modelos citados, mas não sustentam a generalização para ventiladores de coluna em geral. Além disso, a entrada do Arno VU4C o classifica como pedestal, não como coluna. Versão sustentável: Segundo as entradas do Inmetro citadas, o Baumon Coluna e o Arno VU4C apresentam níveis de 13 dB nas três velocidades e de 27 dB nas três velocidades; a entrada do Arno o classifica como pedestal."
+    },
+    {
+      "ref": "certificacao-inmetro-ence#1",
+      "msg": "OVERSTATED. Os trechos mostram as indicações de mais e menos eficiência e os valores de referência, mas não dizem expressamente que se trata de faixas de eficiência normalizada nem formulam o limite superior como “acima de 0,004 m³/s/W”. Versão sustentável: A tabela indica níveis de eficiência, com referências de 0,0040, 0,0035, 0,0030 e a categoria “abaixo de 0,003”."
+    },
+    {
+      "ref": "certificacao-inmetro-ence#2",
+      "msg": "UNSUPPORTED. Os trechos citados sustentam o consumo mensal e a classificação, mas não mencionam nível de ruído em dB, custo de uso mensal ou conversão de energia em movimentação de ar. Versão sustentável: Procure na etiqueta o consumo de energia mensal (kWh/mês) e a classificação correspondente a cada velocidade; esses dados permitem comparar o consumo informado entre modelos."
+    },
+    {
+      "ref": "como-decidir#4",
+      "msg": "UNSUPPORTED. Os trechos sustentam que o Midea tem oscilação horizontal de 70° e que ela distribui o ar de forma mais uniforme, mas não dizem que isso ocorre sem manusear o aparelho. Versão sustentável: Se você quer distribuição uniforme do ar, o ventilador de torre oferece oscilação horizontal: o Midea VTDP1 tem oscilação de 70°, que, segundo a Midea, distribui o ar de forma mais uniforme pelo ambiente."
+    }
+  ],
+  "usage": {
+    "input_tokens": 19073,
+    "output_tokens": 1216
+  }
+}

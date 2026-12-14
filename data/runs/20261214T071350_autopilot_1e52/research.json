@@ -1,0 +1,173 @@
+{
+  "run_id": "20261214T071350_autopilot_1e52",
+  "topic": "ventilador-torre-vale-a-pena",
+  "accepted": [
+    {
+      "claim_id": "clm_376736cddc72",
+      "question_id": "q_medidas_peso",
+      "source_id": "src_f79f5a5a10af",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ff66bd1d23d4",
+      "question_id": "q_area_vazao_decide",
+      "source_id": "src_f79f5a5a10af",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a71a6a7fc117",
+      "question_id": "q_velocidades_oscilacao",
+      "source_id": "src_f79f5a5a10af",
+      "new": true
+    },
+    {
+      "claim_id": "clm_9f68d0096972",
+      "question_id": "q_ruido_seguranca",
+      "source_id": "src_f79f5a5a10af",
+      "new": true
+    },
+    {
+      "claim_id": "clm_997d9923fa55",
+      "question_id": "q_medidas_peso",
+      "source_id": "src_d7b1e34e3cef",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a63e6329cac8",
+      "question_id": "q_area_vazao_decide",
+      "source_id": "src_d7b1e34e3cef",
+      "new": true
+    },
+    {
+      "claim_id": "clm_5c0acbbb41cc",
+      "question_id": "q_velocidades_oscilacao",
+      "source_id": "src_d7b1e34e3cef",
+      "new": true
+    },
+    {
+      "claim_id": "clm_c9f00fef7941",
+      "question_id": "q_velocidades_oscilacao",
+      "source_id": "src_332f6aad6320",
+      "new": true
+    },
+    {
+      "claim_id": "clm_9d7168c7a19e",
+      "question_id": "q_medidas_peso",
+      "source_id": "src_332f6aad6320",
+      "new": true
+    },
+    {
+      "claim_id": "clm_c32d9b778699",
+      "question_id": "q_medidas_peso",
+      "source_id": "src_332f6aad6320",
+      "new": true
+    },
+    {
+      "claim_id": "clm_369843fb4c88",
+      "question_id": "q_ence_consumo",
+      "source_id": "src_332f6aad6320",
+      "new": true
+    },
+    {
+      "claim_id": "clm_644d7187ef6f",
+      "question_id": "q_certificacao_inmetro",
+      "source_id": "src_332f6aad6320",
+      "new": true
+    },
+    {
+      "claim_id": "clm_6319687e2dfd",
+      "question_id": "q_medidas_peso",
+      "source_id": "src_305ed8291790",
+      "new": true
+    },
+    {
+      "claim_id": "clm_60db7ceb36d7",
+      "question_id": "q_velocidades_oscilacao",
+      "source_id": "src_305ed8291790",
+      "new": true
+    },
+    {
+      "claim_id": "clm_53c82568bdc6",
+      "question_id": "q_velocidades_oscilacao",
+      "source_id": "src_305ed8291790",
+      "new": true
+    },
+    {
+      "claim_id": "clm_1ef29bac0fb2",
+      "question_id": "q_velocidades_oscilacao",
+      "source_id": "src_305ed8291790",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_332f6aad6320",
+      "question_id": "q_ruido_seguranca",
+      "reason": "CLAIM_SOURCE_CLASS_NOT_ALLOWED",
+      "quote": "Desconecte o plugue da tomada para transporte, limpeza, remoção da grade ou quando não estiver em uso."
+    }
+  ],
+  "coverage": {
+    "q_area_vazao_decide": 2,
+    "q_ence_consumo": 1,
+    "q_velocidades_oscilacao": 6,
+    "q_ruido_seguranca": 1,
+    "q_medidas_peso": 5,
+    "q_certificacao_inmetro": 1,
+    "q_uso_leitor": 0
+  },
+  "unanswered": [
+    "q_uso_leitor"
+  ],
+  "usage": {
+    "input_tokens": 10640,
+    "output_tokens": 1962,
+    "calls": 4
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_549d0bedccf4",
+    "src_75b6c815b9c4",
+    "src_d98c1e324682",
+    "src_2d168545375f"
+  ],
+  "triage": [
+    {
+      "source_id": "src_f79f5a5a10af",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.98
+    },
+    {
+      "source_id": "src_d7b1e34e3cef",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.98
+    },
+    {
+      "source_id": "src_549d0bedccf4",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.38
+    },
+    {
+      "source_id": "src_d98c1e324682",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.03
+    },
+    {
+      "source_id": "src_332f6aad6320",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.74
+    },
+    {
+      "source_id": "src_305ed8291790",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    }
+  ],
+  "credits": 8.722641119999999
+}
