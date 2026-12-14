@@ -1,0 +1,86 @@
+{
+  "status": "EDITOR_ADJUST",
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O título e a descrição prometem comparar colchões de espuma com molas ensacadas, mas a página não apresenta essa comparação nem indica quando escolher cada tipo (verdict); Reescrever a promessa para abordar apenas densidade, medidas e as características citada",
+      "A medida de 100 × 200 cm vem da ficha de um modelo específico da Americanflex, mas a tabela a apresenta como medida do tipo solteiro em geral (medidas-padrao#0.r2); Identificar o dado como medida do modelo citado da Americanflex ou retirar essa linha da tabela"
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para colchão de espuma simples, escolher a densidade conforme o peso: D23 até 50 kg, D26 de 51 a 60 kg, D28 de 61 a 70 kg, D33 de 71 a 80 kg, D33 a D45 de 81 a 100 kg e D45 ou maior acima de 100 kg.",
+      "Não usar a densidade como critério principal em colchões de molas ou construções mistas.",
+      "Escolher a sensação de conforto conforme a preferência: Plush para mais maciez, Intermediário para equilíbrio e Firme para maior sustentação.",
+      "Conferir se a medida do colchão é compatível com a cama ou o espaço disponível: 88 × 188 cm, 96 × 203 cm ou 100 × 200 cm, conforme a categoria e o fabricante.",
+      "Verificar na ficha ou etiqueta a densidade nominal de cada lâmina de espuma e as espessuras quando o colchão tiver composição mista.",
+      "Para quem dorme sozinho e quer economizar, molas bonnel podem ser uma alternativa; molas ensacadas são mais relevantes para reduzir a transferência de movimento quando há duas pessoas na cama.",
+      "Conferir o selo do Inmetro e as orientações de limpeza e conservação antes da compra."
+    ],
+    "missing": [
+      "Uma comparação específica entre espuma, molas ensacadas e molas interligadas para quem dorme sozinho, incluindo sustentação, durabilidade, ruído e retenção de calor.",
+      "Informações dos fabricantes sobre altura dos colchões de solteiro e compatibilidade com diferentes bases.",
+      "Uma regra ou ficha técnica relacionando firmeza declarada, peso e modelo específico, especialmente para colchões de molas.",
+      "Orientações primárias sobre cheiro inicial, ventilação e segurança no uso de cada tipo de construção.",
+      "Esclarecimento sobre a divergência entre as medidas de solteiro king declaradas pelos diferentes fabricantes e como escolher a medida correta para a cama.",
+      "Informações sobre a capacidade de peso total dos modelos de molas e sobre limites de uso que não aparecem apenas na densidade da espuma."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde diretamente como escolher um colchão de solteiro com regras concretas de densidade por peso, firmeza, medidas e conferência da ficha técnica. A resposta curta é rápida e leva à compra, embora faltem comparações mais específicas para quem dorme sozinho, além de dados sobre altura, calor, ruído e cheiro.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título e a descrição prometem comparar colchões de espuma com molas ensacadas, mas a página não apresenta essa comparação nem indica quando escolher cada tipo.",
+        "fix": "Reescrever a promessa para abordar apenas densidade, medidas e as características citadas, por exemplo: “Como escolher colchão de solteiro: densidade, medidas e firmeza”; ou tirar a promessa de comparar espuma com molas ensacadas."
+      },
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "medidas-padrao#0.r2",
+        "problem": "A medida de 100 × 200 cm vem da ficha de um modelo específico da Americanflex, mas a tabela a apresenta como medida do tipo solteiro em geral.",
+        "fix": "Identificar o dado como medida do modelo citado da Americanflex ou retirar essa linha da tabela de medidas padrão."
+      }
+    ]
+  },
+  "review_before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "como-decidir#0.r0",
+      "como-decidir#0.r1",
+      "como-decidir#0.r2",
+      "como-decidir#0.r3",
+      "como-decidir#0.r4",
+      "como-decidir#0.r5",
+      "como-decidir#1"
+    ],
+    "decision_criteria": [
+      "Para colchão de espuma simples, escolha D23 até 50 kg, D26 de 51 a 60 kg, D28 de 61 a 70 kg, D33 de 71 a 80 kg, D33 a D45 de 81 a 100 kg e D45 ou maior acima de 100 kg.",
+      "Confira se a densidade recomendada corresponde ao seu peso e se o produto é de espuma simples, pois molas e construções mistas não usam a densidade como único critério.",
+      "Confira a compatibilidade entre o colchão e a base ou o espaço disponível: 88 × 188 cm para solteiro, 96 × 203 cm ou 100 × 200 cm para categorias de solteiro king.",
+      "Escolha a firmeza conforme a preferência: Plush para sensação mais macia, Intermediário para equilíbrio e Firme para maior sustentação.",
+      "Em colchões de molas ensacadas, a construção reduz a transferência de movimentos e pode ser relevante para quem divide a cama.",
+      "Confira na ficha ou etiqueta as dimensões, a densidade nominal das lâminas de espuma, a construção e as propriedades declaradas pelo fabricante.",
+      "Siga as instruções de limpeza da capa e não molhe a espuma."
+    ],
+    "missing": [
+      "Uma comparação mais específica, baseada em fichas de modelos de solteiro, entre espuma, molas ensacadas e molas interligadas.",
+      "Informações primárias sobre retenção de calor, cheiro e ruído de cada construção para quem dorme sozinho.",
+      "Uma regra do fabricante relacionando níveis de firmeza aos diferentes pesos e posições de dormir.",
+      "Orientações primárias mais específicas sobre segurança e vida útil para cada tipo de colchão de solteiro."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde diretamente como escolher o colchão de solteiro com uma tabela de densidade por peso, medidas para conferir e critérios de firmeza e compatibilidade. Também orienta o que verificar na ficha e traz cuidados de conservação. Há alguma repetição da tabela de densidade e informações sobre casais pouco relevantes para quem dorme sozinho, mas isso não impede a decisão de compra.",
+    "filler_ratio": 0.3181818181818182,
+    "model_opinion": true
+  }
+}

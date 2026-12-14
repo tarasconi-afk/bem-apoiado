@@ -1,0 +1,180 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos sustentam as faixas de densidade e as medidas, mas não sustentam a rotulagem usada no bloco: a Castor chama 100 × 200 cm de solteiro king, enquanto a Luuna chama 96 × 203 cm de solteiro king. Nenhum trecho cita a categoria “solteiro especial” nem atribui essa medida a ela. Portanto, a frase atribui aos fabricantes uma classificação que os trechos não mostram.",
+      "fix": "Escolha a densidade pelo peso: até 50 kg, D23; de 51 a 60 kg, D26; de 61 a 70 kg, D28; de 71 a 80 kg, D33; de 81 a 100 kg, D33 a D45; acima de 100 kg, D45 ou maior, segundo a Castor. Para medidas, o solteiro mede 88 × 188 cm. A Castor lista o solteiro king como 100 × 200 cm, enquanto a Luuna lista o solteiro king como 96 × 203 cm; confira qual medida sua base ou espaço comporta."
+    },
+    {
+      "ref": "o-que-e-densidade#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam apenas que densidade é a quantidade de quilos de espuma por metro cúbico, e trazem exemplos de densidades associadas a faixas de peso. Não sustentam que Castor também define densidade dessa forma, que D33 significa 33 kg/m³ ou D45 significa 45 kg/m³ segundo a Ortobom, nem que densidades maiores evitam afundamento excessivo ou aumentam a durabilidade. A atribuição da definição à Castor também não aparece no trecho citado.",
+      "fix": "Densidade é a quantidade de quilos de espuma por metro cúbico, segundo a Ortobom. A Castor relaciona densidades como 23, 26, 28, 33 e 45 a diferentes faixas de peso e afirma que a densidade 45 ou maior oferece maior suporte para pessoas acima de 100 kg."
+    },
+    {
+      "ref": "o-que-e-densidade#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-padrao#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-padrao#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-padrao#0.r2",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado informa um colchão 'Solteiro' de 100 x 200 cm, mas não o classifica como 'Solteiro Especial'.",
+      "fix": "Tipo: Solteiro | Largura: Segundo a Americanflex, 100 cm | Comprimento: Segundo a Americanflex, 200 cm | Fonte: Americanflex"
+    },
+    {
+      "ref": "medidas-padrao#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho sustenta apenas a tolerância de + ou - 1,0 cm nas dimensões finais. Não sustenta que a altura varie conforme o tipo de construção nem que ela não seja critério de escolha pela medida da base.",
+      "fix": "As dimensões finais do produto podem variar em até 1,0 cm para mais ou para menos, conforme a Ortobom."
+    },
+    {
+      "ref": "tipos-construcao#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos não dizem que colchões de solteiro podem ser de espuma simples ou de molas ensacadas, nem sustentam essa afirmação como algo dito pela Probel e pela Ortobom. As demais afirmações sobre adaptação ao corpo, vibrações e interferência dos movimentos são compatíveis com os trechos citados.",
+      "fix": "Remova a primeira frase. Uma versão sustentada seria: \"Segundo a Probel, o colchão se adapta ao corpo de cada pessoa que deita. Segundo a Ortobom, colchões de molas superpocket com molas ensacadas individualmente diminuem as vibrações e evitam que os movimentos de uma pessoa interfiram diretamente no sono da outra.\""
+    },
+    {
+      "ref": "tipos-construcao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "firmeza-sustentacao#0",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "O bloco reproduz a alegação de “alinhamento adequado da coluna”, uma afirmação relacionada à saúde, mesmo atribuindo-a à Probel. Além disso, os trechos não sustentam a afirmação geral de que maior densidade oferece mais firmeza.",
+      "fix": "Segundo a Probel, a firmeza intermediária oferece suporte equilibrado; e a firmeza firme alcança maior sustentação da pressão exercida sobre a superfície."
+    },
+    {
+      "ref": "propriedades-declaradas#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado sustenta apenas que a Probel declara o tecido antialérgico de um modelo específico. Não sustenta a menção a propriedades hipoalergênicas nem a generalização sobre alguns fabricantes.",
+      "fix": "Alguns fabricantes podem declarar propriedades como antialérgica em seus produtos. Por exemplo, a Probel declara o tecido antialérgico do modelo Alpha solteiro. O Inmetro não avalia essa propriedade."
+    },
+    {
+      "ref": "propriedades-declaradas#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado sustenta a declaração da propriedade antialérgica pela Probel, mas não menciona a propriedade hipoalergênica. Portanto, a orientação para verificar ambas excede a evidência.",
+      "fix": "Se alergia pesa na sua escolha, verifique na descrição do produto se o fabricante declara a propriedade antialérgica; a Probel declara essa propriedade no modelo Alpha. O Inmetro não avalia essa propriedade, então procure um profissional de saúde se precisar de orientação específica."
+    },
+    {
+      "ref": "cuidados-limpeza#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-limpeza#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r4",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r5",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos não sustentam atribuir aos três fabricantes a recomendação para as medidas de 96 × 203 cm e 100 × 200 cm: a Luuna lista 96 × 203 cm como Solteiro King, e a Castor lista 100 × 200 cm como Solteiro King, mas o trecho da Gazin só lista Solteiro 88 × 188 cm. Além disso, 'solteiro especial' não aparece nos trechos citados.",
+      "fix": "Se sua base ou o espaço disponível mede 88 × 188 cm, confira modelos de solteiro nessa medida. Para 96 × 203 cm, a Luuna lista a categoria Solteiro King; para 100 × 200 cm, a Castor lista Solteiro King. Confira a compatibilidade do modelo antes de comprar."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "MISATTRIBUTED. Os trechos sustentam as faixas de densidade e as medidas, mas não sustentam a rotulagem usada no bloco: a Castor chama 100 × 200 cm de solteiro king, enquanto a Luuna chama 96 × 203 cm de solteiro king. Nenhum trecho cita a categoria “solteiro especial” nem atribui essa medida a ela. Portanto, a frase atribui aos fabricantes uma classificação que os trechos não mostram. Versão sustentável: Escolha a densidade pelo peso: até 50 kg, D23; de 51 a 60 kg, D26; de 61 a 70 kg, D28; de 71 a 80 kg, D33; de 81 a 100 kg, D33 a D45; acima de 100 kg, D45 ou maior, segundo a Castor. Para medidas, o solteiro mede 88 × 188 cm. A Castor lista o solteiro king como 100 × 200 cm, enquanto a Luuna lista o solteiro king como 96 × 203 cm; confira qual medida sua base ou espaço comporta."
+    },
+    {
+      "ref": "o-que-e-densidade#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam apenas que densidade é a quantidade de quilos de espuma por metro cúbico, e trazem exemplos de densidades associadas a faixas de peso. Não sustentam que Castor também define densidade dessa forma, que D33 significa 33 kg/m³ ou D45 significa 45 kg/m³ segundo a Ortobom, nem que densidades maiores evitam afundamento excessivo ou aumentam a durabilidade. A atribuição da definição à Castor também não aparece no trecho citado. Versão sustentável: Densidade é a quantidade de quilos de espuma por metro cúbico, segundo a Ortobom. A Castor relaciona densidades como 23, 26, 28, 33 e 45 a diferentes faixas de peso e afirma que a densidade 45 ou maior oferece maior suporte para pessoas acima de 100 kg."
+    },
+    {
+      "ref": "medidas-padrao#0.r2",
+      "msg": "UNSUPPORTED. O trecho citado informa um colchão 'Solteiro' de 100 x 200 cm, mas não o classifica como 'Solteiro Especial'. Versão sustentável: Tipo: Solteiro | Largura: Segundo a Americanflex, 100 cm | Comprimento: Segundo a Americanflex, 200 cm | Fonte: Americanflex"
+    },
+    {
+      "ref": "medidas-padrao#1",
+      "msg": "UNSUPPORTED. O trecho sustenta apenas a tolerância de + ou - 1,0 cm nas dimensões finais. Não sustenta que a altura varie conforme o tipo de construção nem que ela não seja critério de escolha pela medida da base. Versão sustentável: As dimensões finais do produto podem variar em até 1,0 cm para mais ou para menos, conforme a Ortobom."
+    },
+    {
+      "ref": "tipos-construcao#0",
+      "msg": "MISATTRIBUTED. Os trechos não dizem que colchões de solteiro podem ser de espuma simples ou de molas ensacadas, nem sustentam essa afirmação como algo dito pela Probel e pela Ortobom. As demais afirmações sobre adaptação ao corpo, vibrações e interferência dos movimentos são compatíveis com os trechos citados. Versão sustentável: Remova a primeira frase. Uma versão sustentada seria: \"Segundo a Probel, o colchão se adapta ao corpo de cada pessoa que deita. Segundo a Ortobom, colchões de molas superpocket com molas ensacadas individualmente diminuem as vibrações e evitam que os movimentos de uma pessoa interfiram diretamente no sono da outra.\""
+    },
+    {
+      "ref": "firmeza-sustentacao#0",
+      "msg": "SAFETY_CLAIM. O bloco reproduz a alegação de “alinhamento adequado da coluna”, uma afirmação relacionada à saúde, mesmo atribuindo-a à Probel. Além disso, os trechos não sustentam a afirmação geral de que maior densidade oferece mais firmeza. Versão sustentável: Segundo a Probel, a firmeza intermediária oferece suporte equilibrado; e a firmeza firme alcança maior sustentação da pressão exercida sobre a superfície."
+    },
+    {
+      "ref": "propriedades-declaradas#0",
+      "msg": "UNSUPPORTED. O trecho citado sustenta apenas que a Probel declara o tecido antialérgico de um modelo específico. Não sustenta a menção a propriedades hipoalergênicas nem a generalização sobre alguns fabricantes. Versão sustentável: Alguns fabricantes podem declarar propriedades como antialérgica em seus produtos. Por exemplo, a Probel declara o tecido antialérgico do modelo Alpha solteiro. O Inmetro não avalia essa propriedade."
+    },
+    {
+      "ref": "propriedades-declaradas#1",
+      "msg": "UNSUPPORTED. O trecho citado sustenta a declaração da propriedade antialérgica pela Probel, mas não menciona a propriedade hipoalergênica. Portanto, a orientação para verificar ambas excede a evidência. Versão sustentável: Se alergia pesa na sua escolha, verifique na descrição do produto se o fabricante declara a propriedade antialérgica; a Probel declara essa propriedade no modelo Alpha. O Inmetro não avalia essa propriedade, então procure um profissional de saúde se precisar de orientação específica."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "MISATTRIBUTED. Os trechos não sustentam atribuir aos três fabricantes a recomendação para as medidas de 96 × 203 cm e 100 × 200 cm: a Luuna lista 96 × 203 cm como Solteiro King, e a Castor lista 100 × 200 cm como Solteiro King, mas o trecho da Gazin só lista Solteiro 88 × 188 cm. Além disso, 'solteiro especial' não aparece nos trechos citados. Versão sustentável: Se sua base ou o espaço disponível mede 88 × 188 cm, confira modelos de solteiro nessa medida. Para 96 × 203 cm, a Luuna lista a categoria Solteiro King; para 100 × 200 cm, a Castor lista Solteiro King. Confira a compatibilidade do modelo antes de comprar."
+    }
+  ]
+}
