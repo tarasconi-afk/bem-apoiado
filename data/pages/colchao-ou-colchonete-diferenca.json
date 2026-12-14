@@ -5,10 +5,10 @@
   "title": "Colchão ou colchonete: qual a diferença",
   "description": "Entenda a diferença entre colchão e colchonete pela espessura, densidade, estrutura interna e uso indicado pelo fabricante e regulador.",
   "primary_query": "colchão ou colchonete: diferença",
-  "updated_at": "2026-11-14",
+  "updated_at": "2026-12-14",
   "verdict": {
-    "text": "Se o uso principal for exercícios, alongamentos, abdominais, yoga ou meditação, escolha um colchonete com indicação explícita para essas atividades, como o All Day da Ortobom; não use essa indicação para concluir que ele substitui um colchão de cama. Se o uso for contínuo para dormir na cama, escolha um colchão cuja ficha declare indicação para uso diário, como o Novo Ouro Spring da Ortobom, em vez de usar apenas a indicação de atividades físicas de um colchonete.",
-    "basis": "evidence",
+    "text": "Se o uso for contínuo para dormir na cama, prefira um colchão descrito como adequado ao sono e que, segundo a ficha, não afunda nem se desgasta com o uso diário, como o Novo Ouro Spring da Ortobom. Para exercícios, alongamentos, abdominais, yoga ou meditação, o All Day é descrito pelo fabricante como indicado para essas atividades; essa descrição, por si só, não o apresenta como colchão de cama.",
+    "basis": "reasoning",
     "claim_ids": [
       "clm_236e8653cdaf",
       "clm_24fecb6e5460",
@@ -132,7 +132,7 @@
       "blocks": [
         {
           "kind": "table",
-          "caption": "Diferenças entre colchão e colchonete segundo o Inmetro (segundo a Ortobom)",
+          "caption": "Diferenças entre colchão e colchonete segundo o Inmetro",
           "columns": [
             "Característica",
             "Colchão",
@@ -143,12 +143,7 @@
               "cells": [
                 {
                   "text": "Espessura",
-                  "claim_ids": [
-                    "clm_5c78721bcc0e",
-                    "clm_20567758722c",
-                    "clm_ffd666a45833",
-                    "clm_64a238741e5a"
-                  ]
+                  "claim_ids": []
                 },
                 {
                   "text": "5 cm (auxiliar), 7 cm (infantil), 12 cm (geral)",
@@ -170,9 +165,7 @@
               "cells": [
                 {
                   "text": "Densidade mínima de espuma convencional",
-                  "claim_ids": [
-                    "clm_a36d04b802ef"
-                  ]
+                  "claim_ids": []
                 },
                 {
                   "text": "18 kg/m³ (infantil), 20 kg/m³ (demais colchões), 28 kg/m³ (auxiliar, box conjugado e misto)",
@@ -217,7 +210,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "Se o uso principal for dormir contínuo na cama, escolha um colchão cuja ficha declare indicação para uso diário, segundo a Ortobom.",
+          "text": "Se o uso principal for dormir todas as noites, considere um colchão cuja descrição mencione esse uso, como o Novo Ouro Spring da Ortobom, que conforme a ficha não afunda nem se desgasta com o uso diário.",
           "basis": "reasoning",
           "claim_ids": [
             "clm_fc30de0ee1ff"
@@ -237,17 +230,17 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261114T070920_autopilot_4216+edit:20261114T070920_autopilot_4216",
+    "run_id": "20261114T070920_autopilot_4216+edit:20261114T070920_autopilot_4216+reaudit:20261214T071350_autopilot_1e52",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
     "review": {
       "answers_primary_query": "yes",
       "concrete_guidance": true,
-      "reader_fit": true,
-      "quick_answer": true,
       "filler_ratio": 0.1111111111111111,
       "criteria": 7,
+      "reader_fit": true,
+      "quick_answer": true,
       "rule_publishable": true
     }
   }

@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "transferencia-movimento#0",
+      "problem": "O título promete explicar como cada tipo lida com o movimento, mas a seção não traz essa explicação para os colchões de espuma; um dos blocos apenas repete a definição desse tipo de colchão.",
+      "fix": "Mudar o título para algo como “Como alguns sistemas de molas lidam com o movimento entre duas pessoas” ou retirar da promessa a comparação com todos os tipos."
+    }
+  ],
+  "usage": {
+    "input_tokens": 50727,
+    "output_tokens": 5175,
+    "calls": 3
+  }
+}

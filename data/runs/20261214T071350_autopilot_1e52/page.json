@@ -1,0 +1,47 @@
+{
+  "slug": "ventilador-torre-vale-a-pena",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 186748,
+    "output_tokens": 33535,
+    "calls": 44
+  },
+  "credits": 18.69446711999999,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [
+      "A resposta usa “vazão de ar” sem explicar que é a quantidade de ar movimentada pelo aparelho nem indicar como relacioná-la ao tamanho do ambiente.",
+      "A página mistura dados de ventiladores de torre e de coluna, mas não deixa claro que os valores de vazão e ruído dos modelos de coluna não servem para avaliar diretamente o ventilador de torre.",
+      "O texto não explica de forma simples em quais situações o benefício da torre compensa suas limitações, como menor possibilidade de direcionar o fluxo verticalmente."
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se o espaço no piso é limitado, escolha um modelo de torre: o Midea VTDP1 ocupa uma base de 32 × 32 cm, contra 40 × 40 cm do Ventisol Turbo 6P de coluna.",
+      "Se você precisa ajustar a altura ou direcionar o ar verticalmente, prefira um ventilador de coluna com ajuste de altura, inclinação e oscilação vertical.",
+      "Se você quer timer e modos predefinidos, confira se o modelo oferece esses recursos; o Midea VTDP1 tem timer de 2 horas, quatro modos e quatro velocidades.",
+      "Se você quer espalhar o ar horizontalmente pelo ambiente, o Midea VTDP1 declara oscilação horizontal de 70°.",
+      "Compare na etiqueta do Inmetro o consumo mensal em kWh/mês e a eficiência nas velocidades baixa, média e alta.",
+      "Confira na ficha técnica as medidas da base, a altura, o peso, a quantidade de velocidades e os modos de funcionamento antes de comprar."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Para o leitor leigo: A resposta usa “vazão de ar” sem explicar que é a quantidade de ar movimentada pelo aparelho nem indicar como relacioná-la ao tamanho do ambiente.",
+      "Para o leitor leigo: A página mistura dados de ventiladores de torre e de coluna, mas não deixa claro que os valores de vazão e ruído dos modelos de coluna não servem para avaliar diretamente o ventilador de torre.",
+      "Para o leitor leigo: O texto não explica de forma simples em quais situações o benefício da torre compensa suas limitações, como menor possibilidade de direcionar o fluxo verticalmente.",
+      "Uma regra do fabricante ou do Inmetro relacionando a vazão de ar do ventilador de torre ao tamanho do ambiente em metros quadrados.",
+      "A vazão de ar declarada para o próprio ventilador de torre Midea VTDP1, para permitir comparação com os modelos de coluna.",
+      "Uma comparação direta de consumo entre um ventilador de torre e uma alternativa de coluna em condições equivalentes.",
+      "Nível de ruído declarado especificamente para o ventilador de torre, além dos avisos de segurança elétrica do manual.",
+      "Informação mais explícita sobre quando os recursos da torre compensam a menor regulagem de altura e direcionamento vertical."
+    ],
+    "publishable": false,
+    "summary": "A página oferece critérios concretos de compra e responde que a torre pode valer a pena quando o espaço no piso é pequeno ou quando o leitor quer oscilação horizontal, timer e modos predefinidos. Porém, deve ser revisada antes da publicação: a resposta curta usa “vazão” sem explicar o termo, não apresenta a vazão nem o ruído do modelo de torre e mistura dados de aparelhos de coluna, o que pode confundir o leitor sobre qual produto está sendo avaliado.",
+    "filler_ratio": 0,
+    "model_opinion": false
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "model": "gpt-5.6-luna",
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que o All Day é indicado para exercícios, pilates, yoga, alongamentos, abdominais e meditação, e que o Novo Ouro Spring é descrito como adequado ao sono e ao uso diário. Porém, o trecho do Novo Ouro Spring não declara explicitamente uma “indicação para uso diário”; ele menciona resistência ao uso diário e que isso é essencial para quem divide a cama. A recomendação de escolher uma ficha que declare essa indicação, usando esse produto como exemplo, vai além do texto citado.",
+      "fix": "Se o uso for contínuo para dormir na cama, prefira um colchão descrito como adequado ao sono e que, segundo a ficha, não afunda nem se desgasta com o uso diário, como o Novo Ouro Spring da Ortobom. Para exercícios, alongamentos, abdominais, yoga ou meditação, o All Day é descrito pelo fabricante como indicado para essas atividades; essa descrição, por si só, não o apresenta como colchão de cama."
+    },
+    {
+      "ref": "espessura-e-estrutura#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "espessura-e-estrutura#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "espessura-e-estrutura#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "densidade#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-conservacao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-conservacao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-conservacao#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-conservacao#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "propriedades-declaradas#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "propriedades-declaradas#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os valores de espessura são sustentados pelos trechos do Inmetro, mas nenhum trecho citado atribui a tabela à Ortobom. A expressão “segundo a Ortobom” atribui à fabricante uma informação que, nas evidências, vem do Inmetro.",
+      "fix": "Remover “segundo a Ortobom” e usar: “Diferenças entre colchão e colchonete segundo o Inmetro”."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "As densidades mínimas estão sustentadas pelo trecho do Inmetro, mas nenhum trecho citado atribui essa informação à Ortobom. A expressão “segundo a Ortobom” é uma atribuição indevida.",
+      "fix": "Remover “segundo a Ortobom” e usar: “Diferenças entre colchão e colchonete segundo o Inmetro”."
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho da Ortobom menciona uso todas as noites e uso diário, mas não diz que o produto é uma “indicação para uso diário”. O bloco transforma uma descrição de uso e durabilidade em uma indicação explícita e geral para escolher qualquer colchão.",
+      "fix": "“Se o uso principal for dormir todas as noites, pode-se considerar um colchão cuja descrição mencione esse uso, como o Novo Ouro Spring da Ortobom, que também menciona uso diário.”"
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ]
+}

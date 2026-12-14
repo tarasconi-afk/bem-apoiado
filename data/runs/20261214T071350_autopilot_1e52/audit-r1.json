@@ -1,0 +1,180 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos da Midea sustentam a oscilação horizontal de 70° e a distribuição mais uniforme do ar, mas não dizem que o aparelho não tem ajuste de altura nem que é indicado para espaço limitado no piso. As tabelas sustentam a existência de dados de vazão e consumo, mas não mostram explicitamente a etiqueta ENCE.",
+      "fix": "Ventilador de torre pode ser considerado se você busca distribuir o ar pelo ambiente com oscilação horizontal de 70°, conforme declaração da Midea. Antes de comprar, confira a vazão de ar e os dados de consumo informados na tabela do Inmetro."
+    },
+    {
+      "ref": "etiqueta-ence-consumo-eficiencia#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que a etiqueta apresenta consumo mensal e classificação para as velocidades Baixa, Média e Alta, mas não dizem que a classificação varia especificamente de A a B nem que essa classificação é determinada pela vazão de ar e pela potência do modelo.",
+      "fix": "A etiqueta ENCE apresenta o consumo mensal em kWh/mês e a classificação de eficiência nas velocidades Baixa, Média e Alta, conforme indicado nos trechos do Inmetro."
+    },
+    {
+      "ref": "etiqueta-ence-consumo-eficiencia#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho mostra uma tabela específica em que as medições de eficiência de 0,0041 e 0,0042 aparecem associadas à classificação A, e os consumos vão de 2,29 a 3,90 kWh/mês. Porém, ele não sustenta a generalização de que ventiladores em geral dentro desse intervalo sempre recebem classificação A.",
+      "fix": "Na tabela citada do Inmetro, as medições de eficiência de 0,0041 a 0,0042 m³/s/W aparecem associadas à classificação A, enquanto o consumo mensal apresentado varia de 2,29 a 3,90 kWh/mês conforme a velocidade."
+    },
+    {
+      "ref": "etiqueta-ence-consumo-eficiencia#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam a existência de campos para consumo e classificação por velocidade e mencionam a vazão média de ar, mas não dizem que a vazão é informada para cada modo nem explicam que maior eficiência normalizada significa menor consumo por unidade de ar movimentado.",
+      "fix": "Confira na etiqueta ENCE o consumo e a classificação nas velocidades Baixa, Média e Alta, além da vazão média de ar em m³/s."
+    },
+    {
+      "ref": "velocidades-modos-oscilacao-vazao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "velocidades-modos-oscilacao-vazao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "velocidades-modos-oscilacao-vazao#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "velocidades-modos-oscilacao-vazao#3",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos mostram que a documentação do Inmetro registra vazão média nas velocidades alta, média e baixa, além de diâmetro da hélice, número de pás e velocidade, mas não sustentam a generalização de que ventiladores em geral declaram esses dados nem explicitam, nos trechos citados, a expressão \"etiqueta ENCE\".",
+      "fix": "Na documentação do Inmetro citada, constam a vazão média de ar nas velocidades alta, média e baixa, o diâmetro da hélice, o número de pás e a velocidade."
+    },
+    {
+      "ref": "ruido-seguranca-eletrica#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos mostram os valores 13 e 27 dB para três velocidades nos modelos citados, mas não sustentam a generalização para ventiladores de coluna em geral. Além disso, a entrada do Arno VU4C o classifica como pedestal, não como coluna.",
+      "fix": "Segundo as entradas do Inmetro citadas, o Baumon Coluna e o Arno VU4C apresentam níveis de 13 dB nas três velocidades e de 27 dB nas três velocidades; a entrada do Arno o classifica como pedestal."
+    },
+    {
+      "ref": "ruido-seguranca-eletrica#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ruido-seguranca-eletrica#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-peso#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-peso#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-peso#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "certificacao-inmetro-ence#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "certificacao-inmetro-ence#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos mostram as indicações de mais e menos eficiência e os valores de referência, mas não dizem expressamente que se trata de faixas de eficiência normalizada nem formulam o limite superior como “acima de 0,004 m³/s/W”.",
+      "fix": "A tabela indica níveis de eficiência, com referências de 0,0040, 0,0035, 0,0030 e a categoria “abaixo de 0,003”."
+    },
+    {
+      "ref": "certificacao-inmetro-ence#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos citados sustentam o consumo mensal e a classificação, mas não mencionam nível de ruído em dB, custo de uso mensal ou conversão de energia em movimentação de ar.",
+      "fix": "Procure na etiqueta o consumo de energia mensal (kWh/mês) e a classificação correspondente a cada velocidade; esses dados permitem comparar o consumo informado entre modelos."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#4",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que o Midea tem oscilação horizontal de 70° e que ela distribui o ar de forma mais uniforme, mas não dizem que isso ocorre sem manusear o aparelho.",
+      "fix": "Se você quer distribuição uniforme do ar, o ventilador de torre oferece oscilação horizontal: o Midea VTDP1 tem oscilação de 70°, que, segundo a Midea, distribui o ar de forma mais uniforme pelo ambiente."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos da Midea sustentam a oscilação horizontal de 70° e a distribuição mais uniforme do ar, mas não dizem que o aparelho não tem ajuste de altura nem que é indicado para espaço limitado no piso. As tabelas sustentam a existência de dados de vazão e consumo, mas não mostram explicitamente a etiqueta ENCE. Versão sustentável: Ventilador de torre pode ser considerado se você busca distribuir o ar pelo ambiente com oscilação horizontal de 70°, conforme declaração da Midea. Antes de comprar, confira a vazão de ar e os dados de consumo informados na tabela do Inmetro."
+    },
+    {
+      "ref": "etiqueta-ence-consumo-eficiencia#0",
+      "msg": "OVERSTATED. Os trechos sustentam que a etiqueta apresenta consumo mensal e classificação para as velocidades Baixa, Média e Alta, mas não dizem que a classificação varia especificamente de A a B nem que essa classificação é determinada pela vazão de ar e pela potência do modelo. Versão sustentável: A etiqueta ENCE apresenta o consumo mensal em kWh/mês e a classificação de eficiência nas velocidades Baixa, Média e Alta, conforme indicado nos trechos do Inmetro."
+    },
+    {
+      "ref": "etiqueta-ence-consumo-eficiencia#1",
+      "msg": "OVERSTATED. O trecho mostra uma tabela específica em que as medições de eficiência de 0,0041 e 0,0042 aparecem associadas à classificação A, e os consumos vão de 2,29 a 3,90 kWh/mês. Porém, ele não sustenta a generalização de que ventiladores em geral dentro desse intervalo sempre recebem classificação A. Versão sustentável: Na tabela citada do Inmetro, as medições de eficiência de 0,0041 a 0,0042 m³/s/W aparecem associadas à classificação A, enquanto o consumo mensal apresentado varia de 2,29 a 3,90 kWh/mês conforme a velocidade."
+    },
+    {
+      "ref": "etiqueta-ence-consumo-eficiencia#2",
+      "msg": "UNSUPPORTED. Os trechos sustentam a existência de campos para consumo e classificação por velocidade e mencionam a vazão média de ar, mas não dizem que a vazão é informada para cada modo nem explicam que maior eficiência normalizada significa menor consumo por unidade de ar movimentado. Versão sustentável: Confira na etiqueta ENCE o consumo e a classificação nas velocidades Baixa, Média e Alta, além da vazão média de ar em m³/s."
+    },
+    {
+      "ref": "velocidades-modos-oscilacao-vazao#3",
+      "msg": "OVERSTATED. Os trechos mostram que a documentação do Inmetro registra vazão média nas velocidades alta, média e baixa, além de diâmetro da hélice, número de pás e velocidade, mas não sustentam a generalização de que ventiladores em geral declaram esses dados nem explicitam, nos trechos citados, a expressão \"etiqueta ENCE\". Versão sustentável: Na documentação do Inmetro citada, constam a vazão média de ar nas velocidades alta, média e baixa, o diâmetro da hélice, o número de pás e a velocidade."
+    },
+    {
+      "ref": "ruido-seguranca-eletrica#0",
+      "msg": "OVERSTATED. Os trechos mostram os valores 13 e 27 dB para três velocidades nos modelos citados, mas não sustentam a generalização para ventiladores de coluna em geral. Além disso, a entrada do Arno VU4C o classifica como pedestal, não como coluna. Versão sustentável: Segundo as entradas do Inmetro citadas, o Baumon Coluna e o Arno VU4C apresentam níveis de 13 dB nas três velocidades e de 27 dB nas três velocidades; a entrada do Arno o classifica como pedestal."
+    },
+    {
+      "ref": "certificacao-inmetro-ence#1",
+      "msg": "OVERSTATED. Os trechos mostram as indicações de mais e menos eficiência e os valores de referência, mas não dizem expressamente que se trata de faixas de eficiência normalizada nem formulam o limite superior como “acima de 0,004 m³/s/W”. Versão sustentável: A tabela indica níveis de eficiência, com referências de 0,0040, 0,0035, 0,0030 e a categoria “abaixo de 0,003”."
+    },
+    {
+      "ref": "certificacao-inmetro-ence#2",
+      "msg": "UNSUPPORTED. Os trechos citados sustentam o consumo mensal e a classificação, mas não mencionam nível de ruído em dB, custo de uso mensal ou conversão de energia em movimentação de ar. Versão sustentável: Procure na etiqueta o consumo de energia mensal (kWh/mês) e a classificação correspondente a cada velocidade; esses dados permitem comparar o consumo informado entre modelos."
+    },
+    {
+      "ref": "como-decidir#4",
+      "msg": "UNSUPPORTED. Os trechos sustentam que o Midea tem oscilação horizontal de 70° e que ela distribui o ar de forma mais uniforme, mas não dizem que isso ocorre sem manusear o aparelho. Versão sustentável: Se você quer distribuição uniforme do ar, o ventilador de torre oferece oscilação horizontal: o Midea VTDP1 tem oscilação de 70°, que, segundo a Midea, distribui o ar de forma mais uniforme pelo ambiente."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "findings": [
+    {
+      "ref": "velocidades-modos-oscilacao-vazao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "velocidades-modos-oscilacao-vazao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ruido-seguranca-eletrica#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ruido-seguranca-eletrica#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-peso#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-peso#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-peso#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "certificacao-inmetro-ence#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "etiqueta-ence-consumo-eficiencia#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "etiqueta-ence-consumo-eficiencia#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "velocidades-modos-oscilacao-vazao#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ruido-seguranca-eletrica#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "certificacao-inmetro-ence#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "certificacao-inmetro-ence#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos mostram campos de consumo mensal e classificação para baixa, média e alta, mas não dizem que esses dados estão em uma etiqueta nem afirmam explicitamente que permitem comparar modelos.",
+      "fix": "Consulte os dados de consumo mensal (kWh/mês) e a classificação para as velocidades baixa, média e alta."
+    },
+    {
+      "ref": "como-decidir#4",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho citado sustenta que o Midea VTDP1 tem oscilação horizontal de 70° e que a Midea declara que ela distribui o ar de forma mais uniforme. Não sustenta a generalização de que ventiladores de torre, em geral, oferecem oscilação horizontal.",
+      "fix": "Se você quer distribuição uniforme do ar, o Midea VTDP1 oferece oscilação horizontal de 70°, que, segundo a Midea, distribui o ar de forma mais uniforme pelo ambiente."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "certificacao-inmetro-ence#2",
+      "msg": "UNSUPPORTED. Os trechos mostram campos de consumo mensal e classificação para baixa, média e alta, mas não dizem que esses dados estão em uma etiqueta nem afirmam explicitamente que permitem comparar modelos. Versão sustentável: Consulte os dados de consumo mensal (kWh/mês) e a classificação para as velocidades baixa, média e alta."
+    },
+    {
+      "ref": "como-decidir#4",
+      "msg": "OVERSTATED. O trecho citado sustenta que o Midea VTDP1 tem oscilação horizontal de 70° e que a Midea declara que ela distribui o ar de forma mais uniforme. Não sustenta a generalização de que ventiladores de torre, em geral, oferecem oscilação horizontal. Versão sustentável: Se você quer distribuição uniforme do ar, o Midea VTDP1 oferece oscilação horizontal de 70°, que, segundo a Midea, distribui o ar de forma mais uniforme pelo ambiente."
+    }
+  ]
+}
