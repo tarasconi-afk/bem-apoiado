@@ -196,7 +196,17 @@ export function relatedPages(page: PageSpec, max = 4): PageSpec[] {
     const k = loadTopics().find((t) => t.slug === p.slug)?.product_kinds ?? [];
     return (categoryOf(p)?.id === cat?.id ? 10 : 0) + k.filter((x) => kinds.has(x)).length;
   };
-  return publicPages().filter((p) => p.slug !== page.slug && p.status !== 'draft').map((p) => ({ p, s: score(p) })).filter((x) => x.s > 0).sort((a, b) => b.s - a.s).slice(0, max).map((x) => x.p);
+  // Desempate (14/12): antes valia a ordem da lista, e as mesmas páginas de cada categoria levavam todos os links;
+  // 17 de 77 páginas no ar (lençol que não faz bolinha, a 1ª em cliques, e os travesseiros por posição) ficavam com
+  // 0 link interno. Agora o empate se desfaz por um embaralhamento fixo por par de páginas: estável e espalhado.
+  return publicPages().filter((p) => p.slug !== page.slug && p.status !== 'draft').map((p) => ({ p, s: score(p), t: desempate(page.slug, p.slug) })).filter((x) => x.s > 0).sort((a, b) => b.s - a.s || a.t - b.t).slice(0, max).map((x) => x.p);
+}
+
+// FNV-1a do par (origem, destino): número fixo para cada par, sem relação com a ordem dos arquivos.
+export function desempate(de: string, para: string): number {
+  let h = 0x811c9dc5;
+  for (const c of `${de}>${para}`) h = Math.imul(h ^ c.charCodeAt(0), 0x01000193) >>> 0;
+  return h;
 }
 
 // Buscas na Amazon da página (data/search-links.json): rótulo para o leitor + link de busca com a nossa tag.
