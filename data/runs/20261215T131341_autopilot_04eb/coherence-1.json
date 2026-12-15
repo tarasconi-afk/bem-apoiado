@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "tamanhos-medidas#0",
+      "problem": "A seção promete os tamanhos do D45 Black and White, mas o bloco informa medidas do D45 Red & White, que é outro modelo.",
+      "fix": "Mudar o título da seção para deixar claro que as medidas citadas são do colchão D45 Red & White, por exemplo: “Quais tamanhos e medidas o D45 Red & White tem?”"
+    },
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "O título promete tamanhos do D45 Black and White, mas a única informação de medidas da página é de um D45 Red & White.",
+      "fix": "Retirar “tamanhos” da promessa e ajustar o título para o que a página entrega sobre o Black & White, por exemplo: “Colchão Castor D45 Black & White: densidade, firmeza e certificação”."
+    }
+  ],
+  "usage": {
+    "input_tokens": 24693,
+    "output_tokens": 3558,
+    "calls": 3
+  }
+}

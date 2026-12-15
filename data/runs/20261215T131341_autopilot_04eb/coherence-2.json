@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "tamanhos-medidas#0",
+      "problem": "A seção promete os tamanhos e medidas do D45 Black and White, mas o trecho citado lista as medidas do D45 Red & White.",
+      "fix": "Mudar o título da seção para deixar claro que as medidas citadas são do D45 Red & White, ou retirar da promessa a referência ao Black and White."
+    },
+    {
+      "check": "produto_como_solucao",
+      "ref": "como-decidir#4",
+      "problem": "O bloco apresenta o D45 Black and White como opção para quem procura firmeza, mas o trecho que chama o produto de ideal para esse perfil é do Red & White; no trecho do Black & White, a Castor apenas compara a firmeza da espuma D45 com a D28.",
+      "fix": "Reescrever sem afirmar que o Black and White é indicado para esse perfil: dizer apenas que, no Black & White Air D45 One Face, a Castor descreve a espuma D45 como mais firme que a D28; ou tirar o bloco."
+    }
+  ],
+  "usage": {
+    "input_tokens": 41232,
+    "output_tokens": 6028,
+    "calls": 3
+  }
+}
