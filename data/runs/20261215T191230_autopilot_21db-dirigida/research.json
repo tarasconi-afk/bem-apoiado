@@ -1,0 +1,152 @@
+{
+  "run_id": "20261215T191230_autopilot_21db-dirigida",
+  "topic": "ventilador-de-mesa-ou-de-coluna-qual-escolher",
+  "accepted": [
+    {
+      "claim_id": "clm_dbeccd74e65e",
+      "question_id": "q_opcao_coluna",
+      "source_id": "src_7aabb2e2fabc",
+      "new": true
+    },
+    {
+      "claim_id": "clm_166c57fc93fd",
+      "question_id": "q_opcao_coluna",
+      "source_id": "src_7aabb2e2fabc",
+      "new": true
+    },
+    {
+      "claim_id": "clm_e74a9099382f",
+      "question_id": "q_uso_modos",
+      "source_id": "src_7aabb2e2fabc",
+      "new": true
+    },
+    {
+      "claim_id": "clm_553539602df8",
+      "question_id": "q_uso_modos",
+      "source_id": "src_7aabb2e2fabc",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a4b4bdfee1f3",
+      "question_id": "q_etiqueta_ence",
+      "source_id": "src_7aabb2e2fabc",
+      "new": true
+    },
+    {
+      "claim_id": "clm_56754dbf08c0",
+      "question_id": "q_etiqueta_ence",
+      "source_id": "src_7aabb2e2fabc",
+      "new": true
+    },
+    {
+      "claim_id": "clm_fbf1bc93de95",
+      "question_id": "q_restricao_seguranca",
+      "source_id": "src_7aabb2e2fabc",
+      "new": true
+    },
+    {
+      "claim_id": "clm_9d2a73afe273",
+      "question_id": "q_opcao_coluna",
+      "source_id": "src_5fea2a8e212c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_90ec0e06b340",
+      "question_id": "q_opcao_coluna",
+      "source_id": "src_5fea2a8e212c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_d38e1326ef21",
+      "question_id": "q_opcao_coluna",
+      "source_id": "src_5fea2a8e212c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_53edfccdbfd1",
+      "question_id": "q_opcao_coluna",
+      "source_id": "src_51dd20e3459a",
+      "new": true
+    },
+    {
+      "claim_id": "clm_0a556927e88f",
+      "question_id": "q_opcao_coluna",
+      "source_id": "src_51dd20e3459a",
+      "new": true
+    },
+    {
+      "claim_id": "clm_65e7d3dfd270",
+      "question_id": "q_uso_modos",
+      "source_id": "src_51dd20e3459a",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_7aabb2e2fabc",
+      "question_id": "q_opcao_coluna",
+      "reason": "SCHEMA: Too small: expected string to have >=12 characters",
+      "quote": "Peso 5,9 Kg"
+    },
+    {
+      "source_id": "src_5fea2a8e212c",
+      "question_id": "q_uso_modos",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Inclinação regulável\n\n•Diferentes posições para regulagem manual"
+    },
+    {
+      "source_id": "src_5fea2a8e212c",
+      "question_id": "q_restricao_seguranca",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Fusível térmico\n\n•Dispositivo de segurança que garante a segurança do motor"
+    },
+    {
+      "source_id": "src_5fea2a8e212c",
+      "question_id": "q_restricao_seguranca",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Grades em aço\n\n•Mais segurança e durabilidade"
+    }
+  ],
+  "coverage": {
+    "q_dado_decide": 0,
+    "q_opcao_mesa": 0,
+    "q_opcao_coluna": 7,
+    "q_uso_modos": 3,
+    "q_restricao_seguranca": 1,
+    "q_etiqueta_ence": 2,
+    "q_uso_leitor": 0
+  },
+  "unanswered": [
+    "q_dado_decide",
+    "q_opcao_mesa",
+    "q_uso_leitor"
+  ],
+  "usage": {
+    "input_tokens": 5914,
+    "output_tokens": 1657,
+    "calls": 3
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_7aabb2e2fabc",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    },
+    {
+      "source_id": "src_5fea2a8e212c",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.84
+    },
+    {
+      "source_id": "src_51dd20e3459a",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.89
+    }
+  ],
+  "credits": 6.104865119999997
+}

@@ -1,0 +1,27 @@
+{
+  "findings": [
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "tipos-e-funcionamento#1",
+      "problem": "O leitor pode entender que todo ventilador de coluna permite regular a inclinação vertical, mas o trecho descreve essa função em um modelo específico da Mallory.",
+      "fix": "Reescrever para deixar claro que o recurso pertence ao modelo citado: “No Mallory Max Control, é possível regular a inclinação vertical do fluxo de ar.”"
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "seguranca-e-certificacoes#0",
+      "problem": "A seção promete segurança e certificação do Inmetro, mas este bloco só informa sobre o fusível térmico de um modelo e não traz certificação.",
+      "fix": "Mudar o título da seção para algo como “Recursos de segurança” ou tirar “certificação do Inmetro” da promessa."
+    },
+    {
+      "check": "caso_sem_orientacao",
+      "ref": "como-decidir#1",
+      "problem": "A seção cita cobertura de até 20 m² e ajuste de altura, mas não orienta o leitor sobre quando esses critérios fazem o ventilador de coluna ser a escolha indicada.",
+      "fix": "Reescrever para transformar os dados em orientação: “Se você precisa atender um ambiente de até 20 m² ou quer regular a altura do fluxo de ar, considere um modelo de coluna com essas características; confirme esses dados na ficha do modelo.”"
+    }
+  ],
+  "usage": {
+    "input_tokens": 22264,
+    "output_tokens": 5012,
+    "calls": 3
+  }
+}

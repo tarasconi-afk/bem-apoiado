@@ -1,0 +1,92 @@
+{
+  "removed": [
+    "medidas-e-espacos#1",
+    "como-decidir#0",
+    "tipos-e-funcionamento#0"
+  ],
+  "before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": false,
+    "reader_problems": [
+      "A página reúne dados de modelos específicos, mas não transforma essas informações em uma regra clara para escolher entre ventilador de mesa e de coluna conforme o ambiente ou o uso.",
+      "Não informa para qual perfil de uso cada tipo é mais adequado; o leitor precisa inferir a escolha a partir de dimensões e vazão.",
+      "Alguns dados pedidos para comparação, como peso, diâmetro da hélice, modos de ventilação e consumo efetivo dos modelos, não aparecem de forma comparável."
+    ],
+    "filler_refs": [
+      "medidas-e-espacos#1",
+      "como-decidir#0",
+      "tipos-e-funcionamento#0"
+    ],
+    "decision_criteria": [
+      "Escolha o modelo de mesa se suas dimensões, como 68,4 cm de altura, 52 cm de comprimento e 32 cm de largura, couberem no espaço disponível.",
+      "Considere um ventilador de coluna quando precisar de maior altura e quando a ficha indicar cobertura compatível com o ambiente; um modelo citado informa alcance de até 20 m².",
+      "Compare a vazão de ar informada nas fichas técnicas entre os modelos considerados.",
+      "Confira se o modelo oferece os ajustes desejados, como oscilação horizontal, inclinação vertical e ajuste de altura na coluna.",
+      "Compare na tabela do Inmetro o consumo mensal e a classificação de eficiência nas velocidades baixa, média e alta.",
+      "Verifique recursos de segurança declarados pelo fabricante, como fusível térmico e grade de aço."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Para o leitor leigo: A página reúne dados de modelos específicos, mas não transforma essas informações em uma regra clara para escolher entre ventilador de mesa e de coluna conforme o ambiente ou o uso.",
+      "Para o leitor leigo: Não informa para qual perfil de uso cada tipo é mais adequado; o leitor precisa inferir a escolha a partir de dimensões e vazão.",
+      "Para o leitor leigo: Alguns dados pedidos para comparação, como peso, diâmetro da hélice, modos de ventilação e consumo efetivo dos modelos, não aparecem de forma comparável.",
+      "Uma regra de escolha relacionando ventilador de mesa ou de coluna ao tamanho do ambiente, altura do fluxo, distância de uso ou perfil de utilização, sustentada por fabricante.",
+      "Ficha técnica com diâmetro da hélice, peso e dimensões completas de modelos de mesa e de coluna comparáveis.",
+      "Dados comparáveis sobre velocidades, modos normal/natural/sono e oscilações horizontal e vertical para os dois tipos.",
+      "Informações primárias sobre estabilidade, conforto, facilidade de uso e indicação de cada tipo para perfis distintos, como mesa de trabalho, quarto ou sala.",
+      "Valores de consumo e classificação ENCE dos modelos comparados, nas mesmas velocidades.",
+      "Informações equivalentes de segurança elétrica e proteção da grade para os dois tipos."
+    ],
+    "publishable": false,
+    "summary": "A página traz medidas, vazão, regulagens e critérios de consumo que ajudam na pesquisa, mas não responde de forma decisiva quem deve escolher mesa ou coluna. O texto fica preso a modelos específicos e deixa o leitor inferir a escolha, sem uma regra de uso ou ambiente; por isso, não atinge o padrão editorial para publicação.",
+    "filler_ratio": 0.15,
+    "model_opinion": false
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": false,
+    "reader_problems": [
+      "A página informa medidas e alguns recursos, mas não estabelece uma regra clara para escolher ventilador de mesa ou de coluna conforme o ambiente, o uso ou o espaço disponível.",
+      "A indicação de alcance de até 20 m² vale apenas para um modelo de coluna; não há comparação equivalente para ventilador de mesa.",
+      "A resposta curta manda comparar dimensões, mas não diz qual opção serve melhor para cada situação."
+    ],
+    "filler_refs": [
+      "como-decidir#0",
+      "como-decidir#1"
+    ],
+    "decision_criteria": [
+      "Compare a altura, a largura e a profundidade do aparelho com o espaço disponível antes de comprar.",
+      "Escolha um ventilador de coluna se precisar de um aparelho alto e de fluxo direcionado; o modelo citado tem ajuste de altura e inclinação vertical.",
+      "Considere o alcance declarado: um modelo de coluna com oscilação de 180 graus informa cobertura de até 20 m².",
+      "Compare a vazão de ar declarada nas fichas técnicas entre modelos, observando os valores em m³/s.",
+      "Confira o número de velocidades; os exemplos citados de mesa e coluna têm três velocidades.",
+      "Compare o ângulo de oscilação horizontal entre os modelos, pois os exemplos citados variam de 60 a 180 graus.",
+      "Confira recursos de segurança declarados, como fusível térmico e grade de aço.",
+      "Compare o consumo mensal em kWh nas mesmas velocidades e a classificação de eficiência na etiqueta ENCE do Inmetro."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Para o leitor leigo: A página informa medidas e alguns recursos, mas não estabelece uma regra clara para escolher ventilador de mesa ou de coluna conforme o ambiente, o uso ou o espaço disponível.",
+      "Para o leitor leigo: A indicação de alcance de até 20 m² vale apenas para um modelo de coluna; não há comparação equivalente para ventilador de mesa.",
+      "Para o leitor leigo: A resposta curta manda comparar dimensões, mas não diz qual opção serve melhor para cada situação.",
+      "Uma regra de escolha do fabricante relacionando ventilador de mesa e de coluna ao tamanho do ambiente ou ao alcance do fluxo de ar.",
+      "Uma indicação clara de perfil de uso para cada tipo, como quando priorizar altura, alcance, portabilidade, estabilidade ou uso sobre uma superfície.",
+      "Medidas completas e comparáveis dos modelos, incluindo peso, diâmetro da hélice e altura ajustável do ventilador de coluna.",
+      "Informações equivalentes sobre modos de ventilação, regulagens e oscilação para um modelo de mesa e um de coluna.",
+      "Dados de segurança e proteção da grade para os dois tipos de aparelho.",
+      "Tabelas ENCE comparáveis, com consumo e eficiência dos modelos de mesa e de coluna nas mesmas velocidades."
+    ],
+    "publishable": false,
+    "summary": "A página reúne especificações úteis e permite conferir dimensões, alcance, regulagens, segurança e consumo, mas responde apenas parcialmente à dúvida principal. Falta a regra central de decisão: qual tipo escolher em cada situação e o que muda para quem tem pouco espaço, precisa cobrir um ambiente maior ou quer direcionar o fluxo. Como a resposta curta não decide entre mesa e coluna e o caminho de compra não indica qual opção serve para cada caso, a página não está pronta para publicação.",
+    "filler_ratio": 0.11764705882352941,
+    "model_opinion": false
+  }
+}
