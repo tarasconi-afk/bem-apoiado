@@ -1,0 +1,62 @@
+{
+  "slug": "tamanhos-de-jogo-de-cama",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 287312,
+    "output_tokens": 44715,
+    "calls": 52
+  },
+  "credits": 13.875518639999994,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A seção promete medidas das fronhas, mas no tamanho king os blocos informam apenas que o jogo tem duas fronhas, sem suas dimensões (medidas-lencol-de-cima-e-fronhas#0.r0); Mudar o título da seção para algo como \"Medidas do lençol de cima e quantidade de fronha",
+      "O título promete as medidas de cada peça, mas a página não informa a dimensão das fronhas do tamanho king; nesse caso, traz apenas a quantidade (verdict); Ajustar a promessa para \"Tamanhos de jogo de cama: medidas do colchão e dos lençóis, com referências às f"
+    ],
+    "filler_refs": [
+      "diferenca-tamanhos#1"
+    ],
+    "decision_criteria": [
+      "Escolha o tamanho pelo comprimento e pela largura do colchão: solteiro 0,88 m × 1,88 m, casal 1,38 m × 1,88 m, queen 1,58 m × 1,98 m e king 1,93 m × 2,03 m.",
+      "Confira na ficha as medidas do lençol com elástico e a altura máxima suportada: 30 cm nos exemplos de solteiro e casal, e 40 cm nos exemplos de queen e king.",
+      "Para colchão de solteiro, procure lençol com elástico próximo de 0,90 m × 1,90 m e altura máxima de 30 cm.",
+      "Para colchão de casal ou queen, não escolha apenas pelo nome: compare as medidas do lençol e a altura máxima informadas no anúncio.",
+      "Confira as medidas do lençol de cima e das fronhas, pois elas variam dentro de cada tamanho.",
+      "Verifique quantas fronhas vêm no jogo; o exemplo de king informa duas fronhas, enquanto o de solteiro informa uma.",
+      "Leia a etiqueta ou a embalagem para conferir composição das fibras, dimensões das peças e país de origem.",
+      "Confira as instruções de lavagem, secagem e passagem do fabricante, porque elas variam entre os produtos."
+    ],
+    "missing": [
+      "Para o leitor leigo: A seção promete medidas das fronhas, mas no tamanho king os blocos informam apenas que o jogo tem duas fronhas, sem suas dimensões (medidas-lencol-de-cima-e-fronhas#0.r0); Mudar o título da seção para algo como \"Medidas do lençol de cima e quantidade de fronha",
+      "Para o leitor leigo: O título promete as medidas de cada peça, mas a página não informa a dimensão das fronhas do tamanho king; nesse caso, traz apenas a quantidade (verdict); Ajustar a promessa para \"Tamanhos de jogo de cama: medidas do colchão e dos lençóis, com referências às f",
+      "Medidas e altura máxima do lençol com elástico para o tamanho solteirão.",
+      "Medidas do colchão e das peças para o tamanho solteirão, caso ele seja tratado como categoria própria.",
+      "Quantidade total de peças e número de fronhas de cada tamanho, não apenas de alguns exemplos.",
+      "Informação mais completa sobre a altura de colchão atendida por cada tamanho; a página informa principalmente a altura máxima do lençol com elástico.",
+      "Uma padronização para a diferença entre casal queen informados como 1,58 m ou 1,60 m de largura, evitando a divergência entre fabricantes."
+    ],
+    "publishable": false,
+    "summary": "Publicável: a página responde à dúvida com medidas concretas dos tamanhos mais comuns e orienta o leitor a comparar as dimensões do colchão, do lençol com elástico e sua altura máxima na ficha do produto. Faltam o tamanho solteirão, a quantidade completa de peças por tamanho e alguns detalhes de composição dos jogos, mas isso não impede a decisão para solteiro, casal, queen e king.",
+    "filler_ratio": 0.047619047619047616,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "secao_nao_entrega",
+        "ref": "medidas-lencol-de-cima-e-fronhas#0.r0",
+        "problem": "A seção promete medidas das fronhas, mas no tamanho king os blocos informam apenas que o jogo tem duas fronhas, sem suas dimensões.",
+        "fix": "Mudar o título da seção para algo como \"Medidas do lençol de cima e quantidade de fronhas por tamanho de jogo de cama\"."
+      },
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título promete as medidas de cada peça, mas a página não informa a dimensão das fronhas do tamanho king; nesse caso, traz apenas a quantidade.",
+        "fix": "Ajustar a promessa para \"Tamanhos de jogo de cama: medidas do colchão e dos lençóis, com referências às fronhas\"."
+      }
+    ]
+  }
+}
