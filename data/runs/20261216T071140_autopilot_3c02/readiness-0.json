@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "rule": "Se o quarto casal tem 12 m² e recebe sombra ou sol da manhã, escolha 9.000 BTUs; se recebe sol da tarde ou tem carga térmica alta, escolha 12.000 BTUs.",
+      "claim_ids": [
+        "clm_7aa40f664fc4"
+      ]
+    },
+    {
+      "rule": "Se o quarto tem de 12 a 15 m² e recebe sombra ou sol da manhã, considere 9.000 ou 12.000 BTUs conforme pessoas e eletrônicos; se recebe sol forte da tarde, escolha 12.000 BTUs.",
+      "claim_ids": [
+        "clm_9fc8a612a4f1",
+        "clm_234d239892eb"
+      ]
+    },
+    {
+      "rule": "Se o cálculo considerar área, incidência solar, pessoas e eletrônicos e apontar menor carga térmica, prefira 9.000 BTUs; se apontar maior carga térmica, prefira 12.000 BTUs, evitando tanto capacidade insuficiente quanto excessiva.",
+      "claim_ids": [
+        "clm_3d1ed2c95004",
+        "clm_5dbdb54f7281",
+        "clm_8c09813f14ec"
+      ]
+    }
+  ],
+  "ready": true,
+  "missing": [],
+  "queries": []
+}

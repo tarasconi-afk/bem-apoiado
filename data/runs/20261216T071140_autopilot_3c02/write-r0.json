@@ -1,0 +1,320 @@
+{
+  "mode": "full",
+  "draft": {
+    "title": "Ar-condicionado para quarto: 9000 ou 12000 BTUs",
+    "description": "Escolha entre 9000 e 12000 BTUs pela metragem do quarto, exposição solar, número de pessoas e eletrônicos.",
+    "verdict": {
+      "text": "Escolha 9000 BTUs para quartos de até 12 m² com sombra ou sol da manhã; escolha 12000 BTUs para quartos de 12 a 15 m² com sol forte da tarde, ou para qualquer tamanho se houver muitas pessoas e eletrônicos ligados, segundo a Consul e a Daikin. Para ambientes de 12 a 15 m² com sombra ou sol da manhã, considere qual das duas capacidades se encaixa melhor ao calcular área, pessoas e eletrônicos, segundo a Consul.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_7aa40f664fc4",
+        "clm_9fc8a612a4f1",
+        "clm_234d239892eb"
+      ]
+    },
+    "sections": [
+      {
+        "id": "capacidade-e-consumo",
+        "heading": "Capacidade de refrigeração e consumo declarado",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Capacidade e potência no modelo Philco conforme documentação do fabricante",
+            "columns": [
+              "Capacidade",
+              "Potência (W)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "9000 BTU/h",
+                    "claim_ids": [
+                      "clm_2b363980a651"
+                    ]
+                  },
+                  {
+                    "text": "900 W",
+                    "claim_ids": [
+                      "clm_6842578abb3f"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "12000 BTU/h",
+                    "claim_ids": [
+                      "clm_d9cf7d027d26"
+                    ]
+                  },
+                  {
+                    "text": "1100 W",
+                    "claim_ids": [
+                      "clm_67c0226d398d"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "No modelo de 9000 BTUs da Daikin, o consumo declarado é de 10 a 15 kW/h por dia em média, segundo sua página de produto. Quanto maior a capacidade do aparelho, maior o consumo de energia, portanto o modelo de 12000 BTUs consome mais, segundo a Daikin.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_7f9ec4907294"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "instalacao-eletrica",
+        "heading": "Requisitos de instalação elétrica",
+        "blocks": [
+          {
+            "text": "No modelo Philco, tanto o aparelho de 9000 BTUs quanto o de 12000 BTUs funcionam em tensão de 220V. O aparelho de 12000 BTUs exige disjuntor de 16 amperes, segundo a ficha técnica.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2b412564bc51",
+              "clm_d741934df168"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Antes de comprar, verifique se sua instalação elétrica suporta a tensão e a amperagem necessárias. Consulte um eletricista qualificado se tiver dúvida sobre as exigências de sua casa.",
+            "basis": "framing",
+            "claim_ids": [],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "fatores-ambiente",
+        "heading": "Fatores do ambiente que mudam a escolha",
+        "blocks": [
+          {
+            "text": "Segundo fabricantes como Consul, Daikin e Midea, não basta contar só a metragem. Incidência solar, número de pessoas no quarto e aparelhos eletrônicos ligados (TV, computador) geram calor adicional e podem aumentar quanto de capacidade você precisa.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_234d239892eb",
+              "clm_68ce44277e60",
+              "clm_3d1ed2c95004"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Por exemplo, segundo a Philco, se o cálculo base já indica uma metragem próxima do limite entre 9000 e 12000 BTUs, acrescente 600 BTU/h para cada pessoa adicional além das duas consideradas no cálculo. Isso pode definir qual das duas capacidades é melhor para seu caso.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_566b4aa08ed8"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se o quarto recebe sol direto da tarde todos os dias, aumente a base do cálculo em BTUs, segundo a Consul. Ambientes muito expostos ao sol precisam de mais capacidade para manter a temperatura.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_8de1a3fcdb7a"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "comportamento-uso",
+        "heading": "O que cada capacidade oferece em uso",
+        "blocks": [
+          {
+            "text": "No modelo de 9000 BTUs, a Daikin declara resfriamento e aquecimento rápidos, sem oscilações bruscas de temperatura, sendo indicado para ambientes compactos. A Midea descreve o modelo de 9000 BTUs como solução para quem procura economia, praticidade e conforto térmico.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3b1ebb283d46",
+              "clm_47d6215c905f"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Consul adverte que aparelhos com mais BTUs podem produzir mais ruído do que modelos menores. Se você é sensível a ruído, isso é um fator a considerar ao escolher entre 9000 e 12000 BTUs, segundo a Consul.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_43e05bc4757a"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Modelos inverter, como os que a Philco oferece, mantêm a temperatura constante e economizam energia, segundo o fabricante. Esse tipo funciona reduzindo a velocidade do compressor quando a temperatura ideal é atingida, em vez de desligá-lo completamente, economizando até 60% na conta de luz comparado a modelos antigos, de acordo com a Consul.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_882015a65151",
+              "clm_5092a85c7d3f"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "certificacoes-ence",
+        "heading": "Eficiência energética e etiquetagem",
+        "blocks": [
+          {
+            "text": "Aparelhos de ar-condicionado comercializados no Brasil devem ter a etiqueta ENCE do Inmetro, que registra consumo de energia e classificação de eficiência. Ao comprar, procure na ficha técnica do modelo específico qual é a classificação de eficiência e o consumo declarado.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2d6196a7bfc4"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Por exemplo, o modelo de 9000 BTUs da Midea declara consumo de 396,4 kWh/ano. Consulte a ficha do modelo que você está considerando para comparar consumo entre 9000 e 12000 BTUs e ver qual se encaixa melhor em seu orçamento de energia.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_8d7268847c54"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Recomendação de capacidade por metragem e exposição solar",
+            "columns": [
+              "Metragem e exposição solar",
+              "9000 BTUs",
+              "12000 BTUs"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Até 12 m² com sombra ou sol da manhã",
+                    "claim_ids": [
+                      "clm_5696b9b3b9da"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Daikin, indicado",
+                    "claim_ids": [
+                      "clm_5696b9b3b9da"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Daikin, não necessário",
+                    "claim_ids": [
+                      "clm_5696b9b3b9da"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "12 m² com sol da tarde ou alta carga térmica",
+                    "claim_ids": [
+                      "clm_7aa40f664fc4"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Consul, pode não ser suficiente",
+                    "claim_ids": [
+                      "clm_7aa40f664fc4"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Consul, recomendado",
+                    "claim_ids": [
+                      "clm_7aa40f664fc4"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "12 a 15 m² com sombra ou sol da manhã",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Consul, considere pessoas e eletrônicos",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Consul, considere pessoas e eletrônicos",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "12 a 15 m² com sol da tarde forte",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Consul, não adequado",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Consul, recomendado",
+                    "claim_ids": [
+                      "clm_9fc8a612a4f1"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Se o quarto tem entre 12 e 15 m² e você não sabe ao certo sobre o sol: considere o número de pessoas que usam o quarto e se há computador, TV ou outro eletrônico ligado regularmente, segundo a Consul e a Philco. Quanto mais pessoas e eletrônicos, maior a carga térmica e mais próximo você estará de precisar 12000 BTUs, segundo a Consul.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_234d239892eb",
+              "clm_566b4aa08ed8"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Evite escolher muitos BTUs: o aparelho esfria rápido demais, o compressor desliga antes de retirar a umidade do ar, deixando o quarto frio mas úmido, segundo a Consul. Evite escolher poucos BTUs: o compressor fica sempre ligado, aquece excessivamente e gasta muita energia, segundo a Consul.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5dbdb54f7281"
+            ],
+            "kind": "callout",
+            "tone": "warning"
+          },
+          {
+            "text": "Se você quer precisão: use uma calculadora de BTUs ou consulte um profissional qualificado, segundo fabricantes como Daikin, Midea e Philco. Segundo a Daikin, a Midea e a Philco, fatores como incidência solar, número de pessoas, eletrônicos ligados e até a ventilação do ambiente (portas abertas) influenciam quanto de capacidade você realmente precisa.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_68ce44277e60",
+              "clm_3d1ed2c95004",
+              "clm_b0ae5bd609f4"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [],
+  "usage": {
+    "input_tokens": 22196,
+    "output_tokens": 3319
+  },
+  "model": "claude-haiku-4.5"
+}

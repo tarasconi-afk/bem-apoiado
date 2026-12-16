@@ -1,0 +1,196 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos citados são apenas da Consul e não mostram nenhuma informação da Daikin. Além disso, eles não sustentam especificamente as faixas condicionadas a sombra, sol da manhã, sol forte da tarde ou a escolha de 12.000 BTUs para qualquer tamanho com muitas pessoas e eletrônicos; apenas indicam 9.000 a 12.000 BTUs para 12 a 15 m² e dizem que o cálculo considera metragem, exposição solar, pessoas e eletrônicos.",
+      "fix": "Segundo os trechos da Consul, ambientes de 12 a 15 m² podem exigir de 9.000 a 12.000 BTUs, e a escolha deve considerar a metragem, a exposição ao sol e a quantidade de pessoas e eletrônicos."
+    },
+    {
+      "ref": "capacidade-e-consumo#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-e-consumo#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-e-consumo#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado sustenta apenas que o modelo Daikin de 9.000 BTUs consome, em média, de 10 a 15 kW/h por dia, variando conforme o uso e as condições do ambiente. Ele não afirma que aparelhos de maior capacidade sempre consomem mais nem que o modelo de 12.000 BTUs consome mais, tampouco sustenta essa conclusão como posição da Daikin.",
+      "fix": "No modelo de 9.000 BTUs da Daikin, o consumo declarado é, em média, de 10 a 15 kW/h por dia, e varia conforme o uso e as condições do ambiente."
+    },
+    {
+      "ref": "instalacao-eletrica#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos citados mostram apenas “TENSÃO V 220 220” e “DISJUNTORES A 16”; não identificam quais valores correspondem aos aparelhos de 9000 e 12000 BTUs nem dizem que o modelo de 12000 BTUs “exige” esse disjuntor.",
+      "fix": "A ficha técnica da Philco informa tensão de 220 V e disjuntor de 16 A, conforme os trechos citados."
+    },
+    {
+      "ref": "instalacao-eletrica#1",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "Embora o texto seja apresentado como orientação, ele afirma fatos práticos sobre a compatibilidade da instalação e sobre as exigências elétricas sem trechos citados que os sustentem.",
+      "fix": "Antes da compra, verifique as especificações elétricas do aparelho e, em caso de dúvida, consulte um eletricista qualificado."
+    },
+    {
+      "ref": "fatores-ambiente#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos dizem que metragem, sol, pessoas e eletrônicos devem ser considerados no cálculo, mas não afirmam que pessoas e aparelhos geram calor adicional nem que esses fatores necessariamente aumentam a capacidade necessária.",
+      "fix": "Segundo Consul, Daikin e Midea, o cálculo deve considerar a metragem, a incidência solar, o número de pessoas e os equipamentos eletrônicos presentes."
+    },
+    {
+      "ref": "fatores-ambiente#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho sustenta considerar duas pessoas e acrescentar 600 BTU/h por pessoa adicional, mas não menciona o limite entre 9000 e 12000 BTUs nem afirma que esse acréscimo definirá qual capacidade escolher.",
+      "fix": "Segundo a Philco, o cálculo considera duas pessoas no ambiente; deve-se acrescentar 600 BTU/h para cada pessoa adicional."
+    },
+    {
+      "ref": "fatores-ambiente#2",
+      "verdict": "OVERSTATED",
+      "problem": "A evidência fala em ambiente que recebe sol direto, mas não especifica sol da tarde todos os dias. Também não declara de forma geral que ambientes muito expostos precisam de mais capacidade para manter a temperatura; apenas orienta aumentar a base para 800 BTU por m² quando houver sol direto.",
+      "fix": "Segundo a Consul, se o ambiente pegar sol direto, a base deve ser aumentada para 800 BTU por m²."
+    },
+    {
+      "ref": "comportamento-uso#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "comportamento-uso#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "comportamento-uso#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam as características da tecnologia inverter e a economia de até 60% segundo a Consul, mas não dizem explicitamente que a Philco oferece modelos inverter.",
+      "fix": "Modelos com tecnologia inverter mantêm a temperatura ideal de forma constante e econômica, segundo a Philco. Esse tipo reduz a velocidade do compressor quando a temperatura ideal é atingida, em vez de desligá-lo completamente, e pode economizar até 60% na conta de luz em comparação com modelos antigos, de acordo com a Consul."
+    },
+    {
+      "ref": "certificacoes-ence#0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho citado é uma exigência de um edital específico para um aparelho de uma compra pública; não sustenta que todos os aparelhos de ar-condicionado comercializados no Brasil sejam obrigados a ter a etiqueta ENCE. Também não afirma expressamente que a etiqueta registra consumo de energia.",
+      "fix": "No edital citado, o aparelho de ar-condicionado deveria apresentar etiqueta ENCE autorizada pelo Inmetro e classificação A. Ao avaliar um modelo, consulte sua ficha técnica para verificar a classificação e o consumo informados."
+    },
+    {
+      "ref": "certificacoes-ence#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho sustenta apenas que o modelo Midea de 9.000 BTUs declara consumo de 396,4 kWh/ano. Não há informação sobre um modelo de 12.000 BTUs nem base para afirmar que a comparação indicará qual se encaixa melhor no orçamento.",
+      "fix": "O modelo Midea de 9.000 BTUs declara consumo de 396,4 kWh/ano. Consulte a ficha técnica dos modelos que está considerando para comparar os consumos declarados."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho da Daikin sustenta 9.000 BTUs para ambientes de até 12 m², em média, mas não menciona sombra ou sol da manhã. A exposição solar foi acrescentada sem apoio no trecho citado.",
+      "fix": "Até 12 m²: 9.000 BTUs, segundo a Daikin, em média."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho da Consul apresenta 9.000 a 12.000 BTUs para um ambiente de 12 m², mas não menciona sol da tarde, alta carga térmica nem afirma que 9.000 BTUs pode não ser suficiente.",
+      "fix": "12 m²: a Consul apresenta uma faixa de 9.000 a 12.000 BTUs."
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado sustenta a faixa de 9.000 a 12.000 BTUs para 12 a 15 m², mas não menciona sombra, sol da manhã nem a necessidade de considerar pessoas e eletrônicos.",
+      "fix": "12 a 15 m²: 9.000 a 12.000 BTUs, segundo a Consul."
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho da Consul informa 9.000 a 12.000 BTUs para 12 a 15 m², mas não afirma que 9.000 BTUs seja inadequado nem trata de sol da tarde forte.",
+      "fix": "12 a 15 m²: a Consul apresenta uma faixa de 9.000 a 12.000 BTUs."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "OVERSTATED",
+      "problem": "A Consul diz que o cálculo considera metragem, exposição solar, pessoas e eletrônicos, mas os trechos não sustentam que, quanto mais pessoas e eletrônicos, maior a carga térmica ou que isso aproxime especificamente da necessidade de 12.000 BTUs. O trecho da Philco citado fala apenas de acrescentar capacidade por pessoa, não de eletrônicos.",
+      "fix": "Para calcular a capacidade, considere a metragem, a exposição ao sol, o número de pessoas e os eletrônicos, segundo a Consul. A Philco informa, no trecho citado, que se acrescentam 600 BTU/h por pessoa além das duas consideradas no cálculo."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos citados não mencionam calculadora de BTUs nem consulta a profissional qualificado. Além disso, Daikin e Midea mencionam área, sol, pessoas e eletrônicos, mas não ventilação ou portas abertas; esses fatores aparecem apenas no trecho da Philco.",
+      "fix": "Os trechos citados indicam considerar a área ou tamanho do ambiente, a incidência solar, o número de pessoas e os eletrônicos. A Philco também menciona ventilação e portas abertas."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "MISATTRIBUTED. Os trechos citados são apenas da Consul e não mostram nenhuma informação da Daikin. Além disso, eles não sustentam especificamente as faixas condicionadas a sombra, sol da manhã, sol forte da tarde ou a escolha de 12.000 BTUs para qualquer tamanho com muitas pessoas e eletrônicos; apenas indicam 9.000 a 12.000 BTUs para 12 a 15 m² e dizem que o cálculo considera metragem, exposição solar, pessoas e eletrônicos. Versão sustentável: Ambientes de 12 a 15 m² podem exigir de 9.000 a 12.000 BTUs, e a escolha deve considerar a metragem, a exposição ao sol e a quantidade de pessoas e eletrônicos, segundo os trechos da Consul."
+    },
+    {
+      "ref": "capacidade-e-consumo#1",
+      "msg": "UNSUPPORTED. O trecho citado sustenta apenas que o modelo Daikin de 9.000 BTUs consome, em média, de 10 a 15 kW/h por dia, variando conforme o uso e as condições do ambiente. Ele não afirma que aparelhos de maior capacidade sempre consomem mais nem que o modelo de 12.000 BTUs consome mais, tampouco sustenta essa conclusão como posição da Daikin. Versão sustentável: No modelo de 9.000 BTUs da Daikin, o consumo declarado é, em média, de 10 a 15 kW/h por dia, e varia conforme o uso e as condições do ambiente."
+    },
+    {
+      "ref": "instalacao-eletrica#0",
+      "msg": "UNSUPPORTED. Os trechos citados mostram apenas “TENSÃO V 220 220” e “DISJUNTORES A 16”; não identificam quais valores correspondem aos aparelhos de 9000 e 12000 BTUs nem dizem que o modelo de 12000 BTUs “exige” esse disjuntor. Versão sustentável: A ficha técnica da Philco informa tensão de 220 V e disjuntor de 16 A, conforme os trechos citados."
+    },
+    {
+      "ref": "instalacao-eletrica#1",
+      "msg": "FACT_IN_FRAMING. Embora o texto seja apresentado como orientação, ele afirma fatos práticos sobre a compatibilidade da instalação e sobre as exigências elétricas sem trechos citados que os sustentem. Versão sustentável: Antes da compra, verifique as especificações elétricas do aparelho e, em caso de dúvida, consulte um eletricista qualificado."
+    },
+    {
+      "ref": "fatores-ambiente#0",
+      "msg": "OVERSTATED. Os trechos dizem que metragem, sol, pessoas e eletrônicos devem ser considerados no cálculo, mas não afirmam que pessoas e aparelhos geram calor adicional nem que esses fatores necessariamente aumentam a capacidade necessária. Versão sustentável: Segundo Consul, Daikin e Midea, o cálculo deve considerar a metragem, a incidência solar, o número de pessoas e os equipamentos eletrônicos presentes."
+    },
+    {
+      "ref": "fatores-ambiente#1",
+      "msg": "OVERSTATED. O trecho sustenta considerar duas pessoas e acrescentar 600 BTU/h por pessoa adicional, mas não menciona o limite entre 9000 e 12000 BTUs nem afirma que esse acréscimo definirá qual capacidade escolher. Versão sustentável: Segundo a Philco, o cálculo considera duas pessoas no ambiente; deve-se acrescentar 600 BTU/h para cada pessoa adicional."
+    },
+    {
+      "ref": "fatores-ambiente#2",
+      "msg": "OVERSTATED. A evidência fala em ambiente que recebe sol direto, mas não especifica sol da tarde todos os dias. Também não declara de forma geral que ambientes muito expostos precisam de mais capacidade para manter a temperatura; apenas orienta aumentar a base para 800 BTU por m² quando houver sol direto. Versão sustentável: Segundo a Consul, se o ambiente pegar sol direto, a base deve ser aumentada para 800 BTU por m²."
+    },
+    {
+      "ref": "comportamento-uso#2",
+      "msg": "UNSUPPORTED. Os trechos sustentam as características da tecnologia inverter e a economia de até 60% segundo a Consul, mas não dizem explicitamente que a Philco oferece modelos inverter. Versão sustentável: Modelos com tecnologia inverter mantêm a temperatura ideal de forma constante e econômica, segundo a Philco. Esse tipo reduz a velocidade do compressor quando a temperatura ideal é atingida, em vez de desligá-lo completamente, e pode economizar até 60% na conta de luz em comparação com modelos antigos, de acordo com a Consul."
+    },
+    {
+      "ref": "certificacoes-ence#0",
+      "msg": "OVERSTATED. O trecho citado é uma exigência de um edital específico para um aparelho de uma compra pública; não sustenta que todos os aparelhos de ar-condicionado comercializados no Brasil sejam obrigados a ter a etiqueta ENCE. Também não afirma expressamente que a etiqueta registra consumo de energia. Versão sustentável: No edital citado, o aparelho de ar-condicionado deveria apresentar etiqueta ENCE autorizada pelo Inmetro e classificação A. Ao avaliar um modelo, consulte sua ficha técnica para verificar a classificação e o consumo informados."
+    },
+    {
+      "ref": "certificacoes-ence#1",
+      "msg": "UNSUPPORTED. O trecho sustenta apenas que o modelo Midea de 9.000 BTUs declara consumo de 396,4 kWh/ano. Não há informação sobre um modelo de 12.000 BTUs nem base para afirmar que a comparação indicará qual se encaixa melhor no orçamento. Versão sustentável: O modelo Midea de 9.000 BTUs declara consumo de 396,4 kWh/ano. Consulte a ficha técnica dos modelos que está considerando para comparar os consumos declarados."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "OVERSTATED. O trecho da Daikin sustenta 9.000 BTUs para ambientes de até 12 m², em média, mas não menciona sombra ou sol da manhã. A exposição solar foi acrescentada sem apoio no trecho citado. Versão sustentável: Até 12 m²: 9.000 BTUs, segundo a Daikin, em média."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "UNSUPPORTED. O trecho da Consul apresenta 9.000 a 12.000 BTUs para um ambiente de 12 m², mas não menciona sol da tarde, alta carga térmica nem afirma que 9.000 BTUs pode não ser suficiente. Versão sustentável: 12 m²: a Consul apresenta uma faixa de 9.000 a 12.000 BTUs."
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "msg": "UNSUPPORTED. O trecho citado sustenta a faixa de 9.000 a 12.000 BTUs para 12 a 15 m², mas não menciona sombra, sol da manhã nem a necessidade de considerar pessoas e eletrônicos. Versão sustentável: 12 a 15 m²: 9.000 a 12.000 BTUs, segundo a Consul."
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "msg": "UNSUPPORTED. O trecho da Consul informa 9.000 a 12.000 BTUs para 12 a 15 m², mas não afirma que 9.000 BTUs seja inadequado nem trata de sol da tarde forte. Versão sustentável: 12 a 15 m²: a Consul apresenta uma faixa de 9.000 a 12.000 BTUs."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "OVERSTATED. A Consul diz que o cálculo considera metragem, exposição solar, pessoas e eletrônicos, mas os trechos não sustentam que, quanto mais pessoas e eletrônicos, maior a carga térmica ou que isso aproxime especificamente da necessidade de 12.000 BTUs. O trecho da Philco citado fala apenas de acrescentar capacidade por pessoa, não de eletrônicos. Versão sustentável: Para calcular a capacidade, considere a metragem, a exposição ao sol, o número de pessoas e os eletrônicos, segundo a Consul. A Philco informa, no trecho citado, que se acrescentam 600 BTU/h por pessoa além das duas consideradas no cálculo."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "MISATTRIBUTED. Os trechos citados não mencionam calculadora de BTUs nem consulta a profissional qualificado. Além disso, Daikin e Midea mencionam área, sol, pessoas e eletrônicos, mas não ventilação ou portas abertas; esses fatores aparecem apenas no trecho da Philco. Versão sustentável: Os trechos citados indicam considerar a área ou tamanho do ambiente, a incidência solar, o número de pessoas e os eletrônicos. A Philco também menciona ventilação e portas abertas."
+    }
+  ]
+}

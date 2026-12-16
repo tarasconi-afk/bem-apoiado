@@ -55,9 +55,9 @@
     "src_8d47b8a3eabb"
   ],
   "editorial_notes": [
-    "Regra de decisão sustentada: Se o quarto tem 12 m², é um quarto de casal padrão e recebe sombra ou sol da manhã, escolha 9.000 BTUs; se recebe sol da tarde ou tem carga térmica alta, escolha 12.000 BTUs. (evidências: clm_7aa40f664fc4)",
-    "Regra de decisão sustentada: Se o quarto tem entre 12 e 15 m² e recebe sol da tarde forte, escolha 12.000 BTUs; com sombra ou sol da manhã, a faixa indicada é de 9.000 a 12.000 BTUs, então confira também pessoas, eletrônicos e demais condições do ambiente. (evidências: clm_9fc8a612a4f1, clm_68ce44277e60)",
-    "Regra de decisão sustentada: Se a escolha estiver no limite entre as duas capacidades, confira a carga térmica considerando área, insolação, pessoas, eletrônicos e ventilação; não escolha apenas pela metragem, e peça dimensionamento profissional quando necessário. (evidências: clm_702967e2c6ad, clm_b0ae5bd609f4, clm_9f2332ae2cf8)"
+    "Regra de decisão sustentada: Se o quarto casal tem 12 m² e recebe sombra ou sol da manhã, escolha 9.000 BTUs; se recebe sol da tarde ou tem carga térmica alta, escolha 12.000 BTUs. (evidências: clm_7aa40f664fc4)",
+    "Regra de decisão sustentada: Se o quarto tem de 12 a 15 m² e recebe sombra ou sol da manhã, considere 9.000 ou 12.000 BTUs conforme pessoas e eletrônicos; se recebe sol forte da tarde, escolha 12.000 BTUs. (evidências: clm_9fc8a612a4f1, clm_234d239892eb)",
+    "Regra de decisão sustentada: Se o cálculo considerar área, incidência solar, pessoas e eletrônicos e apontar menor carga térmica, prefira 9.000 BTUs; se apontar maior carga térmica, prefira 12.000 BTUs, evitando tanto capacidade insuficiente quanto excessiva. (evidências: clm_3d1ed2c95004, clm_5dbdb54f7281, clm_8c09813f14ec)"
   ],
   "focus_terms": [
     "btu",
@@ -69,7 +69,14 @@
     "disjuntor",
     "capacidade de refrigeração"
   ],
-  "evidence_gaps": [],
+  "evidence_gaps": [
+    "Para o leitor leigo: A seção “O que cada capacidade oferece em uso” promete apresentar o que cada capacidade oferece, mas os blocos não trazem informações de uso sobre o modelo de 12.000 BTUs (comportamento-uso#0); Mudar o título para algo como “O que o modelo de 9.000 BTUs oferec",
+    "Uma recomendação clara do fabricante indicando quando escolher 12.000 BTUs, especialmente para quartos entre 12 e 15 m².",
+    "Uma tabela primária comparando, nos modelos de 9.000 e 12.000 BTUs, área indicada, capacidade, potência e consumo.",
+    "Dados de consumo e etiqueta ENCE de um modelo de 12.000 BTUs para comparação direta com o modelo de 9.000 BTUs.",
+    "Especificações elétricas completas para as duas capacidades, incluindo tensão, corrente, disjuntor e tipo de instalação.",
+    "Uma regra do fabricante que transforme a combinação de metragem, insolação, pessoas e eletrônicos em uma escolha objetiva entre 9.000 e 12.000 BTUs."
+  ],
   "researched_source_ids": [
     "src_09b3dbfcad4e",
     "src_d4ad45fdbbe6",
