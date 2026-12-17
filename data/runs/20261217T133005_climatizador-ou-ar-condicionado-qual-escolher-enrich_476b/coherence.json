@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "caso_sem_orientacao",
+      "ref": "como-decidir#1",
+      "problem": "Quem precisa resfriar ou aquecer o ambiente entende apenas que não deve escolher um climatizador, mas não recebe a orientação de escolher um ar-condicionado.",
+      "fix": "Reescrever para: \"Se você precisa resfriar ou aquecer o ambiente, escolha um ar-condicionado; o climatizador apenas refresca e não realiza essas funções, segundo a Elgin.\""
+    }
+  ],
+  "usage": {
+    "input_tokens": 18946,
+    "output_tokens": 4429,
+    "calls": 3
+  }
+}

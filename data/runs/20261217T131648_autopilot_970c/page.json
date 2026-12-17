@@ -1,0 +1,60 @@
+{
+  "slug": "travesseiro-de-altura-ajustavel-vale-a-pena",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 302995,
+    "output_tokens": 52835,
+    "calls": 54
+  },
+  "credits": 25.667297279999996,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A seção promete cuidados de lavagem e conservação, mas este bloco só informa a capa e o enchimento do Duoflex, sem dizer como lavar ou conservar o produto (lavagem-conservacao#0.r0); Mudar o título da seção para algo que inclua capas e materiais, ou retirar es",
+      "A página mistura a versão tradicional do Luuna Down Alternative com modelos ajustáveis, o que pode confundir a comparação.",
+      "Alguns produtos aparecem sem medidas exatas para cada configuração, então o leitor não consegue comparar todas as opções com precisão.",
+      "O bloco sobre o Pillow Top Cooling Solteiro trata de outro produto e não ajuda a decidir entre os travesseiros ajustáveis listados."
+    ],
+    "filler_refs": [
+      "quantas-regulagens#1",
+      "conforto-termico-ruido#2"
+    ],
+    "decision_criteria": [
+      "Se você alterna entre posições de dormir ou ainda não sabe qual altura funciona para você, escolha um modelo ajustável e confira o número de regulagens e a faixa de altura.",
+      "Se um travesseiro fixo de 14 cm funciona para você, escolha um ajustável cuja faixa inclua 14 cm.",
+      "Se você dorme de lado, procure altura alta e firme; de costas, altura média; de bruços, altura baixa e macia.",
+      "Se transpira muito, confira o material e as informações de ventilação térmica; o látex natural é apresentado pela Duoflex como uma opção ventilada.",
+      "Confira no anúncio quais camadas são removíveis e qual é a altura mínima e máxima do modelo.",
+      "Verifique se a capa pode ser lavada e não mergulhe nem seque ao sol as espumas de memory foam."
+    ],
+    "missing": [
+      "Para o leitor leigo: A seção promete cuidados de lavagem e conservação, mas este bloco só informa a capa e o enchimento do Duoflex, sem dizer como lavar ou conservar o produto (lavagem-conservacao#0.r0); Mudar o título da seção para algo que inclua capas e materiais, ou retirar es",
+      "Para o leitor leigo: A página mistura a versão tradicional do Luuna Down Alternative com modelos ajustáveis, o que pode confundir a comparação.",
+      "Para o leitor leigo: Alguns produtos aparecem sem medidas exatas para cada configuração, então o leitor não consegue comparar todas as opções com precisão.",
+      "Para o leitor leigo: O bloco sobre o Pillow Top Cooling Solteiro trata de outro produto e não ajuda a decidir entre os travesseiros ajustáveis listados.",
+      "Altura exata de cada configuração, relacionando camadas adicionadas ou retiradas à posição de dormir indicada pelo fabricante.",
+      "Medidas mínima e máxima dos modelos Ortobom que informam apenas duas alturas.",
+      "Informação clara sobre a firmeza de cada camada e se a remoção de módulos altera essa firmeza.",
+      "Instruções completas de lavagem, secagem e conservação para todas as camadas removíveis e capas.",
+      "Informações específicas e comparáveis sobre calor, cheiro, ruído e cuidados de segurança para cada modelo ajustável.",
+      "Comparação de preço e durabilidade entre um travesseiro ajustável e um modelo de altura fixa, caso existam dados em fontes primárias."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável porque responde que o ajustável vale a pena principalmente para quem alterna posições ou ainda não conhece a altura ideal, e orienta o leitor a conferir regulagens e faixa de altura. Antes da publicação, é recomendável separar claramente os modelos ajustáveis das versões tradicionais e remover o bloco sobre o Pillow Top Cooling, que é de outro produto.",
+    "filler_ratio": 0.07407407407407407,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "secao_nao_entrega",
+        "ref": "lavagem-conservacao#0.r0",
+        "problem": "A seção promete cuidados de lavagem e conservação, mas este bloco só informa a capa e o enchimento do Duoflex, sem dizer como lavar ou conservar o produto.",
+        "fix": "Mudar o título da seção para algo que inclua capas e materiais, ou retirar este bloco da seção."
+      }
+    ]
+  }
+}

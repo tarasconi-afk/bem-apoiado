@@ -1,0 +1,152 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que o climatizador refresca, mas não resfria nem aquece, e que tem instalação simples e pode ser levado a outros cômodos. Eles não dizem que se deve escolher ar-condicionado quando se precisa de refrigeração ou aquecimento, nem apresentam essa recomendação como conclusão da Elgin.",
+      "fix": "Segundo a Elgin, o climatizador refresca os ambientes, mas não chega a resfriá-los ou aquecê-los. O aparelho tem instalação simples e pode ser levado para outros cômodos sem uma adaptação ou instalação planejada."
+    },
+    {
+      "ref": "capacidade-e-area#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-e-area#1",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "O bloco, embora baseado em framing, afirma como fato que a ficha técnica não informa a cobertura em m² e recomenda consultar o manual, sem trechos citados que sustentem essas afirmações.",
+      "fix": "A seguir, consulte o manual do modelo escolhido para verificar a capacidade de cobertura em m²."
+    },
+    {
+      "ref": "capacidade-e-area#2",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho da Elgin informa um tanque de 7,5 litros, mas não identifica o modelo FCE; portanto, o trecho citado não sustenta a atribuição específica ao climatizador Elgin FCE. A informação sobre o Cadence Compactar é sustentada.",
+      "fix": "A Elgin informa que o climatizador tem tanque de água de 7,5 litros. No climatizador Cadence Compactar, o tanque tem 8,4 litros."
+    },
+    {
+      "ref": "consumo-energia-etiqueta#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam apenas que o consumo se baseia em um ciclo normalizado de 1 hora por dia por mês. Eles não dizem que a ENCE informa eficiência em W/W nem especificam a unidade kWh/mês.",
+      "fix": "A etiqueta informa o consumo de energia com base nos resultados de um ciclo normalizado pelo Inmetro de 1 hora por dia por mês."
+    },
+    {
+      "ref": "consumo-energia-etiqueta#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-energia-etiqueta#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-energia-etiqueta#3",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "Embora a base seja framing, o bloco afirma como fato que o Inmetro não publica etiqueta ENCE para climatizadores e recomenda consultar o manual, sem trechos citados que sustentem essa afirmação.",
+      "fix": "Consulte o manual do fabricante para informações sobre o consumo de energia."
+    },
+    {
+      "ref": "instalacao-voltagem#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "instalacao-voltagem#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "As voltagens são informações apresentadas nos trechos de fabricantes, mas o bloco as afirma como fatos gerais sem atribuí-las à Midea ou à Philco. Além disso, o trecho citado da Philco informa apenas \"TENSÃO V 220\" e não mostra que isso se aplica especificamente aos aparelhos de 9.000 e 12.000 BTUs.",
+      "fix": "Segundo a Midea, o modelo Split Inverter de 12.000 BTU citado tem voltagem de 220 V. No trecho citado da Philco, consta tensão de 220 V, sem identificação visível dos modelos ou capacidades a que se aplica."
+    },
+    {
+      "ref": "instalacao-voltagem#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao-limpeza#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao-limpeza#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao-limpeza#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao-limpeza#3",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "O bloco, embora classificado como framing, afirma como fato uma orientação prática: que se deve consultar sempre o manual e que ele contém instruções detalhadas sobre a frequência de limpeza da água e do filtro. Não há trecho citado que sustente essas afirmações.",
+      "fix": "A seguir, veja orientações gerais sobre a manutenção do climatizador."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam apenas que o climatizador não chega a resfriar ou aquecer. Não afirmam que se deve escolher um ar-condicionado nem dizem, nesse trecho, que o ar-condicionado desempenha essas funções.",
+      "fix": "Segundo a Elgin, o climatizador refresca o ambiente, mas não chega a resfriá-lo ou aquecê-lo; se você precisa dessas funções, não escolha um climatizador."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos sustentam que o climatizador refresca, mas não resfria nem aquece, e que tem instalação simples e pode ser levado a outros cômodos. Eles não dizem que se deve escolher ar-condicionado quando se precisa de refrigeração ou aquecimento, nem apresentam essa recomendação como conclusão da Elgin. Versão sustentável: O climatizador refresca os ambientes, mas não chega a resfriá-los ou aquecê-los, segundo a Elgin. O aparelho tem instalação simples e pode ser levado para outros cômodos sem uma adaptação ou instalação planejada."
+    },
+    {
+      "ref": "capacidade-e-area#1",
+      "msg": "FACT_IN_FRAMING. O bloco, embora baseado em framing, afirma como fato que a ficha técnica não informa a cobertura em m² e recomenda consultar o manual, sem trechos citados que sustentem essas afirmações. Versão sustentável: A seguir, consulte o manual do modelo escolhido para verificar a capacidade de cobertura em m²."
+    },
+    {
+      "ref": "capacidade-e-area#2",
+      "msg": "MISATTRIBUTED. O trecho da Elgin informa um tanque de 7,5 litros, mas não identifica o modelo FCE; portanto, o trecho citado não sustenta a atribuição específica ao climatizador Elgin FCE. A informação sobre o Cadence Compactar é sustentada. Versão sustentável: A Elgin informa que o climatizador tem tanque de água de 7,5 litros. No climatizador Cadence Compactar, o tanque tem 8,4 litros."
+    },
+    {
+      "ref": "consumo-energia-etiqueta#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam apenas que o consumo se baseia em um ciclo normalizado de 1 hora por dia por mês. Eles não dizem que a ENCE informa eficiência em W/W nem especificam a unidade kWh/mês. Versão sustentável: A etiqueta informa o consumo de energia com base nos resultados de um ciclo normalizado pelo Inmetro de 1 hora por dia por mês."
+    },
+    {
+      "ref": "consumo-energia-etiqueta#3",
+      "msg": "FACT_IN_FRAMING. Embora a base seja framing, o bloco afirma como fato que o Inmetro não publica etiqueta ENCE para climatizadores e recomenda consultar o manual, sem trechos citados que sustentem essa afirmação. Versão sustentável: Consulte o manual do fabricante para informações sobre o consumo de energia."
+    },
+    {
+      "ref": "instalacao-voltagem#1",
+      "msg": "MISATTRIBUTED. As voltagens são informações apresentadas nos trechos de fabricantes, mas o bloco as afirma como fatos gerais sem atribuí-las à Midea ou à Philco. Além disso, o trecho citado da Philco informa apenas \"TENSÃO V 220\" e não mostra que isso se aplica especificamente aos aparelhos de 9.000 e 12.000 BTUs. Versão sustentável: Segundo a Midea, o modelo Split Inverter de 12.000 BTU citado tem voltagem de 220 V. No trecho citado da Philco, consta tensão de 220 V, sem identificação visível dos modelos ou capacidades a que se aplica."
+    },
+    {
+      "ref": "manutencao-limpeza#3",
+      "msg": "FACT_IN_FRAMING. O bloco, embora classificado como framing, afirma como fato uma orientação prática: que se deve consultar sempre o manual e que ele contém instruções detalhadas sobre a frequência de limpeza da água e do filtro. Não há trecho citado que sustente essas afirmações. Versão sustentável: A seguir, veja orientações gerais sobre a manutenção do climatizador."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "UNSUPPORTED. Os trechos sustentam apenas que o climatizador não chega a resfriar ou aquecer. Não afirmam que se deve escolher um ar-condicionado nem dizem, nesse trecho, que o ar-condicionado desempenha essas funções. Versão sustentável: Segundo a Elgin, o climatizador refresca o ambiente, mas não chega a resfriá-lo ou aquecê-lo; se você precisa dessas funções, não escolha um climatizador."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "lavagem-conservacao#0.r0",
+      "problem": "A seção promete cuidados de lavagem e conservação, mas este bloco só informa a capa e o enchimento do Duoflex, sem dizer como lavar ou conservar o produto.",
+      "fix": "Mudar o título da seção para algo que inclua capas e materiais, ou retirar este bloco da seção."
+    }
+  ],
+  "usage": {
+    "input_tokens": 41235,
+    "output_tokens": 5807,
+    "calls": 3
+  }
+}
