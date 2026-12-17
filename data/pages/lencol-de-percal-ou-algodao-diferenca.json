@@ -5,9 +5,9 @@
   "title": "Percal é algodão? Diferença e como escolher",
   "description": "Entenda a diferença entre percal (trama) e algodão (fibra). Veja como conferir a composição na ficha do produto para decidir na compra.",
   "primary_query": "lençol de percal ou algodão: diferença",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-17",
   "verdict": {
-    "text": "O percal é uma trama associada a tecidos a partir de 180 fios por polegada, segundo fabricantes como Döhler, Buddemeyer e Appel. Em produtos da Appel, a informação sobre percal aparece junto da composição: há lençóis percal com 100% algodão e outros com 60% algodão e 40% poliéster. Confira essas informações na ficha do produto.",
+    "text": "Percal é uma trama associada a tecidos a partir de 180 fios por polegada, segundo fabricantes como Döhler e Buddemeyer. Não é a mesma coisa que algodão: percal descreve como o tecido é feito (a trama), enquanto algodão é o material. Há lençóis percal com 100% algodão e outros com 60% algodão e 40% poliéster, segundo a Appel; confira ambas as informações na ficha antes de comprar.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_15f919e7946e",
@@ -23,7 +23,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Segundo a Döhler, percal é a trama de alta densidade com 180 fios por polegada, que garante um tecido fresco, macio, durável e com excelente respirabilidade. Segundo a Buddemeyer, tecidos a partir de 180 fios têm essa trama e são respiráveis, com alta absorção e secagem rápida.",
+          "text": "Segundo a Döhler, percal é uma trama de alta densidade com 180 fios por polegada, associada a tecido fresco, macio, durável e respirável. Segundo a Buddemeyer, tecidos a partir de 180 fios têm trama chamada de percal e são descritos como respiráveis, com alta absorção e secagem rápida.",
           "basis": "evidence",
           "claim_ids": [
             "clm_15f919e7946e",
@@ -38,11 +38,13 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Segundo a Appel, há lençóis descritos como percal com 100% algodão e outros como percal com 60% algodão e 40% poliéster.",
+          "text": "As fontes citadas mostram diferentes composições e quantidades de fios: a Appel informa modelos percal com 100% algodão e com 60% algodão e 40% poliéster; a Bouton informa percal 300 fios com 100% algodão; e a Teka informa um produto com 100% algodão e 200 fios.",
           "basis": "evidence",
           "claim_ids": [
             "clm_45e7bd3b1c58",
-            "clm_465807185089"
+            "clm_465807185089",
+            "clm_0fabd849fa08",
+            "clm_2663cd94eefa"
           ]
         },
         {
@@ -121,20 +123,10 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Se você quer especificamente uma trama percal: segundo a Döhler e a Buddemeyer, procure na ficha pela descrição de percal como trama de alta densidade associada a partir de 180 fios por polegada.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_15f919e7946e",
-            "clm_987a969fbc6c"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Se você quer 100% algodão: confira a porcentagem no campo 'composição' da ficha. Segundo a Appel, produtos com rótulo 'percal' podem ser 100% algodão ou conter poliéster (como 60% algodão e 40% poliéster).",
+          "text": "Se você quer 100% algodão, confira a composição na ficha. Nos exemplos da Appel, há produtos percal com 100% algodão e produtos percal com 60% algodão e 40% poliéster.",
           "basis": "evidence",
           "claim_ids": [
             "clm_45e7bd3b1c58",
-            "clm_22ea1fca089c",
             "clm_465807185089"
           ]
         },
@@ -152,7 +144,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261101T071249_autopilot_7004+editor:20261101T071827_lencol-de-percal-ou-algodao-diferenca-autocorrecao_aede+reaudit:20261104T070630_autopilot_415f+snippet:20261119T011350_autopilot_e8b8+snippet:20261203T131510_autopilot_389f",
+    "run_id": "20261101T071249_autopilot_7004+editor:20261101T071827_lencol-de-percal-ou-algodao-diferenca-autocorrecao_aede+reaudit:20261104T070630_autopilot_415f+snippet:20261119T011350_autopilot_e8b8+snippet:20261203T131510_autopilot_389f+editor:20261217T011546_lencol-de-percal-ou-algodao-diferenca-ajuste-gsc_c633",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
