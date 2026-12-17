@@ -1,0 +1,84 @@
+{
+  "status": "EDITOR_ADJUST",
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O título promete tamanhos e medidas do Black & White, mas a seção de medidas traz dados identificados como do D45 Red & White (verdict); Remova “tamanhos” do título e prometa apenas o que a página entrega sobre o Black & White, por exemplo: “Colchão Castor Bla"
+    ],
+    "filler_refs": [
+      "como-decidir#1",
+      "como-decidir#3"
+    ],
+    "decision_criteria": [
+      "Até 50 kg, a Castor indica D23; de 51 a 60 kg, D26; de 61 a 70 kg, D28; de 71 a 80 kg, D33.",
+      "Entre 81 e 100 kg, a Castor indica D33 a D45 conforme a preferência por firmeza.",
+      "Acima de 100 kg, a Castor indica D45 ou maior.",
+      "A Castor descreve a espuma D45 como mais firme que a D28 e com suporte para o corpo.",
+      "Quem pesa até 80 kg não deve escolher o D45 apenas pelo número, pois a Castor recomenda densidades menores para essas faixas.",
+      "Antes de comprar, é preciso conferir na etiqueta a densidade nominal e a espessura de cada lâmina de espuma.",
+      "O produto deve ter o Selo de Identificação da Conformidade do Inmetro."
+    ],
+    "missing": [
+      "Confirmação da Castor de que as medidas e a altura de 54 cm atribuídas ao modelo Red & White também valem para o modelo Black & White procurado.",
+      "Ficha primária inequívoca do modelo exato, distinguindo Black & White, Black & White Air e Red & White, com composição, firmeza e medidas correspondentes.",
+      "Orientação da Castor que relacione a indicação de densidade também à altura do usuário, caso esse critério seja relevante.",
+      "Instruções oficiais de limpeza, lavagem e arejamento da capa.",
+      "Declaração específica sobre propriedades antialérgica, antiácaro ou hipoalergênica e esclarecimento do Inmetro sobre a avaliação dessas propriedades.",
+      "Registro ou certificado do Inmetro correspondente ao modelo exato."
+    ],
+    "publishable": false,
+    "summary": "A página oferece uma regra concreta de escolha por peso, firmeza e conferência da etiqueta, portanto ajuda a avaliar se o D45 serve para o leitor. Porém, não deve ser publicada ainda porque mistura o modelo Black & White Air com medidas do Red & White, sem confirmar que as especificações pertencem ao produto pesquisado; isso pode levar à compra de uma versão diferente.",
+    "filler_ratio": 0.1,
+    "model_opinion": false,
+    "coherence": [
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título promete tamanhos e medidas do Black & White, mas a seção de medidas traz dados identificados como do D45 Red & White.",
+        "fix": "Remova “tamanhos” do título e prometa apenas o que a página entrega sobre o Black & White, por exemplo: “Colchão Castor Black & White Air D45: densidade, firmeza e camadas”."
+      }
+    ]
+  },
+  "review_before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": false,
+    "reader_problems": [
+      "A página mistura o modelo procurado, Black & White, com o Black & White Air D45 One Face e o D45 Red & White, sem esclarecer se as informações se aplicam exatamente ao produto pesquisado.",
+      "As medidas apresentadas são do D45 Red & White, não do Black & White, o que pode levar o leitor a conferir ou comprar o tamanho errado.",
+      "A página informa para quem a densidade é indicada, mas não reúne evidências específicas suficientes para concluir se o modelo Black & White é bom em qualidade, conforto ou durabilidade."
+    ],
+    "filler_refs": [
+      "como-decidir#1",
+      "como-decidir#3"
+    ],
+    "decision_criteria": [
+      "Até 80 kg, a Castor recomenda densidades menores que D45, variando de D23 a D33 conforme a faixa de peso.",
+      "Entre 81 e 100 kg, a Castor indica D33 a D45 conforme a preferência por firmeza.",
+      "Acima de 100 kg, a Castor indica D45 ou maior.",
+      "A espuma D45 é apresentada pela Castor como mais firme que a D28 e com suporte para o corpo.",
+      "Quem procura uma superfície firme pode considerar o D45; quem prefere uma sensação mais macia deve procurar densidade menor.",
+      "Antes da compra, conferir na etiqueta a densidade nominal e a espessura de cada lâmina de espuma, além do Selo de Identificação da Conformidade do Inmetro."
+    ],
+    "missing": [
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Para o leitor leigo: A página mistura o modelo procurado, Black & White, com o Black & White Air D45 One Face e o D45 Red & White, sem esclarecer se as informações se aplicam exatamente ao produto pesquisado.",
+      "Para o leitor leigo: As medidas apresentadas são do D45 Red & White, não do Black & White, o que pode levar o leitor a conferir ou comprar o tamanho errado.",
+      "Para o leitor leigo: A página informa para quem a densidade é indicada, mas não reúne evidências específicas suficientes para concluir se o modelo Black & White é bom em qualidade, conforto ou durabilidade.",
+      "Ficha técnica primária do modelo exato Black & White, com nome comercial completo e composição confirmada.",
+      "Tabela de tamanhos e medidas do Black & White, sem substituir pelos dados do Red & White.",
+      "Indicação específica da Castor sobre firmeza, camadas e espessuras do modelo exato pesquisado.",
+      "Informações primárias sobre garantia, cuidados de uso e propriedades declaradas da capa, caso sejam usadas para sustentar a avaliação de que o colchão é bom."
+    ],
+    "publishable": true,
+    "summary": "A página dá uma regra concreta de escolha pela faixa de peso e preferência por firmeza, portanto ajuda parcialmente quem busca um D45. Porém, não é publicável como resposta sobre o Black & White porque mistura variantes do produto e apresenta as medidas de outro modelo; assim, o leitor não consegue confirmar no anúncio qual ficha técnica realmente se aplica nem concluir com segurança se o modelo pesquisado é uma boa compra.",
+    "filler_ratio": 0.1,
+    "model_opinion": false
+  }
+}

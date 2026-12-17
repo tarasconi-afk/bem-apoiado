@@ -1,0 +1,29 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "O colchão D45 é indicado para pessoas acima de 100 kg ou para pessoas de 81 a 100 kg que preferem maior firmeza, segundo a Castor. No modelo Black & White Air D45 One Face, a Castor informa que a composição é espuma D45 e D20.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_041d9131c978",
+        "clm_d7224b19944d"
+      ]
+    },
+    {
+      "ref": "tamanhos-medidas#0",
+      "action": "replace",
+      "text": "No colchão Castor D45 Red & White, a Castor informa os tamanhos solteiro 88 × 188 cm, solteiro 96 × 203 cm, solteiro 100 × 200 cm, solteiro 120 × 203 cm, casal 138 × 188 cm, queen size 158 × 198 cm, king size 180 × 200 cm e king size 193 × 203 cm, todos com 54 cm de altura.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_9c0a4b7485bf"
+      ]
+    }
+  ],
+  "kept": true,
+  "audited": [
+    "verdict",
+    "tamanhos-medidas#0"
+  ],
+  "still": []
+}

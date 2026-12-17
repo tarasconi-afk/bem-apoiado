@@ -1,0 +1,67 @@
+{
+  "slug": "colchao-castor-d45-black-e-white-e-bom",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 3,
+  "usage": {
+    "input_tokens": 275629,
+    "output_tokens": 40471,
+    "calls": 55
+  },
+  "credits": 24.03212232,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A seção promete os tamanhos e medidas do D45 Black and White, mas o trecho citado lista as medidas do D45 Red & White (tamanhos-medidas#0); Mudar o título da seção para deixar claro que as medidas citadas são do D45 Red & White, ou retirar da promessa a referê",
+      "O bloco apresenta o D45 Black and White como opção para quem procura firmeza, mas o trecho que chama o produto de ideal para esse perfil é do Red & White; no trecho do Black & White, a Castor apenas compara a firmeza da espuma D45 com a D28 (como-decidir#4); R",
+      "O bloco de medidas cita o modelo Castor D45 Red & White, enquanto o título e o veredito tratam do Black and White; o leitor pode não saber se as dimensões valem para o produto que pretende comprar.",
+      "A resposta usa nomes de variações do produto, como Black & White Air D45 One Face, sem explicar claramente se são o mesmo modelo anunciado como Black and White."
+    ],
+    "filler_refs": [
+      "como-decidir#3",
+      "como-decidir#1"
+    ],
+    "decision_criteria": [
+      "Acima de 100 kg, a Castor indica densidade D45 ou maior.",
+      "Entre 81 e 100 kg, a Castor indica D33 a D45 conforme a preferência por firmeza.",
+      "Até 80 kg, a Castor recomenda densidades menores, de D23 a D33 conforme a faixa de peso; portanto, o D45 não é a indicação da Castor para essas faixas.",
+      "A espuma D45 é descrita pela Castor como mais firme que a D28 e adequada a quem procura maior firmeza.",
+      "Antes da compra, conferir na etiqueta a densidade nominal e a espessura de cada lâmina de espuma.",
+      "Verificar a presença do Selo de Identificação da Conformidade do Inmetro.",
+      "Conferir se as dimensões anunciadas correspondem ao tamanho escolhido e ao modelo exato do colchão."
+    ],
+    "missing": [
+      "Para o leitor leigo: A seção promete os tamanhos e medidas do D45 Black and White, mas o trecho citado lista as medidas do D45 Red & White (tamanhos-medidas#0); Mudar o título da seção para deixar claro que as medidas citadas são do D45 Red & White, ou retirar da promessa a referê",
+      "Para o leitor leigo: O bloco apresenta o D45 Black and White como opção para quem procura firmeza, mas o trecho que chama o produto de ideal para esse perfil é do Red & White; no trecho do Black & White, a Castor apenas compara a firmeza da espuma D45 com a D28 (como-decidir#4); R",
+      "Para o leitor leigo: O bloco de medidas cita o modelo Castor D45 Red & White, enquanto o título e o veredito tratam do Black and White; o leitor pode não saber se as dimensões valem para o produto que pretende comprar.",
+      "Para o leitor leigo: A resposta usa nomes de variações do produto, como Black & White Air D45 One Face, sem explicar claramente se são o mesmo modelo anunciado como Black and White.",
+      "Ficha técnica primária específica do modelo Black and White, sem misturar Black & White Air D45 One Face ou Red & White.",
+      "Confirmação das medidas de cada tamanho para o modelo exato Black and White.",
+      "Orientação oficial da Castor sobre altura e peso combinados, se existir, em vez de apenas faixas de peso.",
+      "Instruções oficiais de limpeza, lavagem e arejamento da capa.",
+      "Declaração específica da Castor sobre propriedades antialérgica, antiácaro ou hipoalergênica e esclarecimento correspondente do Inmetro.",
+      "Informação mais direta sobre a sensação de firmeza e as camadas do modelo exato que aparece no anúncio."
+    ],
+    "publishable": false,
+    "summary": "A página dá uma regra concreta para decidir pelo D45: ele faz mais sentido acima de 100 kg ou para pessoas de 81 a 100 kg que preferem maior firmeza, e também orienta o que conferir na etiqueta. Porém, não deve ser publicada como está porque mistura Black and White, Black & White Air D45 One Face e Red & White; em especial, as medidas apresentadas podem não corresponder ao produto pesquisado. Corrigida a identificação do modelo, a página teria utilidade suficiente para responder à dúvida principal.",
+    "filler_ratio": 0.1,
+    "model_opinion": false,
+    "coherence": [
+      {
+        "check": "secao_nao_entrega",
+        "ref": "tamanhos-medidas#0",
+        "problem": "A seção promete os tamanhos e medidas do D45 Black and White, mas o trecho citado lista as medidas do D45 Red & White.",
+        "fix": "Mudar o título da seção para deixar claro que as medidas citadas são do D45 Red & White, ou retirar da promessa a referência ao Black and White."
+      },
+      {
+        "check": "produto_como_solucao",
+        "ref": "como-decidir#4",
+        "problem": "O bloco apresenta o D45 Black and White como opção para quem procura firmeza, mas o trecho que chama o produto de ideal para esse perfil é do Red & White; no trecho do Black & White, a Castor apenas compara a firmeza da espuma D45 com a D28.",
+        "fix": "Reescrever sem afirmar que o Black and White é indicado para esse perfil: dizer apenas que, no Black & White Air D45 One Face, a Castor descreve a espuma D45 como mais firme que a D28; ou tirar o bloco."
+      }
+    ]
+  }
+}

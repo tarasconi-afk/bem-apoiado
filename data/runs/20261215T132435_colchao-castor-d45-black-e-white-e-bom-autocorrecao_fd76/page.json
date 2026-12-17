@@ -1,0 +1,84 @@
+{
+  "status": "EDITOR_ADJUST",
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O título promete tamanhos do colchão Castor D45 Black and White, mas a seção de medidas traz dados do D45 Red & White, sem sustentar que sejam do produto do título (verdict); Reescrever o título para prometer apenas o que a página entrega sobre o Black and Whi",
+      "A resposta apresenta o D45 como indicado para pessoas acima de 100 kg ou de 81 a 100 kg, mas os trechos de peso orientam densidades em geral e não dizem que o modelo Black & White Air D45 One Face resolve esses casos (verdict); Reescrever para separar a orient"
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para pessoas acima de 100 kg, a Castor indica densidade D45 ou maior.",
+      "Para pessoas de 81 a 100 kg, a Castor indica D33 a D45 conforme a preferência por firmeza.",
+      "Para pessoas de até 80 kg, a Castor recomenda densidades menores que D45, conforme a faixa de peso.",
+      "A espuma D45 é descrita pela Castor como mais firme que a D28 e com suporte para o corpo.",
+      "Quem prefere uma sensação mais macia deve procurar um modelo de densidade menor.",
+      "Antes da compra, confira na etiqueta a densidade nominal e a espessura de cada lâmina de espuma.",
+      "Verifique a presença do Selo de Identificação da Conformidade do Inmetro.",
+      "Compare as medidas declaradas do colchão com o espaço disponível e a cama."
+    ],
+    "missing": [
+      "Uma indicação de peso e altura específica para o modelo Black & White, em fonte primária da Castor.",
+      "As medidas exatas de todos os tamanhos do modelo Black & White, sem misturá-las com as do Red & White.",
+      "Uma confirmação clara de que as camadas D45 e D20 citadas pertencem exatamente ao modelo procurado, pois o texto alterna entre Black & White Air e Red & White.",
+      "Declaração da Castor sobre propriedades antialérgica, antiácaro ou hipoalergênica e explicação do que o Inmetro avalia nesse aspecto.",
+      "Orientações da etiqueta ou do manual sobre limpar, lavar e arejar a capa.",
+      "Informações específicas de durabilidade, garantia ou desempenho que permitam avaliar o produto além da adequação por peso e firmeza."
+    ],
+    "publishable": false,
+    "summary": "Publicável: a página responde de forma prática se o D45 serve para o leitor ao relacionar a densidade ao peso e à preferência por firmeza, além de orientar o que conferir na etiqueta e no selo do Inmetro. O principal problema é a mistura de variantes Black & White Air e Red & White, especialmente nas medidas, que pode confundir quem procura o modelo exato.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título promete tamanhos do colchão Castor D45 Black and White, mas a seção de medidas traz dados do D45 Red & White, sem sustentar que sejam do produto do título.",
+        "fix": "Reescrever o título para prometer apenas o que a página entrega sobre o Black and White, como “Colchão Castor D45 Black and White: densidade e firmeza”, ou retirar a seção de medidas."
+      },
+      {
+        "check": "produto_como_solucao",
+        "ref": "verdict",
+        "problem": "A resposta apresenta o D45 como indicado para pessoas acima de 100 kg ou de 81 a 100 kg, mas os trechos de peso orientam densidades em geral e não dizem que o modelo Black & White Air D45 One Face resolve esses casos.",
+        "fix": "Reescrever para separar a orientação geral da característica do modelo: “A Castor recomenda densidade D45 ou maior para pessoas acima de 100 kg e densidade D33 a D45 para quem pesa de 81 a 100 kg, conforme a preferência por firmeza. No Black & White Air D45 One Face, a espuma D45 é descrita como mais firme que a D28.”"
+      }
+    ]
+  },
+  "review_before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "como-decidir#1",
+      "como-decidir#3"
+    ],
+    "decision_criteria": [
+      "Até 50 kg, a Castor indica D23; de 51 a 60 kg, D26; de 61 a 70 kg, D28; de 71 a 80 kg, D33.",
+      "Entre 81 e 100 kg, a Castor indica D33 a D45 conforme a preferência por firmeza.",
+      "Acima de 100 kg, a Castor indica D45 ou maior.",
+      "A Castor descreve a espuma D45 como mais firme que a D28 e com suporte para o corpo.",
+      "Quem pesa até 80 kg não deve escolher o D45 apenas pelo número, pois a Castor recomenda densidades menores para essas faixas.",
+      "Antes de comprar, é preciso conferir na etiqueta a densidade nominal e a espessura de cada lâmina de espuma.",
+      "O produto deve ter o Selo de Identificação da Conformidade do Inmetro."
+    ],
+    "missing": [
+      "Confirmação da Castor de que as medidas e a altura de 54 cm atribuídas ao modelo Red & White também valem para o modelo Black & White procurado.",
+      "Ficha primária inequívoca do modelo exato, distinguindo Black & White, Black & White Air e Red & White, com composição, firmeza e medidas correspondentes.",
+      "Orientação da Castor que relacione a indicação de densidade também à altura do usuário, caso esse critério seja relevante.",
+      "Instruções oficiais de limpeza, lavagem e arejamento da capa.",
+      "Declaração específica sobre propriedades antialérgica, antiácaro ou hipoalergênica e esclarecimento do Inmetro sobre a avaliação dessas propriedades.",
+      "Registro ou certificado do Inmetro correspondente ao modelo exato."
+    ],
+    "publishable": true,
+    "summary": "A página oferece uma regra concreta de escolha por peso, firmeza e conferência da etiqueta, portanto ajuda a avaliar se o D45 serve para o leitor. Porém, não deve ser publicada ainda porque mistura o modelo Black & White Air com medidas do Red & White, sem confirmar que as especificações pertencem ao produto pesquisado; isso pode levar à compra de uma versão diferente.",
+    "filler_ratio": 0.1,
+    "model_opinion": false
+  }
+}

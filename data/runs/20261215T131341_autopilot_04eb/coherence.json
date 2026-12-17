@@ -1,0 +1,27 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "tamanhos-medidas#0",
+      "problem": "A seção promete informar os tamanhos e medidas do D45 Black and White, mas o texto e o trecho citado são do modelo D45 Red & White.",
+      "fix": "Mudar o título da seção para indicar que as medidas são do Castor D45 Red & White, ou retirar esse bloco."
+    },
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "O título promete tamanhos e medidas do Black and White, mas a página só apresenta medidas atribuídas ao Red & White.",
+      "fix": "A página pode prometer tamanhos e medidas do D45 Red & White; para manter a promessa sobre o Black and White, seria necessário retirar ou corrigir o bloco de medidas."
+    },
+    {
+      "check": "resposta_abre_pela_fonte",
+      "ref": "verdict",
+      "problem": "a resposta curta abre creditando a fonte (marca ou fabricante) em vez de responder a dúvida do leitor",
+      "fix": "comece pela resposta prática para quem vai comprar (o que escolher em cada caso), usando só o que os trechos sustentam; a atribuição à fonte vem depois, na mesma frase ou na seguinte"
+    }
+  ],
+  "usage": {
+    "input_tokens": 16894,
+    "output_tokens": 2022,
+    "calls": 2
+  }
+}

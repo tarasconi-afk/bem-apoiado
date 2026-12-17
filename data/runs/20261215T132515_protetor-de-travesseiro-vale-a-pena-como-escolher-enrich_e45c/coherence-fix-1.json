@@ -1,0 +1,56 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Escolha o tamanho conforme seu travesseiro: a medida padrão é 50 x 70 cm, mas existem opções para travesseiros maiores. Se quer proteção contra umidade, procure um modelo impermeável com barreira na camada inferior. Se vai lavar, confira na etiqueta a temperatura máxima e os cuidados necessários.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_a9af8c250529",
+        "clm_c7e52f3798e1",
+        "clm_32955f9912db",
+        "clm_14543cf52980"
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "action": "replace",
+      "text": "",
+      "basis": "evidence",
+      "claim_ids": [],
+      "cells": [
+        {
+          "text": "50 x 70 cm",
+          "claim_ids": [
+            "clm_a9af8c250529"
+          ]
+        },
+        {
+          "text": "Segundo a Appel, medida padrão com fecho em zíper que fecha o travesseiro inteiro",
+          "claim_ids": [
+            "clm_a9af8c250529",
+            "clm_16ba99873be3"
+          ]
+        }
+      ],
+      "caption": "Tamanho do protetor de travesseiro disponível segundo os fabricantes",
+      "columns": [
+        "Medida do protetor",
+        "Modelos e marcas"
+      ]
+    }
+  ],
+  "kept": false,
+  "audited": [
+    "verdict",
+    "como-decidir#0.r0",
+    "como-decidir#0.r1",
+    "como-decidir#1",
+    "como-decidir#2",
+    "como-decidir#3"
+  ],
+  "still": [
+    "verdict: OVERSTATED",
+    "como-decidir#0.r1: OVERSTATED"
+  ]
+}

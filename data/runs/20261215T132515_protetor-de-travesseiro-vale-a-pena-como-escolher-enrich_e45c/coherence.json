@@ -1,0 +1,27 @@
+{
+  "findings": [
+    {
+      "check": "produto_como_solucao",
+      "ref": "como-decidir#0.r1",
+      "problem": "O leitor entenderia que o protetor Luuna indicado para tamanhos de colchão também é uma opção de tamanho para protetor de travesseiro, mas o trecho da Luuna descreve um protetor de colchão.",
+      "fix": "Tirar essa linha da tabela de protetor de travesseiro ou reescrevê-la apenas se houver trecho que sustente um protetor de travesseiro Luuna nesses tamanhos."
+    },
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "O título promete dizer se o protetor vale a pena, mas a resposta curta e o restante da página apenas descrevem características e critérios de escolha, sem concluir em que situação ele compensa.",
+      "fix": "Ajustar o título para prometer orientação sobre como escolher um protetor de travesseiro, considerando tamanho, fechamento, impermeabilidade, lavagem, ruído e etiqueta."
+    },
+    {
+      "check": "resposta_abre_pela_fonte",
+      "ref": "verdict",
+      "problem": "a resposta curta abre creditando a fonte (marca ou fabricante) em vez de responder a dúvida do leitor",
+      "fix": "comece pela resposta prática para quem vai comprar (o que escolher em cada caso), usando só o que os trechos sustentam; a atribuição à fonte vem depois, na mesma frase ou na seguinte"
+    }
+  ],
+  "usage": {
+    "input_tokens": 30085,
+    "output_tokens": 5734,
+    "calls": 3
+  }
+}
