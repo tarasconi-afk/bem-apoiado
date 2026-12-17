@@ -5,7 +5,7 @@
   "title": "Travesseiro para quem dorme de bruços: qual escolher",
   "description": "Escolha travesseiro bem baixo para dormir de bruços. Confira altura, firmeza e material na ficha técnica e etiqueta do produto.",
   "primary_query": "travesseiro para quem dorme de bruços: qual escolher",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-17",
   "verdict": {
     "text": "Para dormir de bruços, recomenda-se usar dois travesseiros bem baixos: um sob a cabeça e outro sob o abdômen, na altura da curvatura da cintura, segundo a Castor.",
     "basis": "evidence",
@@ -135,20 +135,21 @@
     },
     {
       "id": "como-decidir",
-      "heading": "Como decidir",
+      "heading": "Como decidir: altura, firmeza e informações da etiqueta",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Se você quer ajustar a altura, confira na ficha se o produto tem inserções removíveis, como no modelo da Luuna.",
-          "basis": "evidence",
+          "text": "Se você dorme de bruços, a recomendação é usar dois travesseiros bem baixos: um sob a cabeça e outro sob o abdômen, na altura da curvatura da cintura, segundo a Castor. Confira na ficha do produto se ele oferece essa altura baixa ou se tem inserções removíveis para ajuste, como no modelo da Luuna.",
+          "basis": "reasoning",
           "claim_ids": [
+            "clm_3cc1d37879fe",
             "clm_826dfe6cad43"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Se você tem preferência entre afundamento ou sustentação, confira na ficha a classificação de firmeza (macia, média ou firme) da espuma, segundo a Duoflex. Espumas macias afundam mais a cabeça; espumas firmes sustentam mais.",
-          "basis": "reasoning",
+          "text": "Se você tem preferência entre afundamento ou sustentação, considere a classificação da espuma como macia, média ou firme, segundo a Duoflex. Espumas macias tendem a afundar um pouco mais a cabeça, enquanto as firmes tendem a sustentar mais.",
+          "basis": "evidence",
           "claim_ids": [
             "clm_05000c70e69b"
           ]
@@ -167,7 +168,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261212T190352_autopilot_79a3+edit:20261212T190352_autopilot_79a3+editor:20261213T134709_travesseiro-para-quem-dorme-de-brucos-qual-escolher-editor_b0b5",
+    "run_id": "20261212T190352_autopilot_79a3+edit:20261212T190352_autopilot_79a3+editor:20261213T134709_travesseiro-para-quem-dorme-de-brucos-qual-escolher-editor_b0b5+editor:20261217T090244_travesseiro-para-quem-dorme-de-brucos-qual-escolher-ajuste_2650",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
