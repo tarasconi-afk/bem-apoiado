@@ -426,5 +426,47 @@
     "at": "2026-12-13T13:02:33.101Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "medicalexpo.com",
+    "confidence": 0.95,
+    "reason": "MedicalExpo é um marketplace B2B que conecta compradores com múltiplos fabricantes de equipamentos médicos, não é fabricante. Além disso, foca em produtos médicos/hospitalares, não em produtos de consumo para dormir, cama, banho e home offi",
+    "at": "2026-12-17T19:03:15.220Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "braskem.com",
+    "confidence": 0.75,
+    "reason": "Braskem é fabricante de polímeros e materiais que podem ser usados em colchões de espuma, publicando estudos sobre seus produtos aplicados em colchões, embora não seja fabricante final de colchões.",
+    "at": "2026-12-17T19:03:15.220Z",
+    "by": "motor",
+    "action": "unsure",
+    "source_class": "manufacturer",
+    "publisher": "Braskem"
+  },
+  {
+    "host": "solucoesindustriais.com.br",
+    "confidence": 0.95,
+    "reason": "É um marketplace B2B que intermedializa fornecedores de múltiplos setores, não é fabricante primário de produtos de sono, cama ou mobiliário.",
+    "at": "2026-12-17T19:03:15.220Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "iner.org.br",
+    "confidence": 0.92,
+    "reason": "Site de associação/organização que publica notícias e conteúdo sobre o setor, não é fabricante, regulador, órgão normalizador ou laboratório independente de testes.",
+    "at": "2026-12-17T19:03:15.220Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "trisoft.com.br",
+    "confidence": 0.95,
+    "reason": "Trisoft fabrica revestimentos acústicos em PET reciclado desde 1961, não produz produtos de sono, cama, banho, clima ou home office listados no escopo (colchões, travesseiros, camas, etc.). O travesseiro 'antiestresse' é produto secundário ",
+    "at": "2026-12-17T19:03:15.220Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
