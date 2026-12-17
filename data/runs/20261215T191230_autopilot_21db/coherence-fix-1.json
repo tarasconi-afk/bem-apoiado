@@ -1,0 +1,35 @@
+{
+  "patches": [
+    {
+      "ref": "tipos-e-funcionamento#1",
+      "action": "replace",
+      "text": "No ventilador de coluna Mallory Max Control, é possível regular a inclinação vertical do fluxo de ar para direcionar o vento conforme sua necessidade.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_2d8e97e502c6"
+      ]
+    },
+    {
+      "ref": "como-decidir#1",
+      "action": "replace",
+      "text": "Se você precisa atender um ambiente de até 20 m² e quer regular a altura do fluxo de ar, considere um modelo de coluna com essas características; confirme esses dados na ficha do modelo escolhido.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_9e32445e8150",
+        "clm_17eda2cbbdf2"
+      ]
+    }
+  ],
+  "kept": false,
+  "audited": [
+    "tipos-e-funcionamento#0",
+    "tipos-e-funcionamento#1",
+    "tipos-e-funcionamento#2",
+    "como-decidir#0",
+    "como-decidir#1",
+    "como-decidir#2"
+  ],
+  "still": [
+    "tipos-e-funcionamento#1: MISATTRIBUTED"
+  ]
+}

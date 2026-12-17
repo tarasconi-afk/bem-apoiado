@@ -3,157 +3,144 @@
   "page_type": "decision_compare",
   "status": "draft",
   "title": "Ventilador de mesa ou de coluna: qual escolher",
-  "description": "Escolha entre ventilador de mesa e de coluna pela altura ajustável, cobertura de área, dimensões e peso. Confira as medidas e funções na ficha técnica.",
+  "description": "Escolha entre mesa e coluna conforme espaço disponível. Coluna com altura regulável permite ajustar o fluxo de ar em diferentes ângulos.",
   "primary_query": "ventilador de mesa ou de coluna: qual escolher",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-15",
   "verdict": {
-    "text": "Escolha um ventilador de coluna quando valorizar ajuste de altura, direcionamento vertical do ar ou oscilação para distribuir o fluxo em uma área maior, segundo fabricantes como Mallory, Cadence e Arno. Confira dimensões, peso e funções na ficha técnica do modelo.",
-    "basis": "reasoning",
+    "text": "Se você precisa ajustar a altura do fluxo de ar, escolha um ventilador de coluna com coluna regulável, segundo a Mallory. Se o espaço comporta até 68,4 cm de altura, 52 cm de comprimento e 32 cm de largura, o Ventisol Turbo 10P 50 cm de mesa é uma opção; se comporta 175 cm de altura e 80 cm de comprimento e largura, o Ventisol de coluna 60 cm é uma opção.",
+    "basis": "evidence",
     "claim_ids": [
       "clm_17eda2cbbdf2",
-      "clm_2ce9f6ba4c24",
-      "clm_2d8e97e502c6",
-      "clm_67d05b0ccf39",
-      "clm_9e32445e8150",
-      "clm_b57e7a3c3275"
+      "clm_1d284c37ff3d",
+      "clm_2b31efe2d410"
     ]
   },
   "sections": [
     {
-      "id": "velocidades-e-modos",
+      "id": "tipos-e-funcionamento",
+      "heading": "Diferenças entre ventilador de mesa e de coluna",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Nos modelos Mallory citados, o ventilador de mesa oferece oscilação horizontal e inclinação vertical, e o ventilador de coluna também oferece essas funções.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_f1c1e7b7cf6c",
+            "clm_227dba161675"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alcance-de-ar",
+      "heading": "Alcance e distribuição do fluxo de ar",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "O Cadence Refresh Turbo Pro de coluna declara oscilação de 180 graus e cobertura de até 20 m². Segundo a Ventisol, o Turbo 6P 40 cm tem vazão de 0,81 m³/s; segundo a Mallory, o Chronos tem vazão de 1,21 m³/s.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_9e32445e8150",
+            "clm_a3518a15b1f5",
+            "clm_1323c4a094d6"
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "As fichas técnicas citadas informam vazão em m³/s: dois modelos da Mallory indicam 1,21 e 1,11 m³/s, e o Ventisol Turbo 6P 40 cm indica 0,81 m³/s.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_1323c4a094d6",
+            "clm_6598fbef0668",
+            "clm_a3518a15b1f5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "velocidades-e-regulagens",
       "heading": "Velocidades, modos e oscilação",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Ventiladores declaram três velocidades: alta, média e baixa, segundo a Ventisol e a Arno. No Ventisol Turbo 6P 40cm, o fabricante informa até três níveis de velocidade regulável, e no Arno X-treme, três velocidades.",
+          "text": "O Inmetro apresenta exemplos de ventiladores de mesa e de coluna com 3 velocidades, identificadas como alta, média e baixa.",
           "basis": "evidence",
           "claim_ids": [
             "clm_5c954e450ed6",
-            "clm_c8123a47a46e",
-            "clm_e0902671bac3"
+            "clm_571914e3987c",
+            "clm_4fac78a57968"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Fabricantes declaram oscilação horizontal em modelos de coluna, segundo fabricantes como Mallory, Arno e Cadence. O Mallory Max Control possui oscilação horizontal, e o Arno X-treme declara abertura de 80 graus. O Cadence Refresh Turbo Pro declara oscilação de 180 graus e cobertura de até 20 m².",
+          "text": "Entre os modelos citados, a Cadence Refresh Turbo Pro informa oscilação de 180 graus, a Midea informa 60 graus e a Arno X-treme informa 80 graus. Um modelo de mesa da Ventisol também informa oscilação horizontal automática.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_67d05b0ccf39",
+            "clm_9e32445e8150",
+            "clm_efe47480d180",
             "clm_b57e7a3c3275",
-            "clm_9e32445e8150"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "No Mallory Max Control, a inclinação vertical regulável permite direcionar o fluxo de ar para cima ou para baixo. O Mallory Chronos também declara inclinação vertical regulável.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_2d8e97e502c6",
-            "clm_78c0c9add80c"
+            "clm_92c328ad803c"
           ]
         }
       ]
     },
     {
-      "id": "medidas-ventiladores-mesa",
-      "heading": "Medidas de ventiladores de mesa",
+      "id": "seguranca-e-certificacoes",
+      "heading": "Segurança e certificação do Inmetro",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "No ventilador TS30 da Mallory, a ficha declara dimensões de 440 × 150 × 470 mm e peso de 2,1 kg. No modelo TS40+ da Mallory, as dimensões são 518 × 190 × 630 mm e o peso é de 3,8 kg.",
+          "text": "Segundo a Ventisol, o modelo citado de coluna possui fusível térmico, descrito como dispositivo de segurança que garante a segurança do motor.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_9f5fea9002bd",
-            "clm_1035970f1e51"
+            "clm_350fbed177f2"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "No Inmetro, o ventilador de mesa Goar V50 MESA possui diâmetro de hélice de 47 cm e 3 pás, segundo a tabela de eficiência energética.",
+          "text": "Ventiladores de mesa podem ter grade de aço para segurança e durabilidade, segundo a Ventisol Steel 50 cm.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_d2158d818949"
+            "clm_1c4e6642b261"
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "O documento do Inmetro lista campos para o diâmetro da hélice, o número de pás e a velocidade do ventilador.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_0d2420bc8b88"
           ]
         }
       ]
     },
     {
-      "id": "medidas-ventiladores-coluna",
-      "heading": "Medidas de ventiladores de coluna",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "No ventilador Turbo 6P 40cm da Ventisol, a ficha declara altura de 121 cm. No modelo Ventisol 60cm Preto Bivolt, a altura é 175 cm, com comprimento de 80 cm e largura de 80 cm. No Refresh Turbo Pro da Cadence, a altura é ajustável de 1,14 m a 1,51 m.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_071d8f97e68a",
-            "clm_2b31efe2d410",
-            "clm_61b248bf0b6d"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "No ventilador Delfos TS+ da Mallory, a ficha declara dimensões de 490 × 200 × 625 mm e peso de 6,3 kg. No modelo Ozonic TS, também da Mallory, as dimensões são 504 × 180 × 602 mm e o peso é de 3,8 kg.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_224c8578b34e",
-            "clm_66b6b0f61f78"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "seguranca-eletrica-e-grade",
-      "heading": "Segurança elétrica e proteção da grade",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Segundo a Ventisol, o ventilador de coluna Ventisol 60cm Preto Bivolt possui fusível térmico como dispositivo de segurança que garante a segurança do motor. As grades são em aço, proporcionando mais segurança e durabilidade.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_350fbed177f2",
-            "clm_850afec61c3e"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Segundo a Arno, a grade Chevron Zone é projetada para diminuir ruído em ventiladores, sendo indicada para momentos de concentração. Alguns modelos, como o Éolo da Mallory, possuem grade em sistema especial TS.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_18876f26b1b4",
-            "clm_5fd5f730b70f"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "eficiencia-energetica-ence",
+      "id": "eficiencia-energetica",
       "heading": "Consumo de energia e eficiência",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "A etiqueta ENCE do Inmetro declara o consumo de energia mensal em kWh/mês, calculado como a energia consumida pelo uso do equipamento por 1 hora por dia durante um mês.",
+          "text": "A etiqueta ENCE do Inmetro apresenta o consumo de energia mensal (em kWh/mês) em cada velocidade (baixa, média e alta) e uma classificação de eficiência para cada uma delas.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_2454b0835f2b",
-            "clm_5dbcd117feda"
+            "clm_0ec0db7decd5"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "A eficiência energética normalizada (En) dos ventiladores é a razão entre a vazão de ar em m³/s e a potência consumida em watts, multiplicada pelo diâmetro da hélice em metros. A etiqueta ENCE do Inmetro apresenta as referências de classificação 0,0040, 0,0035, 0,0030 e abaixo de 0,003.",
+          "text": "Um modelo de ventilador de coluna da Mallory, o Éolo, declara eficiência energética A.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_64e4845c64c0",
-            "clm_20594085d14a"
+            "clm_0cc83d3ba625"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Segundo a Mallory, o ventilador de coluna Éolo oferece eficiência energética A, funcionando nas 3 velocidades com desempenho de alta qualidade.",
-          "basis": "evidence",
+          "text": "Compare, entre os modelos considerados, o consumo indicado para as mesmas velocidades, usando as tabelas de consumo e eficiência do Inmetro.",
+          "basis": "reasoning",
           "claim_ids": [
-            "clm_63171598f955"
+            "clm_0bfd7af536a5",
+            "clm_0ec0db7decd5"
           ]
         }
       ]
@@ -163,32 +150,107 @@
       "heading": "Como decidir",
       "blocks": [
         {
-          "kind": "paragraph",
-          "text": "Se você precisa ajustar a altura do fluxo de ar e direcioná-lo verticalmente, escolha um ventilador de coluna com coluna ajustável e inclinação vertical regulável, segundo a Mallory. Confira na ficha se o modelo oferece essas funções.",
-          "basis": "reasoning",
-          "claim_ids": [
-            "clm_17eda2cbbdf2",
-            "clm_2ce9f6ba4c24",
-            "clm_2d8e97e502c6"
+          "kind": "table",
+          "caption": "Dimensões de modelos de mesa e coluna (segundo a Ventisol)",
+          "columns": [
+            "Tipo",
+            "Modelo e marca",
+            "Altura",
+            "Profundidade/Comprimento",
+            "Largura"
+          ],
+          "rows": [
+            {
+              "cells": [
+                {
+                  "text": "Mesa",
+                  "claim_ids": []
+                },
+                {
+                  "text": "Ventisol Turbo 10P 50 cm",
+                  "claim_ids": [
+                    "clm_1d284c37ff3d"
+                  ]
+                },
+                {
+                  "text": "68,4 cm",
+                  "claim_ids": [
+                    "clm_1d284c37ff3d"
+                  ]
+                },
+                {
+                  "text": "52 cm",
+                  "claim_ids": [
+                    "clm_1d284c37ff3d"
+                  ]
+                },
+                {
+                  "text": "32 cm",
+                  "claim_ids": [
+                    "clm_1d284c37ff3d"
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "text": "Coluna",
+                  "claim_ids": []
+                },
+                {
+                  "text": "Ventisol 60 cm bivolt",
+                  "claim_ids": [
+                    "clm_2b31efe2d410"
+                  ]
+                },
+                {
+                  "text": "175 cm",
+                  "claim_ids": [
+                    "clm_2b31efe2d410"
+                  ]
+                },
+                {
+                  "text": "80 cm",
+                  "claim_ids": [
+                    "clm_2b31efe2d410"
+                  ]
+                },
+                {
+                  "text": "80 cm",
+                  "claim_ids": [
+                    "clm_2b31efe2d410"
+                  ]
+                }
+              ]
+            }
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Se você quer distribuir o ar por uma área maior, escolha um ventilador de coluna com oscilação horizontal e confira na ficha o ângulo ou a área de cobertura declarada, segundo fabricantes como Mallory, Cadence e Arno. Alguns modelos, como o Refresh Turbo Pro da Cadence, cobrem até 20 m².",
-          "basis": "reasoning",
+          "text": "Se você precisa ajustar o fluxo de ar para diferentes alturas, escolha um ventilador de coluna com coluna regulável, segundo a Mallory. Segundo a Mallory, o catálogo informa esse recurso para ventiladores de coluna.",
+          "basis": "evidence",
           "claim_ids": [
-            "clm_67d05b0ccf39",
-            "clm_9e32445e8150",
-            "clm_b57e7a3c3275"
+            "clm_17eda2cbbdf2"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Se você considera um ventilador de mesa, confira as dimensões e o peso declarados do modelo na ficha técnica, segundo a Mallory.",
-          "basis": "reasoning",
+          "text": "Se o espaço comporta 68,4 cm de altura, 52 cm de comprimento e 32 cm de largura, confira o Ventisol Turbo 10P 50 cm de mesa, que tem essas dimensões. Se comporta 175 cm de altura e 80 cm de comprimento e largura, confira o Ventisol de coluna 60 cm.",
+          "basis": "evidence",
           "claim_ids": [
-            "clm_9f5fea9002bd",
-            "clm_1035970f1e51"
+            "clm_1d284c37ff3d",
+            "clm_2b31efe2d410"
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ao escolher entre os modelos citados, considere o espaço disponível: o modelo de mesa tem 52 cm de comprimento e 32 cm de largura, enquanto o modelo de coluna tem 80 cm de comprimento e 80 cm de largura. A Mallory informa ajuste de altura na coluna.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_1d284c37ff3d",
+            "clm_2b31efe2d410",
+            "clm_17eda2cbbdf2"
           ]
         }
       ]
@@ -196,17 +258,17 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261209T011055_autopilot_e89a",
+    "run_id": "20261215T191230_autopilot_21db+editor:20261215T192103_ventilador-de-mesa-ou-de-coluna-qual-escolher-autocorrecao_ee51",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
     "review": {
       "answers_primary_query": "partial",
       "concrete_guidance": true,
-      "reader_fit": true,
-      "quick_answer": true,
-      "filler_ratio": 0,
+      "filler_ratio": 0.11764705882352941,
       "criteria": 8,
+      "reader_fit": true,
+      "quick_answer": false,
       "rule_publishable": false
     }
   }
