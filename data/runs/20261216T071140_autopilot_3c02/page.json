@@ -1,0 +1,57 @@
+{
+  "slug": "ar-condicionado-para-quarto-9000-ou-12000-btus",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 206658,
+    "output_tokens": 33177,
+    "calls": 44
+  },
+  "credits": 10.4621448,
+  "review": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A seção “O que cada capacidade oferece em uso” promete apresentar o que cada capacidade oferece, mas os blocos não trazem informações de uso sobre o modelo de 12.000 BTUs (comportamento-uso#0); Mudar o título para algo como “O que o modelo de 9.000 BTUs oferec"
+    ],
+    "filler_refs": [
+      "instalacao-eletrica#1",
+      "certificacoes-ence#0"
+    ],
+    "decision_criteria": [
+      "Para quartos de até 12 m², a Daikin indica 9.000 BTUs.",
+      "Entre 12 e 15 m², a Consul aponta que podem ser necessários 9.000 ou 12.000 BTUs, dependendo das condições do ambiente.",
+      "Considere a incidência de sol, o número de pessoas e a quantidade de aparelhos eletrônicos no quarto.",
+      "Acrescente 600 BTU/h para cada pessoa além das duas consideradas no cálculo da Philco.",
+      "Se o ambiente recebe sol direto, use a referência de 800 BTU por m² indicada pela Consul.",
+      "Evite capacidade excessiva, pois o aparelho pode resfriar rápido sem retirar adequadamente a umidade do ar.",
+      "Evite capacidade insuficiente, pois o compressor pode permanecer ligado por mais tempo e consumir mais energia.",
+      "Para pessoas sensíveis a ruído, considere que aparelhos com mais BTUs podem ser mais barulhentos.",
+      "Compare na ficha técnica a potência, o consumo anual da etiqueta ENCE, a tensão e o disjuntor exigidos.",
+      "Modelos inverter mantêm a temperatura mais estável e podem consumir menos que modelos antigos, segundo as fontes citadas."
+    ],
+    "missing": [
+      "Para o leitor leigo: A seção “O que cada capacidade oferece em uso” promete apresentar o que cada capacidade oferece, mas os blocos não trazem informações de uso sobre o modelo de 12.000 BTUs (comportamento-uso#0); Mudar o título para algo como “O que o modelo de 9.000 BTUs oferec",
+      "Uma recomendação clara do fabricante indicando quando escolher 12.000 BTUs, especialmente para quartos entre 12 e 15 m².",
+      "Uma tabela primária comparando, nos modelos de 9.000 e 12.000 BTUs, área indicada, capacidade, potência e consumo.",
+      "Dados de consumo e etiqueta ENCE de um modelo de 12.000 BTUs para comparação direta com o modelo de 9.000 BTUs.",
+      "Especificações elétricas completas para as duas capacidades, incluindo tensão, corrente, disjuntor e tipo de instalação.",
+      "Uma regra do fabricante que transforme a combinação de metragem, insolação, pessoas e eletrônicos em uma escolha objetiva entre 9.000 e 12.000 BTUs."
+    ],
+    "publishable": false,
+    "summary": "A página traz critérios concretos e já permite escolher 9.000 BTUs para quartos de até 12 m², mas responde apenas parcialmente à comparação principal. Para a faixa de 12 a 15 m², limita-se a dizer que podem ser necessários 9.000 ou 12.000 BTUs, sem informar quando cada opção deve ser escolhida; além disso, faltam dados comparáveis de consumo, ENCE e instalação para os dois aparelhos. Deve ser complementada antes da publicação.",
+    "filler_ratio": 0.1,
+    "model_opinion": false,
+    "coherence": [
+      {
+        "check": "secao_nao_entrega",
+        "ref": "comportamento-uso#0",
+        "problem": "A seção “O que cada capacidade oferece em uso” promete apresentar o que cada capacidade oferece, mas os blocos não trazem informações de uso sobre o modelo de 12.000 BTUs.",
+        "fix": "Mudar o título para algo como “O que o modelo de 9.000 BTUs oferece em uso” ou retirar da promessa a comparação entre as duas capacidades."
+      }
+    ]
+  }
+}
