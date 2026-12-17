@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "medidas-lencol-de-cima-e-fronhas#0.r0",
+      "problem": "A seção promete medidas das fronhas, mas no tamanho king os blocos informam apenas que o jogo tem duas fronhas, sem suas dimensões.",
+      "fix": "Mudar o título da seção para algo como \"Medidas do lençol de cima e quantidade de fronhas por tamanho de jogo de cama\"."
+    },
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "O título promete as medidas de cada peça, mas a página não informa a dimensão das fronhas do tamanho king; nesse caso, traz apenas a quantidade.",
+      "fix": "Ajustar a promessa para \"Tamanhos de jogo de cama: medidas do colchão e dos lençóis, com referências às fronhas\"."
+    }
+  ],
+  "usage": {
+    "input_tokens": 22773,
+    "output_tokens": 3971,
+    "calls": 2
+  }
+}

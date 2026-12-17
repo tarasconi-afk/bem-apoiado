@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "O título promete as medidas de cada peça do jogo de cama, mas para o tamanho king a página informa apenas que há 2 fronhas, sem trazer as medidas delas.",
+      "fix": "Mudar a promessa para informar que a página reúne medidas do colchão, do lençol com elástico, do lençol de cima e, quando informadas, das fronhas; ou tirar do título a promessa de medidas de cada peça."
+    }
+  ],
+  "usage": {
+    "input_tokens": 45750,
+    "output_tokens": 7259,
+    "calls": 3
+  }
+}

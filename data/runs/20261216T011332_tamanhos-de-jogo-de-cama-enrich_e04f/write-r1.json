@@ -1,0 +1,530 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "diferenca-tamanhos#0.r0",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Casal",
+          "claim_ids": []
+        },
+        {
+          "text": "Segundo a Appel, 1,38 m",
+          "claim_ids": [
+            "clm_117a9fbc38fc"
+          ]
+        },
+        {
+          "text": "Segundo a Atlântica, 0,22 m a mais que o solteiro",
+          "claim_ids": [
+            "clm_a06a820ef0a5"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "diferenca-tamanhos#0.r1",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Queen",
+          "claim_ids": []
+        },
+        {
+          "text": "Segundo a Trussardi, 1,58 m",
+          "claim_ids": [
+            "clm_0d5f8089b411"
+          ]
+        },
+        {
+          "text": "Segundo a Atlântica, 0,20 m a mais que o casal",
+          "claim_ids": [
+            "clm_a06a820ef0a5"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "diferenca-tamanhos#0.r2",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "King",
+          "claim_ids": []
+        },
+        {
+          "text": "Segundo a Appel, 1,93 m",
+          "claim_ids": [
+            "clm_2d0771a14d8d"
+          ]
+        },
+        {
+          "text": "Segundo a Atlântica, 0,33 m a mais que o queen",
+          "claim_ids": [
+            "clm_a06a820ef0a5"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "description",
+      "action": "replace",
+      "text": "Escolha o tamanho do jogo de cama pela medida do seu colchão e confira na ficha a profundidade máxima do lençol com elástico."
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "replace",
+      "text": "Se seu colchão mede 1,38 m de largura (casal) ou 1,58 m (queen), confira na ficha as medidas exatas e a altura máxima do lençol com elástico, pois variam entre marcas: o casal suporta até 30 cm, segundo Bouton, enquanto o queen suporta até 40 cm, segundo Plumasul.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_117a9fbc38fc",
+        "clm_0d5f8089b411",
+        "clm_889a29929821",
+        "clm_8a640f3e5431"
+      ]
+    },
+    {
+      "ref": "como-decidir#3",
+      "action": "remove"
+    },
+    {
+      "ref": "como-decidir#4",
+      "action": "remove"
+    }
+  ],
+  "draft": {
+    "title": "Tamanhos de jogo de cama: medidas de cada peça",
+    "description": "Escolha o tamanho do jogo de cama pela medida do seu colchão e confira na ficha a profundidade máxima do lençol com elástico.",
+    "verdict": {
+      "text": "Escolha o tamanho do jogo de cama pela medida do seu colchão: solteiro mede cerca de 0,88 m × 1,88 m, casal 1,38 m × 1,88 m, queen 1,58 m × 1,98 m e king 1,93 m × 2,03 m, segundo fabricantes como Appel, Trussardi e Corttex. Confira sempre na ficha do produto a altura máxima que o lençol com elástico suporta, pois varia entre fabricantes.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_1e0279a51aff",
+        "clm_117a9fbc38fc",
+        "clm_0d5f8089b411",
+        "clm_2d0771a14d8d",
+        "clm_55f4b4b3129d",
+        "clm_8a640f3e5431",
+        "clm_70d20b702351"
+      ]
+    },
+    "sections": [
+      {
+        "id": "medidas-lencol-de-cima-e-fronhas",
+        "heading": "Medidas do lençol de cima e das fronhas",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Medidas do lençol de cima e das fronhas por tamanho de jogo de cama",
+            "columns": [
+              "Tamanho",
+              "Lençol de cima",
+              "Fronha(s)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Solteiro",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Corttex e a Plumasul, 1,50 m × 2,20 m a 1,80 m × 2,50 m",
+                    "claim_ids": [
+                      "clm_5e00b2ad1e55",
+                      "clm_51de89352a45"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Corttex, 50 cm × 70 cm (1 fronha)",
+                    "claim_ids": [
+                      "clm_5e00b2ad1e55"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Casal",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Corttex e a Bouton, 2,00 m × 2,20 m a 2,20 m × 2,40 m",
+                    "claim_ids": [
+                      "clm_fc2477df1a9f",
+                      "clm_e3b4c7eebf4b"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Bouton, 50 cm × 70 cm (2 fronhas)",
+                    "claim_ids": [
+                      "clm_e3b4c7eebf4b"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Queen",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Corttex e a Bouton, 2,20 m × 2,40 m a 2,40 m × 2,60 m",
+                    "claim_ids": [
+                      "clm_222c0ed127c3",
+                      "clm_21b2308bbce7"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Corttex, 50 cm × 70 cm (2 fronhas)",
+                    "claim_ids": [
+                      "clm_222c0ed127c3"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "King",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Appel e a Andreza Enxovais, 2,50 m × 2,70 m a 2,70 m × 2,80 m",
+                    "claim_ids": [
+                      "clm_2dd4d2b2c9dc",
+                      "clm_0bc0aa27545b"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Appel, 2 fronhas",
+                    "claim_ids": [
+                      "clm_145f8254303e"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "composicao-etiqueta",
+        "heading": "O que a etiqueta deve informar",
+        "blocks": [
+          {
+            "text": "A etiqueta do jogo de cama deve trazer o nome de cada fibra têxtil com seus percentuais em massa, listados em ordem decrescente e com igual destaque, segundo o Inmetro.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_14318594c448"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A etiqueta também deve indicar o tamanho ou as dimensões de cada componente (lençol com elástico, lençol de cima e fronhas), de forma obrigatória e visível no produto, segundo o Inmetro.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2ebc5dbbf935",
+              "clm_28d07b587785"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Para produtos embalados, as informações sobre composição têxtil, país de origem e dimensões de cada peça devem constar na embalagem ou ser visíveis através dela, conforme regulamentação do Inmetro.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_186e0a4a8d35",
+              "clm_28d07b587785"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "cuidados-lavagem",
+        "heading": "Instruções de lavagem e secagem na etiqueta",
+        "blocks": [
+          {
+            "text": "As recomendações de lavagem e secagem variam conforme o tipo de fibra e acabamento do jogo de cama, segundo a Karsten e a Teka. Fabricantes como Karsten indicam lavar a 40°C em ciclo delicado, enxaguar bem e evitar amaciante em excesso; a Teka recomenda até 60°C em processo normal.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2a0adc0fd772",
+              "clm_12c191e1c6a8"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Para secagem, a maioria dos fabricantes autoriza secar em tambor até 60°C ou 70°C; alguns recomendam secagem em varal, segundo fabricantes como Trussardi, Karsten e Teka. Para passar, as temperaturas máximas variam entre 110°C e 150°C, segundo informações de Trussardi, Karsten e Teka.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_208252be8e73",
+              "clm_2a0adc0fd772",
+              "clm_12c191e1c6a8"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Quanto a alvejantes, a maioria dos fabricantes proíbe seu uso, segundo a Karsten. Recomenda-se lavar separadamente roupas de cama de cores claras e escuras, segundo Karsten.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_270e80939148"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "diferenca-tamanhos",
+        "heading": "Diferenças de medida entre os tamanhos",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Diferença de largura entre tamanhos consecutivos de jogo de cama",
+            "columns": [
+              "Tamanho",
+              "Largura do colchão",
+              "Diferença em relação ao anterior"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Casal",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Appel, 1,38 m",
+                    "claim_ids": [
+                      "clm_117a9fbc38fc"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Atlântica, 0,22 m a mais que o solteiro",
+                    "claim_ids": [
+                      "clm_a06a820ef0a5"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Queen",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Trussardi, 1,58 m",
+                    "claim_ids": [
+                      "clm_0d5f8089b411"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Atlântica, 0,20 m a mais que o casal",
+                    "claim_ids": [
+                      "clm_a06a820ef0a5"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "King",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Appel, 1,93 m",
+                    "claim_ids": [
+                      "clm_2d0771a14d8d"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Atlântica, 0,33 m a mais que o queen",
+                    "claim_ids": [
+                      "clm_a06a820ef0a5"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Entre casal e queen, a diferença é de 0,20 m de largura: o queen é mais largo, segundo fabricantes como Atlântica, Trussardi e Appel. Entre queen e king, o aumento é maior, de 0,35 m, segundo dados de Atlântica e das demais fabricantes.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_a06a820ef0a5",
+              "clm_0d5f8089b411",
+              "clm_2d0771a14d8d"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir pelo tamanho certo",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Medidas do colchão e do lençol com elástico por tamanho de jogo de cama",
+            "columns": [
+              "Tamanho",
+              "Medida do colchão (largura × comprimento)",
+              "Lençol com elástico (largura × comprimento × altura máxima)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Solteiro",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Appel, 0,88 m × 1,88 m",
+                    "claim_ids": [
+                      "clm_1e0279a51aff"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Plumasul, 0,88 m × 1,88 m × 30 cm",
+                    "claim_ids": [
+                      "clm_67371df5b4d0"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Casal",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Appel, 1,38 m × 1,88 m",
+                    "claim_ids": [
+                      "clm_117a9fbc38fc"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Bouton, 1,38 m × 1,88 m × 30 cm",
+                    "claim_ids": [
+                      "clm_889a29929821"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Queen",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Trussardi, 1,58 m × 1,98 m",
+                    "claim_ids": [
+                      "clm_0d5f8089b411"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Plumasul, 1,58 m × 1,98 m × 40 cm",
+                    "claim_ids": [
+                      "clm_8a640f3e5431"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "King",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Appel, 1,93 m × 2,03 m",
+                    "claim_ids": [
+                      "clm_2d0771a14d8d"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Plumasul, 1,93 m × 2,03 m × 40 cm",
+                    "claim_ids": [
+                      "clm_70d20b702351"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Se seu colchão mede cerca de 0,88 m × 1,88 m, escolha jogo de cama Solteiro e confira na ficha se o lençol com elástico tem essas medidas, segundo a Trussardi.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1e0279a51aff",
+              "clm_1978d7329c5c"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se seu colchão mede 1,38 m de largura (casal) ou 1,58 m (queen), confira na ficha as medidas exatas e a altura máxima do lençol com elástico, pois variam entre marcas: o casal suporta até 30 cm, segundo Bouton, enquanto o queen suporta até 40 cm, segundo Plumasul.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_117a9fbc38fc",
+              "clm_0d5f8089b411",
+              "clm_889a29929821",
+              "clm_8a640f3e5431"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se seu colchão tem mais de 30 cm de altura, não escolha apenas pelo nome Solteiro, Casal, Queen ou King: confira a profundidade máxima do lençol com elástico na ficha do jogo, segundo Corttex e Plumasul.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_55f4b4b3129d",
+              "clm_889a29929821",
+              "clm_8a640f3e5431",
+              "clm_70d20b702351"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "diferenca-tamanhos#0.r0",
+      "msg": "TABLE_NUMBER_UNCITED +0,50 m"
+    },
+    {
+      "ref": "diferenca-tamanhos#0.r1",
+      "msg": "TABLE_NUMBER_UNCITED +0,20 m"
+    },
+    {
+      "ref": "diferenca-tamanhos#0.r2",
+      "msg": "TABLE_NUMBER_UNCITED +0,35 m"
+    },
+    {
+      "ref": "description",
+      "msg": "a descrição para o Google afirma 0,88, 1,88, 1,38, que não está no título e não passa pelo auditor: diga o que o leitor decide e o que confere, sem número ou medida."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "repete a condição de como-decidir#1 (\"se seu colchao mede cerca de 1…\"): junte os dois blocos ou diga a outra situação."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "repete a condição de como-decidir#1 (\"se seu colchao mede cerca de 1…\"): junte os dois blocos ou diga a outra situação."
+    },
+    {
+      "ref": "como-decidir#4",
+      "msg": "repete a condição de como-decidir#1 (\"se seu colchao mede cerca de 1…\"): junte os dois blocos ou diga a outra situação."
+    }
+  ],
+  "usage": {
+    "input_tokens": 19129,
+    "output_tokens": 830
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "run_id": "20261216T011332_tamanhos-de-jogo-de-cama-enrich_e04f",
+  "topic": "tamanhos-de-jogo-de-cama",
+  "accepted": [
+    {
+      "claim_id": "clm_d01c8153e2c9",
+      "question_id": "q_pecas_incluidas",
+      "source_id": "src_44d376eb42e4",
+      "new": true
+    },
+    {
+      "claim_id": "clm_e285be825096",
+      "question_id": "q_altura_maxima_elastico",
+      "source_id": "src_44d376eb42e4",
+      "new": true
+    },
+    {
+      "claim_id": "clm_145f8254303e",
+      "question_id": "q_pecas_incluidas",
+      "source_id": "src_94c31014581c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_c99b9e8543ab",
+      "question_id": "q_altura_maxima_elastico",
+      "source_id": "src_94c31014581c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_63a034e95481",
+      "question_id": "q_medida_colchao_por_tamanho",
+      "source_id": "src_08b373c7b9fc",
+      "new": true
+    },
+    {
+      "claim_id": "clm_63a034e95481",
+      "question_id": "q_altura_maxima_elastico",
+      "source_id": "src_08b373c7b9fc",
+      "new": false
+    },
+    {
+      "claim_id": "clm_b8fb45a6340d",
+      "question_id": "q_pecas_incluidas",
+      "source_id": "src_08b373c7b9fc",
+      "new": true
+    },
+    {
+      "claim_id": "clm_0362386d8bb4",
+      "question_id": "q_altura_maxima_elastico",
+      "source_id": "src_08b373c7b9fc",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_medida_colchao_por_tamanho": 1,
+    "q_altura_maxima_elastico": 4,
+    "q_medidas_lencol_cima_fronha": 0,
+    "q_pecas_incluidas": 3,
+    "q_etiqueta_composicao_cuidado": 0,
+    "q_diferenca_queen_casal_king": 0
+  },
+  "unanswered": [
+    "q_medidas_lencol_cima_fronha",
+    "q_etiqueta_composicao_cuidado",
+    "q_diferenca_queen_casal_king"
+  ],
+  "usage": {
+    "input_tokens": 6199,
+    "output_tokens": 1019,
+    "calls": 3
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_44d376eb42e4",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.77
+    },
+    {
+      "source_id": "src_94c31014581c",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.88
+    },
+    {
+      "source_id": "src_08b373c7b9fc",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.98
+    }
+  ],
+  "credits": 1.00977144
+}
