@@ -1,0 +1,67 @@
+{
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "como-decidir#3"
+    ],
+    "decision_criteria": [
+      "Para meia-estação ou como camada extra em dias frios, procurar cobertor de 250 g/m².",
+      "Para mais aquecimento sem perder leveza, procurar cobertor de 350 g/m².",
+      "Conferir na etiqueta o nome das fibras e os percentuais em massa.",
+      "Escolher o tamanho pelas medidas do cobertor e da cama, verificando a tabela ou ficha do produto.",
+      "Se quiser 100% poliéster, confirmar essa composição na etiqueta ou na ficha do produto.",
+      "Verificar as instruções de lavagem, secagem e alvejamento na etiqueta do modelo escolhido."
+    ],
+    "missing": [
+      "Uma explicação simples de que gramatura é o peso do tecido por metro quadrado.",
+      "Uma tabela de fabricante relacionando outras faixas de gramatura e fibras ao nível de aquecimento.",
+      "Comparação entre cobertores de diferentes fibras, como lã, acrílico, algodão e microfibra, com declaração do fabricante sobre aquecimento.",
+      "Informação do fabricante sobre o peso total ou as medidas do cobertor embalado, caso isso seja relevante para a compra."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: responde diretamente que 250 g/m² atende à meia-estação ou a uma camada extra, enquanto 350 g/m² é a opção para buscar mais aquecimento, e orienta o leitor a conferir composição, tamanho e cuidados na ficha. A repetição do requisito do Inmetro em como-decidir#3 pode ser removida; também seria útil explicar brevemente o que significa gramatura.",
+    "filler_ratio": 0.05,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [
+      "A resposta usa “gramatura” como critério central sem explicar que g/m² é a massa do tecido por metro quadrado nem que isso não equivale ao peso total do cobertor.",
+      "A tabela inclui um edredom, que não é o mesmo produto, e pode confundir a comparação entre cobertores."
+    ],
+    "filler_refs": [
+      "como-decidir#0",
+      "como-decidir#2.r4"
+    ],
+    "decision_criteria": [
+      "Para meia-estação ou como camada complementar, procurar 250 g/m².",
+      "Para mais aquecimento sem perder leveza, procurar 350 g/m².",
+      "Conferir na etiqueta a composição e os percentuais das fibras, como 100% poliéster ou mistura com algodão.",
+      "Escolher o tamanho pelas medidas declaradas e pela cama usada, verificando comprimento e largura no anúncio.",
+      "Conferir as instruções de lavagem, secagem e uso de alvejante na etiqueta do modelo escolhido."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Para o leitor leigo: A resposta usa “gramatura” como critério central sem explicar que g/m² é a massa do tecido por metro quadrado nem que isso não equivale ao peso total do cobertor.",
+      "Para o leitor leigo: A tabela inclui um edredom, que não é o mesmo produto, e pode confundir a comparação entre cobertores.",
+      "Explicação simples do que significa gramatura em g/m² e da diferença entre gramatura e peso total do cobertor.",
+      "Uma comparação mais ampla, em fonte primária, entre fibras e gramaturas que os fabricantes associam a maior aquecimento.",
+      "Informação específica do fabricante sobre o peso total dos cobertores, caso o leitor queira comparar volume e facilidade de transporte."
+    ],
+    "publishable": false,
+    "summary": "A página dá uma regra concreta e útil: 350 g/m² é a opção indicada para mais aquecimento, enquanto 250 g/m² atende à meia-estação ou funciona como camada extra. Porém, não é fácil o bastante para leigos porque não explica “gramatura”, termo central da decisão, e ainda mistura um edredom na tabela de cobertores. Com essa explicação e a remoção do item destoante, poderia ser publicada.",
+    "filler_ratio": 0.10526315789473684,
+    "model_opinion": false
+  },
+  "score_before": 4,
+  "score_after": 2
+}
