@@ -2139,7 +2139,7 @@
       "melhor climatizador de ar para quarto"
     ],
     "score": 10,
-    "status": "nova",
+    "status": "na_fila",
     "reason": "Dúvida de decisão de compra para contexto específico (quarto)",
     "found_at": "2026-12-10T19:09:20.586Z"
   },
@@ -2159,7 +2159,7 @@
       "climatizador de ar tamanhos"
     ],
     "score": 10,
-    "status": "nova",
+    "status": "na_fila",
     "reason": "Dúvida sobre seleção de tamanho; responde com normas/fichas de capacidade",
     "found_at": "2026-12-10T19:09:20.586Z"
   },
@@ -2169,7 +2169,7 @@
       "como escolher aquecedor de ambiente"
     ],
     "score": 10,
-    "status": "nova",
+    "status": "na_fila",
     "reason": "Dúvida de decisão de compra sobre aquecedor; responde com tipos e critérios",
     "found_at": "2026-12-10T19:09:20.586Z"
   },
@@ -2179,8 +2179,8 @@
       "tipos de aquecedor de ambiente"
     ],
     "score": 10,
-    "status": "nova",
-    "reason": "Dúvida sobre categorias; responde com tipos e diferenças",
+    "status": "descartada",
+    "reason": "mesma intenção de \"como escolher aquecedor de ambiente\"",
     "found_at": "2026-12-10T19:09:20.586Z"
   },
   {
@@ -2362,5 +2362,45 @@
     "status": "nova",
     "reason": "Dúvida sobre decisão entre reformar ou comprar novo é decisão de compra",
     "found_at": "2026-12-10T19:09:20.586Z"
+  },
+  {
+    "query": "ar-condicionado mais econômico: qual escolher",
+    "from": [
+      "qual ar-condicionado mais econômico"
+    ],
+    "score": 10,
+    "status": "na_fila",
+    "reason": "Dúvida de decisão sobre consumo de energia de ar-condicionado. Pode ser respondida com dados de fabricantes e normas.",
+    "found_at": "2026-12-18T01:09:41.297Z"
+  },
+  {
+    "query": "climatizador de ar potência de resfriamento: qual escolher",
+    "from": [
+      "qual climatizador de ar gela mais"
+    ],
+    "score": 10,
+    "status": "na_fila",
+    "reason": "Dúvida de decisão sobre potência/resfriamento de climatizadores. Respondível com fichas de fabricante.",
+    "found_at": "2026-12-18T01:09:41.297Z"
+  },
+  {
+    "query": "aquecedor de ambiente consumo de energia: qual escolher",
+    "from": [
+      "qual aquecedor de ambiente gasta menos energia"
+    ],
+    "score": 10,
+    "status": "nova",
+    "reason": "Dúvida de decisão sobre consumo de energia de aquecedor. Respondível com dados de fichas de fabricante.",
+    "found_at": "2026-12-18T01:09:41.297Z"
+  },
+  {
+    "query": "como escolher toalha de banho macia",
+    "from": [
+      "toalha de banho muito macia"
+    ],
+    "score": 9,
+    "status": "nova",
+    "reason": "Dúvida de decisão sobre material/toque de toalha, sustentável por fichas de fabricantes",
+    "found_at": "2026-12-18T01:09:41.297Z"
   }
 ]

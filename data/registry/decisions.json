@@ -430,42 +430,40 @@
   {
     "host": "medicalexpo.com",
     "confidence": 0.95,
-    "reason": "MedicalExpo é um marketplace B2B que conecta compradores com múltiplos fabricantes de equipamentos médicos, não é fabricante. Além disso, foca em produtos médicos/hospitalares, não em produtos de consumo para dormir, cama, banho e home offi",
-    "at": "2026-12-17T19:03:15.220Z",
+    "reason": "MedicalExpo é um marketplace B2B que conecta compradores com múltiplos fabricantes de equipamentos médicos, não é fabricante de produtos. Opera como plataforma de negócios, não como fonte primária de manufatura ou testes técnicos independen",
+    "at": "2026-12-18T01:12:30.045Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "braskem.com",
-    "confidence": 0.75,
-    "reason": "Braskem é fabricante de polímeros e materiais que podem ser usados em colchões de espuma, publicando estudos sobre seus produtos aplicados em colchões, embora não seja fabricante final de colchões.",
-    "at": "2026-12-17T19:03:15.220Z",
+    "confidence": 0.9,
+    "reason": "Braskem é fabricante de matérias-primas (polímeros/espuma), não fabricante dos produtos finais (colchões, travesseiros, etc.) que o site de guias de compra cobre. A empresa publica notícias sobre seus materiais, não é fonte primária para av",
+    "at": "2026-12-18T01:12:30.045Z",
     "by": "motor",
-    "action": "unsure",
-    "source_class": "manufacturer",
-    "publisher": "Braskem"
+    "action": "block"
   },
   {
     "host": "solucoesindustriais.com.br",
     "confidence": 0.95,
-    "reason": "É um marketplace B2B que intermedializa fornecedores de múltiplos setores, não é fabricante primário de produtos de sono, cama ou mobiliário.",
-    "at": "2026-12-17T19:03:15.220Z",
+    "reason": "Plataforma B2B de marketplace/cotações que agrega múltiplos fornecedores, não é fabricante oficial de produtos de sono, cama, banho ou home office.",
+    "at": "2026-12-18T01:12:30.045Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "iner.org.br",
     "confidence": 0.92,
-    "reason": "Site de associação/organização que publica notícias e conteúdo sobre o setor, não é fabricante, regulador, órgão normalizador ou laboratório independente de testes.",
-    "at": "2026-12-17T19:03:15.220Z",
+    "reason": "INER é uma associação setorial que publica notícias sobre operações do Inmetro e marcas, funcionando como blog/mídia sobre o setor, não como fabricante, regulador, órgão de normas técnicas ou laboratório de testes independentes.",
+    "at": "2026-12-18T01:12:30.045Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "trisoft.com.br",
     "confidence": 0.95,
-    "reason": "Trisoft fabrica revestimentos acústicos em PET reciclado desde 1961, não produz produtos de sono, cama, banho, clima ou home office listados no escopo (colchões, travesseiros, camas, etc.). O travesseiro 'antiestresse' é produto secundário ",
-    "at": "2026-12-17T19:03:15.220Z",
+    "reason": "Trisoft fabrica revestimentos acústicos de PET reciclado desde 1961, não colchões, travesseiros ou produtos de cama/banho/clima listados no escopo do guia. O travesseiro 'Antiestresse' parece ser produto secundário fora de seu core business",
+    "at": "2026-12-18T01:12:30.045Z",
     "by": "motor",
     "action": "block"
   }
