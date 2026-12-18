@@ -1,0 +1,67 @@
+{
+  "score_before": 3,
+  "score_after": 4,
+  "kept": true,
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O termo \"fibra siliconada\" aparece sem explicação para leigos.",
+      "A página reúne modelos diferentes e não deixa sempre claro qual produto específico está sendo recomendado para cada caso.",
+      "A resposta usa classificações de conforto e composição, mas não explica possíveis diferenças práticas de uso, como sustentação ou sensação ao dormir."
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se você prefere sensação macia ou extra macia, escolha um modelo classificado assim pelo fabricante.",
+      "Se quer evitar plumas de origem animal, confira a composição e escolha 100% poliéster ou plumas sintéticas; não decida apenas pelo nome \"toque de plumas\".",
+      "Se quer pluma animal, confira se a ficha declara 100% plumas de ganso.",
+      "Se precisa lavar o travesseiro em casa, escolha um modelo cuja etiqueta permita lavagem e confira também a temperatura e a forma de secagem.",
+      "Confira no anúncio ou na ficha a composição do enchimento, o nível de conforto, as medidas e as instruções de conservação.",
+      "Não trate alegações como hipoalergênico ou antiácaro como avaliação do Inmetro."
+    ],
+    "missing": [
+      "Para o leitor leigo: O termo \"fibra siliconada\" aparece sem explicação para leigos.",
+      "Para o leitor leigo: A página reúne modelos diferentes e não deixa sempre claro qual produto específico está sendo recomendado para cada caso.",
+      "Para o leitor leigo: A resposta usa classificações de conforto e composição, mas não explica possíveis diferenças práticas de uso, como sustentação ou sensação ao dormir.",
+      "Uma indicação clara de posição para dormir e da altura ou firmeza adequada para cada posição.",
+      "A ficha técnica completa, incluindo altura e peso dos modelos citados.",
+      "Informação primária sobre retorno ao formato, perda de forma, retenção de calor, cheiro, ruído e demais diferenças práticas entre fibras, plumas sintéticas e plumas de ganso.",
+      "Uma comparação mais direta entre vantagens e limitações de cada tipo para sustentar melhor a conclusão sobre quando vale a pena.",
+      "Explicação leiga do que significa fibra siliconada e de como essa característica afeta o uso."
+    ],
+    "publishable": false,
+    "summary": "A página dá regras concretas de compra — principalmente para maciez, origem do enchimento e lavagem — e a resposta curta é rápida. Porém, não é suficientemente acessível por usar \"fibra siliconada\" sem explicar, mistura vários modelos e não esclarece posição de dormir, altura, sustentação ou limitações práticas; por isso, precisa de revisão antes da publicação.",
+    "filler_ratio": 0,
+    "model_opinion": false
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se você prefere sensação macia ou extra macia, escolha um modelo classificado assim pelo fabricante.",
+      "Se quer evitar plumas de origem animal, confira a composição: 100% poliéster e plumas sintéticas são alternativas aos produtos com plumas de ganso.",
+      "Se pretende lavar o travesseiro em casa, escolha apenas um modelo cuja etiqueta permita lavagem e verifique também as instruções de secagem.",
+      "Não conclua que o produto é hipoalergênico ou antiácaro apenas pela declaração do fabricante, pois o Inmetro não avalia essa propriedade.",
+      "Confira a composição na ficha ou etiqueta, porque o nome “toque de plumas” não revela sozinho se o enchimento é sintético ou de origem animal."
+    ],
+    "missing": [
+      "Uma comparação mais direta dos benefícios e desvantagens para dizer em quais casos o toque de pluma vale a pena.",
+      "Indicação do fabricante sobre posição para dormir e relação entre posição e nível de maciez.",
+      "Informações primárias sobre retenção de calor, cheiro, ruído e facilidade de recuperar o formato.",
+      "Medidas completas, incluindo altura, e peso dos modelos.",
+      "Dados do fabricante sobre durabilidade ou perda de formato, com identificação clara de quais modelos e materiais são afetados."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável porque responde de forma condicional e prática: o leitor aprende a escolher pela maciez, pela origem do enchimento e pelas instruções de lavagem, além de saber o que conferir na ficha do produto. A resposta não cobre todos os aspectos possíveis de “vale a pena”, especialmente calor, cheiro, ruído, durabilidade e posição para dormir, mas não fica apenas em “depende” e oferece critérios concretos de compra.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}
