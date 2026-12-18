@@ -426,5 +426,47 @@
     "at": "2026-12-13T13:02:33.101Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "medicalexpo.com",
+    "confidence": 0.95,
+    "reason": "MedicalExpo é um marketplace/diretório de fornecedores (fabricantes médicos), não uma fonte primária. Lista múltiplos fabricantes de colchões médicos, funcionando como plataforma de intermediação de vendas, não como fabricante ou instituiçã",
+    "at": "2026-12-18T07:04:39.069Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "braskem.com",
+    "confidence": 0.72,
+    "reason": "Braskem é fabricante de polímeros e materiais que produz espuma de polietileno expandido usada em colchões; o artigo menciona estudo pioneiro sobre produto de seu próprio material, indicando envolvimento na produção de matéria-prima para co",
+    "at": "2026-12-18T07:04:39.069Z",
+    "by": "motor",
+    "action": "unsure",
+    "source_class": "manufacturer",
+    "publisher": "Braskem"
+  },
+  {
+    "host": "solucoesindustriais.com.br",
+    "confidence": 0.95,
+    "reason": "É um marketplace B2B que intermediabiliza cotações entre compradores e fornecedores, não fabrica produtos nem publica normas técnicas ou testes independentes.",
+    "at": "2026-12-18T07:04:39.069Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "iner.org.br",
+    "confidence": 0.92,
+    "reason": "INER é uma associação setorial que publica notícias e conteúdo sobre o setor de repouso, não é fabricante, regulador, órgão de normatização nem laboratório de testes independentes. Funciona como blog/portal de notícias da indústria.",
+    "at": "2026-12-18T07:04:39.069Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "trisoft.com.br",
+    "confidence": 0.95,
+    "reason": "Trisoft fabrica revestimentos acústicos em PET reciclado, não colchões, travesseiros ou produtos de sono/cama/banho/clima/home office listados. Empresa de outro setor industrial.",
+    "at": "2026-12-18T07:04:39.069Z",
+    "by": "motor",
+    "action": "block"
   }
 ]

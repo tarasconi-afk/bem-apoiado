@@ -1,0 +1,106 @@
+{
+  "findings": [
+    {
+      "ref": "composicao-do-enchimento#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-e-peso#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos da Appel sustentam que alguns produtos com “toque de plumas” têm enchimento de poliéster ou plumas sintéticas, mas os trechos da Ortobom não dizem que produtos com esse nome nunca usam plumas de ganso; eles mostram, ao contrário, modelos da Ortobom com enchimento de plumas de ganso. Portanto, a afirmação geral “não pluma de ganso” e sua atribuição conjunta à Appel e à Ortobom não são sustentadas. Os trechos permitem recomendar a consulta à ficha e seguir as instruções de lavagem, mas não mostram necessariamente que toda ficha informe maciez.",
+      "fix": "Nos exemplos citados da Appel, produtos “toque de plumas” têm enchimento de poliéster ou plumas sintéticas. Já as fichas citadas da Ortobom incluem modelos com plumas de ganso. Consulte a ficha de cada produto para verificar o enchimento, a maciez informada e as instruções de cuidado; lave em casa apenas se a ficha permitir."
+    },
+    {
+      "ref": "maciez-e-classificacao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "composicao-do-enchimento#0",
+      "verdict": "OVERSTATED",
+      "problem": "A primeira afirmação é sustentada. Porém, o trecho sobre produtos embalados se aplica aos produtos de cama, mesa, cozinha, banho e cortinas, enquanto o bloco o apresenta como regra para quaisquer produtos embalados.",
+      "fix": "A regulamentação exige que o nome genérico das fibras venha acompanhado do percentual de participação, em ordem decrescente e com igual destaque. Para produtos embalados de cama, mesa, cozinha, banho e cortinas, a composição têxtil deve constar na embalagem ou em meio de informação visível no interior."
+    },
+    {
+      "ref": "cuidados-de-conservacao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-de-conservacao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-e-peso#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "propriedades-declaradas#0",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "O bloco apresenta o tratamento como algo que combate a proliferação e associa os ácaros a alergias, reproduzindo uma alegação de efeito ligada à saúde. A regra permite apenas declarar a propriedade atribuída à marca, sem verbo de resultado ou promessa relacionada a alergias.",
+      "fix": "A Ortobom declara que seus tecidos e colchões possuem tratamento antiácaro e contra outras bactérias. O Inmetro não avalia essa propriedade."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "Embora a atribuição à Duoflex seja fiel ao trecho, o bloco repete uma alegação sobre suporte necessário para a coluna cervical, o que é uma afirmação relacionada à saúde e não deve ser publicada, mesmo atribuída ao fabricante.",
+      "fix": "A Duoflex afirma que travesseiros com esse material perdem a forma com facilidade."
+    },
+    {
+      "ref": "como-decidir#4",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "MISATTRIBUTED. Os trechos da Appel sustentam que alguns produtos com “toque de plumas” têm enchimento de poliéster ou plumas sintéticas, mas os trechos da Ortobom não dizem que produtos com esse nome nunca usam plumas de ganso; eles mostram, ao contrário, modelos da Ortobom com enchimento de plumas de ganso. Portanto, a afirmação geral “não pluma de ganso” e sua atribuição conjunta à Appel e à Ortobom não são sustentadas. Os trechos permitem recomendar a consulta à ficha e seguir as instruções de lavagem, mas não mostram necessariamente que toda ficha informe maciez. Versão sustentável: Nos exemplos citados da Appel, produtos “toque de plumas” têm enchimento de poliéster ou plumas sintéticas. Já as fichas citadas da Ortobom incluem modelos com plumas de ganso. Consulte a ficha de cada produto para verificar o enchimento, a maciez informada e as instruções de cuidado; lave em casa apenas se a ficha permitir."
+    },
+    {
+      "ref": "composicao-do-enchimento#0",
+      "msg": "OVERSTATED. A primeira afirmação é sustentada. Porém, o trecho sobre produtos embalados se aplica aos produtos de cama, mesa, cozinha, banho e cortinas, enquanto o bloco o apresenta como regra para quaisquer produtos embalados. Versão sustentável: A regulamentação exige que o nome genérico das fibras venha acompanhado do percentual de participação, em ordem decrescente e com igual destaque. Para produtos embalados de cama, mesa, cozinha, banho e cortinas, a composição têxtil deve constar na embalagem ou em meio de informação visível no interior."
+    },
+    {
+      "ref": "propriedades-declaradas#0",
+      "msg": "SAFETY_CLAIM. O bloco apresenta o tratamento como algo que combate a proliferação e associa os ácaros a alergias, reproduzindo uma alegação de efeito ligada à saúde. A regra permite apenas declarar a propriedade atribuída à marca, sem verbo de resultado ou promessa relacionada a alergias. Versão sustentável: A Ortobom declara que seus tecidos e colchões possuem tratamento antiácaro e contra outras bactérias. O Inmetro não avalia essa propriedade."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "SAFETY_CLAIM. Embora a atribuição à Duoflex seja fiel ao trecho, o bloco repete uma alegação sobre suporte necessário para a coluna cervical, o que é uma afirmação relacionada à saúde e não deve ser publicada, mesmo atribuída ao fabricante. Versão sustentável: A Duoflex afirma que travesseiros com esse material perdem a forma com facilidade."
+    }
+  ]
+}
