@@ -1,0 +1,27 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "materiais-enchimento#0.r0",
+      "problem": "O título promete informar o material de enchimento de cada camada, mas os blocos informam apenas o material do modelo ou das camadas de forma geral, sem identificar o material de cada camada.",
+      "fix": "Mudar o título para “Materiais de enchimento informados para cada modelo”."
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "lavagem-conservacao#0.r0",
+      "problem": "O título promete cuidados de lavagem e conservação de cada camada, mas o bloco informa apenas a capa e o material das camadas internas, sem instruções de lavagem para cada camada.",
+      "fix": "Mudar o título para “Cuidados de lavagem e conservação informados pelos fabricantes”."
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "conforto-termico-ruido#0",
+      "problem": "O título promete informações sobre retenção de calor, cheiro e cuidados de segurança, mas os blocos não trazem informação sobre cheiro.",
+      "fix": "Mudar o título para “Retenção de calor e cuidados de segurança”."
+    }
+  ],
+  "usage": {
+    "input_tokens": 32952,
+    "output_tokens": 5032,
+    "calls": 2
+  }
+}

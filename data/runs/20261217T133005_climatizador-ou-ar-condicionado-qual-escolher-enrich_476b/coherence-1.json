@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "A página promete comparar climatizador e ar-condicionado, mas a parte de consumo e etiqueta trata apenas do ar-condicionado e não mostra como o consumo dos dois aparelhos se compara.",
+      "fix": "Ajustar a promessa para algo como “Climatizador ou ar-condicionado: como decidir entre refrescar ou refrigerar”, destacando que a página orienta pela necessidade de uso, pela capacidade do ar-condicionado e pelos requisitos de instalação e manutenção."
+    }
+  ],
+  "usage": {
+    "input_tokens": 13263,
+    "output_tokens": 3529,
+    "calls": 3
+  }
+}

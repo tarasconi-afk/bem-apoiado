@@ -1,0 +1,126 @@
+{
+  "findings": [
+    {
+      "ref": "capacidade-e-area#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-energia-etiqueta#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-energia-etiqueta#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "instalacao-voltagem#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "instalacao-voltagem#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao-limpeza#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao-limpeza#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao-limpeza#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-e-area#1",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "O bloco afirma que o manual do modelo permite verificar a capacidade de cobertura em m², mas não há trecho citado que sustente esse fato sobre a fonte.",
+      "fix": "Consulte o manual do modelo escolhido."
+    },
+    {
+      "ref": "capacidade-e-area#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-energia-etiqueta#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-energia-etiqueta#3",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "O bloco afirma que o manual do fabricante contém informações sobre o consumo de energia, mas não há trecho citado que sustente esse fato.",
+      "fix": "Consulte o manual do fabricante para obter informações adicionais, sem afirmar que ele contém dados sobre o consumo de energia."
+    },
+    {
+      "ref": "instalacao-voltagem#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho da Midea sustenta que o modelo Split Inverter de 12.000 BTU tem voltagem de 220 V. Já o trecho da Philco apenas informa “TENSÃO V 220” e não menciona aparelhos de 9.000 ou 12.000 BTUs, nem permite atribuir essa tensão especificamente a esses modelos.",
+      "fix": "Segundo a Midea, o modelo Split Inverter de 12.000 BTU tem voltagem de 220 V. O trecho citado da Philco informa tensão de 220 V, sem especificar os aparelhos ou capacidades correspondentes."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "capacidade-e-area#1",
+      "msg": "FACT_IN_FRAMING. O bloco afirma que o manual do modelo permite verificar a capacidade de cobertura em m², mas não há trecho citado que sustente esse fato sobre a fonte. Versão sustentável: Consulte o manual do modelo escolhido."
+    },
+    {
+      "ref": "consumo-energia-etiqueta#3",
+      "msg": "FACT_IN_FRAMING. O bloco afirma que o manual do fabricante contém informações sobre o consumo de energia, mas não há trecho citado que sustente esse fato. Versão sustentável: Consulte o manual do fabricante para obter informações adicionais, sem afirmar que ele contém dados sobre o consumo de energia."
+    },
+    {
+      "ref": "instalacao-voltagem#1",
+      "msg": "OVERSTATED. O trecho da Midea sustenta que o modelo Split Inverter de 12.000 BTU tem voltagem de 220 V. Já o trecho da Philco apenas informa “TENSÃO V 220” e não menciona aparelhos de 9.000 ou 12.000 BTUs, nem permite atribuir essa tensão especificamente a esses modelos. Versão sustentável: Segundo a Midea, o modelo Split Inverter de 12.000 BTU tem voltagem de 220 V. O trecho citado da Philco informa tensão de 220 V, sem especificar os aparelhos ou capacidades correspondentes."
+    }
+  ]
+}
