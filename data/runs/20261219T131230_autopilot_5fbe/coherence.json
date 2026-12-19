@@ -1,0 +1,27 @@
+{
+  "findings": [
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "A resposta curta não diz se o cobertor de vison é bom; ela apenas lista gramaturas, composição e informações obrigatórias da etiqueta.",
+      "fix": "Reescrever o título e a resposta curta para prometer apenas o que a página entrega, como gramatura, composição e cuidados a verificar em cobertores de vison."
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "o-que-e-cobertor-vison#0",
+      "problem": "A seção promete explicar o que é um cobertor de vison, mas os blocos apenas citam a composição de um cobertor específico e definem o tecido plush, sem explicar o que caracteriza o vison.",
+      "fix": "Mudar o título para algo como “Composição e toque encontrados nos trechos”, sem prometer uma definição de cobertor de vison."
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "medidas-tamanhos#0",
+      "problem": "A seção promete medidas e pesos por tamanho, mas os blocos não apresentam pesos por tamanho; eles apenas explicam onde consultar dimensões e listam algumas medidas.",
+      "fix": "Mudar o título para algo como “Medidas declaradas e onde consultá-las”, retirando a promessa de pesos."
+    }
+  ],
+  "usage": {
+    "input_tokens": 26678,
+    "output_tokens": 5091,
+    "calls": 3
+  }
+}
