@@ -1,0 +1,61 @@
+{
+  "slug": "como-escolher-travesseiro",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 155909,
+    "output_tokens": 20523,
+    "calls": 11
+  },
+  "credits": 40.58713127999995,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O leitor pode entender que, para quem dorme de lado, comparar alturas e escolher macio ou firme evita forçar o pescoço ou ficar sem apoio, mas os trechos citados não sustentam essa relação nem essa orientação para a posição lateral (como-decidir#1); Reescrever",
+      "O título promete dimensões padrão dos travesseiros, mas a seção informa justamente que não há padronização de tamanhos (altura-e-dimensoes#0); Mudar o título da seção para “Altura e dimensões dos travesseiros”, retirando a promessa de medidas padrão"
+    ],
+    "filler_refs": [
+      "o-que-deve-ter-na-etiqueta#0"
+    ],
+    "decision_criteria": [
+      "Compare a altura declarada em centímetros com sua posição de dormir e preferência; para quem dorme de lado, evite modelos muito altos ou muito baixos.",
+      "Use a classificação de firmeza: modelos macios afundam mais, enquanto os firmes oferecem mais sustentação.",
+      "Compare o material do enchimento, pois ele altera a sensação, a durabilidade e a facilidade de limpeza.",
+      "Escolha látex natural ou espuma com gel quando a ventilação ou a dissipação de calor forem prioridades declaradas pelo fabricante.",
+      "Confira as dimensões do travesseiro e compre uma fronha compatível.",
+      "Verifique se o modelo é lavável e se as instruções de conservação são compatíveis com o cuidado que você pretende ter.",
+      "Confira na ficha ou etiqueta a composição, as dimensões, o país de origem, o fabricante e as instruções de conservação.",
+      "Não trate declarações como antiácaro, antialérgico ou hipoalergênico como certificações de qualidade do Inmetro."
+    ],
+    "missing": [
+      "Para o leitor leigo: O leitor pode entender que, para quem dorme de lado, comparar alturas e escolher macio ou firme evita forçar o pescoço ou ficar sem apoio, mas os trechos citados não sustentam essa relação nem essa orientação para a posição lateral (como-decidir#1); Reescrever",
+      "Para o leitor leigo: O título promete dimensões padrão dos travesseiros, mas a seção informa justamente que não há padronização de tamanhos (altura-e-dimensoes#0); Mudar o título da seção para “Altura e dimensões dos travesseiros”, retirando a promessa de medidas padrão",
+      "Uma tabela de fabricantes relacionando modelo, altura em centímetros, dimensões, firmeza e material do enchimento.",
+      "Orientações de altura por posição de dormir para modelos de pelo menos dois fabricantes, especialmente para quem dorme de costas ou de bruços.",
+      "Valores concretos de altura e firmeza que permitam ao leitor escolher entre opções, em vez de apenas comparar os atributos.",
+      "Informação primária sobre a vida útil esperada dos travesseiros, além do prazo de garantia e suas condições para mais modelos."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde de forma rápida que o comprador deve comparar altura, material, firmeza, dimensões, fronha compatível e lavagem, e transforma esses pontos em um caminho prático de compra. Ela não traz uma tabela de alturas por posição nem cruza modelos de dois fabricantes, mas oferece critérios concretos e não se limita a dizer que a escolha depende da preferência.",
+    "filler_ratio": 0.03571428571428571,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "produto_como_solucao",
+        "ref": "como-decidir#1",
+        "problem": "O leitor pode entender que, para quem dorme de lado, comparar alturas e escolher macio ou firme evita forçar o pescoço ou ficar sem apoio, mas os trechos citados não sustentam essa relação nem essa orientação para a posição lateral.",
+        "fix": "Reescrever para dizer apenas que a altura deve ser comparada entre os modelos e que, segundo a Duoflex, espumas macias tendem a afundar mais a cabeça e firmes tendem a sustentar mais; ou tirar a orientação específica para quem dorme de lado."
+      },
+      {
+        "check": "secao_nao_entrega",
+        "ref": "altura-e-dimensoes#0",
+        "problem": "O título promete dimensões padrão dos travesseiros, mas a seção informa justamente que não há padronização de tamanhos.",
+        "fix": "Mudar o título da seção para “Altura e dimensões dos travesseiros”, retirando a promessa de medidas padrão."
+      }
+    ]
+  }
+}
