@@ -468,5 +468,45 @@
     "at": "2026-12-18T07:04:39.069Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "sleephouse.com.br",
+    "confidence": 0.85,
+    "reason": "Site de e-commerce que revende produtos de múltiplas marcas (como Sleep Complements), não é fabricante. Página inicial inacessível (HTTP 403) e URLs indicam plataforma de marketplace/loja, não fonte primária.",
+    "at": "2026-12-19T07:08:40.857Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "bemapoiado.com",
+    "confidence": 0.95,
+    "reason": "Site de guia de compras que agrega informações sobre produtos, não é fabricante, regulador, órgão normalizador nem laboratório de testes independente com método publicado.",
+    "at": "2026-12-19T07:08:40.857Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "magaluempresas.com.br",
+    "confidence": 0.95,
+    "reason": "Marketplace/loja de revenda que comercializa múltiplas marcas, não é fabricante dos produtos.",
+    "at": "2026-12-19T07:08:40.857Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "salutemhospitalares.com.br",
+    "confidence": 0.9,
+    "reason": "Site de e-commerce que revende produtos de múltiplas marcas (como Zedamed), não fabricante; funciona como loja/marketplace, não como fonte primária.",
+    "at": "2026-12-19T07:08:40.857Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "tavily.com",
+    "confidence": 0.95,
+    "reason": "Tavily é um mecanismo de busca e API para agentes de IA, não um fabricante, regulador, órgão normalizador ou laboratório independente de testes de produtos de sono, cama, banho ou home office.",
+    "at": "2026-12-19T07:08:40.857Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
