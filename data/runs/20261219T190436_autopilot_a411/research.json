@@ -1,0 +1,122 @@
+{
+  "run_id": "20261219T190436_autopilot_a411",
+  "topic": "colchao-castor-vitagel-max-anatomic-e-bom",
+  "accepted": [
+    {
+      "claim_id": "clm_4f0f701d69a8",
+      "question_id": "q_peso_densidade_tamanho",
+      "source_id": "src_ca3e2e103269",
+      "new": true
+    },
+    {
+      "claim_id": "clm_2ac0339e7453",
+      "question_id": "q_revestimento_avisos",
+      "source_id": "src_ca3e2e103269",
+      "new": true
+    },
+    {
+      "claim_id": "clm_95be5e49ad7d",
+      "question_id": "q_revestimento_avisos",
+      "source_id": "src_ca3e2e103269",
+      "new": true
+    },
+    {
+      "claim_id": "clm_1dedf2236126",
+      "question_id": "q_propriedade_declarada",
+      "source_id": "src_ca3e2e103269",
+      "new": true
+    },
+    {
+      "claim_id": "clm_8269657b963d",
+      "question_id": "q_certificacao_inmetro",
+      "source_id": "src_ca3e2e103269",
+      "new": true
+    },
+    {
+      "claim_id": "clm_60333fbeb1c7",
+      "question_id": "q_peso_densidade_tamanho",
+      "source_id": "src_8404be7f7511",
+      "new": true
+    },
+    {
+      "claim_id": "clm_e5fddf029580",
+      "question_id": "q_revestimento_avisos",
+      "source_id": "src_8404be7f7511",
+      "new": true
+    },
+    {
+      "claim_id": "clm_9f17e46ba3c8",
+      "question_id": "q_revestimento_avisos",
+      "source_id": "src_8404be7f7511",
+      "new": true
+    },
+    {
+      "claim_id": "clm_79ed07fec0df",
+      "question_id": "q_certificacao_inmetro",
+      "source_id": "src_8404be7f7511",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_ca3e2e103269",
+      "question_id": "q_peso_densidade_tamanho",
+      "reason": "SCHEMA: Too small: expected string to have >=12 characters",
+      "quote": "Até 150Kg"
+    },
+    {
+      "source_id": "src_ca3e2e103269",
+      "question_id": "q_firmeza_declarada",
+      "reason": "SCHEMA: Too small: expected string to have >=12 characters",
+      "quote": "Macio"
+    },
+    {
+      "source_id": "src_8404be7f7511",
+      "question_id": "q_peso_densidade_tamanho",
+      "reason": "SCHEMA: Too small: expected string to have >=12 characters",
+      "quote": "Até 150Kg"
+    },
+    {
+      "source_id": "src_8404be7f7511",
+      "question_id": "q_firmeza_declarada",
+      "reason": "SCHEMA: Too small: expected string to have >=12 characters",
+      "quote": "Macio"
+    }
+  ],
+  "coverage": {
+    "q_peso_densidade_tamanho": 2,
+    "q_firmeza_declarada": 0,
+    "q_revestimento_avisos": 4,
+    "q_propriedade_declarada": 1,
+    "q_certificacao_inmetro": 2,
+    "q_cuidado_conservacao": 0,
+    "q_restricao_leitor": 0
+  },
+  "unanswered": [
+    "q_firmeza_declarada",
+    "q_cuidado_conservacao",
+    "q_restricao_leitor"
+  ],
+  "usage": {
+    "input_tokens": 4672,
+    "output_tokens": 1780,
+    "calls": 2
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_ca3e2e103269",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    },
+    {
+      "source_id": "src_8404be7f7511",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    }
+  ],
+  "credits": 8.005185600000003
+}
