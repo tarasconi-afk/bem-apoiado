@@ -1,0 +1,69 @@
+{
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para priorizar a dissipação do calor, procurar na ficha gel integrado, gel regulador de temperatura ou tecnologia de controle térmico.",
+      "Para buscar ventilação interna, considerar travesseiro de látex cuja ficha declare circulação de ar ou dissipação do calor.",
+      "Para ter sensação mais fresca ao toque, conferir a capa e procurar bambu, algodão percal ou tecido descrito como não retentor de calor.",
+      "Comparar também a firmeza declarada: há opções firmes com gel ou capa fresca e opções de conforto médio com capa de percal.",
+      "Se pretende lavar o travesseiro em casa, conferir na etiqueta se a lavagem é permitida e observar as instruções de secagem."
+    ],
+    "missing": [
+      "Uma declaração de fabricante relacionando a fibra siliconizada à ventilação, frescor ou menor retenção de calor.",
+      "Uma orientação de fabricante sobre como escolher entre gel, látex e capa fresca quando as prioridades forem diferentes.",
+      "Informação primária sobre altura ou posição de dormir combinada com a escolha de um travesseiro para o calor."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: responde diretamente que o comprador deve conferir o enchimento e a capa, oferecendo critérios concretos para buscar gel ou tecnologia de controle térmico, látex ventilado e tecidos descritos como frescos. Também ajuda na compra ao informar firmeza e cuidados de lavagem, embora não apresente um critério térmico para a fibra siliconizada nem combine a escolha com altura ou posição de dormir.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [
+      "A resposta curta prioriza lavagem, secagem e embalagem a vácuo, mas não diz qual característica ou material escolher para dormir com menos calor.",
+      "A página reúne declarações de fabricantes, porém não transforma claramente essas informações em uma regra comparativa para escolher entre viscoelástica com gel, látex, fibra siliconizada e capas ventiladas.",
+      "Termos como espuma viscoelástica, D40 e partículas de gel DOW aparecem sem explicação, embora isso não impeça totalmente a comparação."
+    ],
+    "filler_refs": [
+      "como-decidir#1",
+      "como-decidir#2"
+    ],
+    "decision_criteria": [
+      "Prefira um travesseiro cuja ficha declare explicitamente gel integrado, tecnologia de controle de temperatura, dissipação de calor ou sensação fresca, em vez de concluir apenas pelo nome do material.",
+      "Na espuma viscoelástica, confira se há gel ou outra tecnologia de resfriamento declarada pelo fabricante; a página cita modelos com gel regulador de temperatura e capas com toque fresco.",
+      "No látex, procure declarações de ventilação interna, circulação de ar ou estrutura que ajude a dissipar o calor.",
+      "Em capas, procure termos como fibras de bambu, tecido respirável, não absorve calor, regula a umidade ou toque fresco.",
+      "Não associe automaticamente fibra siliconizada a frescor: a ficha citada declara maciez e propriedade antialérgica, mas não ventilação ou resfriamento.",
+      "Compare também a firmeza declarada quando houver essa informação: há modelos firmes com gel ou capa fresca e modelos médios ou firmes com tecidos associados à frescura.",
+      "Antes da compra, confira na etiqueta se o modelo pode ser lavado e como deve ser seco, pois as instruções variam de lavagem a 30 °C ou 40 °C até proibição de lavagem.",
+      "Se o produto vier embalado a vácuo, verifique o prazo informado pelo fabricante para retirá-lo da caixa; no caso citado, não deve permanecer embalado por mais de três meses."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Para o leitor leigo: A resposta curta prioriza lavagem, secagem e embalagem a vácuo, mas não diz qual característica ou material escolher para dormir com menos calor.",
+      "Para o leitor leigo: A página reúne declarações de fabricantes, porém não transforma claramente essas informações em uma regra comparativa para escolher entre viscoelástica com gel, látex, fibra siliconizada e capas ventiladas.",
+      "Para o leitor leigo: Termos como espuma viscoelástica, D40 e partículas de gel DOW aparecem sem explicação, embora isso não impeça totalmente a comparação.",
+      "Uma regra curta e explícita indicando que, para o calor, o comprador deve priorizar a declaração de ventilação, dissipação de calor ou tecnologia cooling na ficha, independentemente de escolher espuma, látex ou fibra.",
+      "Uma comparação primária entre os materiais que indique qual característica de ventilação o fabricante declara para cada um, especialmente para a fibra siliconizada.",
+      "Informações do fabricante sobre altura, firmeza e posição de dormir junto da ventilação, para evitar que o leitor escolha apenas pelo frescor e compre um travesseiro inadequado ao seu corpo.",
+      "Explicação simples dos termos técnicos usados nas fichas, como espuma viscoelástica, D40 e gel de controle de temperatura."
+    ],
+    "publishable": false,
+    "summary": "A página tem pesquisa concreta e permite conferir declarações de gel, ventilação, capa, firmeza e cuidados, mas não responde rapidamente à dúvida principal. A resposta curta fala sobretudo de lavagem e embalagem a vácuo, e o restante apenas reúne especificações de vários modelos sem formular uma regra clara de escolha para o calor. Deve ser revisada antes da publicação, com uma resposta curta que recomende priorizar declarações explícitas de ventilação, dissipação de calor ou cooling e com uma comparação mais direta entre os materiais.",
+    "filler_ratio": 0.1,
+    "model_opinion": false
+  },
+  "score_before": 4,
+  "score_after": 2.5
+}
