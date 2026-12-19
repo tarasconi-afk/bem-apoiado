@@ -1,0 +1,181 @@
+{
+  "run_id": "20261219T131230_autopilot_5fbe-dirigida",
+  "topic": "cobertor-de-vison-e-bom",
+  "accepted": [
+    {
+      "claim_id": "clm_1c1bf4c8c341",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_f9c7c86ecaca",
+      "new": true
+    },
+    {
+      "claim_id": "clm_2c8aa746466b",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_f9c7c86ecaca",
+      "new": true
+    },
+    {
+      "claim_id": "clm_22630c2b77b8",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_f9c7c86ecaca",
+      "new": true
+    },
+    {
+      "claim_id": "clm_181fb9374612",
+      "question_id": "q_medidas_tamanho",
+      "source_id": "src_f9c7c86ecaca",
+      "new": true
+    },
+    {
+      "claim_id": "clm_bc61f19a556c",
+      "question_id": "q_medidas_tamanho",
+      "source_id": "src_f9c7c86ecaca",
+      "new": true
+    },
+    {
+      "claim_id": "clm_6a92cbd8fb3d",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_f9c7c86ecaca",
+      "new": true
+    },
+    {
+      "claim_id": "clm_3dc74834bba9",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_f9c7c86ecaca",
+      "new": true
+    },
+    {
+      "claim_id": "clm_d0772c082086",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_f9c7c86ecaca",
+      "new": true
+    },
+    {
+      "claim_id": "clm_4b57c04e6b41",
+      "question_id": "q_cuidado_lavagem",
+      "source_id": "src_f9c7c86ecaca",
+      "new": true
+    },
+    {
+      "claim_id": "clm_7c73ec347a20",
+      "question_id": "q_medidas_tamanho",
+      "source_id": "src_f9c7c86ecaca",
+      "new": true
+    },
+    {
+      "claim_id": "clm_be5b54cddb34",
+      "question_id": "q_medidas_tamanho",
+      "source_id": "src_7cf3619d4647",
+      "new": true
+    },
+    {
+      "claim_id": "clm_9d338e60ee23",
+      "question_id": "q_gramatura_clima",
+      "source_id": "src_7cf3619d4647",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ab036c31b39d",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_7cf3619d4647",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ede0c4a4c86e",
+      "question_id": "q_uso_calor_peso",
+      "source_id": "src_7cf3619d4647",
+      "new": true
+    },
+    {
+      "claim_id": "clm_571ecdb5d407",
+      "question_id": "q_medidas_tamanho",
+      "source_id": "src_6fe3479531ee",
+      "new": true
+    },
+    {
+      "claim_id": "clm_89a47a67cb73",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_6fe3479531ee",
+      "new": true
+    },
+    {
+      "claim_id": "clm_293187569112",
+      "question_id": "q_gramatura_clima",
+      "source_id": "src_6fe3479531ee",
+      "new": true
+    },
+    {
+      "claim_id": "clm_d3ebd46b69d5",
+      "question_id": "q_uso_calor_peso",
+      "source_id": "src_6fe3479531ee",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_gramatura_clima": 2,
+    "q_composicao_fibra": 7,
+    "q_cuidado_lavagem": 2,
+    "q_propriedade_declarada": 0,
+    "q_uso_calor_peso": 2,
+    "q_medidas_tamanho": 5
+  },
+  "unanswered": [
+    "q_propriedade_declarada"
+  ],
+  "usage": {
+    "input_tokens": 15327,
+    "output_tokens": 2494,
+    "calls": 4
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_0721b36a5a07",
+    "src_2805696db805"
+  ],
+  "triage": [
+    {
+      "source_id": "src_f9c7c86ecaca",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.73
+    },
+    {
+      "source_id": "src_f9c7c86ecaca",
+      "chunk": 1,
+      "keep": true,
+      "p_useful": 0.76
+    },
+    {
+      "source_id": "src_f9c7c86ecaca",
+      "chunk": 2,
+      "keep": false,
+      "p_useful": 0.14
+    },
+    {
+      "source_id": "src_7cf3619d4647",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.65
+    },
+    {
+      "source_id": "src_0721b36a5a07",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.28
+    },
+    {
+      "source_id": "src_2805696db805",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.49
+    },
+    {
+      "source_id": "src_6fe3479531ee",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.86
+    }
+  ],
+  "credits": 14.927341440000001
+}
