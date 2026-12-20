@@ -57,6 +57,12 @@ import FaixaBlackFriday from '../components/FaixaBlackFriday.astro';
             {g.id && g.total <= g.pages.length && <a href={href(`/categoria/${g.id}/`)}>Página da categoria <span aria-hidden="true">→</span></a>}
           </div>
           <GuideCards pages={g.pages} />
+          {g.all.length > g.pages.length && (
+            <div class="more">
+              <h3>Mais guias de {g.label.toLowerCase()}</h3>
+              <ul>{g.all.slice(g.pages.length).map((p) => <li><a href={href(`/${p.slug}/`)}>{p.title}</a></li>)}</ul>
+            </div>
+          )}
         </div>
       ))}
     </div>
@@ -82,6 +88,12 @@ import FaixaBlackFriday from '../components/FaixaBlackFriday.astro';
   .n { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 10px; background: var(--amber-soft); color: var(--warn); font-weight: 700; }
 
   .group { margin-top: 2.5rem; }
+  /* 20/12: todos os guias a 1 clique da home. O Google quase não visita as páginas de categoria (roupa-de-cama: 27/10)
+     e 24 guias fora da home estavam fora do índice; no FC, cuja home liga tudo, as páginas entram em ~1 semana. */
+  .more { margin-top: 1.2rem; }
+  .more h3 { font-size: 1rem; margin: 0 0 0.5rem; color: var(--muted); }
+  .more ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.35rem 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+  .more a { font-size: 0.98rem; }
   .group-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
   .group-head h2 { margin: 0; }
   .group-head a { font-weight: 600; text-decoration: none; }
