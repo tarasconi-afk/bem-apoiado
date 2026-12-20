@@ -1,0 +1,82 @@
+{
+  "status": "EDITOR_ADJUST",
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O título promete uma propriedade antialérgica, mas os blocos só sustentam declarações de ação antiácaro, antifungo, antibacteriana e antimicrobiana (propriedades-declaradas#0); Mudar o título para “Propriedades antiácaro, antifúngica e antibacteriana”"
+    ],
+    "filler_refs": [
+      "ventilacao-temperatura#1"
+    ],
+    "decision_criteria": [
+      "Se você dorme de lado ou de costas e procura maciez com firmeza, o Natural Látex Alto de 16 cm é o modelo indicado pela Duoflex.",
+      "Para quem transpira à noite ou dorme em ambiente quente, conferir se o modelo tem células abertas, furos e canais internos de ventilação.",
+      "Para escolher pelo tamanho, conferir 16 cm de altura no Natural Látex Alto ou 12,5 cm no Natural Látex Cervical.",
+      "Se a composição for decisiva, conferir na ficha se aparece látex natural ou 100% látex, e não 100% poliuretano.",
+      "Quem procura propriedades contra ácaros, fungos e bactérias pode conferir se essas declarações aparecem na ficha do produto.",
+      "Para o Natural Látex Cervical, conferir a capa com zíper; para o King Alto, conferir a informação de que é lavável.",
+      "Observar manchas e odores e considerar a orientação da Duoflex de trocar o travesseiro a cada dois anos, conforme o uso e os cuidados."
+    ],
+    "missing": [
+      "Uma declaração direta sobre a firmeza do produto, com classificação como macio, médio ou firme, na ficha técnica do fabricante.",
+      "Uma tabela completa da linha Natural Látex, com todos os modelos, alturas, dimensões e indicações de posição para dormir.",
+      "Orientações específicas do fabricante sobre lavagem, secagem, exposição ao sol e uso de capa para cada modelo.",
+      "Informações primárias sobre cheiro inicial, retenção de calor, ruído e cuidados de segurança.",
+      "Uma conclusão mais explícita sobre para quem o produto é bom e quais são suas limitações, especialmente para quem dorme de bruços ou prefere outra firmeza."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde à dúvida com critérios concretos de posição, altura, ventilação, composição e propriedades declaradas, além de orientar o que conferir na ficha do produto. A resposta curta é rápida e útil, embora faltem a firmeza declarada, cuidados completos de conservação e uma conclusão mais explícita sobre limitações e perfil de comprador.",
+    "filler_ratio": 0.06666666666666667,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "secao_nao_entrega",
+        "ref": "propriedades-declaradas#0",
+        "problem": "O título promete uma propriedade antialérgica, mas os blocos só sustentam declarações de ação antiácaro, antifungo, antibacteriana e antimicrobiana.",
+        "fix": "Mudar o título para “Propriedades antiácaro, antifúngica e antibacteriana”."
+      }
+    ]
+  },
+  "review_before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A resposta usa o termo técnico “biocidas” sem explicar o que significa.",
+      "A página não informa a firmeza declarada nem ajuda o leitor a relacionar altura e posição de dormir além da indicação do modelo Alto."
+    ],
+    "filler_refs": [
+      "propriedades-declaradas#1",
+      "ventilacao-temperatura#1"
+    ],
+    "decision_criteria": [
+      "Se você dorme de lado ou de costas e procura maciez com firmeza, o Natural Látex Alto de 16 cm é o modelo indicado pela Duoflex.",
+      "Se você transpira à noite ou dorme em ambiente quente, confira se o travesseiro tem células abertas, furos e canais internos de ventilação.",
+      "Se você usa fronha de 50 × 70 cm, confira na ficha se o modelo tem 16 cm de altura, como o Natural Látex Alto.",
+      "Se você procura outro formato, confira as dimensões do Natural Látex Cervical: 12,5 cm × 9 cm × 11 cm.",
+      "Confira na composição se o produto informa látex natural e a indicação de “100% látex”, em vez de “100% poliuretano”.",
+      "Verifique se o modelo escolhido é lavável ou tem capa com zíper, conforme a ficha específica do produto.",
+      "Considere substituir o travesseiro após cerca de 2 anos, observando antes sinais como manchas ou odor."
+    ],
+    "missing": [
+      "Para o leitor leigo: A resposta usa o termo técnico “biocidas” sem explicar o que significa.",
+      "Para o leitor leigo: A página não informa a firmeza declarada nem ajuda o leitor a relacionar altura e posição de dormir além da indicação do modelo Alto.",
+      "A firmeza declarada pelo fabricante para cada modelo, com explicação em linguagem simples.",
+      "Uma tabela completa com todos os perfis disponíveis na linha Natural Látex e a altura de cada um.",
+      "Orientação do fabricante relacionando cada altura à posição de dormir e ao biotipo do usuário.",
+      "Instruções completas de conservação, incluindo lavagem, secagem, exposição ao sol e uso de capa.",
+      "Informações primárias sobre cheiro, ruído e eventuais cuidados de segurança do látex.",
+      "Uma conclusão mais explícita sobre para quem o travesseiro é bom e em quais situações outro modelo pode ser melhor."
+    ],
+    "publishable": false,
+    "summary": "A página traz critérios concretos de compra, como altura, posição de dormir, ventilação, composição e diferenças entre os modelos, mas responde apenas parcialmente à dúvida “é bom”. Faltam a firmeza, a relação entre altura e perfil do usuário e cuidados completos; além disso, a resposta usa “biocidas” sem explicar o termo. A repetição sobre propriedades antimicrobianas e ventilação deve ser reduzida, e a página precisa de uma conclusão mais clara e equilibrada antes da publicação.",
+    "filler_ratio": 0.13333333333333333,
+    "model_opinion": false
+  }
+}
