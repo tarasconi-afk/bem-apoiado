@@ -1,0 +1,87 @@
+{
+  "status": "EDITOR_ADJUST",
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A seção “O que conferir na ficha antes de comprar” anuncia orientação sobre as medidas, mas o bloco apenas diz que elas devem ser conferidas, sem informar o que observar ou quais medidas aparecem (o-que-conferir-antes-de-comprar#0); Mudar o título da seção par",
+      "O título promete comparar base conjugada e bipartida, mas a página trata de base bipartida e base inteira sem explicar o que é ou como se diferencia a conjugada (verdict); Reescrever o título para prometer a comparação que a página entrega, como “Base box bipa"
+    ],
+    "filler_refs": [
+      "o-que-conferir-antes-de-comprar#0"
+    ],
+    "decision_criteria": [
+      "Para colchões Queen, King e Superking com largura entre 158 cm e 193 cm, considere uma base bipartida, conforme a orientação da Ortobom.",
+      "Para colchão casal ou menor, considere uma base inteira com um módulo.",
+      "Se há dificuldade para transportar ou instalar a base no quarto, prefira a bipartida, que a Probel informa facilitar o transporte e a instalação.",
+      "Na base bipartida, confira no manual como os módulos são unidos; no modelo citado, a união é feita com chapa e parafusos.",
+      "Na base inteira, procure na ficha a indicação “Base Inteiriça (Um Volume)”.",
+      "Confira as medidas declaradas da base, como 158 × 198 × 26 cm para Queen bipartida e 193 × 203 × 26 cm para King bipartida, antes da compra.",
+      "Considere o peso elevado da base ao planejar o transporte e a instalação.",
+      "Para uma base King da Probel, confira o limite declarado de 150 kg por pessoa, desde que haja colchão sobre a base."
+    ],
+    "missing": [
+      "Medidas declaradas da base inteira e da base bipartida para todos os tamanhos citados, incluindo casal, Queen, King e Superking.",
+      "Orientação específica do fabricante sobre conferir a passagem da base por portas, escadas, corredores e elevadores.",
+      "Capacidade de peso declarada para os demais tamanhos e indicação clara do limite total ou por pessoa em cada modelo.",
+      "Explicação mais direta da diferença entre base conjugada, inteira e bipartida, incluindo se “conjugada” significa uma única peça ou apenas um volume.",
+      "Informação sobre como a base bipartida é embalada e quais dimensões cada módulo tem para planejar o transporte."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde de forma direta que a base bipartida é mais indicada para colchões maiores e facilita transporte e instalação, enquanto a inteira atende colchões casal ou menores. Também oferece medidas, limite de peso e itens para conferir na ficha. Faltam, porém, as medidas completas de todos os tamanhos e uma orientação explícita sobre portas, escadas, corredores e elevadores.",
+    "filler_ratio": 0.06666666666666667,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "secao_nao_entrega",
+        "ref": "o-que-conferir-antes-de-comprar#0",
+        "problem": "A seção “O que conferir na ficha antes de comprar” anuncia orientação sobre as medidas, mas o bloco apenas diz que elas devem ser conferidas, sem informar o que observar ou quais medidas aparecem.",
+        "fix": "Mudar o título da seção para algo como “O que conferir no manual antes de comprar”, que corresponde ao bloco sobre a união dos módulos, ou tirar da promessa a parte sobre medidas."
+      },
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título promete comparar base conjugada e bipartida, mas a página trata de base bipartida e base inteira sem explicar o que é ou como se diferencia a conjugada.",
+        "fix": "Reescrever o título para prometer a comparação que a página entrega, como “Base box bipartida ou inteira: qual escolher”, ou tirar a promessa de comparação com a base conjugada."
+      }
+    ]
+  },
+  "review_before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "o-que-conferir-antes-de-comprar#0",
+      "o-que-conferir-antes-de-comprar#1",
+      "como-decidir#0.r1",
+      "como-decidir#4"
+    ],
+    "decision_criteria": [
+      "Para colchões Queen, King e Superking com largura entre 158 cm e 193 cm, considerar uma base bipartida nas linhas Bellona, Orion e Orthotel Boutique da Ortobom.",
+      "Para cama casal ou menor, considerar uma base de um módulo.",
+      "Se o transporte e a instalação forem difíceis, preferir uma base bipartida, que tem dois volumes e facilita levar o produto até o quarto.",
+      "Na base bipartida, conferir no manual como os módulos são unidos; no modelo citado da Ortobom, a união é feita com chapa e parafusos.",
+      "Para uma base inteira, conferir na ficha do produto se aparece a indicação “Base Inteiriça (Um Volume)”.",
+      "Conferir as medidas declaradas da base no anúncio ou na ficha: a base bipartida Queen citada mede 158 × 198 × 26 cm e a King mede 193 × 203 × 26 cm.",
+      "Verificar o peso suportado por pessoa; a Probel declara 150 kg por pessoa para a base box king quando há colchão sobre a base.",
+      "Considerar que a base é pesada e conferir se seus componentes passam pelo caminho até o quarto."
+    ],
+    "missing": [
+      "Medidas da base inteira e medidas da base bipartida para os tamanhos casal, queen, king e superking, quando disponíveis.",
+      "Orientação explícita para medir portas, corredores, escadas e elevadores antes da compra.",
+      "Capacidade de peso declarada para os demais tamanhos e indicação clara se o limite é por pessoa ou total.",
+      "Explicação direta de que “conjugada”, “inteiriça” ou “um volume” significa uma peça única, enquanto “bipartida” significa dois módulos.",
+      "Informação sobre como a base bipartida é fixada em cada fabricante ou modelo, não apenas no manual da Ortobom."
+    ],
+    "publishable": false,
+    "summary": "Publicável. A página responde diretamente que a base bipartida é mais indicada para colchões maiores e para quem precisa facilitar o transporte e a instalação, enquanto a base de um módulo atende camas casal ou menores. Também oferece medidas, forma de união dos módulos e itens para conferir na ficha, embora ainda faltem medidas da base inteira, orientação explícita sobre passagens e dados de peso para todos os tamanhos.",
+    "filler_ratio": 0.26666666666666666,
+    "model_opinion": true
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "MISATTRIBUTED",
+      "problem": "As especificações de gramatura, composição e medida são apresentadas como fatos gerais, mas os trechos citados são declarações da fabricante Karsten. O bloco também atribui corretamente à ficha as informações de pré-encolhimento e antipilling.",
+      "fix": "Segundo a Karsten, a toalha de rosto Grace tem gramatura de 440 g/m², composição 100% algodão e medida de 48 cm × 70 cm. A ficha declara pré-encolhimento e acabamento antipilling; confira essas informações na etiqueta do modelo escolhido."
+    },
+    {
+      "ref": "composicao-e-gramatura#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-de-conservacao#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho citado apresenta “Instruções de Lavagem” na página do produto, mas não informa que essas instruções estão em uma etiqueta. Os cuidados de lavagem e temperaturas, porém, estão sustentados.",
+      "fix": "As instruções de lavagem informadas pela Karsten para a toalha Grace são: lavar a 60 ºC; não alvejar; secar em tambor a no máximo 60 ºC; passar a no máximo 150 ºC; e não lavar a seco."
+    },
+    {
+      "ref": "tecnologias-declaradas#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "tecnologias-declaradas#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "As especificações aparecem como fato sobre a Karsten Grace, embora os trechos sejam declarações do fabricante e mostrem apenas a ficha da versão Rosé.",
+      "fix": "Segundo a Karsten, a ficha da toalha Grace Rosé informa medida de 48 cm × 70 cm, composição 100% algodão e gramatura de 440 g/m²; confira a ficha da cor escolhida."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "MISATTRIBUTED. As especificações de gramatura, composição e medida são apresentadas como fatos gerais, mas os trechos citados são declarações da fabricante Karsten. O bloco também atribui corretamente à ficha as informações de pré-encolhimento e antipilling. Versão sustentável: A toalha de rosto Grace tem gramatura de 440 g/m², composição 100% algodão e medida de 48 cm × 70 cm, segundo a Karsten. A ficha declara pré-encolhimento e acabamento antipilling; confira essas informações na etiqueta do modelo escolhido."
+    },
+    {
+      "ref": "cuidados-de-conservacao#0",
+      "msg": "MISATTRIBUTED. O trecho citado apresenta “Instruções de Lavagem” na página do produto, mas não informa que essas instruções estão em uma etiqueta. Os cuidados de lavagem e temperaturas, porém, estão sustentados. Versão sustentável: As instruções de lavagem informadas pela Karsten para a toalha Grace são: lavar a 60 ºC; não alvejar; secar em tambor a no máximo 60 ºC; passar a no máximo 150 ºC; e não lavar a seco."
+    },
+    {
+      "ref": "como-decidir#0",
+      "msg": "MISATTRIBUTED. As especificações aparecem como fato sobre a Karsten Grace, embora os trechos sejam declarações do fabricante e mostrem apenas a ficha da versão Rosé. Versão sustentável: Segundo a Karsten, a ficha da toalha Grace Rosé informa medida de 48 cm × 70 cm, composição 100% algodão e gramatura de 440 g/m²; confira a ficha da cor escolhida."
+    }
+  ]
+}

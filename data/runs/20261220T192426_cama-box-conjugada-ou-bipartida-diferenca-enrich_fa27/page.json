@@ -1,0 +1,77 @@
+{
+  "slug": "cama-box-conjugada-ou-bipartida-diferenca",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 178516,
+    "output_tokens": 23145,
+    "calls": 35
+  },
+  "credits": 33.487989360000014,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O título promete comparar base conjugada e bipartida, mas a página só apresenta informações sobre a base bipartida e a base inteiriça, sem explicar a opção conjugada (verdict); Mudar o título para prometer a comparação que a página entrega, como “Base box bipa",
+      "A altura de 26 cm vem de um modelo Queen específico da Probel, mas a tabela a apresenta como medida de toda base bipartida Queen (como-decidir#0.r0); Identificar a medida como sendo do modelo citado — Base Box Queen Bipartido Rústico Marrom Probel — ou tirar a",
+      "A altura de 26 cm vem de um modelo King específico da Probel, mas a tabela a apresenta como medida de toda base bipartida King (como-decidir#0.r1); Identificar a medida como sendo do modelo citado — Base Box King Bipartido Tela Marrom Probel — ou tirar a altur",
+      "Quem procura uma base conjugada não encontra, na seção \"Como decidir\", o que escolher ou conferir para essa opção (verdict); Tirar a opção conjugada do título; com o conteúdo atual, a orientação deve ficar limitada à escolha entre base inteira e bipartida"
+    ],
+    "filler_refs": [
+      "o-que-conferir-antes-de-comprar#0"
+    ],
+    "decision_criteria": [
+      "Para colchões Queen, King e Superking entre 158 cm e 193 cm de largura, considerar uma base bipartida nas linhas citadas da Ortobom.",
+      "Para cama de casal ou menor, considerar uma base de um módulo, conforme a orientação da Ortobom.",
+      "Se o transporte e a instalação forem difíceis, preferir a base bipartida, que a Probel declara facilitar essas etapas.",
+      "Na base bipartida, conferir no manual como os módulos são unidos; no modelo citado, a união é feita com chapa e parafusos.",
+      "Na base inteira, conferir na ficha se aparece a indicação “Base Inteiriça (Um Volume)”.",
+      "Conferir a capacidade de peso informada para o tamanho escolhido; a base king citada suporta 150 kg por pessoa, com colchão sobre a base.",
+      "Verificar no anúncio ou manual as medidas da base e se ela pode ser levada até o quarto."
+    ],
+    "missing": [
+      "Para o leitor leigo: O título promete comparar base conjugada e bipartida, mas a página só apresenta informações sobre a base bipartida e a base inteiriça, sem explicar a opção conjugada (verdict); Mudar o título para prometer a comparação que a página entrega, como “Base box bipa",
+      "Para o leitor leigo: A altura de 26 cm vem de um modelo Queen específico da Probel, mas a tabela a apresenta como medida de toda base bipartida Queen (como-decidir#0.r0); Identificar a medida como sendo do modelo citado — Base Box Queen Bipartido Rústico Marrom Probel — ou tirar a",
+      "Para o leitor leigo: A altura de 26 cm vem de um modelo King específico da Probel, mas a tabela a apresenta como medida de toda base bipartida King (como-decidir#0.r1); Identificar a medida como sendo do modelo citado — Base Box King Bipartido Tela Marrom Probel — ou tirar a altur",
+      "Para o leitor leigo: Quem procura uma base conjugada não encontra, na seção \"Como decidir\", o que escolher ou conferir para essa opção (verdict); Tirar a opção conjugada do título; com o conteúdo atual, a orientação deve ficar limitada à escolha entre base inteira e bipartida",
+      "Medidas da base inteira e medidas dos tamanhos casal, superking e demais opções, além das medidas completas da bipartida quando disponíveis.",
+      "Orientação explícita do fabricante sobre conferir portas, escadas, corredores e elevadores antes da compra.",
+      "Capacidade de peso declarada para cada tamanho e indicação do limite total da base, quando houver.",
+      "Explicação do fabricante sobre a diferença de transporte entre cada tamanho de base inteira e bipartida.",
+      "Informação mais clara sobre se os termos conjugada, inteiriça e de um volume são usados como sinônimos pelo fabricante."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde que a bipartida é mais indicada para tamanhos maiores e facilita transporte e instalação, enquanto casal ou menor pode usar uma base de um módulo. Também orienta o que conferir na ficha e no manual, embora faltem medidas completas, instruções específicas sobre passagem por acessos e capacidades para todos os tamanhos.",
+    "filler_ratio": 0.06666666666666667,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título promete comparar base conjugada e bipartida, mas a página só apresenta informações sobre a base bipartida e a base inteiriça, sem explicar a opção conjugada.",
+        "fix": "Mudar o título para prometer a comparação que a página entrega, como “Base box bipartida ou inteiriça: qual escolher”, ou tirar a promessa de comparação com a base conjugada."
+      },
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "como-decidir#0.r0",
+        "problem": "A altura de 26 cm vem de um modelo Queen específico da Probel, mas a tabela a apresenta como medida de toda base bipartida Queen.",
+        "fix": "Identificar a medida como sendo do modelo citado — Base Box Queen Bipartido Rústico Marrom Probel — ou tirar a altura da tabela; os trechos sustentam 158 × 198 × 26 cm para esse modelo."
+      },
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "como-decidir#0.r1",
+        "problem": "A altura de 26 cm vem de um modelo King específico da Probel, mas a tabela a apresenta como medida de toda base bipartida King.",
+        "fix": "Identificar a medida como sendo do modelo citado — Base Box King Bipartido Tela Marrom Probel — ou tirar a altura da tabela; os trechos sustentam 193 × 203 × 26 cm para esse modelo."
+      },
+      {
+        "check": "caso_sem_orientacao",
+        "ref": "verdict",
+        "problem": "Quem procura uma base conjugada não encontra, na seção \"Como decidir\", o que escolher ou conferir para essa opção.",
+        "fix": "Tirar a opção conjugada do título; com o conteúdo atual, a orientação deve ficar limitada à escolha entre base inteira e bipartida."
+      }
+    ]
+  }
+}

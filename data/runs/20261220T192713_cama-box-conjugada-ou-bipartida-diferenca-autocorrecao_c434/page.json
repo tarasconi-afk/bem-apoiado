@@ -1,0 +1,90 @@
+{
+  "status": "EDITOR_ADJUST",
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O título promete comparar base conjugada e bipartida, mas a página inteira compara base inteira e bipartida e não explica o que é a conjugada (verdict); Reescrever a promessa para “Base box inteira ou bipartida: qual escolher” ou retirar a referência à base co",
+      "A tabela apresenta 158 × 198 × 26 cm para toda base Queen bipartida, embora o trecho cite um produto específico da Probel; o mesmo ocorre com a medida King na linha seguinte (como-decidir#0.r0); Identificar cada medida pelo produto específico que a fonte cita,",
+      "A medida de 193 × 203 × 26 cm vem de um modelo King bipartido específico da Probel, mas a tabela a apresenta como medida de toda base bipartida King (como-decidir#0.r1); Identificar a medida como sendo do modelo King bipartido citado da Probel, ou retirar a li"
+    ],
+    "filler_refs": [
+      "o-que-conferir-antes-de-comprar#0"
+    ],
+    "decision_criteria": [
+      "Para colchões Queen, King e Superking entre 158 cm e 193 cm de largura, considerar uma base bipartida em dois módulos, conforme a orientação da Ortobom para determinadas linhas.",
+      "Para colchões casal ou menores, considerar uma base inteira, de um módulo.",
+      "Se o transporte e a instalação forem difíceis, escolher a base bipartida, pois os módulos facilitam levar e montar o produto no quarto.",
+      "Na base bipartida, conferir no manual como os módulos são unidos; no exemplo citado, a união é feita com chapa e parafusos.",
+      "Na base inteira, conferir na ficha do produto a indicação “Base Inteiriça (Um Volume)”.",
+      "Antes da compra, conferir as medidas externas da base e se o produto pode ser transportado até o quarto.",
+      "Verificar o limite de peso informado pelo fabricante; no exemplo citado, a base King suporta 150 kg por pessoa quando há colchão sobre ela."
+    ],
+    "missing": [
+      "Medidas da base inteira e da base bipartida para os tamanhos casal, Queen e King, incluindo largura, comprimento e altura quando disponíveis na ficha do fabricante.",
+      "Um aviso explícito para medir portas, corredores, escadas e elevadores antes da compra, especialmente para a base inteira.",
+      "Informação de suporte de peso para os demais tamanhos e esclarecimento sobre o limite total quando o fabricante informa o valor por pessoa.",
+      "Indicação mais abrangente de quais linhas e tamanhos da Ortobom usam base bipartida, já que a regra apresentada se limita a determinadas linhas."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: explica a diferença prática entre base inteira e bipartida e dá uma regra de escolha por tamanho do colchão, transporte e instalação. A resposta curta é direta e o leitor sabe o que procurar na ficha ou no manual. Faltam medidas completas da base inteira e um alerta explícito sobre portas, escadas, corredores e elevadores, mas essas lacunas não impedem a decisão principal.",
+    "filler_ratio": 0.06666666666666667,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título promete comparar base conjugada e bipartida, mas a página inteira compara base inteira e bipartida e não explica o que é a conjugada.",
+        "fix": "Reescrever a promessa para “Base box inteira ou bipartida: qual escolher” ou retirar a referência à base conjugada."
+      },
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "como-decidir#0.r0",
+        "problem": "A tabela apresenta 158 × 198 × 26 cm para toda base Queen bipartida, embora o trecho cite um produto específico da Probel; o mesmo ocorre com a medida King na linha seguinte.",
+        "fix": "Identificar cada medida pelo produto específico que a fonte cita, como “o modelo Queen Bipartido Rústico Marrom da Probel mede 158 × 198 × 26 cm”, e fazer o mesmo com o modelo King, ou retirar a generalização por tamanho."
+      },
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "como-decidir#0.r1",
+        "problem": "A medida de 193 × 203 × 26 cm vem de um modelo King bipartido específico da Probel, mas a tabela a apresenta como medida de toda base bipartida King.",
+        "fix": "Identificar a medida como sendo do modelo King bipartido citado da Probel, ou retirar a linha da tabela."
+      }
+    ]
+  },
+  "review_before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "peso-suportado#1",
+      "o-que-conferir-antes-de-comprar#0"
+    ],
+    "decision_criteria": [
+      "Para colchões Queen, King e Superking com largura entre 158 cm e 193 cm, considerar uma base bipartida, conforme a orientação citada da Ortobom.",
+      "Para colchões casal ou menores, considerar uma base inteira, composta por um módulo.",
+      "Se o transporte até o quarto for difícil, escolher uma base bipartida, pois os módulos facilitam o transporte e a instalação.",
+      "Na base bipartida, conferir no manual como os módulos são unidos; no exemplo citado, a união é feita com chapa e parafusos.",
+      "Na base inteira, conferir na ficha do produto a indicação de que ela é inteiriça ou corresponde a um único volume.",
+      "Conferir a largura, o comprimento e a altura da base no anúncio ou na ficha técnica antes da compra.",
+      "Verificar a capacidade de peso declarada pelo fabricante, especialmente por pessoa quando essa informação estiver disponível."
+    ],
+    "missing": [
+      "Medidas da base inteira para casal, Queen, King e Superking, além das medidas da bipartida nos tamanhos que não aparecem na tabela.",
+      "Orientação explícita sobre comparar as medidas da embalagem ou de cada módulo com portas, corredores, escadas e elevadores.",
+      "Medidas dos dois módulos da base bipartida, quando forem diferentes das medidas totais da cama.",
+      "Capacidade de peso declarada para todos os tamanhos e indicação clara se o limite é por pessoa ou para a base inteira.",
+      "Informação do fabricante sobre travamentos internos e outros componentes da estrutura, além da madeira e dos pés.",
+      "Definição explícita de que 'conjugada' corresponde à base inteira ou a um único volume, caso o fabricante use os termos de forma diferente."
+    ],
+    "publishable": false,
+    "summary": "Publicável. A página responde diretamente à diferença entre base inteira/conjugada e bipartida, relacionando a escolha ao tamanho do colchão e à facilidade de transporte, e ainda orienta o que conferir na ficha e no manual. Faltam medidas de mais tamanhos, instruções práticas para verificar passagens e dados completos de peso, mas essas lacunas não impedem uma decisão inicial.",
+    "filler_ratio": 0.13333333333333333,
+    "model_opinion": true
+  }
+}

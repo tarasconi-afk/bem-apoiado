@@ -1,0 +1,42 @@
+{
+  "slug": "toalha-karsten-grace-e-boa",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 2,
+  "usage": {
+    "input_tokens": 80743,
+    "output_tokens": 14412,
+    "calls": 23
+  },
+  "credits": 10.967872799999993,
+  "review": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "composicao-e-gramatura#0",
+      "medidas#0"
+    ],
+    "decision_criteria": [
+      "A Grace de rosto informa 100% algodão e gramatura de 440 g/m².",
+      "A Karsten declara Softmax para conservar a maciez e acabamento antipilling para reduzir a formação de bolinhas.",
+      "O pré-encolhimento é indicado para ajudar a conservar o formato após as lavagens.",
+      "A medida de 48 cm × 70 cm atende ao tamanho rosto; é preciso conferir a ficha do tamanho e da cor escolhidos.",
+      "Quem precisa seguir cuidados específicos deve conferir se a etiqueta permite lavagem e secagem a até 60 ºC, passagem a até 150 ºC, sem alvejante e sem lavagem a seco."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Uma regra mais clara sobre para qual perfil de uso a Grace é adequada, relacionando maciez, gramatura e tamanho à decisão de compra.",
+      "As medidas, gramaturas e composições das versões banho e banhão, além da versão rosto.",
+      "Uma classificação da gramatura de 440 g/m² dentro do catálogo da Karsten, caso o fabricante a forneça.",
+      "Declaração primária sobre propriedade antialérgica, antibacteriana ou hipoalergênica, caso exista.",
+      "Uma conclusão direta dizendo em que situação a Grace é uma boa escolha e quais limitações o comprador deve considerar."
+    ],
+    "publishable": false,
+    "summary": "A página é útil e publicável porque reúne composição, gramatura, tamanho, cuidados e atributos declarados pela Karsten, permitindo conferir a ficha antes da compra. Porém, responde apenas parcialmente a “é boa”: a resposta curta não diz diretamente para quem a toalha serve nem transforma os dados em uma recomendação clara, e o conteúdo está restrito principalmente ao tamanho rosto.",
+    "filler_ratio": 0.2222222222222222,
+    "model_opinion": true
+  }
+}
