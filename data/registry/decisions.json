@@ -468,5 +468,46 @@
     "at": "2026-12-18T07:04:39.069Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "sleephouse.com.br",
+    "confidence": 0.75,
+    "reason": "Site de e-commerce que revende produtos (travesseiro Sleep Complements), não é fabricante. Página inicial inacessível (HTTP 403) impede verificação completa, mas URL e conteúdo indicam loja/marketplace de varejo.",
+    "at": "2026-12-18T13:10:32.262Z",
+    "by": "motor",
+    "action": "unsure",
+    "publisher": "Sleep House"
+  },
+  {
+    "host": "bemapoiado.com",
+    "confidence": 0.95,
+    "reason": "Site é um guia de compra/blog de recomendações de produtos, não uma fonte primária (fabricante, regulador, órgão normativo ou laboratório de testes independente). Atua como intermediário na seleção de informações, não como gerador de dados ",
+    "at": "2026-12-18T13:10:32.262Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "magaluempresas.com.br",
+    "confidence": 0.95,
+    "reason": "Marketplace que revende produtos de múltiplas marcas (como Duoflex), não é fabricante de colchões, travesseiros ou produtos de sono.",
+    "at": "2026-12-18T13:10:32.262Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "salutemhospitalares.com.br",
+    "confidence": 0.9,
+    "reason": "Site de e-commerce que revende produtos de múltiplas marcas (como Zedamed), caracterizando-se como marketplace/loja, não como fabricante. Página inicial não acessível não muda essa classificação baseada no padrão de vendas observado.",
+    "at": "2026-12-18T13:10:32.262Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "tavily.com",
+    "confidence": 0.95,
+    "reason": "Tavily é um mecanismo de busca em tempo real para agentes de IA, não um fabricante, regulador, órgão normalizador ou laboratório independente de testes de produtos. É uma plataforma de tecnologia/software de outro setor.",
+    "at": "2026-12-18T13:10:32.262Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
