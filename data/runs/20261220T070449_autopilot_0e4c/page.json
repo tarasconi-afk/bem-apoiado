@@ -1,0 +1,61 @@
+{
+  "slug": "travesseiro-duoflex-natural-latex-e-bom",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 3,
+  "usage": {
+    "input_tokens": 142210,
+    "output_tokens": 27431,
+    "calls": 36
+  },
+  "credits": 15.02231016,
+  "review": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O título promete orientar a escolha da altura conforme a posição de dormir, mas a seção só traz essa indicação para o Natural Látex Alto; para o Cervical, informa apenas dimensões (posicao-altura-indicada#0.r0); Mudar o título para algo como \"Alturas e dimensõ",
+      "O leitor pode entender que toda a linha Natural Látex mantém temperatura inferior à do corpo e permite ventilação rápida, mas o trecho citado descreve especificamente o Natural Látex King Alto (verdict); Restringir a afirmação ao modelo citado: \"Segundo a Duof"
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se você dorme de lado ou de costas e busca maciez com firmeza, o Natural Látex Alto de 16 cm é o modelo indicado pela Duoflex.",
+      "Se você transpira à noite ou dorme em ambiente quente, confira se o produto tem células abertas, furos e canais internos de ventilação.",
+      "Se você usa fronha de 50 × 70 cm, confira a altura de 16 cm e a composição informada como 100% látex na ficha do Natural Látex Alto.",
+      "Se você precisa de dimensões diferentes, confira o Natural Látex Cervical, informado com 12,5 cm de altura e medidas de 12,5 cm × 9 cm × 11 cm.",
+      "Para avaliar a composição, confira se a ficha informa látex natural, e não 100% poliuretano.",
+      "No Natural Látex Cervical, verifique se a capa com zíper atende à sua necessidade de conservação.",
+      "Confira se o modelo escolhido é lavável, pois a informação aparece especificamente para o Natural Látex King Alto.",
+      "Observe periodicamente manchas e odores e considere a troca do travesseiro a cada 2 anos, conforme a orientação declarada pela Duoflex."
+    ],
+    "missing": [
+      "Para o leitor leigo: O título promete orientar a escolha da altura conforme a posição de dormir, mas a seção só traz essa indicação para o Natural Látex Alto; para o Cervical, informa apenas dimensões (posicao-altura-indicada#0.r0); Mudar o título para algo como \"Alturas e dimensõ",
+      "Para o leitor leigo: O leitor pode entender que toda a linha Natural Látex mantém temperatura inferior à do corpo e permite ventilação rápida, mas o trecho citado descreve especificamente o Natural Látex King Alto (verdict); Restringir a afirmação ao modelo citado: \"Segundo a Duof",
+      "Uma conclusão direta sobre em quais casos o Natural Látex é uma boa compra e quais são suas limitações.",
+      "Tabela completa da linha Natural Látex, com todos os modelos, alturas e posições de dormir indicadas.",
+      "Declaração de firmeza do fabricante em uma classificação compreensível, como macia, média ou firme.",
+      "Orientações completas de conservação para cada modelo, incluindo lavagem, secagem, exposição ao sol e uso de capa.",
+      "Informações primárias sobre cheiro inicial, retenção de calor, ruído e cuidados de segurança.",
+      "Esclarecimento específico sobre a composição percentual do produto e sobre a diferença entre Natural Látex, Natural Látex Alto, King Alto e Cervical."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável porque oferece critérios concretos de escolha por posição de dormir, altura, ventilação, dimensões e composição. Porém, responde apenas parcialmente à busca “é bom”: descreve vantagens declaradas pela Duoflex, mas não dá uma conclusão condicional clara nem informa a firmeza, a linha completa e os cuidados detalhados. A resposta curta é rápida e prática, mas deveria dizer explicitamente para quem o produto vale a pena e o que conferir antes da compra.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "secao_nao_entrega",
+        "ref": "posicao-altura-indicada#0.r0",
+        "problem": "O título promete orientar a escolha da altura conforme a posição de dormir, mas a seção só traz essa indicação para o Natural Látex Alto; para o Cervical, informa apenas dimensões.",
+        "fix": "Mudar o título para algo como \"Alturas e dimensões dos modelos Natural Látex da Duoflex\"."
+      },
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "verdict",
+        "problem": "O leitor pode entender que toda a linha Natural Látex mantém temperatura inferior à do corpo e permite ventilação rápida, mas o trecho citado descreve especificamente o Natural Látex King Alto.",
+        "fix": "Restringir a afirmação ao modelo citado: \"Segundo a Duoflex, o Natural Látex King Alto mantém temperatura levemente inferior à do corpo e permite evaporação rápida de umidade e transpiração.\""
+      }
+    ]
+  }
+}

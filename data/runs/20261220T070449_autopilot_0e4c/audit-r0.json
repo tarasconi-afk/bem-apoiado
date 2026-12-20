@@ -1,0 +1,134 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "posicao-altura-indicada#0.r0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A indicação de posição e de busca por maciez com firmeza aparece no trecho como declaração da Duoflex, mas o bloco a apresenta como fato geral, sem atribuição à fabricante.",
+      "fix": "Modelo: Natural Látex Alto | Altura: 16 cm | Segundo a Duoflex, é indicado para quem dorme de lado ou de costas e busca maciez com firmeza."
+    },
+    {
+      "ref": "posicao-altura-indicada#0.r1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho sustenta a medida de 12,5 cm, mas não diz que a altura é menor nem que o modelo é voltado para suporte cervical. Além disso, a fonte é da fabricante e o bloco não atribui a informação a ela.",
+      "fix": "Modelo: Natural Látex Cervical | Dimensões informadas pela Duoflex: 12,5 cm x 9 cm x 11 cm."
+    },
+    {
+      "ref": "material-composicao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "material-composicao#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos não dizem que, no Natural Látex Alto, a espuma é 100% látex natural nem que a capa é percal de algodão de 200 fios. Também não informam que a verificação deve ser feita na ficha técnica ou na embalagem; apenas afirmam que um travesseiro de látex natural deve conter “100% látex” e não “100% poliuretano”.",
+      "fix": "A página do produto descreve a espuma como “Látex Natural”. Em outro texto, a Duoflex afirma que um travesseiro de látex natural deve conter “100% látex” e não “100% poliuretano”."
+    },
+    {
+      "ref": "propriedades-declaradas#0",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "O bloco reproduz alegações de propriedades relacionadas a alergias e microrganismos e afirma higienização total, sem incluir a ressalva exigida de que o Inmetro não avalia essas propriedades. Além disso, “hipoalergênico” não aparece nos trechos citados.",
+      "fix": "A Duoflex declara que o Natural Látex é antiácaro, antifungo e antibacteriano e que os travesseiros são esterilizados um a um na produção, afirmando total higienização. O Inmetro não avalia essas propriedades."
+    },
+    {
+      "ref": "propriedades-declaradas#1",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "O bloco afirma que o produto inibe microrganismos e que isso seria ideal para quem busca um travesseiro hipoalergênico e seguro. Essas são alegações de resultado relacionadas à saúde, que não podem ser apresentadas nem mesmo como afirmações do fabricante.",
+      "fix": "Segundo a Duoflex, o látex natural tem ação antimicrobiana natural e não necessita de aditivos químicos na composição. O Inmetro não avalia essa propriedade."
+    },
+    {
+      "ref": "propriedades-declaradas#2",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "Embora o bloco seja de enquadramento, ele afirma como fato que o Inmetro não avalia propriedades específicas e também faz uma afirmação sobre a origem das informações, sem trechos citados que sustentem esses fatos.",
+      "fix": "A seguir, veja o que a Duoflex declara sobre essas propriedades."
+    },
+    {
+      "ref": "ventilacao-temperatura#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ventilacao-temperatura#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-conservacao#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos confirmam que o produto é lavável e que a capa do modelo Cervical tem zíper, mas não dizem expressamente que a capa é removível nem que o zíper facilita a limpeza.",
+      "fix": "O Natural Látex da Duoflex é lavável, segundo a empresa. No Natural Látex Cervical, a capa tem zíper, segundo a empresa."
+    },
+    {
+      "ref": "cuidados-conservacao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos informam o nome do modelo e suas dimensões, mas não dizem que ele oferece suporte cervical. Essa finalidade foi acrescentada pelo bloco.",
+      "fix": "Se você procura um modelo com dimensões diferentes, confira o Natural Látex Cervical: a Duoflex informa 12,5 cm de altura, também apresentada como 12,5 cm × 9 cm × 11 cm na ficha técnica."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "posicao-altura-indicada#0.r0",
+      "msg": "MISATTRIBUTED. A indicação de posição e de busca por maciez com firmeza aparece no trecho como declaração da Duoflex, mas o bloco a apresenta como fato geral, sem atribuição à fabricante. Versão sustentável: Modelo: Natural Látex Alto | Altura: 16 cm | Segundo a Duoflex, é indicado para quem dorme de lado ou de costas e busca maciez com firmeza."
+    },
+    {
+      "ref": "posicao-altura-indicada#0.r1",
+      "msg": "UNSUPPORTED. O trecho sustenta a medida de 12,5 cm, mas não diz que a altura é menor nem que o modelo é voltado para suporte cervical. Além disso, a fonte é da fabricante e o bloco não atribui a informação a ela. Versão sustentável: Modelo: Natural Látex Cervical | Dimensões informadas pela Duoflex: 12,5 cm x 9 cm x 11 cm."
+    },
+    {
+      "ref": "material-composicao#1",
+      "msg": "UNSUPPORTED. Os trechos não dizem que, no Natural Látex Alto, a espuma é 100% látex natural nem que a capa é percal de algodão de 200 fios. Também não informam que a verificação deve ser feita na ficha técnica ou na embalagem; apenas afirmam que um travesseiro de látex natural deve conter “100% látex” e não “100% poliuretano”. Versão sustentável: A página do produto descreve a espuma como “Látex Natural”. Em outro texto, a Duoflex afirma que um travesseiro de látex natural deve conter “100% látex” e não “100% poliuretano”."
+    },
+    {
+      "ref": "propriedades-declaradas#0",
+      "msg": "SAFETY_CLAIM. O bloco reproduz alegações de propriedades relacionadas a alergias e microrganismos e afirma higienização total, sem incluir a ressalva exigida de que o Inmetro não avalia essas propriedades. Além disso, “hipoalergênico” não aparece nos trechos citados. Versão sustentável: A Duoflex declara que o Natural Látex é antiácaro, antifungo e antibacteriano e que os travesseiros são esterilizados um a um na produção, afirmando total higienização. O Inmetro não avalia essas propriedades."
+    },
+    {
+      "ref": "propriedades-declaradas#1",
+      "msg": "SAFETY_CLAIM. O bloco afirma que o produto inibe microrganismos e que isso seria ideal para quem busca um travesseiro hipoalergênico e seguro. Essas são alegações de resultado relacionadas à saúde, que não podem ser apresentadas nem mesmo como afirmações do fabricante. Versão sustentável: Segundo a Duoflex, o látex natural tem ação antimicrobiana natural e não necessita de aditivos químicos na composição. O Inmetro não avalia essa propriedade."
+    },
+    {
+      "ref": "propriedades-declaradas#2",
+      "msg": "FACT_IN_FRAMING. Embora o bloco seja de enquadramento, ele afirma como fato que o Inmetro não avalia propriedades específicas e também faz uma afirmação sobre a origem das informações, sem trechos citados que sustentem esses fatos. Versão sustentável: A seguir, veja o que a Duoflex declara sobre essas propriedades."
+    },
+    {
+      "ref": "cuidados-conservacao#0",
+      "msg": "OVERSTATED. Os trechos confirmam que o produto é lavável e que a capa do modelo Cervical tem zíper, mas não dizem expressamente que a capa é removível nem que o zíper facilita a limpeza. Versão sustentável: O Natural Látex da Duoflex é lavável, segundo a empresa. No Natural Látex Cervical, a capa tem zíper, segundo a empresa."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "UNSUPPORTED. Os trechos informam o nome do modelo e suas dimensões, mas não dizem que ele oferece suporte cervical. Essa finalidade foi acrescentada pelo bloco. Versão sustentável: Se você procura um modelo com dimensões diferentes, confira o Natural Látex Cervical: a Duoflex informa 12,5 cm de altura, também apresentada como 12,5 cm × 9 cm × 11 cm na ficha técnica."
+    }
+  ]
+}
