@@ -1,0 +1,154 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos mostram apenas produtos específicos: um cobertor Kacyumara de microfibra 100% poliéster e exemplos de gramatura de 250, 280 e 550 g/m². Eles não sustentam a generalização de que todo cobertor de vison é uma opção de microfibra, nem que a faixa de 250 a 550 g/m² corresponda a diferentes níveis de leveza e aquecimento. Além disso, o trecho do Inmetro citado não exige informar as dimensões; ele trata do percentual de fibras, enquanto o outro trata dos processos de cuidado.",
+      "fix": "Os produtos citados incluem exemplos de cobertores de microfibra ou poliéster com gramaturas de 250, 280 e 550 g/m². A etiqueta deve informar a composição das fibras em percentual e os processos de cuidado, como lavagem, alvejamento, secagem, passadoria e limpeza profissional. Para escolher, compare a gramatura e as descrições declaradas pelo fabricante na ficha de cada produto."
+    },
+    {
+      "ref": "o-que-e-cobertor-vison#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos não dizem que cobertor de vison é um tipo de cobertor nem relacionam o termo “vison” às características descritas. A Kacyumara informa apenas a composição de um cobertor específico, e a Altenburg descreve o tecido plush, não o vison. Portanto, o bloco atribui às duas fontes uma definição que elas não apresentam.",
+      "fix": "A Kacyumara informa que um de seus cobertores tem composição de microfibra 100% poliéster. A Altenburg descreve o plush como um tecido de toque aveludado e superfície felpuda, que traz sensação de aconchego."
+    },
+    {
+      "ref": "gramatura-e-nivel-termico#0.r0",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "O bloco repete a alegação de que o produto protege contra o frio, uma afirmação de proteção relacionada à saúde que é proibida mesmo quando atribuída à fabricante.",
+      "fix": "[tabela: Gramatura declarada] Fabricante e modelo: Döhler Baby Sunny Azul | Gramatura: Segundo a Döhler, 250 g/m²."
+    },
+    {
+      "ref": "gramatura-e-nivel-termico#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "gramatura-e-nivel-termico#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "gramatura-e-nivel-termico#0.r3",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos citados informam apenas o nome do produto e a gramatura de 550 g/m². Não dizem que ele tem maior peso nem que é destinado a noites mais frias.",
+      "fix": "[tabela: Gramatura declarada] Fabricante e modelo: Sultan Flannel/Sherpa Off White Queen | Gramatura: Segundo a Sultan, 550 g/m²."
+    },
+    {
+      "ref": "composicao-etiqueta#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que os nomes genéricos das fibras e seus percentuais devem constar em ordem decrescente e com igual destaque, mas não dizem que o cobertor de vison contém especificamente poliéster.",
+      "fix": "A etiqueta deve informar os nomes genéricos das fibras têxteis e seus percentuais em massa, em ordem decrescente e com igual destaque."
+    },
+    {
+      "ref": "composicao-etiqueta#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-conservacao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-conservacao#1",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "Embora apresentado como framing, o bloco afirma fatos sobre o conteúdo obrigatório da ficha do produto — temperatura de lavagem, lavagem à mão ou à máquina e instruções de secagem e passagem — sem qualquer trecho citado que os sustente.",
+      "fix": "Confira sempre a etiqueta de cuidados do modelo escolhido."
+    },
+    {
+      "ref": "medidas-tamanhos#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos exigem que as dimensões constem na embalagem ou em meio visível através dela e que as medidas obrigatórias usem o SI, mas não dizem especificamente “etiqueta”, não limitam a unidade a metros nem sustentam que tamanhos diferentes tenham medidas diferentes declaradas por fabricantes.",
+      "fix": "O Inmetro exige que, nos produtos abrangidos quando embalados, as dimensões constem na embalagem ou em meio de informação visível através dela, e que as medidas obrigatórias usem o Sistema Internacional de Unidades."
+    },
+    {
+      "ref": "medidas-tamanhos#1.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-tamanhos#1.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-tamanhos#1.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-tamanhos#1.r3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos mostram a gramatura de 250 g/m² associada, pela Döhler, à leveza e ao aquecimento, mas os trechos da Kacyumara e da Sultan apenas informam 280 g/m² e 550 g/m², sem associá-las a níveis de leveza ou aquecimento. Assim, o bloco generaliza essa associação para todas as gramaturas e fabricantes citados.",
+      "fix": "Se você quer aquecimento para noites frias, confira a gramatura e as descrições de uso térmico na ficha. A Döhler associa, em um modelo específico, 250 g/m² a leveza e aquecimento; Kacyumara e Sultan informam, nos trechos citados, gramaturas de 280 g/m² e 550 g/m², respectivamente."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que fabricantes descrevem plush como aveludado e felpudo, associado à sensação de aconchego, e que um cobertor específico da Döhler tem toque aveludado. Porém, não há trecho sobre cobertor de vison nem suporte para a afirmação geral de que a característica não se aplica a todo cobertor desse tipo.",
+      "fix": "Se você quer toque aveludado e sensação de aconchego, confira se a ficha informa superfície plush, felpuda ou aveludada. Os trechos citados descrevem essa característica em um guia da Altenburg e em um modelo específico da Döhler."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos exigem informações na embalagem ou em meio visível no interior dela, mas não dizem especificamente “etiqueta”. Também exigem o nome das fibras e os percentuais, mas não mostram que a composição deve estar em ordem decrescente. Para cuidados, indicam lavagem, alvejamento, secagem, passadoria e limpeza profissional em sequência, sem especificar no trecho que a apresentação deve ser em símbolos ou texto.",
+      "fix": "Antes de comprar, confira na embalagem — ou em meio de informação visível através dela — a composição têxtil com os percentuais, as dimensões de cada componente e as informações de conservação, incluindo lavagem, alvejamento, secagem, passadoria e limpeza profissional na sequência indicada."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "UNSUPPORTED. Os trechos mostram apenas produtos específicos: um cobertor Kacyumara de microfibra 100% poliéster e exemplos de gramatura de 250, 280 e 550 g/m². Eles não sustentam a generalização de que todo cobertor de vison é uma opção de microfibra, nem que a faixa de 250 a 550 g/m² corresponda a diferentes níveis de leveza e aquecimento. Além disso, o trecho do Inmetro citado não exige informar as dimensões; ele trata do percentual de fibras, enquanto o outro trata dos processos de cuidado. Versão sustentável: Os produtos citados incluem exemplos de cobertores de microfibra ou poliéster com gramaturas de 250, 280 e 550 g/m². A etiqueta deve informar a composição das fibras em percentual e os processos de cuidado, como lavagem, alvejamento, secagem, passadoria e limpeza profissional. Para escolher, compare a gramatura e as descrições declaradas pelo fabricante na ficha de cada produto."
+    },
+    {
+      "ref": "o-que-e-cobertor-vison#0",
+      "msg": "MISATTRIBUTED. Os trechos não dizem que cobertor de vison é um tipo de cobertor nem relacionam o termo “vison” às características descritas. A Kacyumara informa apenas a composição de um cobertor específico, e a Altenburg descreve o tecido plush, não o vison. Portanto, o bloco atribui às duas fontes uma definição que elas não apresentam. Versão sustentável: A Kacyumara informa que um de seus cobertores tem composição de microfibra 100% poliéster. A Altenburg descreve o plush como um tecido de toque aveludado e superfície felpuda, que traz sensação de aconchego."
+    },
+    {
+      "ref": "gramatura-e-nivel-termico#0.r0",
+      "msg": "SAFETY_CLAIM. O bloco repete a alegação de que o produto protege contra o frio, uma afirmação de proteção relacionada à saúde que é proibida mesmo quando atribuída à fabricante. Versão sustentável: [tabela: Gramatura declarada] Fabricante e modelo: Döhler Baby Sunny Azul | Gramatura: Segundo a Döhler, 250 g/m²."
+    },
+    {
+      "ref": "gramatura-e-nivel-termico#0.r3",
+      "msg": "UNSUPPORTED. Os trechos citados informam apenas o nome do produto e a gramatura de 550 g/m². Não dizem que ele tem maior peso nem que é destinado a noites mais frias. Versão sustentável: [tabela: Gramatura declarada] Fabricante e modelo: Sultan Flannel/Sherpa Off White Queen | Gramatura: Segundo a Sultan, 550 g/m²."
+    },
+    {
+      "ref": "composicao-etiqueta#0",
+      "msg": "OVERSTATED. Os trechos sustentam que os nomes genéricos das fibras e seus percentuais devem constar em ordem decrescente e com igual destaque, mas não dizem que o cobertor de vison contém especificamente poliéster. Versão sustentável: A etiqueta deve informar os nomes genéricos das fibras têxteis e seus percentuais em massa, em ordem decrescente e com igual destaque."
+    },
+    {
+      "ref": "cuidados-conservacao#1",
+      "msg": "FACT_IN_FRAMING. Embora apresentado como framing, o bloco afirma fatos sobre o conteúdo obrigatório da ficha do produto — temperatura de lavagem, lavagem à mão ou à máquina e instruções de secagem e passagem — sem qualquer trecho citado que os sustente. Versão sustentável: Confira sempre a etiqueta de cuidados do modelo escolhido."
+    },
+    {
+      "ref": "medidas-tamanhos#0",
+      "msg": "OVERSTATED. Os trechos exigem que as dimensões constem na embalagem ou em meio visível através dela e que as medidas obrigatórias usem o SI, mas não dizem especificamente “etiqueta”, não limitam a unidade a metros nem sustentam que tamanhos diferentes tenham medidas diferentes declaradas por fabricantes. Versão sustentável: O Inmetro exige que, nos produtos abrangidos quando embalados, as dimensões constem na embalagem ou em meio de informação visível através dela, e que as medidas obrigatórias usem o Sistema Internacional de Unidades."
+    },
+    {
+      "ref": "como-decidir#0",
+      "msg": "OVERSTATED. Os trechos mostram a gramatura de 250 g/m² associada, pela Döhler, à leveza e ao aquecimento, mas os trechos da Kacyumara e da Sultan apenas informam 280 g/m² e 550 g/m², sem associá-las a níveis de leveza ou aquecimento. Assim, o bloco generaliza essa associação para todas as gramaturas e fabricantes citados. Versão sustentável: Se você quer aquecimento para noites frias, confira a gramatura e as descrições de uso térmico na ficha. A Döhler associa, em um modelo específico, 250 g/m² a leveza e aquecimento; Kacyumara e Sultan informam, nos trechos citados, gramaturas de 280 g/m² e 550 g/m², respectivamente."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "OVERSTATED. Os trechos sustentam que fabricantes descrevem plush como aveludado e felpudo, associado à sensação de aconchego, e que um cobertor específico da Döhler tem toque aveludado. Porém, não há trecho sobre cobertor de vison nem suporte para a afirmação geral de que a característica não se aplica a todo cobertor desse tipo. Versão sustentável: Se você quer toque aveludado e sensação de aconchego, confira se a ficha informa superfície plush, felpuda ou aveludada. Os trechos citados descrevem essa característica em um guia da Altenburg e em um modelo específico da Döhler."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "OVERSTATED. Os trechos exigem informações na embalagem ou em meio visível no interior dela, mas não dizem especificamente “etiqueta”. Também exigem o nome das fibras e os percentuais, mas não mostram que a composição deve estar em ordem decrescente. Para cuidados, indicam lavagem, alvejamento, secagem, passadoria e limpeza profissional em sequência, sem especificar no trecho que a apresentação deve ser em símbolos ou texto. Versão sustentável: Antes de comprar, confira na embalagem — ou em meio de informação visível através dela — a composição têxtil com os percentuais, as dimensões de cada componente e as informações de conservação, incluindo lavagem, alvejamento, secagem, passadoria e limpeza profissional na sequência indicada."
+    }
+  ]
+}

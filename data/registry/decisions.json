@@ -471,41 +471,42 @@
   },
   {
     "host": "sleephouse.com.br",
-    "confidence": 0.85,
-    "reason": "Site de e-commerce que revende produtos de múltiplas marcas (como Sleep Complements), não é fabricante. Página inicial inacessível (HTTP 403) e URLs indicam plataforma de marketplace/loja, não fonte primária.",
-    "at": "2026-12-19T07:08:40.857Z",
+    "confidence": 0.75,
+    "reason": "Página inicial inacessível (HTTP 403) e URL de produto indica loja de varejo/e-commerce que revende marcas (Sleep Complements), não fabricante.",
+    "at": "2026-12-19T13:12:59.577Z",
     "by": "motor",
-    "action": "block"
+    "action": "unsure",
+    "publisher": "Sleep House"
   },
   {
     "host": "bemapoiado.com",
     "confidence": 0.95,
-    "reason": "Site de guia de compras que agrega informações sobre produtos, não é fabricante, regulador, órgão normalizador nem laboratório de testes independente com método publicado.",
-    "at": "2026-12-19T07:08:40.857Z",
+    "reason": "Site de guia de compra que agrega informações sobre produtos, não é fabricante, regulador, órgão de normas técnicas nem laboratório de testes independentes com método publicado.",
+    "at": "2026-12-19T13:12:59.577Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "magaluempresas.com.br",
     "confidence": 0.95,
-    "reason": "Marketplace/loja de revenda que comercializa múltiplas marcas, não é fabricante dos produtos.",
-    "at": "2026-12-19T07:08:40.857Z",
+    "reason": "Marketplace/loja de revenda que comercializa produtos de múltiplas marcas, não é fabricante. Plataforma B2B de e-commerce, não fonte primária para guia de compras.",
+    "at": "2026-12-19T13:12:59.577Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "salutemhospitalares.com.br",
     "confidence": 0.9,
-    "reason": "Site de e-commerce que revende produtos de múltiplas marcas (como Zedamed), não fabricante; funciona como loja/marketplace, não como fonte primária.",
-    "at": "2026-12-19T07:08:40.857Z",
+    "reason": "Site de e-commerce que revende produtos de múltiplas marcas (Zedamed), caracterizando-se como loja/marketplace, não como fabricante ou fonte primária autorizada.",
+    "at": "2026-12-19T13:12:59.577Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "tavily.com",
     "confidence": 0.95,
-    "reason": "Tavily é um mecanismo de busca e API para agentes de IA, não um fabricante, regulador, órgão normalizador ou laboratório independente de testes de produtos de sono, cama, banho ou home office.",
-    "at": "2026-12-19T07:08:40.857Z",
+    "reason": "Tavily é um motor de busca em tempo real e plataforma de API para agentes de IA, não fabricante, regulador, órgão normativo nem laboratório de testes independente dos produtos listados.",
+    "at": "2026-12-19T13:12:59.577Z",
     "by": "motor",
     "action": "block"
   }
