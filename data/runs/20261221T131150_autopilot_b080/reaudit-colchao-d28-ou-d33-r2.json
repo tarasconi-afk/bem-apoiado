@@ -1,0 +1,59 @@
+{
+  "patches": [
+    {
+      "ref": "como-decidir#0.r0",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Quilos de espuma por m³",
+          "claim_ids": [
+            "clm_834ae54f95d5"
+          ]
+        },
+        {
+          "text": "28 kg/m³, segundo a Ortobom",
+          "claim_ids": [
+            "clm_834ae54f95d5"
+          ]
+        },
+        {
+          "text": "33 kg/m³, segundo a Ortobom",
+          "claim_ids": [
+            "clm_834ae54f95d5"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Firmeza segundo modelos Probel",
+          "claim_ids": [
+            "clm_cc535a99581c",
+            "clm_291c683c65bc"
+          ]
+        },
+        {
+          "text": "Intermediária",
+          "claim_ids": [
+            "clm_cc535a99581c"
+          ]
+        },
+        {
+          "text": "Firme",
+          "claim_ids": [
+            "clm_291c683c65bc"
+          ]
+        }
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "UNSUPPORTED. O trecho citado sustenta que a densidade é expressa em quilos de espuma por m³ e dá o exemplo D33 = 33 kg/m³, mas não afirma que D28 corresponde a 28 kg/m³. Portanto, a linha D28 não está sustentada pela evidência citada. Versão sustentável: Mantenha apenas: “D33: 33 kg/m³, segundo a Ortobom”, ou cite um trecho que informe explicitamente que D28 corresponde a 28 kg/m³."
+    }
+  ]
+}

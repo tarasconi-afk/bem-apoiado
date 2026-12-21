@@ -1,0 +1,71 @@
+{
+  "run_id": "20261221T131150_autopilot_b080-dirigida",
+  "topic": "cobertor-buddemeyer-aspen-ii-e-bom",
+  "accepted": [
+    {
+      "claim_id": "clm_1cd433b8270d",
+      "question_id": "q_composicao_etiqueta",
+      "source_id": "src_d7422d8ca274",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a960a465f1aa",
+      "question_id": "q_propriedade_declarada",
+      "source_id": "src_d7422d8ca274",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_tamanho_cama_declarado": 0,
+    "q_composicao_etiqueta": 1,
+    "q_cuidados_lavagem": 0,
+    "q_gramatura_calor": 0,
+    "q_propriedade_declarada": 1,
+    "q_peso_medidas_guardado": 0,
+    "q_uso_leitor": 0
+  },
+  "unanswered": [
+    "q_tamanho_cama_declarado",
+    "q_cuidados_lavagem",
+    "q_gramatura_calor",
+    "q_peso_medidas_guardado",
+    "q_uso_leitor"
+  ],
+  "usage": {
+    "input_tokens": 1370,
+    "output_tokens": 189,
+    "calls": 1
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_83ca87e124aa"
+  ],
+  "triage": [
+    {
+      "source_id": "src_83ca87e124aa",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.26
+    },
+    {
+      "source_id": "src_83ca87e124aa",
+      "chunk": 1,
+      "keep": false,
+      "p_useful": 0.24
+    },
+    {
+      "source_id": "src_83ca87e124aa",
+      "chunk": 2,
+      "keep": false,
+      "p_useful": 0.09
+    },
+    {
+      "source_id": "src_d7422d8ca274",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.94
+    }
+  ],
+  "credits": 6.619955760000001
+}
