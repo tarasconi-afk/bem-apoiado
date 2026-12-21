@@ -1,0 +1,36 @@
+{
+  "slug": "roupao-teka-venus-e-bom",
+  "status": "PASS",
+  "rounds": 2,
+  "usage": {
+    "input_tokens": 65578,
+    "output_tokens": 8345,
+    "calls": 17
+  },
+  "credits": 8.68150008,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha o Teka Vênus se você procura um roupão de 100% algodão com gramatura declarada de 300 g/m².",
+      "Confira na ficha do tamanho escolhido se a composição continua sendo 100% algodão e a gramatura, porque as informações citadas são dos tamanhos P e M.",
+      "Escolha o modelo se você puder lavar a até 60 °C, não usar alvejante nem lavagem a seco, limitar a secagem em tambor a 60 °C e evitar excesso de amaciante.",
+      "Lave com cores similares, conforme os cuidados informados pela Teka."
+    ],
+    "missing": [
+      "Tabela de medidas do fabricante relacionando os tamanhos P, M, G e GG às medidas do corpo ou da peça.",
+      "Informações do fabricante sobre toque, maciez, absorção, secagem, aquecimento e conforto no uso.",
+      "Declaração do fabricante sobre propriedades adicionais, como antialérgica ou antibacteriana, caso existam.",
+      "Informações primárias sobre durabilidade, encolhimento e comportamento do tecido após as lavagens."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: responde de forma condicional se o Teka Vênus atende ao leitor, usando composição, gramatura e cuidados concretos. A resposta curta é rápida, fácil para leigos e orienta o que conferir na ficha; faltam apenas medidas, conforto e outras características de uso que enriqueceriam a decisão.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}

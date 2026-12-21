@@ -1,0 +1,127 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "composicao-e-gramatura#0",
+      "action": "replace",
+      "text": "Segundo a Teka, nas páginas citadas dos tamanhos P e M, o roupão Vênus é descrito como confeccionado em 100% algodão, com gramatura de 300 g/m².",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_2870a382836a",
+        "clm_4811af790b95",
+        "clm_7798c0aaa6f9",
+        "clm_999e0c13f847",
+        "clm_aa5d8560d140",
+        "clm_b364901bb061"
+      ]
+    },
+    {
+      "ref": "cuidados-de-conservacao#0",
+      "action": "replace",
+      "text": "A Teka informa os seguintes cuidados para o roupão Vênus: lavar em temperatura máxima de 60 °C em processo normal, não usar alvejante, secar em tambor com temperatura máxima de 60 °C, não lavar a seco, evitar amaciante em excesso e lavar com cores similares.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_779a8cd67cc4",
+        "clm_85851b4fcb8b",
+        "clm_bc637dc552f1",
+        "clm_e31470acef70"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Roupão Teka Vênus: composição, gramatura e cuidados",
+    "description": "Veja a composição de fibras, gramatura do tecido e instruções de lavagem do roupão Teka Vênus para decidir se atende ao seu uso.",
+    "verdict": {
+      "text": "O Teka Vênus é confeccionado em 100% algodão com gramatura de 300 g/m². Se você segue os cuidados indicados, lavar até 60 °C, não usar alvejante nem lavagem a seco, limitar secagem em tambor a 60 °C e evitar excesso de amaciante, o modelo é compatível com essa rotina, segundo a Teka.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_2870a382836a",
+        "clm_4811af790b95",
+        "clm_779a8cd67cc4",
+        "clm_85851b4fcb8b"
+      ]
+    },
+    "sections": [
+      {
+        "id": "composicao-e-gramatura",
+        "heading": "Composição e peso do tecido",
+        "blocks": [
+          {
+            "text": "Segundo a Teka, nas páginas citadas dos tamanhos P e M, o roupão Vênus é descrito como confeccionado em 100% algodão, com gramatura de 300 g/m².",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2870a382836a",
+              "clm_4811af790b95",
+              "clm_7798c0aaa6f9",
+              "clm_999e0c13f847",
+              "clm_aa5d8560d140",
+              "clm_b364901bb061"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "cuidados-de-conservacao",
+        "heading": "Como cuidar do roupão Vênus",
+        "blocks": [
+          {
+            "text": "A Teka informa os seguintes cuidados para o roupão Vênus: lavar em temperatura máxima de 60 °C em processo normal, não usar alvejante, secar em tambor com temperatura máxima de 60 °C, não lavar a seco, evitar amaciante em excesso e lavar com cores similares.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_779a8cd67cc4",
+              "clm_85851b4fcb8b",
+              "clm_bc637dc552f1",
+              "clm_e31470acef70"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir se é para você",
+        "blocks": [
+          {
+            "text": "Se você procura um roupão com tecido 100% algodão e gramatura declarada de 300 g/m², o Teka Vênus atende a esses critérios; confira essas informações na ficha do tamanho escolhido.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_2870a382836a",
+              "clm_4811af790b95",
+              "clm_7798c0aaa6f9",
+              "clm_999e0c13f847",
+              "clm_aa5d8560d140",
+              "clm_b364901bb061"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você pode seguir os cuidados indicados, lavar até 60 °C, não usar alvejante nem lavagem a seco, limitar a secagem em tambor a 60 °C e evitar excesso de amaciante, o Teka Vênus é compatível com essa rotina; se não pode, não escolha esse modelo.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_779a8cd67cc4",
+              "clm_85851b4fcb8b",
+              "clm_bc637dc552f1",
+              "clm_e31470acef70"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "composicao-e-gramatura#0",
+      "msg": "MISATTRIBUTED. Os trechos são declarações da Teka, mas o bloco as apresenta diretamente como fato, sem atribuição à fabricante. Além disso, os trechos citados mostram apenas páginas dos tamanhos P e M e não sustentam a afirmação de que as características valem em todos os tamanhos. Versão sustentável: Segundo a Teka, nas páginas citadas dos tamanhos P e M, o roupão Vênus é descrito como confeccionado em 100% algodão, com gramatura de 300 g/m²."
+    },
+    {
+      "ref": "cuidados-de-conservacao#0",
+      "msg": "MISATTRIBUTED. Os trechos citados informam esses cuidados nas páginas da Teka, mas não mostram que eles constam especificamente na etiqueta do produto. Versão sustentável: A Teka informa os seguintes cuidados: lavar em temperatura máxima de 60 °C em processo normal, não usar alvejante, secar em tambor com temperatura máxima de 60 °C, não lavar a seco, evitar amaciante em excesso e lavar com cores similares."
+    }
+  ],
+  "usage": {
+    "input_tokens": 10460,
+    "output_tokens": 383
+  }
+}
