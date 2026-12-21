@@ -1,0 +1,128 @@
+{
+  "run_id": "20261221T070708_autopilot_d625",
+  "topic": "roupao-teka-venus-e-bom",
+  "accepted": [
+    {
+      "claim_id": "clm_b364901bb061",
+      "question_id": "q_gramatura",
+      "source_id": "src_23edad7c9646",
+      "new": true
+    },
+    {
+      "claim_id": "clm_85ab9de0c32e",
+      "question_id": "q_composicao_etiqueta",
+      "source_id": "src_23edad7c9646",
+      "new": true
+    },
+    {
+      "claim_id": "clm_bc637dc552f1",
+      "question_id": "q_cuidados_lavagem",
+      "source_id": "src_23edad7c9646",
+      "new": true
+    },
+    {
+      "claim_id": "clm_999e0c13f847",
+      "question_id": "q_gramatura",
+      "source_id": "src_cdc0d2b37019",
+      "new": true
+    },
+    {
+      "claim_id": "clm_752981b0e11d",
+      "question_id": "q_composicao_etiqueta",
+      "source_id": "src_cdc0d2b37019",
+      "new": true
+    },
+    {
+      "claim_id": "clm_779a8cd67cc4",
+      "question_id": "q_cuidados_lavagem",
+      "source_id": "src_cdc0d2b37019",
+      "new": true
+    },
+    {
+      "claim_id": "clm_aa5d8560d140",
+      "question_id": "q_gramatura",
+      "source_id": "src_bf645428140b",
+      "new": true
+    },
+    {
+      "claim_id": "clm_7798c0aaa6f9",
+      "question_id": "q_composicao_etiqueta",
+      "source_id": "src_bf645428140b",
+      "new": true
+    },
+    {
+      "claim_id": "clm_e31470acef70",
+      "question_id": "q_cuidados_lavagem",
+      "source_id": "src_bf645428140b",
+      "new": true
+    },
+    {
+      "claim_id": "clm_4811af790b95",
+      "question_id": "q_gramatura",
+      "source_id": "src_4cc3cda7433b",
+      "new": true
+    },
+    {
+      "claim_id": "clm_2870a382836a",
+      "question_id": "q_composicao_etiqueta",
+      "source_id": "src_4cc3cda7433b",
+      "new": true
+    },
+    {
+      "claim_id": "clm_85851b4fcb8b",
+      "question_id": "q_cuidados_lavagem",
+      "source_id": "src_4cc3cda7433b",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_tamanho_medidas": 0,
+    "q_composicao_etiqueta": 4,
+    "q_gramatura": 4,
+    "q_cuidados_lavagem": 4,
+    "q_propriedade_declarada": 0,
+    "q_uso_leitor": 0,
+    "q_restricao_leitor": 0
+  },
+  "unanswered": [
+    "q_tamanho_medidas",
+    "q_propriedade_declarada",
+    "q_uso_leitor",
+    "q_restricao_leitor"
+  ],
+  "usage": {
+    "input_tokens": 8710,
+    "output_tokens": 1564,
+    "calls": 4
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_23edad7c9646",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    },
+    {
+      "source_id": "src_cdc0d2b37019",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    },
+    {
+      "source_id": "src_bf645428140b",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    },
+    {
+      "source_id": "src_4cc3cda7433b",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    }
+  ],
+  "credits": 5.965780079999998
+}

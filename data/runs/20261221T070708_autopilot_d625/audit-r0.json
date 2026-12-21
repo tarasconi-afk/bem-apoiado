@@ -1,0 +1,44 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "composicao-e-gramatura#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos são declarações da Teka, mas o bloco as apresenta diretamente como fato, sem atribuição à fabricante. Além disso, os trechos citados mostram apenas páginas dos tamanhos P e M e não sustentam a afirmação de que as características valem em todos os tamanhos.",
+      "fix": "Segundo a Teka, nas páginas citadas dos tamanhos P e M, o roupão Vênus é descrito como confeccionado em 100% algodão, com gramatura de 300 g/m²."
+    },
+    {
+      "ref": "cuidados-de-conservacao#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos citados informam esses cuidados nas páginas da Teka, mas não mostram que eles constam especificamente na etiqueta do produto.",
+      "fix": "A Teka informa os seguintes cuidados: lavar em temperatura máxima de 60 °C em processo normal, não usar alvejante, secar em tambor com temperatura máxima de 60 °C, não lavar a seco, evitar amaciante em excesso e lavar com cores similares."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "composicao-e-gramatura#0",
+      "msg": "MISATTRIBUTED. Os trechos são declarações da Teka, mas o bloco as apresenta diretamente como fato, sem atribuição à fabricante. Além disso, os trechos citados mostram apenas páginas dos tamanhos P e M e não sustentam a afirmação de que as características valem em todos os tamanhos. Versão sustentável: Segundo a Teka, nas páginas citadas dos tamanhos P e M, o roupão Vênus é descrito como confeccionado em 100% algodão, com gramatura de 300 g/m²."
+    },
+    {
+      "ref": "cuidados-de-conservacao#0",
+      "msg": "MISATTRIBUTED. Os trechos citados informam esses cuidados nas páginas da Teka, mas não mostram que eles constam especificamente na etiqueta do produto. Versão sustentável: A Teka informa os seguintes cuidados: lavar em temperatura máxima de 60 °C em processo normal, não usar alvejante, secar em tambor com temperatura máxima de 60 °C, não lavar a seco, evitar amaciante em excesso e lavar com cores similares."
+    }
+  ]
+}

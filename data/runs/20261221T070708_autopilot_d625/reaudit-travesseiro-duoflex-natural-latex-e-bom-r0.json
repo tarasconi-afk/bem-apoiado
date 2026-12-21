@@ -1,0 +1,95 @@
+{
+  "model": "gpt-5.6-luna",
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "posicao-altura-indicada#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "posicao-altura-indicada#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "material-composicao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "material-composicao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "propriedades-declaradas#0",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "Embora o trecho sustente a atribuição à Duoflex, o bloco repete uma promessa de resultado ao dizer que a esterilização garante “total higienização”. A regra do site não permite esse tipo de alegação, mesmo atribuída ao fabricante. Além disso, “os travesseiros” amplia o alcance dos dois modelos citados.",
+      "fix": "A Duoflex declara que os modelos Natural Látex citados são antiácaros, antifungos e antibacterianos e que são esterilizados um a um na produção. O Inmetro não avalia essas propriedades."
+    },
+    {
+      "ref": "propriedades-declaradas#1",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "O trecho citado sustenta a declaração da Duoflex, mas o bloco afirma que o látex natural “tem ação antimicrobiana”, o que apresenta uma propriedade com possível efeito de resultado. A alegação só pode aparecer como propriedade declarada pela marca, sem sugerir esse resultado.",
+      "fix": "Segundo a Duoflex, o látex natural é apresentado com a propriedade declarada de “ação antimicrobiana natural” e sem necessidade de aditivos químicos na composição. O Inmetro não avalia essa propriedade."
+    },
+    {
+      "ref": "ventilacao-temperatura#0",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "O trecho final diz que a estrutura previne contaminações. Mesmo atribuído à Duoflex, isso sugere prevenção de um problema de saúde, o que não é permitido pela regra do site. Além disso, a composição e as demais propriedades são apresentadas com base em uma alegação do fabricante.",
+      "fix": "O Natural Látex da Duoflex é descrito pela fabricante como composto por milhões de células abertas e centenas de furos que formam canais internos de circulação de ar. Segundo a Duoflex, essa estrutura facilita a ventilação, mantém o travesseiro em temperatura levemente inferior à do corpo e permite a evaporação rápida de umidade e transpiração."
+    },
+    {
+      "ref": "ventilacao-temperatura#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que ventilação e frescor são essenciais para quem transpira à noite ou vive em regiões quentes, e descrevem canais de ar, células abertas e evaporação de umidade. Eles não dizem que a Duoflex 'prioriza' essas características, nem estabelecem de forma explícita que o produto é destinado a pessoas que dormem em ambientes quentes.",
+      "fix": "A Duoflex destaca ventilação e frescor como características relevantes para quem transpira à noite ou vive em regiões mais quentes. O Natural Látex apresenta células abertas e canais de ar, associados pela fabricante à ventilação, à temperatura mais baixa e à evaporação de umidade."
+    },
+    {
+      "ref": "cuidados-conservacao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-conservacao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ]
+}
