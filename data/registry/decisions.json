@@ -551,5 +551,49 @@
     "action": "allow",
     "source_class": "manufacturer",
     "publisher": "Pellens"
+  },
+  {
+    "host": "proficione.com.br",
+    "confidence": 0.72,
+    "reason": "Site apresenta linha de produtos (toalhas de banho) com foco em venda direta e conteúdo sobre enxovais para hotelaria, sugerindo fabricante, mas página inicial indisponível reduz confiança na classificação.",
+    "at": "2026-12-21T19:04:05.219Z",
+    "by": "motor",
+    "action": "unsure",
+    "source_class": "manufacturer",
+    "publisher": "Proficione"
+  },
+  {
+    "host": "anuariodecolchoes.com.br",
+    "confidence": 0.95,
+    "reason": "Site de análise de mercado e inteligência estratégica que publica notícias sobre a indústria de colchões, não sendo fabricante, regulador, órgão normalizador ou laboratório de testes independentes.",
+    "at": "2026-12-21T19:04:05.219Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "anunciandoprodutos.com.br",
+    "confidence": 0.95,
+    "reason": "Site é um blog de recomendações e rankings ('TOP 5 Melhores'), não é fabricante, regulador, órgão normalizador nem laboratório de testes independentes com metodologia publicada.",
+    "at": "2026-12-21T19:04:05.219Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "aeroville.com.br",
+    "confidence": 0.92,
+    "reason": "Empresa que fabrica ventiladores e equipamentos de controle ambiental, com ficha técnica de produto próprio (Aero Flex 60) disponível no site, indicando produção direta de bens desse tipo.",
+    "at": "2026-12-21T19:04:05.219Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "Aeroville"
+  },
+  {
+    "host": "ventilador.com.br",
+    "confidence": 0.95,
+    "reason": "Site é distribuidor/revendedor de múltiplas marcas (Qualitas, Goar, Soler Palau, Ventisilva, Nework, Sicflux, Artek), não fabricante. Classificado como loja/marketplace que revende produtos.",
+    "at": "2026-12-21T19:04:05.219Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
