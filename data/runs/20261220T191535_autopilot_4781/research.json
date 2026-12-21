@@ -1,0 +1,111 @@
+{
+  "run_id": "20261220T191535_autopilot_4781",
+  "topic": "toalha-karsten-grace-e-boa",
+  "accepted": [
+    {
+      "claim_id": "clm_2deaccc96fd2",
+      "question_id": "q_gramatura_declarada",
+      "source_id": "src_7b0f835cd405",
+      "new": true
+    },
+    {
+      "claim_id": "clm_c3b009238ff5",
+      "question_id": "q_composicao_etiqueta",
+      "source_id": "src_7b0f835cd405",
+      "new": true
+    },
+    {
+      "claim_id": "clm_43d0457a989c",
+      "question_id": "q_cuidados_conservacao",
+      "source_id": "src_7b0f835cd405",
+      "new": true
+    },
+    {
+      "claim_id": "clm_bdb4273eedc0",
+      "question_id": "q_medidas_declaradas",
+      "source_id": "src_7b0f835cd405",
+      "new": true
+    },
+    {
+      "claim_id": "clm_cd72403e1515",
+      "question_id": "q_propriedade_declarada",
+      "source_id": "src_7b0f835cd405",
+      "new": true
+    },
+    {
+      "claim_id": "clm_8c7e415eee7f",
+      "question_id": "q_uso_leitor",
+      "source_id": "src_7b0f835cd405",
+      "new": true
+    },
+    {
+      "claim_id": "clm_c5336451c03f",
+      "question_id": "q_uso_leitor",
+      "source_id": "src_7b0f835cd405",
+      "new": true
+    },
+    {
+      "claim_id": "clm_7c86bdda3ed1",
+      "question_id": "q_uso_leitor",
+      "source_id": "src_7b0f835cd405",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_gramatura_declarada": 1,
+    "q_composicao_etiqueta": 1,
+    "q_cuidados_conservacao": 1,
+    "q_medidas_declaradas": 1,
+    "q_propriedade_declarada": 1,
+    "q_uso_leitor": 3,
+    "q_restricao_leitor": 0
+  },
+  "unanswered": [
+    "q_restricao_leitor"
+  ],
+  "usage": {
+    "input_tokens": 4193,
+    "output_tokens": 1249,
+    "calls": 2
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_c9367b20e7c8",
+    "src_78d43fe41638",
+    "src_733f3aefa26b"
+  ],
+  "triage": [
+    {
+      "source_id": "src_20dfd6e8f29f",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.52
+    },
+    {
+      "source_id": "src_c9367b20e7c8",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.35
+    },
+    {
+      "source_id": "src_78d43fe41638",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.22
+    },
+    {
+      "source_id": "src_7b0f835cd405",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    },
+    {
+      "source_id": "src_733f3aefa26b",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.32
+    }
+  ],
+  "credits": 7.079318399999997
+}

@@ -1,0 +1,33 @@
+{
+  "findings": [
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "O título promete comparar base conjugada e bipartida, mas a página só apresenta informações sobre a base bipartida e a base inteiriça, sem explicar a opção conjugada.",
+      "fix": "Mudar o título para prometer a comparação que a página entrega, como “Base box bipartida ou inteiriça: qual escolher”, ou tirar a promessa de comparação com a base conjugada."
+    },
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "como-decidir#0.r0",
+      "problem": "A altura de 26 cm vem de um modelo Queen específico da Probel, mas a tabela a apresenta como medida de toda base bipartida Queen.",
+      "fix": "Identificar a medida como sendo do modelo citado — Base Box Queen Bipartido Rústico Marrom Probel — ou tirar a altura da tabela; os trechos sustentam 158 × 198 × 26 cm para esse modelo."
+    },
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "como-decidir#0.r1",
+      "problem": "A altura de 26 cm vem de um modelo King específico da Probel, mas a tabela a apresenta como medida de toda base bipartida King.",
+      "fix": "Identificar a medida como sendo do modelo citado — Base Box King Bipartido Tela Marrom Probel — ou tirar a altura da tabela; os trechos sustentam 193 × 203 × 26 cm para esse modelo."
+    },
+    {
+      "check": "caso_sem_orientacao",
+      "ref": "verdict",
+      "problem": "Quem procura uma base conjugada não encontra, na seção \"Como decidir\", o que escolher ou conferir para essa opção.",
+      "fix": "Tirar a opção conjugada do título; com o conteúdo atual, a orientação deve ficar limitada à escolha entre base inteira e bipartida."
+    }
+  ],
+  "usage": {
+    "input_tokens": 19492,
+    "output_tokens": 6205,
+    "calls": 3
+  }
+}

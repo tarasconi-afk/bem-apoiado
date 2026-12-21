@@ -1,0 +1,61 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Para colchões Queen, King e Superking com largura entre 158 cm e 193 cm, a Ortobom indica base bipartida; para casal ou menores, orienta considerar estrutura de um módulo. A Probel afirma que modelos bipartidos facilitam transporte e instalação.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_93179d5f7deb",
+        "clm_215efc23d4aa",
+        "clm_e3014f462eb6"
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Queen",
+          "claim_ids": []
+        },
+        {
+          "text": "158 × 198 × 26 cm",
+          "claim_ids": [
+            "clm_aaf9b8c6f61a"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "King",
+          "claim_ids": []
+        },
+        {
+          "text": "193 × 203 × 26 cm",
+          "claim_ids": [
+            "clm_e9559082c5ad"
+          ]
+        }
+      ]
+    }
+  ],
+  "kept": false,
+  "audited": [
+    "verdict",
+    "como-decidir#0.r0",
+    "como-decidir#0.r1",
+    "como-decidir#1",
+    "como-decidir#2",
+    "como-decidir#3",
+    "como-decidir#4",
+    "como-decidir#5"
+  ],
+  "still": [
+    "verdict: OVERSTATED"
+  ]
+}
