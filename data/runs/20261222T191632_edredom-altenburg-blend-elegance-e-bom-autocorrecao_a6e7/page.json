@@ -1,0 +1,64 @@
+{
+  "status": "EDITOR_ADJUST",
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O texto apresenta a composição de 100% poliéster, o enchimento de 150 g/m² e a indicação para frio intenso como características do Altenburg Blend Elegance inteiro, mas os trechos citam especificamente o modelo Solteiro Altenburg Blend Elegance Blooming (verdi"
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para noites de frio intenso, o fabricante indica o Blend Elegance como opção adequada.",
+      "Se você prefere evitar materiais sintéticos, não escolha o modelo, pois a composição declarada é 100% poliéster.",
+      "Confira a medida correspondente ao tamanho da cama: solteiro 1,70 m × 2,40 m; casal 2,20 m × 2,40 m; queen 2,60 m × 2,40 m; king 2,80 m × 2,40 m.",
+      "Confira no anúncio ou na ficha se o enchimento é de poliéster thermobonder com 150 g/m².",
+      "Verifique na etiqueta a composição, o tamanho, o fabricante ou importador, o país de origem e os símbolos de conservação."
+    ],
+    "missing": [
+      "Declaração primária sobre a linha ser antialérgica ou hipoalergênica e esclarecimento do que o Inmetro não avalia nesse tipo de propriedade.",
+      "Informações primárias sobre retenção de calor, cheiro, ruído e cuidados de segurança no uso.",
+      "Instruções específicas de lavagem e secagem do Blend Elegance, além da explicação de que a etiqueta deve trazer esses cuidados.",
+      "Mais detalhes do fabricante sobre o comportamento do edredom no uso, como maciez, volume, aquecimento e indicação para diferentes perfis."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde à dúvida com critérios concretos — uso em noites de frio intenso, composição, gramatura e medidas — e permite conferir a ficha do produto antes da compra. Ela não cobre propriedades como antialérgica, cheiro ou ruído nem detalha a lavagem específica, mas essas lacunas não impedem uma decisão básica de compra.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "verdict",
+        "problem": "O texto apresenta a composição de 100% poliéster, o enchimento de 150 g/m² e a indicação para frio intenso como características do Altenburg Blend Elegance inteiro, mas os trechos citam especificamente o modelo Solteiro Altenburg Blend Elegance Blooming.",
+        "fix": "Restringir essas informações ao modelo sustentado pela fonte: “No modelo Solteiro Altenburg Blend Elegance Blooming, a composição é 100% poliéster, o enchimento é de 150 g/m² e o fabricante o indica para noites de frio intenso”."
+      }
+    ]
+  },
+  "review_before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha o modelo se você procura um edredom para noites de frio intenso, uso indicado pelo fabricante.",
+      "Confira as medidas do tamanho escolhido e compare-as com as dimensões da cama.",
+      "Não escolha este edredom se você quer evitar poliéster, pois a composição declarada é 100% poliéster.",
+      "Confira na etiqueta a composição, o tamanho, a identificação do fabricante ou importador e as instruções de conservação."
+    ],
+    "missing": [
+      "Instruções específicas de lavagem e secagem declaradas para este edredom, em vez de apenas a exigência geral de que a etiqueta informe os cuidados.",
+      "Declaração da Altenburg sobre ser ou não antialérgico ou hipoalergênico, acompanhada da explicação sobre o que o Inmetro avalia.",
+      "Informações primárias sobre retenção de calor, cheiro, ruído e cuidados de segurança no uso.",
+      "Comparação mais clara entre as opções disponíveis e indicação de perfil de uso além do critério de tamanho e frio intenso."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: responde que o edredom serve para quem busca aquecimento para noites de frio intenso e oferece dados concretos para a compra, como medidas, gramatura e composição. Os cuidados de lavagem e outras propriedades de uso ficam incompletos, mas isso não impede a decisão principal.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}

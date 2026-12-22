@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "lavagem-secagem#0",
+      "problem": "A seção \"Cuidados de conservação\" não traz instruções de lavagem, secagem ou outros cuidados para o edredom; apenas alerta que o uso inadequado pode causar danos.",
+      "fix": "Mudar o título para algo como \"Riscos de não seguir os cuidados da etiqueta\" ou tirar do título a promessa de apresentar cuidados de conservação."
+    }
+  ],
+  "usage": {
+    "input_tokens": 11499,
+    "output_tokens": 2798,
+    "calls": 3
+  }
+}
