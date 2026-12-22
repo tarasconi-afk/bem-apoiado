@@ -18,4 +18,11 @@ describe('edição manual', () => {
     expect((r.draft as any).sections[0].blocks[1].rows[0].cells[0].text).toBe('x');
     expect((d as any).verdict.text).toBe('Resposta curta original.');
   });
+
+  it('liga evidência já guardada ao bloco com [+clm_x], sem repetir nem tirar as que já estavam', () => {
+    const r = applyTextEdits(d, { verdict: 'Resposta com definição. [+clm_c, clm_a]', 's1#0': 'Texto trocado. [+clm_d]' });
+    expect(r.draft.verdict).toEqual({ text: 'Resposta com definição.', basis: 'reasoning', claim_ids: ['clm_a', 'clm_c'] });
+    expect((r.draft as any).sections[0].blocks[0]).toMatchObject({ text: 'Texto trocado.', claim_ids: ['clm_b', 'clm_d'] });
+    expect(applyTextEdits(d, { verdict: 'Veja a nota [1] no fim [clm_c]' }).draft.verdict.claim_ids).toEqual(['clm_a']);
+  });
 });

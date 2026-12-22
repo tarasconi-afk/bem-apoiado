@@ -10,6 +10,15 @@ import { styleIssues } from './page.ts';
 // Edição manual pelo painel: o editor muda o TEXTO de blocos (resposta curta, parágrafos, avisos); as
 // fontes citadas de cada bloco ficam como estão. A regra vale para o editor também: o bloco alterado passa
 // pelo gate e pelo auditor; só grava se todos os alterados forem SUSTENTADOS. Tabela fica fora (v1).
+// Evidência já guardada (22/12): o texto pode terminar com "[+clm_x, clm_y]" para LIGAR ao bloco fatos que o motor já
+// coletou e a página não usou (a definição de "colchão misto" do Inmetro ficou 6 semanas guardada e fora da página que
+// recebe essa busca). Só acrescenta; id inexistente é recusado pelo gate e o auditor julga o bloco com os trechos novos.
+const LIGAR = /\s*\[\+\s*(clm_[a-z0-9]+(?:\s*,\s*clm_[a-z0-9]+)*)\s*\]$/;
+export function separarEvidencias(raw: string): { text: string; ligar: string[] } {
+  const t = raw.replace(/\s+/g, ' ').trim();
+  const m = LIGAR.exec(t);
+  return m ? { text: t.slice(0, m.index).trim(), ligar: m[1]!.split(',').map((x) => x.trim()) } : { text: t, ligar: [] };
+}
 
 export type ManualEditOutcome =
   | { status: 'SAVED'; changed: string[] }
@@ -20,7 +29,7 @@ export function applyTextEdits(d: Draft, edits: Record<string, string>): { draft
   const draft: Draft = structuredClone(d);
   const changed: string[] = [];
   for (const [ref, raw] of Object.entries(edits)) {
-    const text = raw.replace(/\s+/g, ' ').trim();
+    const { text, ligar } = separarEvidencias(raw);
     // Título e descrição para o Google (06/11): sem fonte citada, passam só pelas regras de forma (tamanho, travessão,
     // número na descrição que não está no título).
     if (ref === 'title' || ref === 'description') {
@@ -28,13 +37,18 @@ export function applyTextEdits(d: Draft, edits: Record<string, string>): { draft
       continue;
     }
     if (ref === 'verdict') {
-      if (text && text !== draft.verdict.text) (draft.verdict.text = text), changed.push(ref);
+      if (text && text !== draft.verdict.text) {
+        draft.verdict.text = text;
+        draft.verdict.claim_ids = [...new Set([...draft.verdict.claim_ids, ...ligar])];
+        changed.push(ref);
+      }
       continue;
     }
     const m = /^([^#]+)#(\d+)$/.exec(ref);
     const b = m ? draft.sections.find((s) => s.id === m[1])?.blocks[Number(m[2])] : undefined;
     if (!b || b.kind === 'table' || !text || text === b.text) continue;
     b.text = text;
+    if (ligar.length) b.claim_ids = [...new Set([...b.claim_ids, ...ligar])];
     changed.push(ref);
   }
   return { draft, changed };
