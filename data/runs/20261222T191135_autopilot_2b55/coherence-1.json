@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "composicao-gramatura#0",
+      "problem": "A composição e a gramatura são apresentadas como características de todo o Altenburg Blend Elegance, mas os trechos citam especificamente o modelo Solteiro Altenburg Blend Elegance Blooming.",
+      "fix": "Reescrever qualificando os dados: “No modelo Solteiro Altenburg Blend Elegance Blooming, a composição declarada é 100% poliéster e o enchimento é de poliéster thermobonder com 150 g/m².”"
+    }
+  ],
+  "usage": {
+    "input_tokens": 11514,
+    "output_tokens": 2710,
+    "calls": 3
+  }
+}

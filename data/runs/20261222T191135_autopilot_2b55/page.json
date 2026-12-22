@@ -1,0 +1,47 @@
+{
+  "slug": "edredom-altenburg-blend-elegance-e-bom",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 2,
+  "usage": {
+    "input_tokens": 97109,
+    "output_tokens": 15308,
+    "calls": 26
+  },
+  "credits": 11.954132639999997,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A composição e a gramatura são apresentadas como características de todo o Altenburg Blend Elegance, mas os trechos citam especificamente o modelo Solteiro Altenburg Blend Elegance Blooming (composicao-gramatura#0); Reescrever qualificando os dados: “No modelo"
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para noites de frio intenso, o fabricante indica o edredom Altenburg Blend Elegance.",
+      "Confira a medida correspondente ao tamanho da cama: solteiro, casal, queen ou king.",
+      "Se você prefere evitar fibras sintéticas, não escolha o produto, pois a composição declarada é 100% poliéster.",
+      "Considere que o enchimento é de poliéster thermobonder, com 150 g/m², descrito pelo fabricante como leve e de aquecimento uniforme.",
+      "Verifique na etiqueta a composição, o tamanho, a origem, o fabricante e os cuidados de conservação."
+    ],
+    "missing": [
+      "Para o leitor leigo: A composição e a gramatura são apresentadas como características de todo o Altenburg Blend Elegance, mas os trechos citam especificamente o modelo Solteiro Altenburg Blend Elegance Blooming (composicao-gramatura#0); Reescrever qualificando os dados: “No modelo",
+      "Instruções específicas de lavagem e secagem declaradas para o modelo, além da referência geral à norma de cuidados.",
+      "Declaração do fabricante sobre propriedades como antialérgica ou hipoalergênica, caso exista.",
+      "Informações primárias sobre retenção de calor, cheiro, ruído ou outros comportamentos no uso, caso o fabricante ou órgão competente os declare."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde à dúvida com uma indicação concreta de uso — noites de frio intenso — e informa composição, gramatura e medidas para orientar a compra. O leitor também entende quando evitar o produto, se não quiser poliéster. Poderia ficar mais completa com instruções específicas de lavagem e eventuais declarações sobre propriedades antialérgicas ou comportamento no uso, mas isso não impede a decisão principal.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "composicao-gramatura#0",
+        "problem": "A composição e a gramatura são apresentadas como características de todo o Altenburg Blend Elegance, mas os trechos citam especificamente o modelo Solteiro Altenburg Blend Elegance Blooming.",
+        "fix": "Reescrever qualificando os dados: “No modelo Solteiro Altenburg Blend Elegance Blooming, a composição declarada é 100% poliéster e o enchimento é de poliéster thermobonder com 150 g/m².”"
+      }
+    ]
+  }
+}
