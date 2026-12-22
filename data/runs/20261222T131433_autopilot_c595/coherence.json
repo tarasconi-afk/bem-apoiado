@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "malha-gramatura#0",
+      "problem": "O título anuncia tipo de malha e gramatura, mas o bloco só informa o tipo de malha e a composição de fibras; nenhuma gramatura é apresentada.",
+      "fix": "Mudar o título da seção para algo como \"Tipo de malha e composição declarados pela Altenburg\", sem prometer informação sobre gramatura."
+    }
+  ],
+  "usage": {
+    "input_tokens": 28374,
+    "output_tokens": 6275,
+    "calls": 3
+  }
+}

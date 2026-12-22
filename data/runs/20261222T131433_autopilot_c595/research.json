@@ -1,0 +1,182 @@
+{
+  "run_id": "20261222T131433_autopilot_c595",
+  "topic": "lencol-de-malha-altenburg-in-cotton-e-bom",
+  "accepted": [
+    {
+      "claim_id": "clm_05b848b0b73e",
+      "question_id": "q_tamanho_altura_colchao",
+      "source_id": "src_86bc665aec2f",
+      "new": true
+    },
+    {
+      "claim_id": "clm_15c102681af3",
+      "question_id": "q_tamanho_altura_colchao",
+      "source_id": "src_86bc665aec2f",
+      "new": true
+    },
+    {
+      "claim_id": "clm_e244190b7175",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_86bc665aec2f",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a081c9578205",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_86bc665aec2f",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f467b149dbc8",
+      "question_id": "q_cuidado_lavagem_secagem",
+      "source_id": "src_86bc665aec2f",
+      "new": true
+    },
+    {
+      "claim_id": "clm_6e4d7162998b",
+      "question_id": "q_gramatura_tipo_malha",
+      "source_id": "src_86bc665aec2f",
+      "new": true
+    },
+    {
+      "claim_id": "clm_2581ada5a85c",
+      "question_id": "q_gramatura_tipo_malha",
+      "source_id": "src_86bc665aec2f",
+      "new": true
+    },
+    {
+      "claim_id": "clm_0f0c132283d6",
+      "question_id": "q_uso_leitor",
+      "source_id": "src_86bc665aec2f",
+      "new": true
+    },
+    {
+      "claim_id": "clm_d8465a1daa69",
+      "question_id": "q_uso_leitor",
+      "source_id": "src_86bc665aec2f",
+      "new": true
+    },
+    {
+      "claim_id": "clm_bf17abe36478",
+      "question_id": "q_uso_leitor",
+      "source_id": "src_86bc665aec2f",
+      "new": true
+    },
+    {
+      "claim_id": "clm_676079b750d4",
+      "question_id": "q_tamanho_altura_colchao",
+      "source_id": "src_46b2237640bb",
+      "new": true
+    },
+    {
+      "claim_id": "clm_68cceb4ce94d",
+      "question_id": "q_tamanho_altura_colchao",
+      "source_id": "src_46b2237640bb",
+      "new": true
+    },
+    {
+      "claim_id": "clm_583cbd55512b",
+      "question_id": "q_gramatura_tipo_malha",
+      "source_id": "src_46b2237640bb",
+      "new": true
+    },
+    {
+      "claim_id": "clm_54b190ebc939",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_46b2237640bb",
+      "new": true
+    },
+    {
+      "claim_id": "clm_501ad3a6043d",
+      "question_id": "q_tamanho_altura_colchao",
+      "source_id": "src_eded14116994",
+      "new": true
+    },
+    {
+      "claim_id": "clm_85263a41ca4c",
+      "question_id": "q_composicao_fibra",
+      "source_id": "src_eded14116994",
+      "new": true
+    },
+    {
+      "claim_id": "clm_258750bd6f79",
+      "question_id": "q_gramatura_tipo_malha",
+      "source_id": "src_eded14116994",
+      "new": true
+    },
+    {
+      "claim_id": "clm_6ee2e2316296",
+      "question_id": "q_uso_leitor",
+      "source_id": "src_eded14116994",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_tamanho_altura_colchao": 5,
+    "q_composicao_fibra": 4,
+    "q_cuidado_lavagem_secagem": 1,
+    "q_gramatura_tipo_malha": 4,
+    "q_propriedade_declarada": 0,
+    "q_uso_leitor": 4,
+    "q_restricao_leitor": 0
+  },
+  "unanswered": [
+    "q_propriedade_declarada",
+    "q_restricao_leitor"
+  ],
+  "usage": {
+    "input_tokens": 20164,
+    "output_tokens": 3006,
+    "calls": 5
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_11c6b9364b7a"
+  ],
+  "triage": [
+    {
+      "source_id": "src_86bc665aec2f",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.6
+    },
+    {
+      "source_id": "src_11c6b9364b7a",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.05
+    },
+    {
+      "source_id": "src_11c6b9364b7a",
+      "chunk": 1,
+      "keep": false,
+      "p_useful": 0.05
+    },
+    {
+      "source_id": "src_46b2237640bb",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.66
+    },
+    {
+      "source_id": "src_0573472822b7",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.62
+    },
+    {
+      "source_id": "src_0573472822b7",
+      "chunk": 1,
+      "keep": true,
+      "p_useful": 0.55
+    },
+    {
+      "source_id": "src_eded14116994",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    }
+  ],
+  "credits": 8.46405504
+}
