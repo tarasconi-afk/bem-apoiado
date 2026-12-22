@@ -551,5 +551,49 @@
     "action": "allow",
     "source_class": "manufacturer",
     "publisher": "Pellens"
+  },
+  {
+    "host": "proficione.com.br",
+    "confidence": 0.92,
+    "reason": "Site oficial de fabricante que produz enxovais (lençóis, toalhas, colchas) desde 1980, com ênfase em produção própria e venda direta, incluindo produtos da lista do site de guias (lençol, jogo de cama, toalha de banho, cobertor).",
+    "at": "2026-12-22T07:00:39.128Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "Proficione"
+  },
+  {
+    "host": "anuariodecolchoes.com.br",
+    "confidence": 0.95,
+    "reason": "Site de análise de mercado e inteligência estratégica que publica notícias sobre o setor, não é fabricante, regulador, órgão normalizador nem laboratório independente de testes.",
+    "at": "2026-12-22T07:00:39.128Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "anunciandoprodutos.com.br",
+    "confidence": 0.95,
+    "reason": "Site é um blog de recomendações e rankings de produtos (TOP 5 Melhores), não uma fonte primária autorizada como fabricante, regulador, órgão normalizador ou laboratório independente de testes.",
+    "at": "2026-12-22T07:00:39.128Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "aeroville.com.br",
+    "confidence": 0.92,
+    "reason": "Site oficial de empresa que fabrica ventiladores e equipamentos de controle ambiental, com ficha técnica de produto próprio (Aero Flex 60), atendendo aos critérios de fonte primária para o tipo de produto ventilador.",
+    "at": "2026-12-22T07:00:39.128Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "Aeroville"
+  },
+  {
+    "host": "ventilador.com.br",
+    "confidence": 0.95,
+    "reason": "Site é distribuidor/revendedor de múltiplas marcas (Qualitas, Goar, Soler Palau, Ventisilva, Nework, Sicflux, Artek), não fabricante. Loja de e-commerce que revende produtos de outros fabricantes.",
+    "at": "2026-12-22T07:00:39.128Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
