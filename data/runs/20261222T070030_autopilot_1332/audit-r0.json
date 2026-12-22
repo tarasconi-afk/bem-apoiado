@@ -1,0 +1,142 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "composicao-e-tipo#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos não dizem que percal é um tipo de trama. Além disso, a definição da contagem de fios aparece apenas no trecho da Trussardi, não em declarações da Altenburg e da Karsten; portanto, atribuí-la a “fabricantes como Altenburg, Trussardi e Karsten” excede o que foi citado.",
+      "fix": "A Altenburg declara que o produto é produzido em percal 200 fios e 100% algodão. Segundo a Trussardi, a contagem de fios indica a quantidade de fios trançados por polegada quadrada. A Karsten afirma que, geralmente, uma contagem maior está associada a mais suavidade, maciez e resistência no jogo de cama."
+    },
+    {
+      "ref": "composicao-e-tipo#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-por-tamanho#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-por-tamanho#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-por-tamanho#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-por-tamanho#0.r3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-por-tamanho#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "etiquetagem-inmetro#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam a regra geral sobre nome das fibras, percentuais, ordem decrescente e igual destaque, mas não dizem que o produto “Algodão Lux 200 fios” é composto por 100% algodão nem mostram que a regra citada se aplica especificamente a esse produto.",
+      "fix": "O Inmetro exige que a etiqueta informe o nome genérico das fibras e seus percentuais em ordem decrescente e com igual destaque. Não é possível concluir, pelos trechos citados, qual deve ser a composição do Algodão Lux 200 fios."
+    },
+    {
+      "ref": "etiquetagem-inmetro#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-de-lavagem#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-de-lavagem#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "propriedades-declaradas#0",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "O bloco atribui à marca declarações de ação antimicrobiana, mas não informa que o Inmetro não avalia essa propriedade. Além disso, o trecho citado não sustenta que existam “alguns modelos”, nem que a declaração não conste especificamente no jogo de cama Algodão Lux 200 fios.",
+      "fix": "A página citada da Altenburg declara uma propriedade antimicrobiana para o produto apresentado; o Inmetro não avalia essa propriedade. O trecho não permite concluir se ela se aplica ou não ao jogo Algodão Lux 200 fios."
+    },
+    {
+      "ref": "propriedades-declaradas#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho sustenta atenção à composição e à origem dos produtos têxteis, mas não afirma que a etiqueta apresenta a composição “completa”. A orientação para consultar um profissional de saúde é permitida, mas a formulação sobre a avaliação do Inmetro não é demonstrada pelo trecho citado.",
+      "fix": "O Inmetro não avalia propriedades declaradas como antialérgica, hipoalergênica ou antibacteriana. Se alergia for uma preocupação, consulte um profissional de saúde e verifique na etiqueta a composição do produto."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A especificação é apresentada como fato do produto, mas os trechos citados são declarações da fabricante Altenburg e o bloco não atribui a ela essa informação.",
+      "fix": "Se você procura um jogo de cama percal 200 fios 100% algodão, a Altenburg informa que o Algodão Lux atende a essa especificação. Confira se a composição permanece a mesma na etiqueta da peça que vai comprar."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho confirma que a embalagem inclui 1 lençol com elástico e 2 fronhas, mas não afirma que não inclui lençol superior. Também não sustenta a recomendação de procurar outra versão.",
+      "fix": "Se você quer um conjunto compacto, a Altenburg informa que a versão Casal de 3 peças inclui 1 lençol com elástico e 2 fronhas. O trecho citado não informa se há ou não lençol superior; confirme esse item antes de comprar."
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "description",
+      "msg": "a descrição para o Google afirma 100, 40, que não está no título e não passa pelo auditor: diga o que o leitor decide e o que confere, sem número ou medida."
+    },
+    {
+      "ref": "composicao-e-tipo#0",
+      "msg": "MISATTRIBUTED. Os trechos não dizem que percal é um tipo de trama. Além disso, a definição da contagem de fios aparece apenas no trecho da Trussardi, não em declarações da Altenburg e da Karsten; portanto, atribuí-la a “fabricantes como Altenburg, Trussardi e Karsten” excede o que foi citado. Versão sustentável: A Altenburg declara que o produto é produzido em percal 200 fios e 100% algodão. Segundo a Trussardi, a contagem de fios indica a quantidade de fios trançados por polegada quadrada. A Karsten afirma que, geralmente, uma contagem maior está associada a mais suavidade, maciez e resistência no jogo de cama."
+    },
+    {
+      "ref": "etiquetagem-inmetro#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam a regra geral sobre nome das fibras, percentuais, ordem decrescente e igual destaque, mas não dizem que o produto “Algodão Lux 200 fios” é composto por 100% algodão nem mostram que a regra citada se aplica especificamente a esse produto. Versão sustentável: O Inmetro exige que a etiqueta informe o nome genérico das fibras e seus percentuais em ordem decrescente e com igual destaque. Não é possível concluir, pelos trechos citados, qual deve ser a composição do Algodão Lux 200 fios."
+    },
+    {
+      "ref": "propriedades-declaradas#0",
+      "msg": "SAFETY_CLAIM. O bloco atribui à marca declarações de ação antimicrobiana, mas não informa que o Inmetro não avalia essa propriedade. Além disso, o trecho citado não sustenta que existam “alguns modelos”, nem que a declaração não conste especificamente no jogo de cama Algodão Lux 200 fios. Versão sustentável: A página citada da Altenburg declara uma propriedade antimicrobiana para o produto apresentado; o Inmetro não avalia essa propriedade. O trecho não permite concluir se ela se aplica ou não ao jogo Algodão Lux 200 fios."
+    },
+    {
+      "ref": "propriedades-declaradas#1",
+      "msg": "OVERSTATED. O trecho sustenta atenção à composição e à origem dos produtos têxteis, mas não afirma que a etiqueta apresenta a composição “completa”. A orientação para consultar um profissional de saúde é permitida, mas a formulação sobre a avaliação do Inmetro não é demonstrada pelo trecho citado. Versão sustentável: O Inmetro não avalia propriedades declaradas como antialérgica, hipoalergênica ou antibacteriana. Se alergia for uma preocupação, consulte um profissional de saúde e verifique na etiqueta a composição do produto."
+    },
+    {
+      "ref": "como-decidir#0",
+      "msg": "MISATTRIBUTED. A especificação é apresentada como fato do produto, mas os trechos citados são declarações da fabricante Altenburg e o bloco não atribui a ela essa informação. Versão sustentável: Se você procura um jogo de cama percal 200 fios 100% algodão, a Altenburg informa que o Algodão Lux atende a essa especificação. Confira se a composição permanece a mesma na etiqueta da peça que vai comprar."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "UNSUPPORTED. O trecho confirma que a embalagem inclui 1 lençol com elástico e 2 fronhas, mas não afirma que não inclui lençol superior. Também não sustenta a recomendação de procurar outra versão. Versão sustentável: Se você quer um conjunto compacto, a Altenburg informa que a versão Casal de 3 peças inclui 1 lençol com elástico e 2 fronhas. O trecho citado não informa se há ou não lençol superior; confirme esse item antes de comprar."
+    }
+  ]
+}
