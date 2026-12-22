@@ -1,0 +1,78 @@
+{
+  "removed": [
+    "tipos-construcao#0",
+    "etiqueta-obrigatoria#2",
+    "etiqueta-obrigatoria#3"
+  ],
+  "before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": false,
+    "purchase_path": false,
+    "reader_problems": [
+      "A página não dá uma regra clara para escolher entre espuma e molas na maioria dos casos; só define uma preferência objetiva por molas ensacadas para casais.",
+      "Termos como “biotipo”, “molejo”, “lâmina de espuma” e “certificação compulsória” aparecem sem explicação suficiente para leigos.",
+      "Há informações regulatórias e exemplos de marcas que desviam da comparação principal, sem organizar os tipos de colchão e seus usos."
+    ],
+    "filler_refs": [
+      "tipos-construcao#0",
+      "etiqueta-obrigatoria#2",
+      "etiqueta-obrigatoria#3"
+    ],
+    "decision_criteria": [
+      "Para casais ou pessoas que dormem com alguém, escolher molas ensacadas pode reduzir a transferência de movimento entre os lados.",
+      "Sistemas antigos de mola contínua podem transmitir o movimento de um lado para o outro.",
+      "Colchões de espuma têm densidades diferentes, de D20 a D45, que devem ser conferidas na etiqueta e relacionadas ao biotipo e à preferência de firmeza.",
+      "A firmeza não é igual à dureza: um colchão pode sustentar bem o corpo sem ser desconfortável ao toque.",
+      "Colchões de espuma são geralmente mais firmes que os de molas, mas há colchões de molas em vários níveis de conforto.",
+      "A composição completa importa: um colchão de molas com camadas de espuma D40 e D28 pode ser associado a maior firmeza e estabilidade.",
+      "Quem compra deve conferir a densidade declarada nos colchões de espuma e a presença da certificação exigida pelo Inmetro.",
+      "As alegações de produto terapêutico ou ortopédico não são avaliadas pela certificação do Inmetro."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Para o leitor leigo: A página não dá uma regra clara para escolher entre espuma e molas na maioria dos casos; só define uma preferência objetiva por molas ensacadas para casais.",
+      "Para o leitor leigo: Termos como “biotipo”, “molejo”, “lâmina de espuma” e “certificação compulsória” aparecem sem explicação suficiente para leigos.",
+      "Para o leitor leigo: Há informações regulatórias e exemplos de marcas que desviam da comparação principal, sem organizar os tipos de colchão e seus usos.",
+      "Uma regra comparativa direta para escolher espuma ou molas conforme peso, posição de dormir, preferência de firmeza, uso individual ou em casal e orçamento.",
+      "Tabela relacionando as faixas de peso às densidades adequadas para cada tipo de colchão de espuma.",
+      "Comparação organizada entre espuma, molas Bonnel, molas ensacadas e modelos híbridos, incluindo vantagens, limitações e para quem cada opção serve.",
+      "Informações primárias sobre ventilação, sustentação, facilidade de movimentação e durabilidade comparativa entre espuma e molas.",
+      "Informações obrigatórias específicas da etiqueta e da embalagem dos colchões de molas."
+    ],
+    "publishable": false,
+    "summary": "A página traz critérios úteis, principalmente para casais que buscam reduzir a transferência de movimento e para conferir densidade e certificação, mas não responde diretamente à escolha entre colchão de molas e espuma. Falta uma regra comparativa para diferentes perfis de comprador, e o texto usa jargões e inclui blocos regulatórios pouco úteis para a decisão.",
+    "filler_ratio": 0.10714285714285714,
+    "model_opinion": false
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se dorme com outra pessoa, prefira molas ensacadas para reduzir a transferência de movimento entre os lados da cama.",
+      "Para colchões de espuma, confira na etiqueta a densidade declarada da espuma e relacione-a ao biotipo e à preferência de firmeza.",
+      "A firmeza não depende apenas de ser um colchão de molas ou de espuma, mas da composição completa; há colchões de molas com diferentes níveis de conforto e modelos com várias camadas de espuma.",
+      "Não confunda firmeza, que é o suporte ao corpo, com dureza, que pode tornar o toque desconfortável.",
+      "Antes da compra, verifique a etiqueta, a densidade declarada quando aplicável e a certificação compulsória do Inmetro.",
+      "Não escolha um colchão por alegações terapêuticas ou ortopédicas com base apenas no selo do Inmetro, pois essas propriedades não são avaliadas pela certificação."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Uma regra direta para escolher espuma ou molas quando a pessoa dorme sozinha, incluindo critérios como peso, preferência de firmeza, orçamento e necessidade de suporte.",
+      "Uma tabela de fonte primária relacionando peso ou biotipo às densidades indicadas para colchões de espuma.",
+      "Uma comparação mais clara entre espuma, molas Bonnel e molas ensacadas sobre firmeza, conforto, durabilidade e perfil de uso.",
+      "Informação de fonte primária sobre quais opções de colchão atendem melhor a diferentes faixas de peso e preferências, sem depender apenas da recomendação para casais."
+    ],
+    "publishable": false,
+    "summary": "A página é útil e pode ser publicada, mas responde apenas parcialmente à dúvida principal. Ela oferece uma regra concreta para casais — preferir molas ensacadas — e ensina a conferir densidade, etiqueta e certificação, porém a resposta curta não diz diretamente quando escolher espuma ou molas e faltam critérios práticos para quem dorme sozinho.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}

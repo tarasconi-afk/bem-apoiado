@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "tipos-construcao#0",
+      "problem": "A seção promete explicar como cada tipo é construído, mas os blocos apresentados descrevem espuma e colchão misto, sem explicar a construção dos colchões de molas.",
+      "fix": "Mudar o título para o que os blocos realmente trazem, retirando a promessa de explicar como cada tipo é construído."
+    }
+  ],
+  "usage": {
+    "input_tokens": 17415,
+    "output_tokens": 1635,
+    "calls": 1
+  }
+}
