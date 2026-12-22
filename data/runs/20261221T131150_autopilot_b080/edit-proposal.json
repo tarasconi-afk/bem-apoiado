@@ -1,0 +1,27 @@
+{
+  "edits": [
+    {
+      "ref": "composicao-etiqueta#1",
+      "action": "remove",
+      "reason": "Repete a informação de 100% poliéster já apresentada no veredito."
+    },
+    {
+      "ref": "como-decidir#0",
+      "action": "rewrite",
+      "text": "Se você aceita poliéster e busca a microfibra extra macia declarada pela marca, o Aspen II é compatível; confira a etiqueta antes de comprar. Se quer evitar poliéster, este não é o modelo certo, pois é 100% poliéster.",
+      "claim_ids": [
+        "clm_2d48ee651edb",
+        "clm_1b5f16d56f56"
+      ],
+      "absorbs": [
+        "como-decidir#1"
+      ],
+      "reason": "Une as duas orientações de decisão em um único parágrafo mais direto, sem perder nenhuma condição."
+    }
+  ],
+  "refused": [],
+  "usage": {
+    "input_tokens": 3787,
+    "output_tokens": 1136
+  }
+}

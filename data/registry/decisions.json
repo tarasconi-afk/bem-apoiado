@@ -551,5 +551,49 @@
     "action": "allow",
     "source_class": "manufacturer",
     "publisher": "Pellens"
+  },
+  {
+    "host": "proficione.com.br",
+    "confidence": 0.92,
+    "reason": "Site oficial de fabricante de enxovais (lençóis, toalhas, colchas) com afirmação clara 'Fabrica desde 1980' no título e descrição, vendendo produtos dos tipos aceitos (lençol, jogo de cama, toalha de banho, cobertor).",
+    "at": "2026-12-21T13:12:41.366Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "Proficione"
+  },
+  {
+    "host": "anuariodecolchoes.com.br",
+    "confidence": 0.95,
+    "reason": "Site de análise de mercado e inteligência estratégica que publica notícias sobre normas, não é fabricante, órgão regulador, laboratório de testes independentes ou body normalizador.",
+    "at": "2026-12-21T13:12:41.366Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "anunciandoprodutos.com.br",
+    "confidence": 0.95,
+    "reason": "Blog de recomendação e ranking de produtos ('TOP 5 Melhores'), não é fonte primária (fabricante, regulador, órgão normalizador ou laboratório independente de testes).",
+    "at": "2026-12-21T13:12:41.366Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "aeroville.com.br",
+    "confidence": 0.92,
+    "reason": "Site oficial de empresa que fabrica ventiladores e equipamentos de controle ambiental, com ficha técnica de produto próprio (Aero Flex 60), confirmando produção e não revenda.",
+    "at": "2026-12-21T13:12:41.366Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "Aeroville"
+  },
+  {
+    "host": "ventilador.com.br",
+    "confidence": 0.95,
+    "reason": "Site é distribuidor/revendedor de múltiplas marcas (Qualitas, Goar, Soler Palau, Ventisilva, Nework, Sicflux, Artek), não fabricante de produtos próprios.",
+    "at": "2026-12-21T13:12:41.366Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
