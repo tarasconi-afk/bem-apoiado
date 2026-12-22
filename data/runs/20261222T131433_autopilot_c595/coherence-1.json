@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "cuidados-conservacao#0",
+      "problem": "O título promete instruções de lavagem, secagem e passadoria, mas a seção não traz instruções específicas de secagem nem de passadoria.",
+      "fix": "Mudar o título para algo como \"O que a etiqueta deve informar sobre conservação\"."
+    }
+  ],
+  "usage": {
+    "input_tokens": 18876,
+    "output_tokens": 4495,
+    "calls": 3
+  }
+}

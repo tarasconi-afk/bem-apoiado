@@ -1,0 +1,61 @@
+{
+  "slug": "lencol-de-malha-altenburg-in-cotton-e-bom",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 188919,
+    "output_tokens": 34797,
+    "calls": 45
+  },
+  "credits": 17.176191840000005,
+  "review": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O título promete instruções de lavagem, secagem e passadoria, mas a seção não traz instruções específicas de secagem nem de passadoria (cuidados-conservacao#0); Mudar o título para algo como \"O que a etiqueta deve informar sobre conservação\"",
+      "A página não confirma que as informações são do modelo exato In Cotton; mistura dados de outros lençóis Altenburg.",
+      "Não informa claramente se o produto é uma boa escolha para algum perfil de uso, além de descrever o tecido.",
+      "Faltam medidas para casal, queen e king e a altura máxima do colchão.",
+      "A menção à ação antimicrobiana é de um lençol casal e pode não se aplicar ao In Cotton."
+    ],
+    "filler_refs": [
+      "como-decidir#0"
+    ],
+    "decision_criteria": [
+      "Se o colchão mede 0,88 × 1,88 m, escolher o tamanho solteiro.",
+      "Se o colchão mede 0,96 × 2,03 m, escolher o solteiro king.",
+      "Para colchão box ou com pillow top, conferir a altura máxima indicada na ficha técnica do modelo.",
+      "Escolher a malha 100% algodão se a preferência for por elasticidade e toque semelhante ao de camiseta.",
+      "Seguir a lavagem em ciclo delicado, com água fria ou morna e sem alvejante para reduzir o risco de encolhimento, desbotamento e deformação.",
+      "Não tratar uma propriedade antimicrobiana declarada pelo fabricante como avaliação ou certificação do Inmetro."
+    ],
+    "missing": [
+      "Para o leitor leigo: O título promete instruções de lavagem, secagem e passadoria, mas a seção não traz instruções específicas de secagem nem de passadoria (cuidados-conservacao#0); Mudar o título para algo como \"O que a etiqueta deve informar sobre conservação\"",
+      "Para o leitor leigo: A página não confirma que as informações são do modelo exato In Cotton; mistura dados de outros lençóis Altenburg.",
+      "Para o leitor leigo: Não informa claramente se o produto é uma boa escolha para algum perfil de uso, além de descrever o tecido.",
+      "Para o leitor leigo: Faltam medidas para casal, queen e king e a altura máxima do colchão.",
+      "Para o leitor leigo: A menção à ação antimicrobiana é de um lençol casal e pode não se aplicar ao In Cotton.",
+      "Ficha técnica do modelo exato In Cotton com tamanhos solteiro, casal, queen e king e a altura máxima de colchão atendida.",
+      "Composição da etiqueta do modelo In Cotton, confirmando os percentuais de cada fibra.",
+      "Instruções específicas da etiqueta de conservação do In Cotton para lavagem, alvejamento, secagem, passadoria e limpeza profissional.",
+      "Gramatura e tipo de malha declarados especificamente para o In Cotton.",
+      "Confirmação de propriedades como antialérgica, antiácaro ou antibacteriana no modelo exato, com a ressalva aplicável sobre a avaliação do Inmetro.",
+      "Declarações do fabricante sobre maciez, elasticidade, retenção de calor, ruído, cheiro, durabilidade e perfil de uso do In Cotton."
+    ],
+    "publishable": false,
+    "summary": "A página oferece alguns critérios úteis, como composição, toque, elasticidade, dois tamanhos e cuidados, mas não responde de modo confiável se o Altenburg In Cotton é bom porque mistura informações de modelos diferentes e não apresenta as principais especificações do produto exato. Antes de publicar, é necessário confirmar a ficha técnica e a etiqueta do In Cotton e explicar para qual perfil de comprador ele serve.",
+    "filler_ratio": 0.058823529411764705,
+    "model_opinion": false,
+    "coherence": [
+      {
+        "check": "secao_nao_entrega",
+        "ref": "cuidados-conservacao#0",
+        "problem": "O título promete instruções de lavagem, secagem e passadoria, mas a seção não traz instruções específicas de secagem nem de passadoria.",
+        "fix": "Mudar o título para algo como \"O que a etiqueta deve informar sobre conservação\"."
+      }
+    ]
+  }
+}
