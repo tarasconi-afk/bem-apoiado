@@ -551,5 +551,49 @@
     "action": "allow",
     "source_class": "manufacturer",
     "publisher": "Pellens"
+  },
+  {
+    "host": "proficione.com.br",
+    "confidence": 0.92,
+    "reason": "Site oficial de fabricante que declara 'Fabrica desde 1980' no título e vende produtos dos tipos aceitos (lençol, toalha de banho, colcha). Manufatura própria de enxovais têxteis.",
+    "at": "2026-12-22T01:09:57.862Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "Proficione"
+  },
+  {
+    "host": "anuariodecolchoes.com.br",
+    "confidence": 0.95,
+    "reason": "Site de análise de mercado e inteligência estratégica que publica notícias sobre a indústria, não é fabricante, regulador, órgão normalizador nem laboratório de testes independentes.",
+    "at": "2026-12-22T01:09:57.862Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "anunciandoprodutos.com.br",
+    "confidence": 0.95,
+    "reason": "Site é um blog de recomendações e rankings ('TOP 5 Melhores'), não uma fonte primária como exigido. Apenas anuncia produtos de terceiros sem ser fabricante, regulador, órgão normalizador ou laboratório de teste independente.",
+    "at": "2026-12-22T01:09:57.862Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "aeroville.com.br",
+    "confidence": 0.92,
+    "reason": "Empresa que fabrica ventiladores e equipamentos de ventilação industrial; site oficial apresenta ficha técnica de produto próprio (Aero Flex 60), caracterizando fabricante direto.",
+    "at": "2026-12-22T01:09:57.862Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "Aeroville"
+  },
+  {
+    "host": "ventilador.com.br",
+    "confidence": 0.95,
+    "reason": "Site é distribuidor/revendedor de múltiplas marcas (Qualitas, Goar, Soler Palau, Ventisilva, Nework, Sicflux, Artek), não fabricante. Loja de e-commerce que revende produtos de outros fabricantes não é fonte primária aceitável.",
+    "at": "2026-12-22T01:09:57.862Z",
+    "by": "motor",
+    "action": "block"
   }
 ]

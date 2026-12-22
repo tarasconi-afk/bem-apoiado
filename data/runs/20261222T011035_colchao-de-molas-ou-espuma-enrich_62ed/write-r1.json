@@ -1,0 +1,786 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "A escolha pode considerar o biotipo e as preferências do usuário; molas ensacadas individualmente reduzem a transferência de movimentos entre pessoas; e o selo do Inmetro se refere somente à espuma flexível de poliuretano, ao revestimento e à chapa dura, não às demais propriedades e materiais declarados pelo fabricante.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_93b29dcbf3ee",
+        "clm_0522b96db922",
+        "clm_2cc56e363292"
+      ]
+    },
+    {
+      "ref": "tipos-construcao#0",
+      "action": "replace",
+      "text": "A Orthoflex informa uma composição de espuma convencional D45.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_315df6f52f94"
+      ]
+    },
+    {
+      "ref": "tipos-construcao#1",
+      "action": "replace",
+      "text": "Segundo a Biflex, nos sistemas antigos de mola contínua, uma única estrutura de arame conecta todo o colchão; quando um lado se mexe, o outro sente.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_b65aa8cc064c"
+      ]
+    },
+    {
+      "ref": "transferencia-movimento#0",
+      "action": "replace",
+      "text": "A Ortobom afirma que molas ensacadas individualmente diminuem vibrações e evitam que o movimento de uma pessoa interfira no sono da outra. A Simmons relaciona essa tecnologia à redução da transferência de movimento, e a Biflex a descreve como fonte de independência de movimentos.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0522b96db922",
+        "clm_2bfe0b0f071c",
+        "clm_30cc7cb310b0"
+      ]
+    },
+    {
+      "ref": "transferencia-movimento#1",
+      "action": "replace",
+      "text": "Segundo a Biflex, nos sistemas antigos de mola contínua, uma única estrutura de arame conecta o colchão, fazendo com que o movimento de um lado seja sentido no outro.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_b65aa8cc064c"
+      ]
+    },
+    {
+      "ref": "transferencia-movimento#2",
+      "action": "remove"
+    },
+    {
+      "ref": "densidade-espuma#0",
+      "action": "replace",
+      "text": "O regulamento exige que a densidade declarada corresponda à oferecida. Quando o fornecedor declara exatamente a densidade real da lâmina de aglomerado, admite-se tolerância de ±10%, desde que o valor não seja inferior a 65,0 kg/m³.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_22debc2cce4e",
+        "clm_0b73d73fc633"
+      ]
+    },
+    {
+      "ref": "densidade-espuma#1",
+      "action": "replace",
+      "text": "Segundo a Probel, colchões de molas ensacadas estão disponíveis em diversos níveis de firmeza e podem atender a diversos tipos de corpos.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_43f5f25cce28",
+        "clm_4eb3cc64856d"
+      ]
+    },
+    {
+      "ref": "firmeza-conforto#2",
+      "action": "replace",
+      "text": "A F.A. Colchões descreve um modelo com molas ensacadas individuais e duas camadas de espuma, D40 e D28, associando essa configuração a firmeza e estabilidade.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_07d4280eb09e"
+      ]
+    },
+    {
+      "ref": "durabilidade#1",
+      "action": "replace",
+      "text": "A Castor declara que suas molas Pocket® são pré-comprimidas eletronicamente e que essa tecnologia impacta diretamente a resistência, o suporte de peso e a durabilidade do colchão.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_248fab712ffa"
+      ]
+    },
+    {
+      "ref": "certificacao-inmetro#0",
+      "action": "replace",
+      "text": "O Inmetro estabelece certificação compulsória para colchões e colchonetes de espuma com base nas normas ABNT NBR 13579-1 e 13579-2, relativas ao bloco de espuma e ao revestimento.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_100325e3f984",
+        "clm_12cadc22b5f0"
+      ]
+    },
+    {
+      "ref": "certificacao-inmetro#1",
+      "action": "replace",
+      "text": "Colchões de molas são regulamentados pela Portaria Inmetro nº 75/2021, com certificação compulsória mediante avaliação por organismo de certificação de produto acreditado pelo Inmetro.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0c64df5ce9c2",
+        "clm_1878dca29850"
+      ]
+    },
+    {
+      "ref": "certificacao-inmetro#3",
+      "action": "replace",
+      "text": "A regulamentação do Inmetro citada não abrange colchões hospitalares com indicação de uso para prevenção, tratamento ou reabilitação em seres humanos; essa categoria é relacionada, nos trechos, à competência da Anvisa.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_102edbe4ef97",
+        "clm_930a12d2a849"
+      ]
+    },
+    {
+      "ref": "etiqueta-obrigatoria#1.r0",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Fabricante ou importador",
+          "claim_ids": [
+            "clm_634d14fe73b3",
+            "clm_124c6c54004a"
+          ]
+        },
+        {
+          "text": "Nome, razão social e CNPJ",
+          "claim_ids": [
+            "clm_634d14fe73b3"
+          ]
+        },
+        {
+          "text": "Não informado nas fontes",
+          "claim_ids": []
+        }
+      ]
+    },
+    {
+      "ref": "etiqueta-obrigatoria#1.r1",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Marca e modelo",
+          "claim_ids": [
+            "clm_634d14fe73b3",
+            "clm_124c6c54004a"
+          ]
+        },
+        {
+          "text": "Obrigatório",
+          "claim_ids": [
+            "clm_634d14fe73b3"
+          ]
+        },
+        {
+          "text": "Não informado nas fontes",
+          "claim_ids": []
+        }
+      ]
+    },
+    {
+      "ref": "etiqueta-obrigatoria#1.r2",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Dimensões (altura × comprimento × largura)",
+          "claim_ids": [
+            "clm_634d14fe73b3",
+            "clm_124c6c54004a"
+          ]
+        },
+        {
+          "text": "Sem os pés, com tolerâncias",
+          "claim_ids": [
+            "clm_634d14fe73b3"
+          ]
+        },
+        {
+          "text": "Não informado nas fontes",
+          "claim_ids": []
+        }
+      ]
+    },
+    {
+      "ref": "etiqueta-obrigatoria#1.r3",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Tipo do colchão",
+          "claim_ids": [
+            "clm_03f4e6488b5d",
+            "clm_124c6c54004a"
+          ]
+        },
+        {
+          "text": "Espuma tradicional, box conjugado, auxiliar, misto ou colchonete",
+          "claim_ids": [
+            "clm_03f4e6488b5d"
+          ]
+        },
+        {
+          "text": "Não informado nas fontes",
+          "claim_ids": []
+        }
+      ]
+    },
+    {
+      "ref": "etiqueta-obrigatoria#1.r4",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Densidade da espuma",
+          "claim_ids": [
+            "clm_0b73d73fc633"
+          ]
+        },
+        {
+          "text": "Deve corresponder à densidade real oferecida",
+          "claim_ids": [
+            "clm_0b73d73fc633"
+          ]
+        },
+        {
+          "text": "Não informado nas fontes",
+          "claim_ids": []
+        }
+      ]
+    },
+    {
+      "ref": "etiqueta-obrigatoria#1.r5",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Data de fabricação",
+          "claim_ids": [
+            "clm_124c6c54004a"
+          ]
+        },
+        {
+          "text": "Não informado nas fontes",
+          "claim_ids": []
+        },
+        {
+          "text": "Dia, mês e ano",
+          "claim_ids": [
+            "clm_124c6c54004a"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "etiqueta-obrigatoria#3",
+      "action": "replace",
+      "text": "Para berços infantis, quando existente, o código de barras comercial deve constar somente na embalagem e identificar marca, modelo e versões do produto.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_055ffec7981c"
+      ]
+    },
+    {
+      "ref": "como-decidir#0",
+      "action": "replace",
+      "text": "Segundo a Biflex, nos sistemas antigos de mola contínua, o movimento de um lado pode ser sentido no outro lado do colchão.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_b65aa8cc064c"
+      ]
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "replace",
+      "text": "Segundo a Castor, há diferentes densidades de espuma, de D20 a D45, que podem se adaptar ao biotipo e às preferências de cada cliente.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_93b29dcbf3ee"
+      ]
+    },
+    {
+      "ref": "como-decidir#3",
+      "action": "replace",
+      "text": "Se você dorme de lado, procure um colchão que distribua bem a pressão; essa característica varia entre modelos, independentemente de ser mola ou espuma.",
+      "basis": "framing",
+      "claim_ids": []
+    },
+    {
+      "ref": "como-decidir#4",
+      "action": "replace",
+      "text": "Para colchões de espuma e, conforme o caso, colchões mistos, as propriedades terapêuticas ou funcionalidades terapêuticas e ortopédicas declaradas voluntariamente pelo fornecedor não são avaliadas pelo processo de certificação do Inmetro. Consulte um profissional de saúde se dúvidas sobre saúde orientem sua compra.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_33526a0cbe38",
+        "clm_f616b772652c"
+      ]
+    },
+    {
+      "ref": "como-decidir#5",
+      "action": "replace",
+      "text": "Antes de comprar, verifique a densidade declarada na etiqueta dos colchões de espuma e confirme a certificação compulsória indicada pelo Inmetro para o produto abrangido pelo regulamento.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0b73d73fc633",
+        "clm_1878dca29850"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Colchão de molas ou espuma: qual escolher",
+    "description": "Saiba como cada tipo funciona, o que confere na etiqueta e qual serve melhor para você e seu peso.",
+    "verdict": {
+      "text": "A escolha pode considerar o biotipo e as preferências do usuário; molas ensacadas individualmente reduzem a transferência de movimentos entre pessoas; e o selo do Inmetro se refere somente à espuma flexível de poliuretano, ao revestimento e à chapa dura, não às demais propriedades e materiais declarados pelo fabricante.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_93b29dcbf3ee",
+        "clm_0522b96db922",
+        "clm_2cc56e363292"
+      ]
+    },
+    "sections": [
+      {
+        "id": "tipos-construcao",
+        "heading": "Como cada tipo é construído",
+        "blocks": [
+          {
+            "text": "A Orthoflex informa uma composição de espuma convencional D45.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_315df6f52f94"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Colchão misto combina madeira ou outros materiais (como látex ou elementos magnéticos) com lâminas de espuma em uma ou ambas as faces, segundo o regulamento do Inmetro.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_043261f048ed"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "transferencia-movimento",
+        "heading": "Transferência de movimento entre duas pessoas",
+        "blocks": [
+          {
+            "text": "A Ortobom afirma que molas ensacadas individualmente diminuem vibrações e evitam que o movimento de uma pessoa interfira no sono da outra. A Simmons relaciona essa tecnologia à redução da transferência de movimento, e a Biflex a descreve como fonte de independência de movimentos.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0522b96db922",
+              "clm_2bfe0b0f071c",
+              "clm_30cc7cb310b0"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "densidade-espuma",
+        "heading": "Densidade da espuma: o que significa e como escolher",
+        "blocks": [
+          {
+            "text": "O regulamento exige que a densidade declarada corresponda à oferecida. Quando o fornecedor declara exatamente a densidade real da lâmina de aglomerado, admite-se tolerância de ±10%, desde que o valor não seja inferior a 65,0 kg/m³.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_22debc2cce4e",
+              "clm_0b73d73fc633"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Probel, colchões de molas ensacadas estão disponíveis em diversos níveis de firmeza e podem atender a diversos tipos de corpos.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_43f5f25cce28",
+              "clm_4eb3cc64856d"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "firmeza-conforto",
+        "heading": "Firmeza e conforto: o tipo de colchão importa?",
+        "blocks": [
+          {
+            "text": "Segundo a Biflex, firmeza (sustentar bem o corpo) e dureza (desconfortável ao toque) são conceitos diferentes: um colchão pode ser firme sem ser duro.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_05339843d563"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Probel informa que colchões de espuma são geralmente mais firmes que os de mola. A Simmons trabalha com cinco níveis de conforto independentemente do tipo: extra firme, firme, moderado, macio e ultra macio.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3ba326bc3f68",
+              "clm_38dd22b16ba1"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A F, segundo a F.A. Colchões.A. Colchões descreve um modelo com molas ensacadas individuais e duas camadas de espuma, D40 e D28, associando essa configuração a firmeza e estabilidade, conforme a F.A. Colchões.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_07d4280eb09e"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "durabilidade",
+        "heading": "O que os fabricantes declaram sobre durabilidade",
+        "blocks": [
+          {
+            "text": "A Tempur garante 10 anos de durabilidade, mantendo pelo menos 95% da altura original sem irregularidades. A Ortobom declara que estruturas de madeira tratada com bactericidas geram maior durabilidade ao prevenir fungos e brocas.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_008bc8384271",
+              "clm_19181b30b18f"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Castor declara que suas molas Pocket® são pré-comprimidas eletronicamente e que essa tecnologia impacta diretamente a resistência, o suporte de peso e a durabilidade do colchão.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_248fab712ffa"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Espuma sofre assentamento natural nos primeiros meses de uso, segundo a Apolospuma; isso é processo normal e não constitui defeito de fabricação.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_4d7bc7b90634"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "certificacao-inmetro",
+        "heading": "O que a certificação do Inmetro avalia",
+        "blocks": [
+          {
+            "text": "O Inmetro estabelece certificação compulsória para colchões e colchonetes de espuma com base nas normas ABNT NBR 13579-1 e 13579-2, relativas ao bloco de espuma e ao revestimento.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_100325e3f984",
+              "clm_12cadc22b5f0"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Colchões de molas são regulamentados pela Portaria Inmetro nº 75/2021, com certificação compulsória mediante avaliação por organismo de certificação de produto acreditado pelo Inmetro.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0c64df5ce9c2",
+              "clm_1878dca29850"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A certificação do Inmetro NÃO cobre propriedades declaradas como \"terapêutico\", \"ortopédico\" ou outras funcionalidades especiais que o fabricante anuncia.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2cc56e363292",
+              "clm_f616b772652c"
+            ],
+            "kind": "callout",
+            "tone": "info"
+          },
+          {
+            "text": "A regulamentação do Inmetro citada não abrange colchões hospitalares com indicação de uso para prevenção, tratamento ou reabilitação em seres humanos; essa categoria é relacionada, nos trechos, à competência da Anvisa.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_102edbe4ef97",
+              "clm_930a12d2a849"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "etiqueta-obrigatoria",
+        "heading": "Informações obrigatórias na etiqueta e embalagem",
+        "blocks": [
+          {
+            "text": "A etiqueta deve ter pelo menos 150 cm², ser de material durável e indelével, fixada permanentemente no revestimento em local visível mesmo quando embalado.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1d0c7f672abf",
+              "clm_2714549236fe"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "kind": "table",
+            "caption": "Informações obrigatórias na etiqueta do colchão",
+            "columns": [
+              "Informação",
+              "Para colchões de espuma"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Fabricante ou importador",
+                    "claim_ids": [
+                      "clm_634d14fe73b3",
+                      "clm_124c6c54004a"
+                    ]
+                  },
+                  {
+                    "text": "Nome, razão social e CNPJ",
+                    "claim_ids": [
+                      "clm_634d14fe73b3"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Marca e modelo",
+                    "claim_ids": [
+                      "clm_634d14fe73b3",
+                      "clm_124c6c54004a"
+                    ]
+                  },
+                  {
+                    "text": "Obrigatório",
+                    "claim_ids": [
+                      "clm_634d14fe73b3"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Dimensões (altura × comprimento × largura)",
+                    "claim_ids": [
+                      "clm_634d14fe73b3",
+                      "clm_124c6c54004a"
+                    ]
+                  },
+                  {
+                    "text": "Sem os pés, com tolerâncias",
+                    "claim_ids": [
+                      "clm_634d14fe73b3"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Tipo do colchão",
+                    "claim_ids": [
+                      "clm_03f4e6488b5d",
+                      "clm_124c6c54004a"
+                    ]
+                  },
+                  {
+                    "text": "Espuma tradicional, box conjugado, auxiliar, misto ou colchonete",
+                    "claim_ids": [
+                      "clm_03f4e6488b5d"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Densidade da espuma",
+                    "claim_ids": [
+                      "clm_0b73d73fc633"
+                    ]
+                  },
+                  {
+                    "text": "Deve corresponder à densidade real oferecida",
+                    "claim_ids": [
+                      "clm_0b73d73fc633"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "O fabricante pode fixar outras etiquetas adicionais com informações gráficas, marca ou nome do produto, além da etiqueta obrigatória.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_a0b6cc1de803",
+              "clm_e4fb786fb4c5"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Para berços infantis, quando existente, o código de barras comercial deve constar somente na embalagem e identificar marca, modelo e versões do produto.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_055ffec7981c"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "text": "Segundo a Biflex, nos sistemas antigos de mola contínua, o movimento de um lado pode ser sentido no outro lado do colchão.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_b65aa8cc064c"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você é casal ou dorme com alguém, escolha colchão com molas ensacadas: segundo a Ortobom, Simmons e Probel, elas evitam que os movimentos de uma pessoa interfiram no sono da outra.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0522b96db922",
+              "clm_2bfe0b0f071c",
+              "clm_34f341d76049"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Castor, há diferentes densidades de espuma, de D20 a D45, que podem se adaptar ao biotipo e às preferências de cada cliente.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_93b29dcbf3ee"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você dorme de lado, procure um colchão que distribua bem a pressão; essa característica varia entre modelos, independentemente de ser mola ou espuma.",
+            "basis": "framing",
+            "claim_ids": [],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Para colchões de espuma e, conforme o caso, colchões mistos, as propriedades terapêuticas ou funcionalidades terapêuticas e ortopédicas declaradas voluntariamente pelo fornecedor não são avaliadas pelo processo de certificação do Inmetro. Consulte um profissional de saúde se dúvidas sobre saúde orientem sua compra.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_33526a0cbe38",
+              "clm_f616b772652c"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Antes de comprar, verifique a densidade declarada na etiqueta dos colchões de espuma e confirme a certificação compulsória indicada pelo Inmetro para o produto abrangido pelo regulamento.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0b73d73fc633",
+              "clm_1878dca29850"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "UNSUPPORTED. Os trechos sustentam que diferentes densidades se adaptam ao biotipo e que molas ensacadas reduzem a transferência de movimentos, além do escopo da avaliação do Inmetro. Porém, não dizem que a escolha depende da posição ao dormir nem que densidades maiores servem para pesos maiores; também não apresentam a escolha como dependente simultaneamente de todos esses fatores. Versão sustentável: A escolha pode considerar o biotipo e as preferências do usuário; molas ensacadas individualmente reduzem a transferência de movimentos entre pessoas; e o selo do Inmetro se refere somente à espuma flexível de poliuretano, ao revestimento e à chapa dura, não às demais propriedades e materiais declarados pelo fabricante."
+    },
+    {
+      "ref": "tipos-construcao#0",
+      "msg": "UNSUPPORTED. O trecho citado apenas informa uma composição de espuma convencional D45. Não sustenta que o colchão de espuma seja um bloco único, nem define a densidade como peso por metro cúbico ou relaciona maior densidade a maior firmeza. Versão sustentável: A Orthoflex informa uma composição de espuma convencional D45."
+    },
+    {
+      "ref": "tipos-construcao#1",
+      "msg": "UNSUPPORTED. O trecho sustenta que, em sistemas antigos de mola contínua, uma única estrutura de arame conecta o colchão e que o movimento de um lado é sentido no outro. Não sustenta a afirmação geral de estrutura metálica, a identificação dessas molas como Bonnel, nem as afirmações sobre molas ensacadas individualmente e seu funcionamento independente. Versão sustentável: Segundo a Biflex, nos sistemas antigos de mola contínua, uma única estrutura de arame conecta todo o colchão; quando um lado se mexe, o outro sente."
+    },
+    {
+      "ref": "transferencia-movimento#0",
+      "msg": "MISATTRIBUTED. Os trechos não mostram que Simmons e Biflex afirmem que as molas diminuem vibrações porque cada mola trabalha de forma independente. A Ortobom menciona a redução de vibrações e a interferência no sono; a Simmons fala em evitar a transferência de movimento; e a Biflex fala em independência de movimentos e estabilidade. Versão sustentável: A Ortobom afirma que molas ensacadas individualmente diminuem vibrações e evitam que o movimento de uma pessoa interfira no sono da outra. A Simmons relaciona essa tecnologia à redução da transferência de movimento, e a Biflex a descreve como fonte de independência de movimentos."
+    },
+    {
+      "ref": "transferencia-movimento#1",
+      "msg": "OVERSTATED. O trecho sustenta que, nos sistemas antigos de mola contínua descritos pela Biflex, o movimento de um lado é sentido no outro. Ele não estabelece de forma geral que todo colchão Bonnel não oferece qualquer proteção, nem identifica expressamente o sistema citado como Bonnel. Versão sustentável: Segundo a Biflex, nos sistemas antigos de mola contínua, uma única estrutura de arame conecta o colchão, fazendo com que o movimento de um lado seja sentido no outro."
+    },
+    {
+      "ref": "transferencia-movimento#2",
+      "msg": "FACT_IN_FRAMING. Embora o bloco esteja marcado como framing, ele afirma fatos sobre espuma e molas ensacadas sem qualquer trecho citado que os sustente. Versão sustentável: Não há trechos citados que permitam comparar o amortecimento de movimentos da espuma com a independência de movimentos das molas ensacadas."
+    },
+    {
+      "ref": "densidade-espuma#0",
+      "msg": "OVERSTATED. Os trechos sustentam a exigência de que a densidade declarada corresponda à oferecida, mas a tolerância de ±10% só aparece para o caso específico de declarar exatamente a densidade real da lâmina de aglomerado, além de não poder ficar abaixo de 65,0 kg/m³. O bloco apresenta essa tolerância como regra geral. Versão sustentável: O regulamento exige que a densidade declarada corresponda à oferecida. Quando o fornecedor declara exatamente a densidade real da lâmina de aglomerado, admite-se tolerância de ±10%, desde que o valor não seja inferior a 65,0 kg/m³."
+    },
+    {
+      "ref": "densidade-espuma#1",
+      "msg": "MISATTRIBUTED. Os trechos da Probel sustentam que colchões de molas ensacadas existem em diversos níveis de firmeza e podem atender a diversos tipos de corpos, mas não dizem que colchões de molas não usam classificação por densidade nem que a firmeza decorre da quantidade, altura e espessura das molas, e não da espuma. Assim, essa afirmação é atribuída à Probel sem que o trecho citado a contenha. Versão sustentável: Segundo a Probel, colchões de molas ensacadas estão disponíveis em diversos níveis de firmeza e podem atender a diversos tipos de corpos."
+    },
+    {
+      "ref": "firmeza-conforto#2",
+      "msg": "UNSUPPORTED. O trecho descreve um modelo específico com molas ensacadas e duas camadas de espuma, associando essa configuração a firmeza e estabilidade. Ele não afirma que a firmeza resulta da composição completa do colchão, nem menciona quantidade de molas ou que a firmeza não dependa apenas do tipo escolhido. Versão sustentável: A F.A. Colchões descreve um modelo com molas ensacadas individuais e duas camadas de espuma, D40 e D28, associando essa configuração a firmeza e estabilidade."
+    },
+    {
+      "ref": "durabilidade#1",
+      "msg": "OVERSTATED. O trecho da Castor afirma que a tecnologia impacta diretamente a resistência, o suporte de peso e a durabilidade, mas não diz expressamente que as molas com pré-compressão eletrônica oferecem suporte e durabilidade maiores. Versão sustentável: A Castor declara que suas molas Pocket® são pré-comprimidas eletronicamente e que essa tecnologia impacta diretamente a resistência, o suporte de peso e a durabilidade do colchão."
+    },
+    {
+      "ref": "certificacao-inmetro#0",
+      "msg": "OVERSTATED. Os trechos sustentam a certificação compulsória baseada nas normas sobre bloco de espuma e revestimento, mas não dizem, nos trechos citados, que a avaliação mencionada inclui a chapa dura. Também apresentam a certificação e as normas, não explicitamente que o Inmetro testa cada componente. Versão sustentável: O Inmetro estabelece certificação compulsória para colchões e colchonetes de espuma com base nas normas ABNT NBR 13579-1 e 13579-2, relativas ao bloco de espuma e ao revestimento."
+    },
+    {
+      "ref": "certificacao-inmetro#1",
+      "msg": "OVERSTATED. Os trechos sustentam que colchões de molas são regulamentados pela Portaria nº 75/2021 e que há certificação compulsória por avaliação realizada por organismo acreditado pelo Inmetro, mas não afirmam que essa certificação é “separada”. Versão sustentável: Colchões de molas são regulamentados pela Portaria Inmetro nº 75/2021, com certificação compulsória mediante avaliação por organismo de certificação de produto acreditado pelo Inmetro."
+    },
+    {
+      "ref": "certificacao-inmetro#3",
+      "msg": "OVERSTATED. Os trechos tratam especificamente de colchões hospitalares e dizem que a regulamentação citada não abrange aqueles com indicação de uso para prevenção, tratamento ou reabilitação, relacionando-os à competência da Anvisa. O bloco generaliza para todos os colchões com essa indicação e afirma de modo mais amplo que são competência da Anvisa, não do Inmetro. Versão sustentável: A regulamentação do Inmetro citada não abrange colchões hospitalares com indicação de uso para prevenção, tratamento ou reabilitação em seres humanos; essa categoria é relacionada, nos trechos, à competência da Anvisa."
+    },
+    {
+      "ref": "etiqueta-obrigatoria#1.r0",
+      "msg": "UNSUPPORTED. O trecho do Inmetro sustenta nome, razão social e CNPJ para fabricante ou importador de colchões de espuma, mas o trecho citado sobre colchões de molas trata apenas da data de fabricação e não sustenta essa exigência para molas. Versão sustentável: Para colchões de espuma: nome, razão social e CNPJ do fabricante ou importador."
+    },
+    {
+      "ref": "etiqueta-obrigatoria#1.r1",
+      "msg": "UNSUPPORTED. O trecho citado sustenta marca e modelo para colchões de espuma, mas não há trecho citado que comprove a mesma obrigatoriedade para colchões de molas. Versão sustentável: Para colchões de espuma: marca e modelo são obrigatórios."
+    },
+    {
+      "ref": "etiqueta-obrigatoria#1.r2",
+      "msg": "UNSUPPORTED. O trecho citado sustenta as dimensões sem os pés, na ordem altura, comprimento e largura, com tolerâncias, para colchões de espuma, mas não sustenta essa informação para colchões de molas. Versão sustentável: Para colchões de espuma: dimensões sem os pés, na ordem altura × comprimento × largura, incluindo as respectivas tolerâncias."
+    },
+    {
+      "ref": "etiqueta-obrigatoria#1.r3",
+      "msg": "UNSUPPORTED. O trecho citado sustenta os tipos de colchão de espuma listados, mas o trecho sobre colchões de molas não sustenta que o tipo seja obrigatório ou que deva ser informado conforme o tipo. Versão sustentável: Para colchões de espuma, informar se é tradicional, box conjugado, auxiliar, misto ou colchonete."
+    },
+    {
+      "ref": "etiqueta-obrigatoria#1.r4",
+      "msg": "OVERSTATED. O trecho sustenta que a densidade declarada pelo fabricante na etiqueta deve corresponder à densidade real, mas não informa a tolerância de ±10% nem sustenta a afirmação de que isso não se aplica a colchões de molas. Versão sustentável: Para colchões de espuma: a densidade declarada na etiqueta deve corresponder à densidade real oferecida no produto."
+    },
+    {
+      "ref": "etiqueta-obrigatoria#1.r5",
+      "msg": "UNSUPPORTED. O trecho citado sustenta a data de fabricação em dia, mês e ano para colchões de molas, mas não há trecho citado que sustente essa exigência para colchões de espuma. Versão sustentável: Para colchões de molas: informar a data de fabricação em dia, mês e ano, nessa ordem."
+    },
+    {
+      "ref": "etiqueta-obrigatoria#3",
+      "msg": "MISATTRIBUTED. O trecho citado é sobre berços infantis, não sobre colchões. Portanto, ele não sustenta a aplicação dessa regra à embalagem de colchões. Versão sustentável: Para berços infantis, quando existente, o código de barras comercial deve constar somente na embalagem e identificar marca, modelo e versões do produto."
+    },
+    {
+      "ref": "como-decidir#0",
+      "msg": "UNSUPPORTED. Os trechos apenas dizem que sistemas antigos de mola contínua conectam todo o colchão e transferem o movimento de um lado para o outro. Não sustentam que sejam mais baratos, que sejam uma alternativa para quem dorme sozinho ou a condição de dormir sozinho. Versão sustentável: Segundo a Biflex, nos sistemas antigos de mola contínua, o movimento de um lado pode ser sentido no outro lado do colchão."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "OVERSTATED. O trecho da Castor informa apenas que há densidades de D20 a D45 e que elas se adaptam ao biotipo e às preferências. Ele não fornece nem recomenda as faixas específicas de peso e densidade apresentadas no bloco. Versão sustentável: Segundo a Castor, há diferentes densidades de espuma, de D20 a D45, que podem se adaptar ao biotipo e às preferências de cada cliente."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "FACT_IN_FRAMING. Embora a base seja framing, o bloco afirma fatos e recomendações sobre alívio de pressão e sobre a variação entre modelos e tipos sem qualquer trecho citado que os sustente. Versão sustentável: A seguir, veja critérios para comparar colchões conforme suas necessidades de escolha."
+    },
+    {
+      "ref": "como-decidir#4",
+      "msg": "OVERSTATED. Os trechos sustentam a não avaliação de propriedades terapêuticas anunciadas em colchões de espuma e de funcionalidades terapêuticas ou ortopédicas declaradas voluntariamente para colchões mistos. O bloco apresenta isso como regra geral para qualquer colchão anunciado como terapêutico ou ortopédico, sem delimitar o escopo mostrado pelas fontes. Versão sustentável: Para colchões de espuma e, conforme o caso citado pelo Inmetro, colchões mistos, as propriedades terapêuticas ou funcionalidades terapêuticas e ortopédicas declaradas voluntariamente pelo fornecedor não são avaliadas pelo processo de certificação."
+    },
+    {
+      "ref": "como-decidir#5",
+      "msg": "UNSUPPORTED. Os trechos sustentam que a densidade declarada deve constar ou ser verificada na etiqueta de colchões de espuma e que há certificação compulsória no regulamento citado. Porém, o trecho fornecido não diz que a etiqueta deve indicar o tipo do colchão e as dimensões, nem mostra a lista completa de informações obrigatórias. Versão sustentável: Antes de comprar, verifique a densidade declarada na etiqueta dos colchões de espuma e confirme a certificação compulsória indicada pelo Inmetro para o produto abrangido pelo regulamento."
+    }
+  ],
+  "usage": {
+    "input_tokens": 52918,
+    "output_tokens": 5958
+  }
+}
