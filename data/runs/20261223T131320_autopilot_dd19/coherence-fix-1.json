@@ -1,0 +1,35 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "No Gran Percalle 200 fios da Buddemeyer, a marca declara composição de puro algodão com fibras longas. Ao comprar, confira na etiqueta da unidade a composição, contagem de fios, país de origem e as instruções de conservação (lavagem, alvejamento, secagem, passadoria e cuidado têxtil profissional).",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_238f85ecedea",
+        "clm_11593d1f4941",
+        "clm_1c1bf4c8c341"
+      ]
+    },
+    {
+      "ref": "cuidados-conservacao#0",
+      "action": "replace",
+      "text": "O Inmetro exige que a etiqueta informe sobre lavagem, alvejamento, secagem, passadoria e cuidado têxtil profissional, nessa sequência e de acordo com a norma NM ISO 3758:2013. Sem os cuidados adequados indicados na etiqueta, a peça pode sofrer danos como encolhimento, desbotamento e deformação.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_1c1bf4c8c341",
+        "clm_a5c33e9ea06a",
+        "clm_44ae9dba854c"
+      ]
+    }
+  ],
+  "kept": false,
+  "audited": [
+    "verdict",
+    "cuidados-conservacao#0",
+    "cuidados-conservacao#1"
+  ],
+  "still": [
+    "verdict: OVERSTATED"
+  ]
+}

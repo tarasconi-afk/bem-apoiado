@@ -1,0 +1,75 @@
+{
+  "status": "EDITOR_ADJUST",
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O título promete dizer se o jogo de cama é bom, mas a página apenas apresenta a composição declarada e orientações para conferir a etiqueta, sem avaliar se ele é bom (verdict); Reescrever o título e a resposta curta para prometer apenas a conferência da compos",
+      "A seção anuncia os cuidados de conservação do Gran Percalle, mas os blocos trazem apenas regras gerais do Inmetro e uma orientação geral da Trussardi, sem informar os cuidados específicos desse produto (cuidados-conservacao#0); Mudar o título para algo como \"R"
+    ],
+    "filler_refs": [
+      "cuidados-conservacao#1"
+    ],
+    "decision_criteria": [
+      "Escolha o Gran Percalle se você procura um jogo de cama declarado como 100% algodão com fibras longas.",
+      "Se você prefere ou precisa de fibras sintéticas, não escolha este modelo, cuja composição declarada é puro algodão.",
+      "Confira na etiqueta da unidade comprada a composição, os percentuais, o país de origem, as dimensões de cada peça e os cuidados de conservação.",
+      "Use a etiqueta como conferência prática, pois a composição deve aparecer em ordem decrescente de massa e há tolerância de 3% para mais ou para menos na análise do tecido.",
+      "Considere a contagem de 200 fios como uma característica da trama, não como substituta da conferência da composição e das medidas."
+    ],
+    "missing": [
+      "Medidas exatas de cada peça e indicação dos tamanhos disponíveis para conferir se o jogo serve à cama do comprador.",
+      "Instruções específicas de lavagem, secagem e passagem declaradas pela Buddemeyer para este modelo.",
+      "Declaração da Buddemeyer sobre o tipo de tecelagem, acabamento percal e eventuais propriedades como antialérgico ou hipoalergênico.",
+      "Informações do fabricante sobre maciez, sensação térmica, durabilidade ou perfil de uso que ajudariam a avaliar o produto além da composição."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde à dúvida com um critério concreto de compra — escolher o modelo se a pessoa quer puro algodão com fibras longas e evitar se prefere fibras sintéticas — e orienta a conferir composição, medidas e conservação na etiqueta. O conteúdo técnico sobre a etiqueta é útil, mas o bloco cuidados-conservacao#1 repete quase integralmente o bloco anterior; faltam medidas e cuidados específicos do produto, além de informações de uso que poderiam tornar a avaliação de “é bom” mais completa.",
+    "filler_ratio": 0.1,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título promete dizer se o jogo de cama é bom, mas a página apenas apresenta a composição declarada e orientações para conferir a etiqueta, sem avaliar se ele é bom.",
+        "fix": "Reescrever o título e a resposta curta para prometer apenas a conferência da composição, da contagem de fios e dos cuidados de conservação do Gran Percalle 200 fios."
+      },
+      {
+        "check": "secao_nao_entrega",
+        "ref": "cuidados-conservacao#0",
+        "problem": "A seção anuncia os cuidados de conservação do Gran Percalle, mas os blocos trazem apenas regras gerais do Inmetro e uma orientação geral da Trussardi, sem informar os cuidados específicos desse produto.",
+        "fix": "Mudar o título para algo como \"Regras gerais de conservação para jogos de cama\" ou retirar da promessa a referência aos cuidados específicos do Gran Percalle."
+      }
+    ]
+  },
+  "review_before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha o Gran Percalle se você procura um jogo de cama declarado como 100% algodão com fibras longas e 200 fios.",
+      "Se você prefere ou precisa de fibras sintéticas, procure outro produto, pois a composição declarada é de puro algodão.",
+      "Confira na etiqueta da unidade comprada a composição, os percentuais, as dimensões, o país de origem e os cuidados de conservação.",
+      "Verifique se a etiqueta está legível e se informa corretamente lavagem, alvejamento, secagem, passagem e cuidado têxtil profissional.",
+      "O acabamento em ponto cheio na moldura das fronhas e na vira do lençol é uma característica declarada pela Buddemeyer."
+    ],
+    "missing": [
+      "Ficha técnica primária com as dimensões de cada peça, tamanhos disponíveis e altura do lençol com elástico.",
+      "Instruções específicas de lavagem, secagem e passagem declaradas pela Buddemeyer para este modelo, além da orientação geral de consultar a etiqueta.",
+      "Informação primária sobre o tipo de tecelagem percal e outros diferenciais de acabamento da linha em relação a outros jogos da marca.",
+      "Declaração da Buddemeyer sobre propriedades como antialérgico ou hipoalergênico, caso exista.",
+      "Critérios de uso que relacionem a composição e a trama a características práticas como maciez, frescor, retenção de calor ou durabilidade."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável, mas responde apenas parcialmente à pergunta “é bom”. Ela oferece uma regra concreta de compra — o produto serve para quem quer percal 200 fios declarado como puro algodão com fibras longas e deve ser conferido na etiqueta —, além de orientar o que verificar antes da compra. Faltam dimensões, cuidados específicos e informações de uso que ajudariam a comparar o jogo com outras opções, mas não há apenas generalidades nem blocos claramente inúteis.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}

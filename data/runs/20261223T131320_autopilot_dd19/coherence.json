@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "O título pergunta se o jogo de cama é bom, mas a página só informa composição, contagem de fios e cuidados de etiqueta, sem avaliar se o produto é bom de forma geral.",
+      "fix": "Reescrever a promessa para algo como “O que a Buddemeyer declara sobre o Gran Percalle 200 fios” ou “Composição, contagem de fios e etiqueta do Gran Percalle 200 fios”."
+    },
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "cuidados-conservacao#0",
+      "problem": "O acabamento em ponto cheio é informado pela fonte para o Gran Percalle Sophie, mas o bloco apresenta essa característica como se fosse do Gran Percalle 200 fios da página.",
+      "fix": "Identificar o acabamento como uma informação específica do Gran Percalle Sophie ou retirar essa afirmação do bloco sobre o Gran Percalle 200 fios."
+    }
+  ],
+  "usage": {
+    "input_tokens": 14490,
+    "output_tokens": 2084,
+    "calls": 3
+  }
+}

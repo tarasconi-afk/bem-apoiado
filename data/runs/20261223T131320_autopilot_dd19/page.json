@@ -1,0 +1,57 @@
+{
+  "slug": "jogo-de-cama-buddemeyer-gran-percalle-200-fios-e-bom",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 2,
+  "usage": {
+    "input_tokens": 124943,
+    "output_tokens": 16683,
+    "calls": 31
+  },
+  "credits": 14.696585999999995,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O título pergunta se o jogo de cama é bom, mas a página só informa composição, contagem de fios e cuidados de etiqueta, sem avaliar se o produto é bom de forma geral (verdict); Reescrever a promessa para algo como “O que a Buddemeyer declara sobre o Gran Perca",
+      "O acabamento em ponto cheio é informado pela fonte para o Gran Percalle Sophie, mas o bloco apresenta essa característica como se fosse do Gran Percalle 200 fios da página (cuidados-conservacao#0); Identificar o acabamento como uma informação específica do Gra"
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se você quer um jogo de cama 100% algodão com fibras longas e 200 fios, o Gran Percalle atende a esse critério declarado pela Buddemeyer.",
+      "Se você prefere ou precisa de fibras sintéticas, não escolha este modelo, que declara ser de puro algodão.",
+      "Antes de comprar, confira na etiqueta da unidade a composição, o país de origem, as dimensões de cada peça e os cuidados de conservação.",
+      "Siga os cuidados indicados na etiqueta para reduzir o risco de encolhimento, desbotamento ou deformação.",
+      "Confira se a etiqueta está legível, permanente e contém as informações obrigatórias."
+    ],
+    "missing": [
+      "Para o leitor leigo: O título pergunta se o jogo de cama é bom, mas a página só informa composição, contagem de fios e cuidados de etiqueta, sem avaliar se o produto é bom de forma geral (verdict); Reescrever a promessa para algo como “O que a Buddemeyer declara sobre o Gran Perca",
+      "Para o leitor leigo: O acabamento em ponto cheio é informado pela fonte para o Gran Percalle Sophie, mas o bloco apresenta essa característica como se fosse do Gran Percalle 200 fios da página (cuidados-conservacao#0); Identificar o acabamento como uma informação específica do Gra",
+      "Dimensões e tamanhos disponíveis de cada composição do jogo, para verificar se as peças servem na cama do leitor.",
+      "Instruções específicas de lavagem, secagem, alvejamento e passagem declaradas pela Buddemeyer para este modelo.",
+      "Declaração da Buddemeyer sobre o tipo de tecelagem percal e outros diferenciais de acabamento da linha.",
+      "Declaração sobre propriedades antialérgicas ou hipoalergênicas, caso exista.",
+      "Informações primárias sobre comportamento no uso, como maciez, retenção de calor e adequação a diferentes perfis de usuário."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde de forma rápida que o produto atende a quem procura um jogo de cama 100% algodão, de fibras longas e 200 fios, e oferece uma regra prática para conferir composição, dimensões e cuidados antes da compra. Ela não cobre todas as características de uso nem informa as medidas específicas, mas apresenta critérios concretos e não se limita a dizer apenas que o produto é bom.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título pergunta se o jogo de cama é bom, mas a página só informa composição, contagem de fios e cuidados de etiqueta, sem avaliar se o produto é bom de forma geral.",
+        "fix": "Reescrever a promessa para algo como “O que a Buddemeyer declara sobre o Gran Percalle 200 fios” ou “Composição, contagem de fios e etiqueta do Gran Percalle 200 fios”."
+      },
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "cuidados-conservacao#0",
+        "problem": "O acabamento em ponto cheio é informado pela fonte para o Gran Percalle Sophie, mas o bloco apresenta essa característica como se fosse do Gran Percalle 200 fios da página.",
+        "fix": "Identificar o acabamento como uma informação específica do Gran Percalle Sophie ou retirar essa afirmação do bloco sobre o Gran Percalle 200 fios."
+      }
+    ]
+  }
+}
