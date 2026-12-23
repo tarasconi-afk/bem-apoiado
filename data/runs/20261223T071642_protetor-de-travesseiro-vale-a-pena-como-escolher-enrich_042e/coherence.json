@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "A página promete dizer se o protetor vale a pena, mas apenas apresenta benefícios declarados da impermeabilidade e critérios de escolha, sem concluir para qual situação a compra compensa.",
+      "fix": "Reescrever o título e a resposta curta para prometer o que a página entrega, por exemplo: “Como escolher um protetor de travesseiro: impermeabilidade, fechamento, composição e cuidados”."
+    },
+    {
+      "check": "resposta_abre_pela_fonte",
+      "ref": "verdict",
+      "problem": "a resposta curta abre creditando a fonte (marca ou fabricante) em vez de responder a dúvida do leitor",
+      "fix": "comece pela resposta prática para quem vai comprar (o que escolher em cada caso), usando só o que os trechos sustentam; a atribuição à fonte vem depois, na mesma frase ou na seguinte"
+    }
+  ],
+  "usage": {
+    "input_tokens": 15624,
+    "output_tokens": 3430,
+    "calls": 3
+  }
+}

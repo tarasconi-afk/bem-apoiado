@@ -637,5 +637,51 @@
     "at": "2026-12-22T19:12:11.878Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "boredontex.com",
+    "confidence": 0.92,
+    "reason": "Site oficial de fabricante chinês de enxoval hoteleiro (lençol, toalha, roupão) que oferece serviços OEM/private-label com MOQ publicadas e referências de produção, atendendo aos critérios de fonte primária para guias de compra.",
+    "at": "2026-12-23T07:10:50.460Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "BOREDON"
+  },
+  {
+    "host": "acdcecfan.com",
+    "confidence": 0.92,
+    "reason": "Site oficial que fabrica ventiladores AC, DC e EC, com página de produto específico (ventilador radial AC) alinhada com tipos de produtos aceitos (ventilador).",
+    "at": "2026-12-23T07:10:50.460Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "ACDCECFAN"
+  },
+  {
+    "host": "mksistemasbiomedicos.com.br",
+    "confidence": 0.95,
+    "reason": "Site de software de gestão hospitalar e engenharia clínica, não fabricante de produtos de sono/cama/banho/clima/home office; página vista é sobre tecnovigilância de ventilador pulmonar, fora do escopo do site de guias de compra.",
+    "at": "2026-12-23T07:10:50.460Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "repositorio.ufsc.br",
+    "confidence": 0.95,
+    "reason": "Repositório acadêmico universitário que armazena teses e dissertações; o documento visto é sobre ventiladores pulmonares (equipamento médico), não sobre produtos de sono, cama, banho ou home office do escopo do site.",
+    "at": "2026-12-23T07:10:50.460Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "tuv.com",
+    "confidence": 0.92,
+    "reason": "TÜV Rheinland é laboratório internacional de testes e certificação que publica relatórios de teste para produtos como ventiladores, alinhado com a definição de independent_test que testa produtos com método publicado.",
+    "at": "2026-12-23T07:10:50.460Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "independent_test",
+    "publisher": "TÜV Rheinland"
   }
 ]

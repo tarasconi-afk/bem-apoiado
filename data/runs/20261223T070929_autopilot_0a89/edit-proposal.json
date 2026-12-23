@@ -1,0 +1,35 @@
+{
+  "edits": [
+    {
+      "ref": "capacidade-peso-material#0",
+      "action": "rewrite",
+      "text": "A Dot suporta até 136 kg e tem revestimento em tela de alta performance no encosto e crepe no assento, segundo a Flexform.",
+      "claim_ids": [
+        "clm_651a5eb51824",
+        "clm_46fe30b29fe0",
+        "clm_f9856d21a5a8",
+        "clm_59a6ff7cdab8"
+      ],
+      "absorbs": [
+        "capacidade-peso-material#1"
+      ],
+      "reason": "Une os dois dados de ficha técnica (peso e revestimento) em uma única frase, evitando dois blocos curtos separados."
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "rewrite",
+      "text": "Se você pesa até 136 kg, a Dot atende ao suporte declarado pela Flexform. Se pesa mais, confirme a compatibilidade direto com o fabricante.",
+      "claim_ids": [
+        "clm_46fe30b29fe0"
+      ],
+      "reason": "Remove a repetição do número 136 kg na mesma frase, deixando a orientação mais direta."
+    }
+  ],
+  "refused": [
+    "capacidade-peso-material#0: reescrita sem texto ou citando evidência que o bloco não tinha"
+  ],
+  "usage": {
+    "input_tokens": 4579,
+    "output_tokens": 2225
+  }
+}
