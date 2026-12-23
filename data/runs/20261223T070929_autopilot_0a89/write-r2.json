@@ -1,0 +1,118 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "o-que-a-dot-oferece#1",
+      "action": "replace",
+      "text": "Na Dot, a Flexform declara encosto injetado com apoio lombar regulável em altura, mecanismo One de contato permanente com travamento único em posição de trabalho e movimento de livre flutuação do encosto, com regulagem de tensão por manípulo, e apoios de braços reguláveis em altura.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_a3b7081e75cb"
+      ]
+    },
+    {
+      "ref": "o-que-a-dot-oferece#1",
+      "action": "remove"
+    }
+  ],
+  "draft": {
+    "title": "Cadeira Flexform Dot: regulagens e capacidade de carga",
+    "description": "Confira que regulagens a Dot oferece, seu peso suportado e materiais, segundo a ficha técnica da Flexform, para decidir se atende ao seu uso.",
+    "verdict": {
+      "text": "A Dot da Flexform oferece regulagem de apoio lombar, tensão do encosto por manípulo e altura dos braços, suporta até 136 kg e tem revestimento em tela e crepe. Se você quer ajustes mais completos (profundidade do assento, braços em quatro direções, vários pontos de parada), escolha outra, como a Tecton.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_91686c32c19b",
+        "clm_a3b7081e75cb",
+        "clm_651a5eb51824",
+        "clm_59a6ff7cdab8",
+        "clm_3c0622774524",
+        "clm_be409b7a7d74"
+      ]
+    },
+    "sections": [
+      {
+        "id": "o-que-a-dot-oferece",
+        "heading": "Qual regulagem a Dot oferece",
+        "blocks": [
+          {
+            "text": "Segundo a Flexform, na Dot o encosto é injetado com apoio lombar regulável em altura. O mecanismo tem travamento único em posição de trabalho e movimento de livre flutuação do encosto, com regulagem de tensão feita por manípulo. Os apoios de braços são reguláveis em altura.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_a3b7081e75cb"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "capacidade-peso-material",
+        "heading": "Peso suportado e materiais",
+        "blocks": [
+          {
+            "text": "A Dot suporta até 136 kg de peso, segundo a Flexform.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_651a5eb51824"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O revestimento da Dot tem encosto em tela de alta performance e assento em crepe, segundo a Flexform.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_59a6ff7cdab8"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "text": "Se você quer ajustar a tensão do encosto por um manípulo e regular o apoio lombar e os braços em altura, confira a Dot, segundo a Flexform.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_91686c32c19b",
+              "clm_9d09595bed2a",
+              "clm_a3b7081e75cb"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você precisa de regulagem de profundidade do assento, braços em quatro direções ou vários pontos de parada na inclinação, escolha uma cadeira com esses recursos, como a Tecton, segundo a Flexform.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3c0622774524",
+              "clm_be409b7a7d74",
+              "clm_91686c32c19b"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você pesa até 136 kg, confira na ficha da Dot o suporte declarado de 136 kg, segundo a Flexform. Se pesa mais, não trate a Dot como compatível sem confirmação do fabricante.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_46fe30b29fe0",
+              "clm_651a5eb51824",
+              "clm_f9856d21a5a8"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "o-que-a-dot-oferece#1",
+      "msg": "não escreva \"trecho\" (nem \"trechos citados\"), \"fichas citadas\" ou \"evidência citada\" (é termo do motor): diga quem afirma (\"segundo a Ortobom\", \"na ficha da Probel\"). Não escreva o que a fonte deixa de informar: ausência não se prova."
+    }
+  ],
+  "usage": {
+    "input_tokens": 11170,
+    "output_tokens": 198
+  }
+}
