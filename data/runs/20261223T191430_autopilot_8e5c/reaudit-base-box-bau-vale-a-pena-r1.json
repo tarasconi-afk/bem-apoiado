@@ -1,0 +1,76 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Uma base box baú pode ser considerada quando você precisa guardar objetos sob a cama e quer uma abertura facilitada, segundo os fabricantes citados. Confira no anúncio o peso suportado (há modelos para 120 kg por pessoa e modelos para 150 kg por pessoa desde que haja colchão sobre a base), as dimensões informadas, o tipo de pistão e o prazo de garantia na estrutura e no tecido.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_60551ab10db0",
+        "clm_dbbbd39f50ec",
+        "clm_e05fce5db49d",
+        "clm_26aaeab1b561",
+        "clm_2c4d5797a017"
+      ]
+    },
+    {
+      "ref": "materiais-estrado-revestimento#0",
+      "action": "replace",
+      "text": "A Simmons informa que o Box Baú Simmons Brook tem revestimento em linho Brooks cinza 100% poliéster, com cantoneira Simmons cacau. A Castor informa revestimento corano marrom no Box Baú Original.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_49878ddf424b",
+        "clm_e5ba0588b2d5"
+      ]
+    },
+    {
+      "ref": "como-decidir#0",
+      "action": "replace",
+      "text": "A Castor informa que, no Box Baú Original, a largura e o comprimento internos são 10 cm menores que as medidas externas, e que a profundidade é de 25 cm.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_652c0dc6bab2"
+      ]
+    },
+    {
+      "ref": "como-decidir#1",
+      "action": "replace",
+      "text": "O Probel Luxo Suede possui pistões pneumáticos, e sua tampa se mantém aberta sem precisar ser segurada. A Simmons informa que seus pistões a gás facilitam a abertura e o fechamento sem lubrificação adicional.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_60551ab10db0",
+        "clm_26aaeab1b561"
+      ]
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "replace",
+      "text": "A Probel informa suporte de 150 kg por pessoa para o Luxo Suede, desde que haja um colchão sobre a base, e de 120 kg por pessoa para o Cairo Ultra Gel.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_dbbbd39f50ec",
+        "clm_e05fce5db49d"
+      ]
+    },
+    {
+      "ref": "como-decidir#3",
+      "action": "replace",
+      "text": "A Simmons informa altura total de 42 cm, sendo 35 cm de estrutura e 7 cm de pés. A King Koil informa altura total de 43,5 cm sem colchão, resultante de uma base de 37 cm e pés de 6,5 cm.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_7bd6c0ea9ef0",
+        "clm_2e2ed191bc33"
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "medidas-e-compatibilidade#0",
+      "msg": "repete o bloco como-decidir#0 (80% das palavras): corte este bloco ou diga só o que ele acrescenta."
+    },
+    {
+      "ref": "peso-suportado#0",
+      "msg": "repete o bloco como-decidir#2 (83% das palavras): corte este bloco ou diga só o que ele acrescenta."
+    }
+  ]
+}
