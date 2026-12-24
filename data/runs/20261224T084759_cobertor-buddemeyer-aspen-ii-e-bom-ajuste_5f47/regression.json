@@ -1,0 +1,64 @@
+{
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "composicao-etiqueta#0",
+      "composicao-etiqueta#1",
+      "cuidados-conservacao#0",
+      "caracteristicas-declaradas#0",
+      "como-decidir#0"
+    ],
+    "decision_criteria": [
+      "Escolha o Aspen II se você aceita um cobertor 100% poliéster.",
+      "A marca declara microfibra extra macia, então ele atende quem busca essa característica.",
+      "Se você quer evitar poliéster, escolha outro modelo.",
+      "Confira na etiqueta ou na embalagem se a composição informada corresponde a 100% poliéster antes da compra."
+    ],
+    "missing": [
+      "Medidas de cada versão e indicação do tamanho de cama correspondente.",
+      "Instruções reais de lavagem, secagem, alvejamento, passadoria e limpeza do Aspen II.",
+      "Gramatura ou outra indicação objetiva do nível de aquecimento.",
+      "Declaração do fabricante sobre propriedades como antialérgico, antibacteriano ou hipoalergênico.",
+      "Peso e medidas do produto dobrado ou embalado para avaliar armazenamento.",
+      "Mais informações do fabricante sobre o uso indicado e o desempenho de cada versão, se houver."
+    ],
+    "publishable": false,
+    "summary": "A página responde à dúvida com uma regra de escolha clara: o Aspen II serve para quem aceita poliéster e busca a maciez declarada pela Buddemeyer; quem quer evitar esse material deve procurar outro modelo. A resposta é rápida, compreensível e orienta a conferência da etiqueta, embora os demais blocos sejam genéricos ou repetitivos e faltem dados úteis como medidas, cuidados e gramatura.",
+    "filler_ratio": 0.8333333333333334,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Se você aceita um cobertor 100% poliéster e procura a microfibra extra macia declarada pela Buddemeyer, o Aspen II é compatível com esse perfil.",
+      "Se você quer evitar poliéster, o Aspen II não é a opção adequada.",
+      "Antes de comprar, confira na etiqueta a composição e os cuidados de conservação."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Medidas de cada versão e correspondência com os tamanhos de cama.",
+      "Gramatura ou classificação de calor declarada pela Buddemeyer.",
+      "Instruções específicas de lavagem, secagem, alvejamento, passadoria e limpeza profissional da etiqueta.",
+      "Declaração do fabricante sobre propriedades como antialérgica, antibacteriana ou hipoalergênica.",
+      "Peso e dimensões do produto embalado ou dobrado.",
+      "Outras características declaradas que indiquem para qual nível de frio ou perfil de uso o cobertor é recomendado."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável porque transforma composição e maciez declarada em uma regra de escolha: serve para quem aceita poliéster e busca esse tipo de toque, mas não para quem prefere evitar a fibra. Ela também orienta a conferência da etiqueta e não contém enchimento. A resposta curta poderia ser mais direta, dizendo explicitamente “serve para quem...”.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  },
+  "score_before": 4,
+  "score_after": 3
+}
