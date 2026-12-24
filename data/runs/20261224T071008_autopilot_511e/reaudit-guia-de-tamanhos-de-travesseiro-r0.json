@@ -1,0 +1,83 @@
+{
+  "model": "gpt-5.6-luna",
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos da Duoflex mencionam apenas “Travesseiro Nasa” e não identificam os modelos “NASA X Cervical” ou “NASA King Alto”. Portanto, o bloco atribui especificamente essas medidas a modelos que não aparecem nos trechos citados.",
+      "fix": "Os trechos sustentam apenas: “A Duoflex informa que um travesseiro Nasa é indicado para fronha de 45x65 cm e que outro travesseiro Nasa tem 17 cm de altura e é indicado para fronha de 50x90 cm.”"
+    },
+    {
+      "ref": "medidas-tamanho-padrao#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos não sustentam a atribuição geral de comprimento entre 40 e 48 cm e largura entre 60 e 70 cm. No caso da Luuna, as medidas são explicitamente 40 cm de largura e 65 cm de comprimento, invertendo os intervalos apresentados; nos casos da Probel e da Altenburg, a orientação das dimensões não é informada. As alturas de 12 e 14 cm, porém, aparecem nos trechos.",
+      "fix": "Os trechos citados mostram modelos Probel de 40x60 cm, um modelo Luuna de 40 cm de largura x 65 cm de comprimento x 14 cm de altura e um modelo Altenburg de 48x68 cm; entre os modelos citados pela Probel, há alturas de 12 e 14 cm."
+    },
+    {
+      "ref": "medidas-tamanho-queen-king#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "compatibilidade-fronha#0.r0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A medida e a compatibilidade aparecem no trecho, mas foram apresentadas como regra geral da tabela, sem atribuição à Probel; a evidência é uma declaração do fabricante.",
+      "fix": "Segundo a Probel, o travesseiro de 40 x 60 cm é indicado para fronhas de 50 x 70 cm."
+    },
+    {
+      "ref": "compatibilidade-fronha#0.r1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A compatibilidade 45 x 65 cm aparece no trecho, mas a tabela a apresenta como fato geral, sem atribuição à Duoflex. Além disso, o trecho identifica o produto como “Travesseiro Nasa” e não mostra a denominação “NASA X Cervical”.",
+      "fix": "Segundo a Duoflex, o Travesseiro Nasa, descrito como anatômico cervical, é indicado para fronha de 45 x 65 cm."
+    },
+    {
+      "ref": "compatibilidade-fronha#0.r2",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A compatibilidade com fronha de 50 x 90 cm aparece no trecho, mas foi apresentada como fato geral, sem atribuição à Duoflex. O trecho não identifica o produto como “NASA King Alto”; apenas informa um Travesseiro Nasa com altura de 17 cm.",
+      "fix": "Segundo a Duoflex, o Travesseiro Nasa de 17 cm de altura é indicado para fronha de 50 x 90 cm."
+    },
+    {
+      "ref": "altura-espessura#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam alturas específicas de três modelos — 12 cm, 14 cm e 17 cm — e mostram variação entre modelos, mas não estabelecem que 12 cm seja uma categoria de modelos mais baixos, 14 cm de modelos médios ou 17 cm de modelos mais altos em geral.",
+      "fix": "A altura varia entre os modelos citados: um travesseiro da Probel tem 12 cm, outro tem 14 cm, e um modelo da Duoflex tem 17 cm, segundo as páginas dos fabricantes."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho citado identifica o produto como “Travesseiro Nasa” e o descreve como cervical, mas não o denomina “NASA X Cervical”.",
+      "fix": "Use “NASA da Duoflex, descrito como anatômico cervical” ou atribua apenas o nome exatamente mostrado na fonte."
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho citado identifica o produto apenas como “Travesseiro Nasa” e informa altura de 17 cm e compatibilidade com fronha de 50 x 90 cm; não mostra o nome “NASA King Alto”.",
+      "fix": "Use “NASA da Duoflex, de 17 cm, anunciado para fronha de 50 x 90 cm”."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ]
+}
