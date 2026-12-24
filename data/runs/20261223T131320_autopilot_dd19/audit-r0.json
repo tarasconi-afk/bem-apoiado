@@ -1,0 +1,96 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que a etiqueta têxtil é obrigatória e deve informar composição e cuidados de conservação, mas não dizem que essas informações devem estar de forma permanente. Também não especificam que o produto seja um jogo de cama.",
+      "fix": "O Gran Percalle 200 fios da Buddemeyer é descrito pela marca como feito de puro algodão com fibras longas. Se você procura um produto com essa composição e contagem de fios, confirme na etiqueta da unidade que vai comprar a composição e os cuidados de conservação."
+    },
+    {
+      "ref": "composicao-e-contagem#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A composição é atribuída corretamente à Buddemeyer, mas a explicação sobre a contagem de fios é atribuída à Buddemeyer e à Trussardi. O trecho citado da Buddemeyer não traz essa explicação; ela aparece apenas no trecho da Trussardi.",
+      "fix": "No Gran Percalle 200 fios, a Buddemeyer declara composição de puro algodão com fibras longas. A Trussardi explica que a contagem indica a quantidade de fios trançados por polegada quadrada e que, quanto maior a contagem, mais fina é a linha e mais fechada é a trama."
+    },
+    {
+      "ref": "etiqueta-obrigatoria#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que essas informações são encontradas em geral e que a composição e os cuidados de conservação são obrigatórios, mas não dizem, no conjunto citado, que todos os itens listados sejam obrigatórios especificamente para cada peça de um jogo de cama. Além disso, o trecho sobre cuidados não menciona expressamente cuidado têxtil profissional.",
+      "fix": "Em geral, a etiqueta deve informar a composição têxtil — com fibras e percentuais em massa, em ordem decrescente —, o país de origem, o tamanho ou a dimensão conforme o produto, as instruções de conservação e a identificação do fabricante ou importador; a informação sobre conservação é obrigatória."
+    },
+    {
+      "ref": "etiqueta-obrigatoria#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "etiqueta-obrigatoria#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-conservacao#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos do Inmetro dizem que a informação sobre os cuidados é obrigatória e deve seguir a sequência indicada, mas não mencionam que ela deve constar especificamente na etiqueta.",
+      "fix": "A Buddemeyer declara que o Gran Percalle possui acabamento em ponto cheio na moldura das fronhas e na vira do lençol. O Inmetro determina que as informações sobre lavagem, alvejamento, secagem, passadoria e cuidado têxtil profissional sejam obrigatórias, estejam de acordo com a NM ISO 3758:2013 e sejam apresentadas nessa sequência."
+    },
+    {
+      "ref": "cuidados-conservacao#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A Trussardi apenas orienta a seguir as instruções de lavagem que constam na etiqueta para maior durabilidade; o trecho não afirma que a etiqueta deve trazer essas instruções de forma legível. Além disso, o trecho do Inmetro menciona danos por lavagem incorreta, mas não diz que os cuidados estão necessariamente indicados na etiqueta.",
+      "fix": "A Trussardi orienta seguir as instruções de lavagem que constam na etiqueta para maior durabilidade. O Inmetro alerta que, sem os cuidados adequados, a peça pode sofrer danos provocados por lavagem incorreta, como encolhimento, desbotamento e deformação."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "O bloco, embora baseado em framing e sem trechos citados, afirma fatos sobre o que o Inmetro avalia e oferece orientação sobre adequação de tecido para pessoas com alergia ou sensibilidade. Isso não é apenas uma descrição da própria página.",
+      "fix": "Sem evidências citadas, restrinja o texto a uma transição que não faça afirmações factuais, por exemplo: “A seguir, veja orientações gerais sobre propriedades declaradas em etiquetas e quando buscar orientação profissional.”"
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos sustentam que a etiqueta têxtil é obrigatória e deve informar composição e cuidados de conservação, mas não dizem que essas informações devem estar de forma permanente. Também não especificam que o produto seja um jogo de cama. Versão sustentável: O Gran Percalle 200 fios da Buddemeyer é descrito pela marca como feito de puro algodão com fibras longas. Se você procura um produto com essa composição e contagem de fios, confirme na etiqueta da unidade que vai comprar a composição e os cuidados de conservação."
+    },
+    {
+      "ref": "composicao-e-contagem#0",
+      "msg": "MISATTRIBUTED. A composição é atribuída corretamente à Buddemeyer, mas a explicação sobre a contagem de fios é atribuída à Buddemeyer e à Trussardi. O trecho citado da Buddemeyer não traz essa explicação; ela aparece apenas no trecho da Trussardi. Versão sustentável: No Gran Percalle 200 fios, a Buddemeyer declara composição de puro algodão com fibras longas. A Trussardi explica que a contagem indica a quantidade de fios trançados por polegada quadrada e que, quanto maior a contagem, mais fina é a linha e mais fechada é a trama."
+    },
+    {
+      "ref": "etiqueta-obrigatoria#0",
+      "msg": "OVERSTATED. Os trechos sustentam que essas informações são encontradas em geral e que a composição e os cuidados de conservação são obrigatórios, mas não dizem, no conjunto citado, que todos os itens listados sejam obrigatórios especificamente para cada peça de um jogo de cama. Além disso, o trecho sobre cuidados não menciona expressamente cuidado têxtil profissional. Versão sustentável: Em geral, a etiqueta deve informar a composição têxtil — com fibras e percentuais em massa, em ordem decrescente —, o país de origem, o tamanho ou a dimensão conforme o produto, as instruções de conservação e a identificação do fabricante ou importador; a informação sobre conservação é obrigatória."
+    },
+    {
+      "ref": "cuidados-conservacao#0",
+      "msg": "UNSUPPORTED. Os trechos do Inmetro dizem que a informação sobre os cuidados é obrigatória e deve seguir a sequência indicada, mas não mencionam que ela deve constar especificamente na etiqueta. Versão sustentável: A Buddemeyer declara que o Gran Percalle possui acabamento em ponto cheio na moldura das fronhas e na vira do lençol. O Inmetro determina que as informações sobre lavagem, alvejamento, secagem, passadoria e cuidado têxtil profissional sejam obrigatórias, estejam de acordo com a NM ISO 3758:2013 e sejam apresentadas nessa sequência."
+    },
+    {
+      "ref": "cuidados-conservacao#1",
+      "msg": "MISATTRIBUTED. A Trussardi apenas orienta a seguir as instruções de lavagem que constam na etiqueta para maior durabilidade; o trecho não afirma que a etiqueta deve trazer essas instruções de forma legível. Além disso, o trecho do Inmetro menciona danos por lavagem incorreta, mas não diz que os cuidados estão necessariamente indicados na etiqueta. Versão sustentável: A Trussardi orienta seguir as instruções de lavagem que constam na etiqueta para maior durabilidade. O Inmetro alerta que, sem os cuidados adequados, a peça pode sofrer danos provocados por lavagem incorreta, como encolhimento, desbotamento e deformação."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "FACT_IN_FRAMING. O bloco, embora baseado em framing e sem trechos citados, afirma fatos sobre o que o Inmetro avalia e oferece orientação sobre adequação de tecido para pessoas com alergia ou sensibilidade. Isso não é apenas uma descrição da própria página. Versão sustentável: Sem evidências citadas, restrinja o texto a uma transição que não faça afirmações factuais, por exemplo: “A seguir, veja orientações gerais sobre propriedades declaradas em etiquetas e quando buscar orientação profissional.”"
+    }
+  ]
+}

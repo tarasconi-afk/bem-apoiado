@@ -1,0 +1,96 @@
+{
+  "run_id": "20261223T131320_autopilot_dd19-dirigida",
+  "topic": "jogo-de-cama-buddemeyer-gran-percalle-200-fios-e-bom",
+  "accepted": [
+    {
+      "claim_id": "clm_219a9d4cb8aa",
+      "question_id": "q_composicao_fios",
+      "source_id": "src_21f062ae5b5d",
+      "new": true
+    },
+    {
+      "claim_id": "clm_9bc0f8d7db40",
+      "question_id": "q_composicao_fios",
+      "source_id": "src_3ab7ca7465ce",
+      "new": true
+    },
+    {
+      "claim_id": "clm_24e91ae6619e",
+      "question_id": "q_acabamento_tecido",
+      "source_id": "src_3ab7ca7465ce",
+      "new": true
+    },
+    {
+      "claim_id": "clm_95badb7e6c40",
+      "question_id": "q_composicao_fios",
+      "source_id": "src_12ba52b0535b",
+      "new": true
+    },
+    {
+      "claim_id": "clm_8d51f9cee47b",
+      "question_id": "q_acabamento_tecido",
+      "source_id": "src_12ba52b0535b",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_composicao_fios": 3,
+    "q_etiqueta_inmetro": 0,
+    "q_cuidados_lavagem": 0,
+    "q_acabamento_tecido": 2,
+    "q_propriedades_declaradas": 0,
+    "q_uso_leitor": 0,
+    "q_restricao_leitor": 0
+  },
+  "unanswered": [
+    "q_etiqueta_inmetro",
+    "q_cuidados_lavagem",
+    "q_propriedades_declaradas",
+    "q_uso_leitor",
+    "q_restricao_leitor"
+  ],
+  "usage": {
+    "input_tokens": 4220,
+    "output_tokens": 609,
+    "calls": 3
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_2e7d09b5bf01",
+    "src_a537141efb7b"
+  ],
+  "triage": [
+    {
+      "source_id": "src_2e7d09b5bf01",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.17
+    },
+    {
+      "source_id": "src_a537141efb7b",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.33
+    },
+    {
+      "source_id": "src_21f062ae5b5d",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.97
+    },
+    {
+      "source_id": "src_3ab7ca7465ce",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    },
+    {
+      "source_id": "src_12ba52b0535b",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.97
+    }
+  ],
+  "credits": 9.460493999999997
+}
