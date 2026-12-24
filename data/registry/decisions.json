@@ -683,5 +683,45 @@
     "action": "allow",
     "source_class": "independent_test",
     "publisher": "TÜV Rheinland"
+  },
+  {
+    "host": "melhoron.com.br",
+    "confidence": 0.95,
+    "reason": "Site de ranking e comparação de produtos ('melhores'), não fabrica, não regulamenta, não publica normas técnicas e não testa independentemente com método publicado.",
+    "at": "2026-12-24T07:10:39.366Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "target.com.br",
+    "confidence": 0.95,
+    "reason": "Target é uma loja de varejo (marketplace) que revende produtos de múltiplas marcas, não é fabricante. A página acessada é sobre normas técnicas de ventiladores pulmonares médicos, não sobre produtos de sono, cama, banho, clima ou home offic",
+    "at": "2026-12-24T07:10:39.366Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "dafiti.com.br",
+    "confidence": 0.95,
+    "reason": "Dafiti é um marketplace/e-commerce que revende produtos de múltiplas marcas (como Karsten), não fabricante. Não é fonte primária aceitável para guias de compra.",
+    "at": "2026-12-24T07:10:39.366Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "casaencanto.com.br",
+    "confidence": 0.95,
+    "reason": "Site de e-commerce/loja que revende produtos de múltiplas categorias (tapetes, decoração, cama, mesa e banho), não fabricante. Enquadra-se como marketplace/loja varejista, não fonte primária aceitável.",
+    "at": "2026-12-24T07:10:39.366Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "benditoproduto.com.br",
+    "confidence": 0.95,
+    "reason": "Marketplace/loja de revenda que comercializa produtos de múltiplas marcas (como Arthi), não fabricante. Página mostra venda de produto com descrição comercial típica de e-commerce.",
+    "at": "2026-12-24T07:10:39.366Z",
+    "by": "motor",
+    "action": "block"
   }
 ]

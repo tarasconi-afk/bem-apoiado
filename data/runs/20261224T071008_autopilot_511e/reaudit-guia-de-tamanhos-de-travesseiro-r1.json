@@ -1,0 +1,152 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Escolha o tamanho do travesseiro pela fronha que você tem ou quer comprar. Segundo a Probel, travesseiros de 40x60 cm combinam com fronhas de 50x70 cm. A Duoflex informa que um travesseiro Nasa descrito como anatômico cervical é indicado para fronha de 45x65 cm, e outro Nasa de 17 cm de altura para fronha de 50x90 cm. A altura varia entre 12 cm e 17 cm conforme o modelo.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_17b180e27b6b",
+        "clm_cfe60c77d543",
+        "clm_20312febf2c6"
+      ]
+    },
+    {
+      "ref": "medidas-tamanho-padrao#0",
+      "action": "replace",
+      "text": "Modelos citados da Probel têm 40x60 cm de medidas. Um modelo da Altenburg tem 48x68 cm. Entre os modelos da Probel consultados, as alturas são de 12 cm ou 14 cm.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_17b180e27b6b",
+        "clm_255de261bdbf",
+        "clm_3634177232ce",
+        "clm_4ced7397af94",
+        "clm_4f674039062d"
+      ]
+    },
+    {
+      "ref": "compatibilidade-fronha#0.r0",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "40 x 60",
+          "claim_ids": [
+            "clm_17b180e27b6b"
+          ]
+        },
+        {
+          "text": "50 x 70 (segundo a Probel)",
+          "claim_ids": [
+            "clm_17b180e27b6b"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "compatibilidade-fronha#0.r1",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Específica do Nasa da Duoflex (cervical)",
+          "claim_ids": [
+            "clm_cfe60c77d543"
+          ]
+        },
+        {
+          "text": "45 x 65 (segundo a Duoflex)",
+          "claim_ids": [
+            "clm_cfe60c77d543"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "compatibilidade-fronha#0.r2",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Específica do Nasa da Duoflex (17 cm)",
+          "claim_ids": [
+            "clm_20312febf2c6"
+          ]
+        },
+        {
+          "text": "50 x 90 (segundo a Duoflex)",
+          "claim_ids": [
+            "clm_20312febf2c6"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "altura-espessura#0",
+      "action": "replace",
+      "text": "A altura varia conforme o modelo: modelos da Probel consultados têm 12 cm ou 14 cm de altura; um modelo da Duoflex tem 17 cm, segundo as fichas técnicas dos fabricantes.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0373b10bfbe5",
+        "clm_3634177232ce",
+        "clm_4ced7397af94",
+        "clm_74cb6cace2dd"
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "45 x 65 cm",
+          "claim_ids": [
+            "clm_cfe60c77d543"
+          ]
+        },
+        {
+          "text": "Medida específica do modelo",
+          "claim_ids": [
+            "clm_cfe60c77d543"
+          ]
+        },
+        {
+          "text": "Nasa da Duoflex, descrito como cervical",
+          "claim_ids": [
+            "clm_cfe60c77d543"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "50 x 90 cm",
+          "claim_ids": [
+            "clm_20312febf2c6"
+          ]
+        },
+        {
+          "text": "Medida específica do modelo",
+          "claim_ids": [
+            "clm_20312febf2c6"
+          ]
+        },
+        {
+          "text": "Nasa da Duoflex, de 17 cm",
+          "claim_ids": [
+            "clm_20312febf2c6"
+          ]
+        }
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "como-decidir#0",
+      "msg": "a coluna \"Medida do travesseiro\" repete \"Medida específica do modelo\" em 2 linhas, sem dado: traga o que a fonte diz para cada linha ou tire a coluna."
+    },
+    {
+      "ref": "verdict",
+      "msg": "resposta curta com 4 frases; deixe em até 3, começando pela resposta prática para quem vai comprar."
+    }
+  ]
+}
