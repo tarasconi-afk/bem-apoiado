@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "medidas-presidente#0",
+      "problem": "A seção se chama “Medidas declaradas: cadeira presidente”, mas o bloco não informa medidas numéricas da cadeira; ele apenas descreve ajustes e orienta a consultar a ficha.",
+      "fix": "Mudar o título para algo como “Ajustes declarados: cadeira presidente”, porque os trechos sustentam informações sobre ajustes, não sobre medidas exatas."
+    },
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "capacidade-peso-revestimento#0",
+      "problem": "O leitor pode entender que toda cadeira presidente suporta ou é indicada para pessoas acima de 100 kg, mas o trecho apenas afirma que esse tipo de cadeira é muito utilizado por pessoas acima desse peso.",
+      "fix": "Reescrever para deixar claro que a afirmação é uma característica descrita pela Funcional, sem tratá-la como capacidade de peso de toda cadeira presidente: “Segundo a Funcional, alguns modelos de cadeira presidente, por terem base e estrutura mais resistentes, são muito utilizados por pessoas acima de 100 kg; confirme a capacidade na ficha do modelo escolhido.”"
+    }
+  ],
+  "usage": {
+    "input_tokens": 22629,
+    "output_tokens": 3904,
+    "calls": 3
+  }
+}
