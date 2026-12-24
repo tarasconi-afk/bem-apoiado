@@ -1,0 +1,265 @@
+{
+  "run_id": "20261223T191430_autopilot_8e5c",
+  "topic": "tamanho-de-ventilador-30-40-ou-50-cm-qual-escolher",
+  "accepted": [
+    {
+      "claim_id": "clm_726e8530dbf7",
+      "question_id": "q_opcao_30cm",
+      "source_id": "src_f766af9939ac",
+      "new": true
+    },
+    {
+      "claim_id": "clm_5449081744a9",
+      "question_id": "q_opcao_40cm",
+      "source_id": "src_f766af9939ac",
+      "new": true
+    },
+    {
+      "claim_id": "clm_65ab81376504",
+      "question_id": "q_opcao_50cm",
+      "source_id": "src_f766af9939ac",
+      "new": true
+    },
+    {
+      "claim_id": "clm_0daf783b6b93",
+      "question_id": "q_opcao_40cm",
+      "source_id": "src_93727c5481e1",
+      "new": true
+    },
+    {
+      "claim_id": "clm_39b1119590a4",
+      "question_id": "q_opcao_40cm",
+      "source_id": "src_93727c5481e1",
+      "new": true
+    },
+    {
+      "claim_id": "clm_99635b3b34ae",
+      "question_id": "q_uso_velocidades_oscilacao",
+      "source_id": "src_93727c5481e1",
+      "new": true
+    },
+    {
+      "claim_id": "clm_feaf365e0818",
+      "question_id": "q_uso_velocidades_oscilacao",
+      "source_id": "src_93727c5481e1",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ca35b063624e",
+      "question_id": "q_opcao_50cm",
+      "source_id": "src_203f29e7ed95",
+      "new": true
+    },
+    {
+      "claim_id": "clm_5722ef9b6fc2",
+      "question_id": "q_opcao_40cm",
+      "source_id": "src_7ed99277f799",
+      "new": true
+    },
+    {
+      "claim_id": "clm_472263c1584e",
+      "question_id": "q_opcao_40cm",
+      "source_id": "src_7ed99277f799",
+      "new": true
+    },
+    {
+      "claim_id": "clm_72ac1abe258c",
+      "question_id": "q_opcao_40cm",
+      "source_id": "src_7ed99277f799",
+      "new": true
+    },
+    {
+      "claim_id": "clm_d52a27c3f3d3",
+      "question_id": "q_uso_velocidades_oscilacao",
+      "source_id": "src_7ed99277f799",
+      "new": true
+    },
+    {
+      "claim_id": "clm_dc4339e2d197",
+      "question_id": "q_uso_velocidades_oscilacao",
+      "source_id": "src_7ed99277f799",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f73467685437",
+      "question_id": "q_opcao_30cm",
+      "source_id": "src_9d5c3926308b",
+      "new": true
+    },
+    {
+      "claim_id": "clm_72710ef6432b",
+      "question_id": "q_opcao_30cm",
+      "source_id": "src_9d5c3926308b",
+      "new": true
+    },
+    {
+      "claim_id": "clm_db7e33a34556",
+      "question_id": "q_uso_velocidades_oscilacao",
+      "source_id": "src_9d5c3926308b",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_01f44f90532c",
+      "question_id": "q_opcao_30cm",
+      "reason": "CLAIM_SOURCE_CLASS_NOT_ALLOWED",
+      "quote": "A grade de proteção atende a NR - 12 e ABNT NBR - 13761;"
+    },
+    {
+      "source_id": "src_01f44f90532c",
+      "question_id": "q_restricao_ruido_seguranca",
+      "reason": "CLAIM_SOURCE_CLASS_NOT_ALLOWED",
+      "quote": "A grade de proteção atende a NR - 12 e ABNT NBR - 13761;"
+    },
+    {
+      "source_id": "src_01f44f90532c",
+      "question_id": "q_opcao_40cm",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "MODELO DIÂMETRO (mm) VAZÃO(m³/h) POTÊNCIA (cv) ROTAÇÃO (rpm) MV-60 600 12.000 1,0 1720"
+    },
+    {
+      "source_id": "src_01f44f90532c",
+      "question_id": "q_opcao_50cm",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "MODELO DIÂMETRO (mm) VAZÃO(m³/h) POTÊNCIA (cv) ROTAÇÃO (rpm) MV-80 800 16.000 1,5 1720"
+    }
+  ],
+  "coverage": {
+    "q_tamanho_ambiente_por_diametro": 0,
+    "q_opcao_30cm": 3,
+    "q_opcao_40cm": 6,
+    "q_opcao_50cm": 2,
+    "q_uso_velocidades_oscilacao": 5,
+    "q_restricao_ruido_seguranca": 0,
+    "q_uso_leitor": 0
+  },
+  "unanswered": [
+    "q_tamanho_ambiente_por_diametro",
+    "q_restricao_ruido_seguranca",
+    "q_uso_leitor"
+  ],
+  "usage": {
+    "input_tokens": 24102,
+    "output_tokens": 2771,
+    "calls": 7
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_c9ce1b7235e3",
+    "src_0eb4294774d0",
+    "src_f45461eba32d",
+    "src_5917a5402f6a"
+  ],
+  "triage": [
+    {
+      "source_id": "src_c9ce1b7235e3",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.04
+    },
+    {
+      "source_id": "src_c9ce1b7235e3",
+      "chunk": 1,
+      "keep": false,
+      "p_useful": 0.45
+    },
+    {
+      "source_id": "src_c9ce1b7235e3",
+      "chunk": 2,
+      "keep": false,
+      "p_useful": 0.49
+    },
+    {
+      "source_id": "src_c9ce1b7235e3",
+      "chunk": 3,
+      "keep": false,
+      "p_useful": 0.42
+    },
+    {
+      "source_id": "src_c9ce1b7235e3",
+      "chunk": 4,
+      "keep": false,
+      "p_useful": 0.41
+    },
+    {
+      "source_id": "src_c9ce1b7235e3",
+      "chunk": 5,
+      "keep": false,
+      "p_useful": 0.45
+    },
+    {
+      "source_id": "src_f766af9939ac",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.52
+    },
+    {
+      "source_id": "src_f766af9939ac",
+      "chunk": 1,
+      "keep": false,
+      "p_useful": 0
+    },
+    {
+      "source_id": "src_0eb4294774d0",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.4
+    },
+    {
+      "source_id": "src_0eb4294774d0",
+      "chunk": 1,
+      "keep": false,
+      "p_useful": 0
+    },
+    {
+      "source_id": "src_cc6a0646c059",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.54
+    },
+    {
+      "source_id": "src_cc6a0646c059",
+      "chunk": 1,
+      "keep": false,
+      "p_useful": 0
+    },
+    {
+      "source_id": "src_01f44f90532c",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.75
+    },
+    {
+      "source_id": "src_f45461eba32d",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.42
+    },
+    {
+      "source_id": "src_93727c5481e1",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.78
+    },
+    {
+      "source_id": "src_203f29e7ed95",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.84
+    },
+    {
+      "source_id": "src_7ed99277f799",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.84
+    },
+    {
+      "source_id": "src_9d5c3926308b",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.96
+    }
+  ],
+  "credits": 6.363790079999996
+}
