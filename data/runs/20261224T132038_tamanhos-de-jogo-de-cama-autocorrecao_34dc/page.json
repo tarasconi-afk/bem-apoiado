@@ -1,0 +1,97 @@
+{
+  "status": "EDITOR_ADJUST",
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O título promete as medidas de cada peça do jogo de cama, mas a página não informa todas as peças do tamanho queen; para esse tamanho, a tabela traz apenas o lençol com elástico (verdict); Reescrever o título para prometer as medidas do colchão e do lençol com",
+      "A informação de que o jogo de cama casal tem 1 fronha é apresentada como regra do tamanho, embora o trecho da Bouton descreva um jogo de cama específico e um dos trechos nem informe a fronha (composicao-pecas#1); Reescrever como dado do produto citado: “No mod",
+      "A informação de que todo jogo de cama king tem 2 fronhas é apresentada como regra do tamanho, embora os trechos descrevam conjuntos específicos de fabricantes (composicao-pecas#2); Reescrever como dado dos modelos citados, por exemplo: “Nos modelos da Appel e ",
+      "O leitor pode entender que todo jogo de cama solteiro ou casal suporta abas de até 30 cm e todo queen ou king suporta até 40 cm, mas os trechos mostram essas medidas em produtos específicos (diferenca-entre-tamanhos#1); Reescrever como exemplos de produtos: no"
+    ],
+    "filler_refs": [
+      "tamanhos-disponiveis#0"
+    ],
+    "decision_criteria": [
+      "Escolha o tamanho pela largura e pelo comprimento do colchão: solteiro 0,88 m × 1,88 m, casal 1,38 m × 1,88 m, queen cerca de 1,58 m × 1,98 m e king 1,93 m × 2,03 m.",
+      "Confira a altura máxima do lençol com elástico: até 30 cm nos modelos solteiro e casal citados e até 40 cm nos modelos queen e king citados.",
+      "Se o colchão medir 1,38 m de largura, escolha casal; se medir 1,58 m, escolha queen; se medir 1,93 m, escolha king.",
+      "Confira na ficha a quantidade de peças e de fronhas, pois a composição varia entre tamanhos e fabricantes.",
+      "Verifique na etiqueta a composição das fibras, as dimensões das peças e os símbolos ou instruções de lavagem e secagem."
+    ],
+    "missing": [
+      "Medida do colchão, altura máxima do lençol e composição completa do jogo de cama solteirão, que aparece como tamanho de mercado, mas não é detalhado na tabela.",
+      "Medidas do lençol de baixo, lençol de cima e fronhas para todos os tamanhos, especialmente queen e solteiro.",
+      "Faixas ou limites de altura do colchão por tamanho em vez de apenas uma altura máxima de modelos específicos.",
+      "Uma orientação para medir o próprio colchão, incluindo a altura, antes de escolher o jogo.",
+      "Explicação mais clara de que as medidas e a quantidade de peças podem variar conforme o fabricante e o modelo."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde rapidamente que o tamanho deve ser escolhido pelas medidas do colchão e informa medidas concretas para solteiro, casal, queen e king, além da altura máxima do elástico. A tabela dá um caminho prático para a compra, embora faltem dados do solteirão e a composição completa das peças em todos os tamanhos; o bloco sobre tamanhos disponíveis é dispensável.",
+    "filler_ratio": 0.06666666666666667,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título promete as medidas de cada peça do jogo de cama, mas a página não informa todas as peças do tamanho queen; para esse tamanho, a tabela traz apenas o lençol com elástico.",
+        "fix": "Reescrever o título para prometer as medidas do colchão e do lençol com elástico por tamanho, além de exemplos de composição e medidas de peças para solteiro, casal e king."
+      },
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "composicao-pecas#1",
+        "problem": "A informação de que o jogo de cama casal tem 1 fronha é apresentada como regra do tamanho, embora o trecho da Bouton descreva um jogo de cama específico e um dos trechos nem informe a fronha.",
+        "fix": "Reescrever como dado do produto citado: “No modelo da Bouton, o conjunto casal inclui 1 fronha de 50 cm × 70 cm”; ou retirar essa quantidade do bloco."
+      },
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "composicao-pecas#2",
+        "problem": "A informação de que todo jogo de cama king tem 2 fronhas é apresentada como regra do tamanho, embora os trechos descrevam conjuntos específicos de fabricantes.",
+        "fix": "Reescrever como dado dos modelos citados, por exemplo: “Nos modelos da Appel e da Andreza Enxovais citados, o conjunto king inclui 2 fronhas”; ou retirar essa quantidade do bloco."
+      },
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "diferenca-entre-tamanhos#1",
+        "problem": "O leitor pode entender que todo jogo de cama solteiro ou casal suporta abas de até 30 cm e todo queen ou king suporta até 40 cm, mas os trechos mostram essas medidas em produtos específicos.",
+        "fix": "Reescrever como exemplos de produtos: nos modelos citados, os lençóis de solteiro e casal têm aba de 30 cm, enquanto os modelos queen e king da Plumasul têm aba de 40 cm."
+      }
+    ]
+  },
+  "review_before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O tamanho solteirão não aparece na tabela nem na resposta curta, embora seja uma opção comum em catálogos.",
+      "A página não informa de forma completa as medidas e a quantidade de peças dos jogos queen e solteirão, o que limita a conferência da ficha antes da compra."
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha solteiro para colchão de aproximadamente 0,88 m × 1,88 m.",
+      "Escolha casal para colchão de aproximadamente 1,38 m × 1,88 m.",
+      "Escolha queen para colchão de aproximadamente 1,58 m × 1,98 m.",
+      "Escolha king para colchão de aproximadamente 1,93 m × 2,03 m.",
+      "Confira a altura máxima do lençol com elástico: até 30 cm em solteiro e casal, e até 40 cm em queen e king, conforme a ficha do fabricante.",
+      "Se o colchão tiver mais de 30 cm de altura, confirme a profundidade máxima informada no anúncio antes de comprar.",
+      "Para diferenciar casal, queen e king, compare principalmente a largura: 1,38 m, 1,58 m e 1,93 m, respectivamente.",
+      "Confira na etiqueta a composição das fibras, as dimensões dos componentes e as instruções de lavagem e secagem."
+    ],
+    "missing": [
+      "Para o leitor leigo: O tamanho solteirão não aparece na tabela nem na resposta curta, embora seja uma opção comum em catálogos.",
+      "Para o leitor leigo: A página não informa de forma completa as medidas e a quantidade de peças dos jogos queen e solteirão, o que limita a conferência da ficha antes da compra.",
+      "Medidas de colchão e profundidade do lençol com elástico para o tamanho solteirão, segundo uma ficha de fabricante.",
+      "Medidas completas das peças e quantidade de fronhas dos jogos queen e solteirão.",
+      "Medida do lençol com elástico e composição completa do jogo king, além da medida do lençol de cima.",
+      "Uma tabela única do fabricante relacionando cada tamanho à faixa de altura do colchão atendida."
+    ],
+    "publishable": true,
+    "summary": "Publicável. A página responde rapidamente que o tamanho deve ser escolhido pela largura e pelo comprimento do colchão e fornece medidas concretas para solteiro, casal, queen e king, além da altura máxima do elástico. Também orienta o que conferir na ficha do produto. Há lacunas para solteirão e para as medidas completas das peças de alguns tamanhos, mas elas não impedem a decisão principal.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}

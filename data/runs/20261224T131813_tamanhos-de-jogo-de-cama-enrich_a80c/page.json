@@ -1,0 +1,58 @@
+{
+  "slug": "tamanhos-de-jogo-de-cama",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 202156,
+    "output_tokens": 22666,
+    "calls": 10
+  },
+  "credits": 29.03645304000001,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A seção promete quantas peças e quais medidas tem cada tamanho, mas não apresenta a composição nem as medidas do tamanho queen (composicao-pecas#0); Mudar o título para deixar claro que a seção traz exemplos de composição e medidas de jogos solteiro, casal e k",
+      "O título promete as medidas de cada peça do jogo de cama, mas a página não informa a composição e as medidas de cada peça para todos os tamanhos, especialmente o queen (verdict); Reescrever a promessa para algo como “Tamanhos de jogo de cama: medidas do colchã"
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha solteiro para colchão de aproximadamente 0,88 m × 1,88 m.",
+      "Escolha casal para colchão de aproximadamente 1,38 m × 1,88 m.",
+      "Escolha queen para colchão de aproximadamente 1,58 m × 1,98 m.",
+      "Escolha king para colchão de aproximadamente 1,93 m × 2,03 m.",
+      "Confira a altura máxima do lençol com elástico: até 30 cm em solteiro e casal, e até 40 cm em queen e king, conforme a ficha do fabricante.",
+      "Compare no anúncio as medidas do colchão, a profundidade do elástico, as medidas das peças e a quantidade de fronhas.",
+      "Use a etiqueta para conferir composição, dimensões e instruções de lavagem e secagem."
+    ],
+    "missing": [
+      "Para o leitor leigo: A seção promete quantas peças e quais medidas tem cada tamanho, mas não apresenta a composição nem as medidas do tamanho queen (composicao-pecas#0); Mudar o título para deixar claro que a seção traz exemplos de composição e medidas de jogos solteiro, casal e k",
+      "Para o leitor leigo: O título promete as medidas de cada peça do jogo de cama, mas a página não informa a composição e as medidas de cada peça para todos os tamanhos, especialmente o queen (verdict); Reescrever a promessa para algo como “Tamanhos de jogo de cama: medidas do colchã",
+      "Medidas do colchão, profundidade do elástico e composição completa do tamanho solteirão ou solteiro king, se esse tamanho for tratado como opção própria.",
+      "Medidas do lençol de cima e das fronhas para os tamanhos queen e solteiro, além da confirmação das peças para todos os tamanhos.",
+      "Uma tabela consolidada com a quantidade de peças e de fronhas para solteiro, casal, queen, king e solteirão.",
+      "Faixas de altura do colchão declaradas pelos fabricantes para cada tamanho, além da altura máxima do lençol com elástico."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde rapidamente que o tamanho deve ser escolhido pela medida do colchão e oferece uma tabela prática com medidas de solteiro, casal, queen e king, além da altura máxima do elástico. Também orienta o leitor a conferir profundidade, peças e etiqueta no anúncio. Faltam dados completos para solteirão e algumas medidas de componentes, mas isso não impede a resposta à dúvida principal.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "secao_nao_entrega",
+        "ref": "composicao-pecas#0",
+        "problem": "A seção promete quantas peças e quais medidas tem cada tamanho, mas não apresenta a composição nem as medidas do tamanho queen.",
+        "fix": "Mudar o título para deixar claro que a seção traz exemplos de composição e medidas de jogos solteiro, casal e king, sem prometer todos os tamanhos."
+      },
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título promete as medidas de cada peça do jogo de cama, mas a página não informa a composição e as medidas de cada peça para todos os tamanhos, especialmente o queen.",
+        "fix": "Reescrever a promessa para algo como “Tamanhos de jogo de cama: medidas do colchão e do lençol com elástico”, que é o que a página compara de forma completa."
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "removed": [
+    "como-decidir#1",
+    "como-decidir#2"
+  ],
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "como-decidir#1",
+      "como-decidir#2"
+    ],
+    "decision_criteria": [
+      "Escolha solteiro para colchão de cerca de 0,88 m × 1,88 m.",
+      "Escolha casal para colchão de cerca de 1,38 m × 1,88 m.",
+      "Escolha queen para colchão de cerca de 1,58 m × 1,98 m.",
+      "Escolha king para colchão de cerca de 1,93 m × 2,03 m.",
+      "Confira na ficha a largura e o comprimento do lençol com elástico, não apenas o nome do tamanho.",
+      "Para colchões com mais de 30 cm de altura, verifique a profundidade máxima do elástico; os modelos queen e king apresentados suportam até 40 cm, enquanto solteiro e casal suportam até 30 cm.",
+      "Considere a quantidade de peças e de fronhas informada na composição do jogo.",
+      "Confira na etiqueta a composição das fibras, as dimensões das peças e as instruções de lavagem e secagem."
+    ],
+    "missing": [
+      "Medidas do colchão, altura máxima do elástico e composição completa de um jogo tamanho solteirão, que aparece como opção de catálogo mas não está na tabela de decisão.",
+      "Uma tabela do fabricante com as medidas de todas as peças — lençol de baixo, lençol de cima e fronhas — para solteiro, casal, queen e king.",
+      "Informação de fabricante sobre a faixa de altura suportada, além do limite máximo, para cada tamanho e modelo."
+    ],
+    "publishable": false,
+    "summary": "Publicável. A página responde rapidamente que o jogo deve ser escolhido pela largura e pelo comprimento do colchão, traz uma tabela prática para solteiro, casal, queen e king e orienta a conferir a altura máxima do elástico na ficha. Também ajuda na compra ao informar peças, fronhas e dados da etiqueta; falta apenas cobrir melhor o tamanho solteirão e padronizar as medidas de todas as peças.",
+    "filler_ratio": 0.11764705882352941,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha solteiro para colchão de aproximadamente 0,88 m × 1,88 m.",
+      "Escolha casal para colchão de aproximadamente 1,38 m × 1,88 m.",
+      "Escolha queen para colchão de aproximadamente 1,58 m × 1,98 m.",
+      "Escolha king para colchão de aproximadamente 1,93 m × 2,03 m.",
+      "Confira a altura máxima do lençol com elástico: até 30 cm em solteiro e casal, e até 40 cm em queen e king, conforme a ficha do fabricante.",
+      "Compare no anúncio as medidas do colchão, a profundidade do elástico, as medidas das peças e a quantidade de fronhas.",
+      "Use a etiqueta para conferir composição, dimensões e instruções de lavagem e secagem."
+    ],
+    "missing": [
+      "Medidas do colchão, profundidade do elástico e composição completa do tamanho solteirão ou solteiro king, se esse tamanho for tratado como opção própria.",
+      "Medidas do lençol de cima e das fronhas para os tamanhos queen e solteiro, além da confirmação das peças para todos os tamanhos.",
+      "Uma tabela consolidada com a quantidade de peças e de fronhas para solteiro, casal, queen, king e solteirão.",
+      "Faixas de altura do colchão declaradas pelos fabricantes para cada tamanho, além da altura máxima do lençol com elástico."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: responde rapidamente que o tamanho deve ser escolhido pela medida do colchão e oferece uma tabela prática com medidas de solteiro, casal, queen e king, além da altura máxima do elástico. Também orienta o leitor a conferir profundidade, peças e etiqueta no anúncio. Faltam dados completos para solteirão e algumas medidas de componentes, mas isso não impede a resposta à dúvida principal.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}
