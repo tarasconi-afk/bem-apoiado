@@ -683,5 +683,45 @@
     "action": "allow",
     "source_class": "independent_test",
     "publisher": "TÜV Rheinland"
+  },
+  {
+    "host": "melhoron.com.br",
+    "confidence": 0.95,
+    "reason": "Site de ranking de 'melhores' produtos e comparações, não é fabricante, regulador, órgão normativo nem laboratório independente de testes com metodologia publicada.",
+    "at": "2026-12-24T01:15:29.020Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "target.com.br",
+    "confidence": 0.95,
+    "reason": "Target.com.br é uma loja de varejo (marketplace) que revende produtos diversos, não uma fonte primária de testes, normas técnicas ou regulação. A página vista refere-se a venda de normas técnicas ABNT, não à criação ou teste de produtos de ",
+    "at": "2026-12-24T01:15:29.020Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "dafiti.com.br",
+    "confidence": 0.95,
+    "reason": "Dafiti é um marketplace/loja online que revende produtos de múltiplas marcas (como Karsten), não é fabricante dos produtos listados.",
+    "at": "2026-12-24T01:15:29.020Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "casaencanto.com.br",
+    "confidence": 0.95,
+    "reason": "Site de e-commerce/loja que revende produtos de múltiplas categorias (tapetes, decoração, cama, mesa e banho), não é fabricante de nenhum dos produtos listados.",
+    "at": "2026-12-24T01:15:29.020Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "benditoproduto.com.br",
+    "confidence": 0.95,
+    "reason": "Marketplace/loja de revenda que comercializa produtos de múltiplas marcas (como Arthi), não fabricante. Página mostra venda de produto com descrição comercial típica de e-commerce.",
+    "at": "2026-12-24T01:15:29.020Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
