@@ -1,0 +1,41 @@
+{
+  "model": "gpt-5.6-luna",
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A composição “100% poliéster” aparece como fato geral, embora o trecho citado seja uma declaração da fabricante. A afirmação sobre microfibra está corretamente atribuída à marca, e a recomendação decorre diretamente dessas características.",
+      "fix": "A Buddemeyer informa que o cobertor Aspen II é 100% poliéster e declara que ele tem microfibra extra macia. Escolha-o se aceita poliéster e procura essa característica; se quer evitar poliéster, não é a opção para você."
+    },
+    {
+      "ref": "composicao-etiqueta#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam a regra geral sobre informar fibras e percentuais, em ordem decrescente e com igual destaque, mas não mencionam o produto Aspen II nem a marca Buddemeyer. Portanto, não comprovam especificamente que a etiqueta desse produto deve conter essas informações.",
+      "fix": "O Inmetro determina que o nome genérico das fibras têxteis seja acompanhado do percentual em massa, informado em ordem decrescente e com igual destaque."
+    },
+    {
+      "ref": "composicao-etiqueta#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-conservacao#0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho citado diz que os processos de lavagem, alvejamento, secagem, passadoria e limpeza profissional devem ser informados na sequência descrita, mas não explicita a formulação “nos produtos alcançados pela obrigatoriedade”.",
+      "fix": "A norma determina que os processos de lavagem, alvejamento, secagem, passadoria e limpeza profissional sejam informados na sequência descrita."
+    },
+    {
+      "ref": "caracteristicas-declaradas#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ]
+}
