@@ -723,5 +723,47 @@
     "at": "2026-12-24T07:10:39.366Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "natalhomecenter.com.br",
+    "confidence": 0.95,
+    "reason": "Loja varejista que revende produtos de múltiplas marcas (como Valletex), não fabricante; site de marketplace/varejo não é fonte primária aceitável.",
+    "at": "2026-12-25T01:06:35.480Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "toalhashow.com.br",
+    "confidence": 0.95,
+    "reason": "Site de e-commerce que revende toalhas de múltiplas marcas no atacado e varejo, não é fabricante dos produtos.",
+    "at": "2026-12-25T01:06:35.480Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "mundoteci.com.br",
+    "confidence": 0.95,
+    "reason": "Site é uma loja varejista que revende tecidos e produtos de cama, mesa e banho, não um fabricante. Artigo sobre gramatura de toalha é conteúdo educativo de loja, não fonte primária de um fabricante.",
+    "at": "2026-12-25T01:06:35.480Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "ojeitocerto.com.br",
+    "confidence": 0.95,
+    "reason": "Site é um blog de arquitetura e decoração com conteúdo editorial sobre como escolher produtos, não uma fonte primária como fabricante, regulador, órgão de normatização ou laboratório de testes independentes.",
+    "at": "2026-12-25T01:06:35.480Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "antigo.anvisa.gov.br",
+    "confidence": 0.95,
+    "reason": "Domínio oficial da Anvisa (anvisa.gov.br), órgão público que FISCALIZA produtos de saúde e bem-estar, incluindo potencialmente produtos de sono e conforto. Documento de boletim de consumo e saúde confirma função regulatória.",
+    "at": "2026-12-25T01:06:35.480Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "regulator",
+    "publisher": "Anvisa"
   }
 ]
