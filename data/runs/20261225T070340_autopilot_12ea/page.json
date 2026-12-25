@@ -1,0 +1,41 @@
+{
+  "slug": "ar-condicionado-12000-ou-18000-btus-qual-escolher",
+  "status": "PASS",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 199516,
+    "output_tokens": 37681,
+    "calls": 59
+  },
+  "credits": 33.622830479999976,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para ambientes de 16 a 20 m², a Daikin indica 12.000 BTUs; para 21 a 25 m², indica 18.000 BTUs.",
+      "Considere também a quantidade de pessoas, os equipamentos eletrônicos e a incidência de sol no ambiente.",
+      "Use a referência de 600 BTUs por m², somando 600 BTUs por pessoa adicional e por equipamento eletrônico; com sol direto, a Consul indica 800 BTUs por m².",
+      "Para quartos e salas pequenas, modelos de 9.000 ou 12.000 BTUs são citados pela Daikin; para uma sala, a marca cita 18.000 BTUs.",
+      "Evite escolher capacidade inferior, pois o compressor pode trabalhar no limite e não atingir a temperatura desejada.",
+      "Evite capacidade excessiva, pois o aparelho pode resfriar rapidamente sem remover adequadamente a umidade do ar.",
+      "Confira no anúncio a tensão elétrica, as dimensões das unidades e o consumo anual informado na etiqueta do Inmetro."
+    ],
+    "missing": [
+      "Uma tabela primária comparando diretamente 12.000 e 18.000 BTUs por metragem, número de pessoas, equipamentos e incidência de sol.",
+      "Uma explicação para resolver a aparente diferença entre as faixas de metragem da Daikin e a fórmula de 600 ou 800 BTUs por m² da Consul.",
+      "Dados comparáveis de consumo anual e classificação energética para modelos de 12.000 e 18.000 BTUs da mesma linha ou classe.",
+      "Requisitos elétricos de instalação de modelos de 12.000 e 18.000 BTUs, incluindo disjuntor, amperagem e necessidade de circuito dedicado.",
+      "Uma comparação de modelos equivalentes: as especificações apresentadas misturam marcas, linhas e, no caso de 18.000 BTUs, um sistema multi-split que não é diretamente comparável a um aparelho individual.",
+      "Explicação simples do que o consumidor deve comparar na etiqueta do Inmetro além do consumo anual."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável porque responde diretamente que a metragem é o principal critério e oferece faixas concretas para 12.000 e 18.000 BTUs, além de considerar sol, pessoas e eletrônicos. O leitor sai com uma regra prática para escolher e com itens para conferir no anúncio. Antes de publicar, seria recomendável esclarecer a diferença entre a tabela de metragem e a fórmula de cálculo e separar melhor as especificações de modelos não equivalentes.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}

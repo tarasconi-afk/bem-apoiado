@@ -1092,7 +1092,7 @@
       "cadeira tamanho padrão"
     ],
     "score": 9,
-    "status": "nova",
+    "status": "na_fila",
     "reason": "Dúvida sobre dimensões de cadeira para home office; responde com normas e fichas",
     "found_at": "2026-11-05T01:03:36.488Z"
   },
@@ -1102,8 +1102,8 @@
       "base de cama box para casal"
     ],
     "score": 9,
-    "status": "nova",
-    "reason": "Mesma intenção de escolher base casal; canibalização",
+    "status": "descartada",
+    "reason": "mesma intenção de \"base para cama box: o que conferir\"",
     "found_at": "2026-11-05T01:03:36.488Z"
   },
   {
@@ -1112,8 +1112,8 @@
       "base cama box casal tamanho padrão"
     ],
     "score": 9,
-    "status": "nova",
-    "reason": "Pergunta sobre tamanho padrão de base casal; responde com guia de tamanhos existente (que inclui cama box)",
+    "status": "descartada",
+    "reason": "mesma intenção de \"base para cama box: o que conferir\"",
     "found_at": "2026-11-05T01:03:36.488Z"
   },
   {
@@ -1142,8 +1142,8 @@
       "pillow top ou protetor de colchão"
     ],
     "score": 9,
-    "status": "nova",
-    "reason": "Mesma intenção; canibalização com pauta existente",
+    "status": "descartada",
+    "reason": "mesma intenção de \"protetor de colchão ou pillow top\"",
     "found_at": "2026-11-05T01:03:36.488Z"
   },
   {
@@ -1192,8 +1192,8 @@
       "qual pillow top é melhor"
     ],
     "score": 9,
-    "status": "nova",
-    "reason": "Mesma intenção; canibalização",
+    "status": "descartada",
+    "reason": "mesma intenção de \"pillow top: o que é e vale a pena\"",
     "found_at": "2026-11-05T01:03:36.488Z"
   },
   {
@@ -1222,8 +1222,8 @@
       "melhores tipos de pillow top"
     ],
     "score": 9,
-    "status": "nova",
-    "reason": "Mesma intenção; canibalização",
+    "status": "descartada",
+    "reason": "mesma intenção de \"pillow top: o que é e vale a pena\"",
     "found_at": "2026-11-05T01:03:36.488Z"
   },
   {
@@ -1242,8 +1242,8 @@
       "edredom qual comprar"
     ],
     "score": 9,
-    "status": "nova",
-    "reason": "Mesma intenção; canibalização com pauta existente",
+    "status": "descartada",
+    "reason": "mesma intenção de \"como escolher edredom\"",
     "found_at": "2026-11-05T01:03:36.488Z"
   },
   {
@@ -1272,7 +1272,7 @@
       "edredom para cama queen"
     ],
     "score": 9,
-    "status": "nova",
+    "status": "na_fila",
     "reason": "Mesma intenção de escolher edredom por tamanho; canibalização com pauta existente",
     "found_at": "2026-11-05T01:03:36.488Z"
   },
@@ -1282,7 +1282,7 @@
       "edredom é feito de que material"
     ],
     "score": 9,
-    "status": "nova",
+    "status": "na_fila",
     "reason": "Mesma intenção de saber tipos de material; canibalização com pauta existente",
     "found_at": "2026-11-05T01:03:36.488Z"
   },
@@ -2389,7 +2389,7 @@
       "qual aquecedor de ambiente gasta menos energia"
     ],
     "score": 10,
-    "status": "nova",
+    "status": "na_fila",
     "reason": "Dúvida de decisão sobre consumo de energia de aquecedor. Respondível com dados de fichas de fabricante.",
     "found_at": "2026-12-18T01:09:41.297Z"
   },
@@ -2402,5 +2402,86 @@
     "status": "nova",
     "reason": "Dúvida de decisão sobre material/toque de toalha, sustentável por fichas de fabricantes",
     "found_at": "2026-12-18T01:09:41.297Z"
+  },
+  {
+    "query": "ar-condicionado: capacidade para tamanho de ambiente",
+    "from": [
+      "ar-condicionado ideal para 50 m2",
+      "ar condicionado tamanho ambiente"
+    ],
+    "score": 18,
+    "status": "na_fila",
+    "reason": "Pauta existente aborda tamanho/BTU conforme ambiente",
+    "found_at": "2026-12-25T07:04:37.184Z"
+  },
+  {
+    "query": "toalha de banho karsten ou buddemeyer: qual escolher",
+    "from": [
+      "toalha de banho karsten ou buddemeyer"
+    ],
+    "score": 10,
+    "status": "nova",
+    "reason": "Comparação entre duas marcas em contexto de decisão de compra (toalha); se ambas são nomes de fichas com mesmos atributos, mantém. É dúvida legítima.",
+    "found_at": "2026-12-25T07:04:37.184Z"
+  },
+  {
+    "query": "aquecedor de ambiente: como escolher",
+    "from": [
+      "aquecedor de ambiente qual o melhor"
+    ],
+    "score": 10,
+    "status": "nova",
+    "reason": "Dúvida de decisão sobre como escolher aquecedor. Respondível com normas (INMETRO) e fichas de fabricante.",
+    "found_at": "2026-12-25T07:04:37.184Z"
+  },
+  {
+    "query": "aquecedor de ambiente: vale a pena",
+    "from": [
+      "aquecedor de ambiente vale a pena"
+    ],
+    "score": 10,
+    "status": "nova",
+    "reason": "Pauta similar existe, mas focada em gás. Manter keep=true pois a busca é genérica (todos os tipos), diferente da pauta de gás.",
+    "found_at": "2026-12-25T07:04:37.184Z"
+  },
+  {
+    "query": "cobertor muito grosso: como escolher alternativa",
+    "from": [
+      "cobertor muito grosso"
+    ],
+    "score": 9,
+    "status": "nova",
+    "reason": "Pauta similar existe para edredom. Mantém-se keep=true pois a dúvida é sobre cobertor especificamente.",
+    "found_at": "2026-12-25T07:04:37.184Z"
+  },
+  {
+    "query": "aquecedor de ambiente: para que serve e como escolher",
+    "from": [
+      "aquecedor de ambiente para que serve"
+    ],
+    "score": 9,
+    "status": "nova",
+    "reason": "Dúvida sobre função e decisão de compra de aquecedor; complementa pautas existentes sobre tipos específicos",
+    "found_at": "2026-12-25T07:04:37.184Z"
+  },
+  {
+    "query": "colchão de espuma mais macio: como escolher",
+    "from": [
+      "qual colchão de espuma é mais macio"
+    ],
+    "score": 8,
+    "status": "nova",
+    "reason": "Pauta existente sobre firmeza/maciez responde",
+    "found_at": "2026-12-25T07:04:37.184Z"
+  },
+  {
+    "query": "colchão de molas ensacadas ou pocket",
+    "from": [
+      "qual o melhor colchão de molas ensacadas ou pocket"
+    ],
+    "score": 8,
+    "status": "nova",
+    "reason": "Pauta existente aborda tipos de molas; pocket é tipo de mola ensacada",
+    "found_at": "2026-12-25T07:04:37.184Z"
   }
 ]

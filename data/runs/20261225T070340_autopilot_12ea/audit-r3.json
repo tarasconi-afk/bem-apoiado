@@ -1,0 +1,104 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "especificacoes-12000-btus#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "especificacoes-12000-btus#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "especificacoes-18000-btus#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-energia-etiqueta#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-energia-etiqueta#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "fatores-calculo-btus#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "fatores-calculo-btus#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho citado sustenta apenas que, para 21 a 25 m², aparecem 18.000 BTUs. Ele não relaciona esse valor à condição “sem sol direto” nem traz a distinção por insolação sugerida pela tabela.",
+      "fix": "“Para ambientes de 21 a 25 m², a Daikin indica 18.000 BTUs.”"
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "especificacoes-12000-btus#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "especificacoes-18000-btus#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam as capacidades associadas às faixas de metragem, mas não dizem que 12.000 BTUs correspondem a ambientes sem sol direto nem que 12.000 a 18.000 BTUs correspondem a sol da tarde forte. O trecho da Consul também especifica sala de TV ou suíte master, não insolação.",
+      "fix": "[tabela: Capacidades por metragem e tipo de ambiente] 16 a 20 m²: 12.000 BTUs, segundo a Daikin; 15 a 20 m², para sala de TV ou suíte master: 12.000 ou 18.000 BTUs, segundo a Consul."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "OVERSTATED. O trecho citado sustenta apenas que, para 21 a 25 m², aparecem 18.000 BTUs. Ele não relaciona esse valor à condição “sem sol direto” nem traz a distinção por insolação sugerida pela tabela. Versão sustentável: “Para ambientes de 21 a 25 m², a Daikin indica 18.000 BTUs.”"
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "OVERSTATED. Os trechos sustentam as capacidades associadas às faixas de metragem, mas não dizem que 12.000 BTUs correspondem a ambientes sem sol direto nem que 12.000 a 18.000 BTUs correspondem a sol da tarde forte. O trecho da Consul também especifica sala de TV ou suíte master, não insolação. Versão sustentável: [tabela: Capacidades por metragem e tipo de ambiente] 16 a 20 m²: 12.000 BTUs, segundo a Daikin; 15 a 20 m², para sala de TV ou suíte master: 12.000 ou 18.000 BTUs, segundo a Consul."
+    }
+  ]
+}

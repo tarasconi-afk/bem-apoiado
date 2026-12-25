@@ -1,0 +1,112 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "especificacoes-12000-btus#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "especificacoes-12000-btus#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "especificacoes-18000-btus#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-energia-etiqueta#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "fatores-calculo-btus#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho da Consul mostra a faixa de 12.000 a 18.000 BTUs para ambientes de 15 a 20 m², mas não mostra a condição de sol da tarde forte. Assim, essa condição não pode ser atribuída ao trecho citado.",
+      "fix": "Com sol da tarde forte: de 12.000 a 18.000 BTUs, segundo a Consul. (A condição de insolação só deve ser mantida se o trecho citado a mostrar.)"
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "especificacoes-12000-btus#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que a Midea informa 220 V em uma página cujo título menciona 12.000 BTUs e que o catálogo da Philco registra tensão de 220 V. Porém, o trecho citado da Philco não mostra que o catálogo não especifica a capacidade em BTUs; essa conclusão negativa não pode ser verificada nele.",
+      "fix": "A página da Midea informa voltagem de 220 V para um modelo de 12.000 BTUs. O catálogo da Philco registra tensão de 220 V."
+    },
+    {
+      "ref": "especificacoes-18000-btus#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho da Midea sustenta 220 V para seu modelo de 18.000 BTUs, mas não diz que o documento de compras públicas é uma exigência segundo a Midea. O trecho do Comprasnet apenas registra “Voltagem 220 V” e não mostra, no excerto citado, a relação com equipamentos de 18.000 BTUs.",
+      "fix": "Um modelo de ar-condicionado Midea de 18.000 BTUs informa tensão de 220 V. Separadamente, um documento do Comprasnet registra “Voltagem 220 V”."
+    },
+    {
+      "ref": "consumo-energia-etiqueta#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "fatores-calculo-btus#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho citado sustenta apenas que, para 21 a 25 m², aparecem 18.000 BTUs. Ele não relaciona esse valor à condição “sem sol direto” nem traz a distinção por insolação sugerida pela tabela.",
+      "fix": "“Para ambientes de 21 a 25 m², a Daikin indica 18.000 BTUs.”"
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "MISATTRIBUTED. O trecho da Consul mostra a faixa de 12.000 a 18.000 BTUs para ambientes de 15 a 20 m², mas não mostra a condição de sol da tarde forte. Assim, essa condição não pode ser atribuída ao trecho citado. Versão sustentável: Com sol da tarde forte: de 12.000 a 18.000 BTUs, segundo a Consul. (A condição de insolação só deve ser mantida se o trecho citado a mostrar.)"
+    },
+    {
+      "ref": "especificacoes-12000-btus#2",
+      "msg": "UNSUPPORTED. Os trechos sustentam que a Midea informa 220 V em uma página cujo título menciona 12.000 BTUs e que o catálogo da Philco registra tensão de 220 V. Porém, o trecho citado da Philco não mostra que o catálogo não especifica a capacidade em BTUs; essa conclusão negativa não pode ser verificada nele. Versão sustentável: A página da Midea informa voltagem de 220 V para um modelo de 12.000 BTUs. O catálogo da Philco registra tensão de 220 V."
+    },
+    {
+      "ref": "especificacoes-18000-btus#0",
+      "msg": "MISATTRIBUTED. O trecho da Midea sustenta 220 V para seu modelo de 18.000 BTUs, mas não diz que o documento de compras públicas é uma exigência segundo a Midea. O trecho do Comprasnet apenas registra “Voltagem 220 V” e não mostra, no excerto citado, a relação com equipamentos de 18.000 BTUs. Versão sustentável: Um modelo de ar-condicionado Midea de 18.000 BTUs informa tensão de 220 V. Separadamente, um documento do Comprasnet registra “Voltagem 220 V”."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "OVERSTATED. O trecho citado sustenta apenas que, para 21 a 25 m², aparecem 18.000 BTUs. Ele não relaciona esse valor à condição “sem sol direto” nem traz a distinção por insolação sugerida pela tabela. Versão sustentável: “Para ambientes de 21 a 25 m², a Daikin indica 18.000 BTUs.”"
+    }
+  ]
+}
