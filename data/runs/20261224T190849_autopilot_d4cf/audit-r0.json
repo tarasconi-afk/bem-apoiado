@@ -1,0 +1,150 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos dizem que a cadeira presidente é altamente recomendada para pessoas acima de 1,80 m e descrevem diferenças de encosto e apoio para cabeça, mas não estabelecem que essa pessoa deve escolhê-la, nem que a cadeira diretor seja indicada especificamente para quem não precisa desse apoio. Além disso, a cadeira diretor geralmente não possui encosto para cabeça, o que não equivale a uma regra de escolha.",
+      "fix": "Segundo Funcional e Frisokar, cadeiras presidente têm encosto mais alto e podem incluir apoio para cabeça; a Funcional as recomenda especialmente para pessoas acima de 1,80 m. Cadeiras diretor têm espaldar mais baixo e geralmente não possuem encosto para cabeça."
+    },
+    {
+      "ref": "medidas-presidente#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos citados mencionam profundidade do assento em cinco posições, apoio lombar regulável e apoio de cabeça com ajustes, mas não identificam os modelos Moon ou Vitta. Também não mostram informações sobre altura do encosto ou altura total, nem uma ficha específica da cadeira presidente. Assim, o bloco atribui aos modelos e à ficha detalhes que não aparecem nos excertos.",
+      "fix": "A Funcional menciona profundidade do assento em cinco posições, apoio lombar regulável e apoio de cabeça com ajuste de altura; também descreve apoio de cabeça 2D com ajustes de altura e inclinação. Não atribua esses dados especificamente aos modelos Moon ou Vitta sem evidência que os identifique."
+    },
+    {
+      "ref": "medidas-diretor#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ajustes-mecanismo#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos sustentam as características do mecanismo e dos ajustes, mas não identificam explicitamente os modelos Moon e Vitta. Assim, não demonstram que essas características pertencem especificamente a esses produtos; o segundo trecho também não menciona Vitta.",
+      "fix": "A Funcional descreve uma cadeira com mecanismo Syncron de tensão automática, quatro posições de bloqueio, sincronismo 2:1 e profundidade do assento em cinco posições. Também descreve apoio lombar com ajustes de altura e pressão e braços 3D com ajustes de altura, rotação e afastamento, sem atribuir essas características nominalmente aos modelos Moon ou Vitta."
+    },
+    {
+      "ref": "ajustes-mecanismo#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho da Funcional citado trata da Diretor Dom, não da X-Energy. Portanto, a formulação 'segundo a XT Racer e a Funcional' atribui à Funcional informações sobre os ajustes da X-Energy que o trecho não apresenta.",
+      "fix": "A XT Racer informa que a X-Energy permite ajustar a altura da cadeira, a inclinação simultânea do encosto e do assento e a tensão do sistema Relax. A Funcional informa que a Diretor Dom possui dez regulagens, incluindo afastamento do assento em cinco posições, altura do encosto em cinco posições e alturas independentes do encosto, apoio lombar e apoio de cabeça."
+    },
+    {
+      "ref": "capacidade-peso-revestimento#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A afirmação sobre a cadeira presidente ser geralmente feita com couro ou materiais nobres vem de um trecho da Frisokar, mas o texto a apresenta como fato geral sem atribuí-la à Frisokar. Além disso, o trecho fala que a cadeira é feita com materiais mais nobres, não especificamente que seus revestimentos variam ou que essa seja uma regra geral para revestimentos.",
+      "fix": "Segundo a Frisokar, a cadeira presidente geralmente é feita com materiais mais nobres, como couro e aço inoxidável. A Funcional afirma que, por ter base mais larga e estrutura e componentes mais resistentes, ela também é muito utilizada por pessoas com peso acima de 100 kg. A cadeira Diretor pode usar revestimento em Mesh, como na X-Energy da XT Racer, ou tela Nylon Hi-Elastic, como na Diretor Dom da Funcional."
+    },
+    {
+      "ref": "capacidade-peso-revestimento#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho citado informa apenas que um produto suporta até 140 kg; ele não identifica, no excerto, que se trata da Diretor Maxxer nem sustenta que a capacidade varie conforme a estrutura e os materiais usados.",
+      "fix": "A ficha citada informa suporte de até 140 kg. Consulte a ficha do modelo escolhido para verificar sua capacidade de peso."
+    },
+    {
+      "ref": "cuidados-conservacao#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam o uso de pano levemente umedecido e de flanela, mas não dizem que a orientação se aplica especificamente a cadeiras com tela ou mesh, nem citam os modelos X-Energy e Diretor Dom.",
+      "fix": "Segundo a moveis-schuster, a limpeza deve ser feita com pano levemente umedecido; para tirar pó, utilize apenas flanela."
+    },
+    {
+      "ref": "cuidados-conservacao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que a cadeira presidente tem espaldar mais alto e que a cadeira diretor tem espaldar mais baixo, não chega aos ombros, além de registrarem 59 cm para a X-Energy. Porém, “encosto inteiro” não é dito nos trechos.",
+      "fix": "Use: “Cadeira presidente: segundo a Frisokar, espaldar mais alto; cadeira diretor: segundo a Frisokar, espaldar mais baixo, que não chega aos ombros (59 cm na X-Energy, segundo a XT Racer).”"
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "OVERSTATED",
+      "problem": "A evidência da Frisokar diz que a cadeira presidente pode ter apoio para a cabeça, mas não afirma que ele é incluído nem regulável. A ausência na cadeira diretor é apresentada como geralmente provável e está sustentada.",
+      "fix": "Use: “Cadeira presidente: segundo a Frisokar, pode ter apoio para a cabeça; cadeira diretor: segundo a Frisokar, geralmente não possui encosto para cabeça.”"
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho da Funcional sustenta que a cadeira presidente é robusta, tem design sofisticado e mais regulagens. O trecho da Frisokar fala em espaldar mais baixo na cadeira diretor, mas não afirma que ela tenha “perfil mais compacto”.",
+      "fix": "Use: “Perfil visual | Cadeira presidente: segundo a Funcional, robusta, com design sofisticado e mais regulagens | Cadeira diretor: segundo a Frisokar, com espaldar mais baixo.”"
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "OVERSTATED",
+      "problem": "As fontes sustentam a recomendação para pessoas acima de 1,80 m e as vantagens de encosto mais alto e apoio para a cabeça. Porém, os trechos citados não dizem para confirmar na ficha as regulagens disponíveis.",
+      "fix": "Use: “Se você tem mais de 1,80 m ou busca encosto mais alto e apoio para a cabeça, uma cadeira presidente pode ser uma opção, segundo a Funcional e a Frisokar; confirme na ficha do modelo a altura do encosto.”"
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "A Frisokar sustenta espaldar mais baixo, ausência geralmente de apoio para a cabeça, diferentes mecanismos e apoio lombar. Não especifica, porém, ajustes de altura e reclinação; portanto, esses ajustes não podem ser atribuídos ao trecho citado.",
+      "fix": "Use: “Se você prefere uma cadeira de espaldar mais baixo e não precisa de apoio para a cabeça, considere uma cadeira diretor e confira na ficha do modelo os mecanismos e a presença de apoio lombar, segundo a Frisokar.”"
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos dizem que a cadeira presidente é altamente recomendada para pessoas acima de 1,80 m e descrevem diferenças de encosto e apoio para cabeça, mas não estabelecem que essa pessoa deve escolhê-la, nem que a cadeira diretor seja indicada especificamente para quem não precisa desse apoio. Além disso, a cadeira diretor geralmente não possui encosto para cabeça, o que não equivale a uma regra de escolha. Versão sustentável: Cadeiras presidente têm encosto mais alto e podem incluir apoio para cabeça; a Funcional as recomenda especialmente para pessoas acima de 1,80 m, segundo Funcional e Frisokar. Cadeiras diretor têm espaldar mais baixo e geralmente não possuem encosto para cabeça."
+    },
+    {
+      "ref": "medidas-presidente#0",
+      "msg": "MISATTRIBUTED. Os trechos citados mencionam profundidade do assento em cinco posições, apoio lombar regulável e apoio de cabeça com ajustes, mas não identificam os modelos Moon ou Vitta. Também não mostram informações sobre altura do encosto ou altura total, nem uma ficha específica da cadeira presidente. Assim, o bloco atribui aos modelos e à ficha detalhes que não aparecem nos excertos. Versão sustentável: A Funcional menciona profundidade do assento em cinco posições, apoio lombar regulável e apoio de cabeça com ajuste de altura; também descreve apoio de cabeça 2D com ajustes de altura e inclinação. Não atribua esses dados especificamente aos modelos Moon ou Vitta sem evidência que os identifique."
+    },
+    {
+      "ref": "ajustes-mecanismo#0",
+      "msg": "MISATTRIBUTED. Os trechos sustentam as características do mecanismo e dos ajustes, mas não identificam explicitamente os modelos Moon e Vitta. Assim, não demonstram que essas características pertencem especificamente a esses produtos; o segundo trecho também não menciona Vitta. Versão sustentável: A Funcional descreve uma cadeira com mecanismo Syncron de tensão automática, quatro posições de bloqueio, sincronismo 2:1 e profundidade do assento em cinco posições. Também descreve apoio lombar com ajustes de altura e pressão e braços 3D com ajustes de altura, rotação e afastamento, sem atribuir essas características nominalmente aos modelos Moon ou Vitta."
+    },
+    {
+      "ref": "ajustes-mecanismo#1",
+      "msg": "MISATTRIBUTED. O trecho da Funcional citado trata da Diretor Dom, não da X-Energy. Portanto, a formulação 'segundo a XT Racer e a Funcional' atribui à Funcional informações sobre os ajustes da X-Energy que o trecho não apresenta. Versão sustentável: A XT Racer informa que a X-Energy permite ajustar a altura da cadeira, a inclinação simultânea do encosto e do assento e a tensão do sistema Relax. A Funcional informa que a Diretor Dom possui dez regulagens, incluindo afastamento do assento em cinco posições, altura do encosto em cinco posições e alturas independentes do encosto, apoio lombar e apoio de cabeça."
+    },
+    {
+      "ref": "capacidade-peso-revestimento#0",
+      "msg": "MISATTRIBUTED. A afirmação sobre a cadeira presidente ser geralmente feita com couro ou materiais nobres vem de um trecho da Frisokar, mas o texto a apresenta como fato geral sem atribuí-la à Frisokar. Além disso, o trecho fala que a cadeira é feita com materiais mais nobres, não especificamente que seus revestimentos variam ou que essa seja uma regra geral para revestimentos. Versão sustentável: Segundo a Frisokar, a cadeira presidente geralmente é feita com materiais mais nobres, como couro e aço inoxidável. A Funcional afirma que, por ter base mais larga e estrutura e componentes mais resistentes, ela também é muito utilizada por pessoas com peso acima de 100 kg. A cadeira Diretor pode usar revestimento em Mesh, como na X-Energy da XT Racer, ou tela Nylon Hi-Elastic, como na Diretor Dom da Funcional."
+    },
+    {
+      "ref": "capacidade-peso-revestimento#1",
+      "msg": "MISATTRIBUTED. O trecho citado informa apenas que um produto suporta até 140 kg; ele não identifica, no excerto, que se trata da Diretor Maxxer nem sustenta que a capacidade varie conforme a estrutura e os materiais usados. Versão sustentável: A ficha citada informa suporte de até 140 kg. Consulte a ficha do modelo escolhido para verificar sua capacidade de peso."
+    },
+    {
+      "ref": "cuidados-conservacao#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam o uso de pano levemente umedecido e de flanela, mas não dizem que a orientação se aplica especificamente a cadeiras com tela ou mesh, nem citam os modelos X-Energy e Diretor Dom. Versão sustentável: Segundo a moveis-schuster, a limpeza deve ser feita com pano levemente umedecido; para tirar pó, utilize apenas flanela."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "OVERSTATED. Os trechos sustentam que a cadeira presidente tem espaldar mais alto e que a cadeira diretor tem espaldar mais baixo, não chega aos ombros, além de registrarem 59 cm para a X-Energy. Porém, “encosto inteiro” não é dito nos trechos. Versão sustentável: Use: “Cadeira presidente: segundo a Frisokar, espaldar mais alto; cadeira diretor: segundo a Frisokar, espaldar mais baixo, que não chega aos ombros (59 cm na X-Energy, segundo a XT Racer).”"
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "OVERSTATED. A evidência da Frisokar diz que a cadeira presidente pode ter apoio para a cabeça, mas não afirma que ele é incluído nem regulável. A ausência na cadeira diretor é apresentada como geralmente provável e está sustentada. Versão sustentável: Use: “Cadeira presidente: segundo a Frisokar, pode ter apoio para a cabeça; cadeira diretor: segundo a Frisokar, geralmente não possui encosto para cabeça.”"
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "msg": "UNSUPPORTED. O trecho da Funcional sustenta que a cadeira presidente é robusta, tem design sofisticado e mais regulagens. O trecho da Frisokar fala em espaldar mais baixo na cadeira diretor, mas não afirma que ela tenha “perfil mais compacto”. Versão sustentável: Use: “Perfil visual | Cadeira presidente: segundo a Funcional, robusta, com design sofisticado e mais regulagens | Cadeira diretor: segundo a Frisokar, com espaldar mais baixo.”"
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "OVERSTATED. As fontes sustentam a recomendação para pessoas acima de 1,80 m e as vantagens de encosto mais alto e apoio para a cabeça. Porém, os trechos citados não dizem para confirmar na ficha as regulagens disponíveis. Versão sustentável: Use: “Se você tem mais de 1,80 m ou busca encosto mais alto e apoio para a cabeça, uma cadeira presidente pode ser uma opção, segundo a Funcional e a Frisokar; confirme na ficha do modelo a altura do encosto.”"
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "UNSUPPORTED. A Frisokar sustenta espaldar mais baixo, ausência geralmente de apoio para a cabeça, diferentes mecanismos e apoio lombar. Não especifica, porém, ajustes de altura e reclinação; portanto, esses ajustes não podem ser atribuídos ao trecho citado. Versão sustentável: Use: “Se você prefere uma cadeira de espaldar mais baixo e não precisa de apoio para a cabeça, considere uma cadeira diretor e confira na ficha do modelo os mecanismos e a presença de apoio lombar, segundo a Frisokar.”"
+    }
+  ]
+}

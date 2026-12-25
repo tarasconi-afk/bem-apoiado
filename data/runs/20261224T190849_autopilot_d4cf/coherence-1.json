@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "cuidados-conservacao#0",
+      "problem": "A seção promete cuidados por material, mas os blocos só trazem orientações gerais de limpeza e não relacionam cada cuidado a um material.",
+      "fix": "Mudar o título para “Cuidados gerais de conservação” ou retirar a promessa de que os cuidados são organizados por material."
+    },
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "como-decidir#0.r2",
+      "problem": "A tabela faz o limite de até 1,80 m da X-Energy parecer uma característica de toda cadeira diretor.",
+      "fix": "Reescrever para deixar claro que até 1,80 m é a faixa indicada para a X-Energy da XT Racer e orientar o leitor a conferir a faixa de estatura do modelo escolhido."
+    }
+  ],
+  "usage": {
+    "input_tokens": 16965,
+    "output_tokens": 3269,
+    "calls": 3
+  }
+}

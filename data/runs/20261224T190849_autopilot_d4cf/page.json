@@ -1,0 +1,60 @@
+{
+  "slug": "cadeira-presidente-ou-diretor-qual-escolher",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 224965,
+    "output_tokens": 35684,
+    "calls": 45
+  },
+  "credits": 20.95605239999999,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A seção promete cuidados por material, mas os blocos só trazem orientações gerais de limpeza e não relacionam cada cuidado a um material (cuidados-conservacao#0); Mudar o título para “Cuidados gerais de conservação” ou retirar a promessa de que os cuidados são",
+      "A tabela faz o limite de até 1,80 m da X-Energy parecer uma característica de toda cadeira diretor (como-decidir#0.r2); Reescrever para deixar claro que até 1,80 m é a faixa indicada para a X-Energy da XT Racer e orientar o leitor a conferir a faixa de estatur"
+    ],
+    "filler_refs": [
+      "capacidade-peso-revestimento#1"
+    ],
+    "decision_criteria": [
+      "Se a pessoa tem mais de 1,80 m, deve considerar uma cadeira presidente e confirmar na ficha a altura do encosto e a faixa de estatura indicada.",
+      "Se a pessoa tem até 1,80 m e prefere encosto mais baixo, pode considerar uma cadeira diretor, conferindo se o modelo atende à sua altura.",
+      "Quem quer apoio para a cabeça deve procurar uma cadeira presidente ou outro modelo cuja ficha informe esse recurso.",
+      "Quem precisa de mais ajustes deve conferir reclinação, altura do assento, profundidade do assento, apoio lombar, apoio de cabeça e braços reguláveis.",
+      "Na compra, é preciso conferir na ficha técnica a altura do encosto, altura total, profundidade do assento, capacidade de peso, revestimento e mecanismos do modelo específico.",
+      "Para conservar o revestimento, usar pano levemente umedecido ou flanela e evitar ceras sem orientação do fabricante."
+    ],
+    "missing": [
+      "Para o leitor leigo: A seção promete cuidados por material, mas os blocos só trazem orientações gerais de limpeza e não relacionam cada cuidado a um material (cuidados-conservacao#0); Mudar o título para “Cuidados gerais de conservação” ou retirar a promessa de que os cuidados são",
+      "Para o leitor leigo: A tabela faz o limite de até 1,80 m da X-Energy parecer uma característica de toda cadeira diretor (como-decidir#0.r2); Reescrever para deixar claro que até 1,80 m é a faixa indicada para a X-Energy da XT Racer e orientar o leitor a conferir a faixa de estatur",
+      "Medidas completas e comparáveis de um modelo presidente, incluindo altura do encosto, altura total e profundidade do assento.",
+      "Capacidade de peso declarada para cada modelo usado como exemplo; dizer que a cadeira presidente é usada por pessoas acima de 100 kg não substitui um limite de carga.",
+      "Faixas de estatura e altura do encosto declaradas por fabricantes para os dois tipos, de preferência em uma tabela de modelos específicos.",
+      "Informação de conservação específica para cada material de revestimento, como courino, tecido, couro, Mesh e tela Nylon Hi-Elastic.",
+      "Comparação mais clara entre estabilidade, conforto e facilidade de uso, baseada em especificações dos fabricantes e não apenas no perfil visual."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde diretamente que a escolha depende principalmente da estatura, da altura do encosto, da necessidade de apoio de cabeça e dos ajustes desejados, e orienta o leitor a conferir esses itens na ficha técnica. A resposta curta é concreta e a seção de decisão leva à compra sem pressionar. Falta detalhar medidas e capacidades de peso dos modelos presidente e esclarecer cuidados específicos por material, mas essas lacunas não impedem a orientação principal.",
+    "filler_ratio": 0.0625,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "secao_nao_entrega",
+        "ref": "cuidados-conservacao#0",
+        "problem": "A seção promete cuidados por material, mas os blocos só trazem orientações gerais de limpeza e não relacionam cada cuidado a um material.",
+        "fix": "Mudar o título para “Cuidados gerais de conservação” ou retirar a promessa de que os cuidados são organizados por material."
+      },
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "como-decidir#0.r2",
+        "problem": "A tabela faz o limite de até 1,80 m da X-Energy parecer uma característica de toda cadeira diretor.",
+        "fix": "Reescrever para deixar claro que até 1,80 m é a faixa indicada para a X-Energy da XT Racer e orientar o leitor a conferir a faixa de estatura do modelo escolhido."
+      }
+    ]
+  }
+}
