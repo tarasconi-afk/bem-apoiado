@@ -1,0 +1,35 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Escolha pela sua altura: se mede menos de 1,60 m, procure assento com altura mínima de até 44 cm e profundidade de até 48 cm; entre 1,60 m e 1,65 m, altura até 46 cm e profundidade até 52 cm, segundo a ergocadeiras. Se as pernas não se enquadram no padrão para sua altura, prefira modelo com assento regulável em profundidade.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_3324e633eca2",
+        "clm_33edf75abb99",
+        "clm_de77fa080956"
+      ]
+    },
+    {
+      "ref": "capacidade-peso#0",
+      "action": "replace",
+      "text": "A capacidade de carga depende principalmente do pistão a gás. Confira na ficha técnica qual capacidade máxima a cadeira suporta: segundo a ThunderX3, pistões em Classe 1 suportam até 100 kg, Classe 2 até 120 kg, Classe 3 até 150 kg e Classe 4 até 150 kg.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_034f22620498"
+      ]
+    }
+  ],
+  "kept": false,
+  "audited": [
+    "verdict",
+    "capacidade-peso#0",
+    "capacidade-peso#1"
+  ],
+  "still": [
+    "verdict: MISATTRIBUTED",
+    "capacidade-peso#0: UNSUPPORTED",
+    "capacidade-peso#1: OVERSTATED"
+  ]
+}

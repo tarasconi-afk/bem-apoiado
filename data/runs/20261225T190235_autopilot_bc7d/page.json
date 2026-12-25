@@ -1,0 +1,73 @@
+{
+  "slug": "tamanho-padrao-de-cadeira-qual-escolher",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 156254,
+    "output_tokens": 20846,
+    "calls": 16
+  },
+  "credits": 24.227456400000005,
+  "review": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O leitor acima de 1,80 m recebe a indicação de procurar encosto acima de 65 cm, mas a seção \"Como decidir\" não orienta esse caso nem diz o que conferir na ficha (verdict); Incluir em \"Como decidir\" a orientação para quem mede acima de 1,80 m: conferir se o enc",
+      "A seção \"Limpeza e conservação do revestimento\" fala sobre conforto térmico, material e instruções de limpeza, mas o bloco não traz nenhuma orientação de limpeza ou conservação (limpeza-revestimento#0); Mudar o título da seção para algo como \"Material e confor",
+      "Os limites de 100, 120 e 150 kg por classe de pistão são apresentados como regra geral dos fabricantes, embora o trecho citado seja uma tabela da ThunderX3 (capacidade-peso#0); Atribuir os valores explicitamente à tabela ou ao produto da ThunderX3, ou limitar ",
+      "A resposta curta não orienta quem mede entre 1,65 m e 1,80 m.",
+      "Não fica claro quais medidas caracterizam o tamanho padrão nem quando o leitor deve escolher uma cadeira plus size."
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para pessoas com menos de 1,60 m, procurar assento com altura mínima de até 44 cm e profundidade de até 48 cm.",
+      "Entre 1,60 m e 1,65 m, procurar assento com altura mínima de até 46 cm e profundidade de até 52 cm.",
+      "Para pessoas acima de 1,80 m, procurar encosto acima de 65 cm.",
+      "Se as pernas não se encaixarem nas medidas padrão para a altura, escolher assento com regulagem de profundidade.",
+      "Conferir na ficha técnica a altura do assento, a profundidade, a altura do encosto e a faixa de regulagem.",
+      "Para alturas de mesa variadas, preferir pistão com curso de pelo menos 100 mm e confirmar se o assento permite manter os cotovelos alinhados à mesa com os ombros relaxados.",
+      "Para pessoas que precisam de maior capacidade, conferir na ficha a carga máxima declarada; cadeiras plus size citadas têm capacidade de 140 a 150 kg ou superior.",
+      "Em clima quente ou uso prolongado, tela tende a ser mais confortável que courino porque retém menos calor e umidade.",
+      "Conferir o material do revestimento e as instruções de limpeza na ficha técnica."
+    ],
+    "missing": [
+      "Para o leitor leigo: O leitor acima de 1,80 m recebe a indicação de procurar encosto acima de 65 cm, mas a seção \"Como decidir\" não orienta esse caso nem diz o que conferir na ficha (verdict); Incluir em \"Como decidir\" a orientação para quem mede acima de 1,80 m: conferir se o enc",
+      "Para o leitor leigo: A seção \"Limpeza e conservação do revestimento\" fala sobre conforto térmico, material e instruções de limpeza, mas o bloco não traz nenhuma orientação de limpeza ou conservação (limpeza-revestimento#0); Mudar o título da seção para algo como \"Material e confor",
+      "Para o leitor leigo: Os limites de 100, 120 e 150 kg por classe de pistão são apresentados como regra geral dos fabricantes, embora o trecho citado seja uma tabela da ThunderX3 (capacidade-peso#0); Atribuir os valores explicitamente à tabela ou ao produto da ThunderX3, ou limitar ",
+      "Para o leitor leigo: A resposta curta não orienta quem mede entre 1,65 m e 1,80 m.",
+      "Para o leitor leigo: Não fica claro quais medidas caracterizam o tamanho padrão nem quando o leitor deve escolher uma cadeira plus size.",
+      "Uma tabela completa relacionando faixas de altura do usuário às medidas recomendadas da cadeira, incluindo o intervalo entre 1,65 m e 1,80 m.",
+      "Medidas reais de largura, profundidade, altura do assento e altura do encosto de modelos classificados pelo fabricante como tamanho padrão.",
+      "Medidas reais e critérios objetivos para escolher modelos grandes ou plus size, incluindo largura útil do assento e encosto.",
+      "Capacidade máxima declarada para cada modelo ou tamanho, em vez de apenas faixas gerais.",
+      "Orientação do fabricante sobre o peso ou a largura corporal que justificam a escolha do tamanho grande."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável porque oferece uma regra prática baseada em altura, profundidade, altura do assento, altura do encosto, regulagem e capacidade de carga, além de indicar o que conferir no anúncio. A resposta principal é apenas parcial: faltam orientação para a faixa de 1,65 m a 1,80 m e critérios objetivos para distinguir tamanho padrão de tamanho grande. Ainda assim, não é uma página genérica e ajuda o leitor a comprar com mais segurança.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "caso_sem_orientacao",
+        "ref": "verdict",
+        "problem": "O leitor acima de 1,80 m recebe a indicação de procurar encosto acima de 65 cm, mas a seção \"Como decidir\" não orienta esse caso nem diz o que conferir na ficha.",
+        "fix": "Incluir em \"Como decidir\" a orientação para quem mede acima de 1,80 m: conferir se o encosto ultrapassa 65 cm; ou retirar esse perfil da resposta curta."
+      },
+      {
+        "check": "secao_nao_entrega",
+        "ref": "limpeza-revestimento#0",
+        "problem": "A seção \"Limpeza e conservação do revestimento\" fala sobre conforto térmico, material e instruções de limpeza, mas o bloco não traz nenhuma orientação de limpeza ou conservação.",
+        "fix": "Mudar o título da seção para algo como \"Material e conforto térmico do revestimento\", ou retirar da promessa a parte sobre limpeza e conservação."
+      },
+      {
+        "check": "dado_de_produto_vira_regra",
+        "ref": "capacidade-peso#0",
+        "problem": "Os limites de 100, 120 e 150 kg por classe de pistão são apresentados como regra geral dos fabricantes, embora o trecho citado seja uma tabela da ThunderX3.",
+        "fix": "Atribuir os valores explicitamente à tabela ou ao produto da ThunderX3, ou limitar a orientação a conferir na ficha técnica a capacidade máxima da cadeira."
+      }
+    ]
+  }
+}

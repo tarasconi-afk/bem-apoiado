@@ -5,7 +5,7 @@
   "title": "Como escolher edredom: tamanho, gramatura e composição",
   "description": "Escolha pelo tamanho da cama e confira medidas na ficha. Compare enchimento (plumas ou sintético) e gramatura antes de comprar.",
   "primary_query": "como escolher edredom",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-25",
   "verdict": {
     "text": "Escolha o edredom pelo tamanho da sua cama (solteiro, casal, queen ou king) e confira as medidas exatas na ficha do produto, pois variam entre marcas. As fontes mostram exemplos de enchimento de plumas de ganso e de poliéster; um modelo declara 170 g/m² e o fabricante o indica para clima frio e temperaturas amenas.",
     "basis": "reasoning",
@@ -106,11 +106,10 @@
         },
         {
           "kind": "paragraph",
-          "text": "A etiqueta deve informar os cuidados de conservação conforme a norma NM ISO 3758:2013. Quando a secagem em tambor não for permitida, devem ser indicados símbolos correspondentes de secagem natural. No edredom Florença da Teka, as instruções incluem lavar à mão, não secar em tambor e não passar; confira as instruções específicas do modelo.",
-          "basis": "reasoning",
+          "text": "A informação sobre os cuidados de conservação é obrigatória e deve estar de acordo com a NM ISO 3758:2013. No edredom Florença da Teka, as instruções incluem lavar à mão, não secar em tambor, secar em varal na sombra e não passar; confira as instruções específicas do modelo.",
+          "basis": "evidence",
           "claim_ids": [
             "clm_1326bdf565cf",
-            "clm_1d159ab88b4a",
             "clm_060429a64aad"
           ]
         }
@@ -285,7 +284,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261122T190136_autopilot_83d1+editor:20261122T190720_como-escolher-edredom-autocorrecao_af66+editor:20261126T083242_como-escolher-edredom-ajuste_9fc4",
+    "run_id": "20261122T190136_autopilot_83d1+editor:20261122T190720_como-escolher-edredom-autocorrecao_af66+editor:20261126T083242_como-escolher-edredom-ajuste_9fc4+reaudit:20261225T190235_autopilot_bc7d",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
