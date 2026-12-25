@@ -1,0 +1,385 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "A escolha depende da metragem do ambiente: segundo a Daikin, ambientes de 16 a 20 m² pedem 12.000 BTUs e de 21 a 25 m² indicam 18.000 BTUs. A Consul orienta considerar também número de pessoas, eletrônicos e exposição ao sol no cálculo. Comprar BTUs de menos força o compressor a trabalhar no limite, enquanto demais pode resfriar rápido mas sem remover adequadamente a umidade.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_5234371aa795",
+        "clm_577d1cb65771",
+        "clm_234d239892eb",
+        "clm_2ef812486a33",
+        "clm_5dbdb54f7281"
+      ]
+    },
+    {
+      "ref": "especificacoes-12000-btus#2",
+      "action": "replace",
+      "text": "Os catálogos da Philco e da Midea indicam tensão de 220V para modelos de 12.000 BTUs.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_1918c1741df0",
+        "clm_ed74c0d32730"
+      ]
+    },
+    {
+      "ref": "especificacoes-18000-btus#0",
+      "action": "replace",
+      "text": "Um modelo de ar-condicionado Midea de 18.000 BTUs citado tem tensão de 220V, e um documento de compras públicas também registra voltagem de 220V para equipamento de 18.000 BTUs.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_010dd499b30a",
+        "clm_27df291fae95"
+      ]
+    },
+    {
+      "ref": "consumo-energia-etiqueta#0",
+      "action": "replace",
+      "text": "No modelo de 18.000 BTUs inverter da Midea, o consumo de energia é de 751,8 kWh/ano. No modelo de 18.000 BTUs inverter Lite também da Midea, o consumo é de 822,6 kWh/ano.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_8badfc9a5f9a",
+        "clm_3da03107ff6c"
+      ]
+    },
+    {
+      "ref": "consumo-energia-etiqueta#1",
+      "action": "replace",
+      "text": "A etiqueta do Inmetro informa o consumo anual de energia em kWh/ano, o que permite comparar o gasto energético entre modelos.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_3881c61c68d9"
+      ]
+    },
+    {
+      "ref": "fatores-calculo-btus#1",
+      "action": "replace",
+      "text": "O ar-condicionado Daikin de 12.000 BTUs é recomendado para ambientes de pequeno e médio porte, como quartos, escritórios e salas de espera.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0fee33f9642d"
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "16 a 20 m²",
+          "claim_ids": [
+            "clm_5234371aa795"
+          ]
+        },
+        {
+          "text": "12.000 BTUs, segundo a Daikin",
+          "claim_ids": [
+            "clm_5234371aa795"
+          ]
+        },
+        {
+          "text": "De 12.000 a 18.000 BTUs, segundo a Consul",
+          "claim_ids": [
+            "clm_2618a6ff4933"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "21 a 25 m²",
+          "claim_ids": [
+            "clm_577d1cb65771"
+          ]
+        },
+        {
+          "text": "18.000 BTUs, segundo a Daikin",
+          "claim_ids": [
+            "clm_577d1cb65771"
+          ]
+        },
+        {
+          "text": "De 12.000 a 18.000 BTUs, segundo a Consul",
+          "claim_ids": [
+            "clm_2618a6ff4933"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#1",
+      "action": "replace",
+      "text": "Se você não tem certeza, considere também o número de pessoas e os equipamentos eletrônicos no ambiente: calcule 600 BTUs por metro quadrado, mais 600 BTUs por pessoa adicional e 600 BTUs por equipamento eletrônico (TV, computador). Se houver sol direto, aumente a base para 800 BTUs por m², segundo a Consul.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_2ef812486a33"
+      ]
+    },
+    {
+      "ref": "como-decidir#3",
+      "action": "replace",
+      "text": "Segundo a Daikin, modelos de 9.000 ou 12.000 BTUs são citados para quartos e salas pequenas, enquanto 18.000 BTUs é citado para uma sala.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_94fc587f6625",
+        "clm_e844c22f6327"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Ar-condicionado 12.000 ou 18.000 BTUs: qual escolher",
+    "description": "Compare 12.000 e 18.000 BTUs pela metragem do ambiente, insolação e consumo de energia. Veja especificações técnicas e requisitos de instalação para decidir.",
+    "verdict": {
+      "text": "A escolha depende da metragem do ambiente: segundo a Daikin, ambientes de 16 a 20 m² pedem 12.000 BTUs e de 21 a 25 m² indicam 18.000 BTUs. A Consul orienta considerar também número de pessoas, eletrônicos e exposição ao sol no cálculo. Comprar BTUs de menos força o compressor a trabalhar no limite, enquanto demais pode resfriar rápido mas sem remover adequadamente a umidade.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_5234371aa795",
+        "clm_577d1cb65771",
+        "clm_234d239892eb",
+        "clm_2ef812486a33",
+        "clm_5dbdb54f7281"
+      ]
+    },
+    "sections": [
+      {
+        "id": "especificacoes-12000-btus",
+        "heading": "Especificações técnicas do modelo de 12.000 BTUs",
+        "blocks": [
+          {
+            "text": "No ar-condicionado de 12.000 BTUs da Daikin, a unidade evaporadora (interna) mede 28,5 cm de altura, 77 cm de largura e 22,5 cm de profundidade, pesando 8 kg. A unidade condensadora (externa) mede 55 cm de altura, 74 cm de largura e 32,6 cm de profundidade, pesando 26 kg, segundo a Daikin.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_679401d186b5"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No modelo de 12.000 BTUs da Midea, a unidade interna mede 49,5 cm de altura, 79,2 cm de largura e 46,9 cm de profundidade, com vazão de ar de 826 m³/h.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_90702958ed4f",
+              "clm_77deb7874392"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Os catálogos da Philco e da Midea indicam tensão de 220V para modelos de 12.000 BTUs.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1918c1741df0",
+              "clm_ed74c0d32730"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "especificacoes-18000-btus",
+        "heading": "Especificações técnicas do modelo de 18.000 BTUs",
+        "blocks": [
+          {
+            "text": "Um modelo de ar-condicionado Midea de 18.000 BTUs citado tem tensão de 220V, e um documento de compras públicas também registra voltagem de 220V para equipamento de 18.000 BTUs.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_010dd499b30a",
+              "clm_27df291fae95"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No modelo de 18.000 BTUs da Daikin em sistema multi-split, há 2 evaporadoras de 12.000 BTUs cada e 1 condensadora de 18.000 BTUs, operando em 220 volts. A unidade condensadora requer aproximadamente 0,735 m² de espaço para instalação, segundo a Daikin.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_8b7dde454fa5",
+              "clm_2bb974873ba1"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "consumo-energia-etiqueta",
+        "heading": "Consumo de energia segundo a etiqueta ENCE",
+        "blocks": [
+          {
+            "text": "No modelo de 18.000 BTUs inverter da Midea, o consumo de energia é de 751,8 kWh/ano. No modelo de 18.000 BTUs inverter Lite também da Midea, o consumo é de 822,6 kWh/ano.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_8badfc9a5f9a",
+              "clm_3da03107ff6c"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A etiqueta do Inmetro informa o consumo anual de energia em kWh/ano, o que permite comparar o gasto energético entre modelos.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3881c61c68d9"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "fatores-calculo-btus",
+        "heading": "Fatores que definem a potência ideal",
+        "blocks": [
+          {
+            "text": "Para determinar a potência correta, considere o tamanho do cômodo em metros quadrados, a incidência de luz solar direta, o número de pessoas presentes e o número de equipamentos eletrônicos ligados no ambiente, segundo fabricantes como Daikin, Midea e Consul.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_8746407cc7c4",
+              "clm_3d1ed2c95004",
+              "clm_234d239892eb"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O ar-condicionado Daikin de 12.000 BTUs é recomendado para ambientes de pequeno e médio porte, como quartos, escritórios e salas de espera.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0fee33f9642d"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Capacidade recomendada pela metragem e insolação",
+            "columns": [
+              "Metragem",
+              "Sem sol direto",
+              "Com sol da tarde forte"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "16 a 20 m²",
+                    "claim_ids": [
+                      "clm_5234371aa795"
+                    ]
+                  },
+                  {
+                    "text": "12.000 BTUs, segundo a Daikin",
+                    "claim_ids": [
+                      "clm_5234371aa795"
+                    ]
+                  },
+                  {
+                    "text": "De 12.000 a 18.000 BTUs, segundo a Consul",
+                    "claim_ids": [
+                      "clm_2618a6ff4933"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "21 a 25 m²",
+                    "claim_ids": [
+                      "clm_577d1cb65771"
+                    ]
+                  },
+                  {
+                    "text": "18.000 BTUs, segundo a Daikin",
+                    "claim_ids": [
+                      "clm_577d1cb65771"
+                    ]
+                  },
+                  {
+                    "text": "De 12.000 a 18.000 BTUs, segundo a Consul",
+                    "claim_ids": [
+                      "clm_2618a6ff4933"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Se você não tem certeza, considere também o número de pessoas e os equipamentos eletrônicos no ambiente: calcule 600 BTUs por metro quadrado, mais 600 BTUs por pessoa adicional e 600 BTUs por equipamento eletrônico (TV, computador), segundo a Consul. Se houver sol direto, aumente a base para 800 BTUs por m², segundo a Consul.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2ef812486a33"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você comprar BTUs de menos, o compressor trabalha no limite, superaquecendo e gastando muita energia sem atingir a temperatura desejada, segundo a Consul. Se escolher muitos BTUs, o aparelho esfria rápido e desliga, mas o ciclo é tão curto que não remove adequadamente a umidade do ar, deixando o ambiente frio mas úmido e pegajoso, segundo a Consul.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5dbdb54f7281"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Daikin, modelos de 9.000 ou 12.000 BTUs são citados para quartos e salas pequenas, enquanto 18.000 BTUs é citado para uma sala.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_94fc587f6625",
+              "clm_e844c22f6327"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "MISATTRIBUTED. Os trechos da Consul apresentam uma fórmula de cálculo e o efeito do sol, mas não dizem que ambientes de 16 a 20 m² correspondem a 12.000 BTUs nem que ambientes de 21 a 25 m² correspondem a 18.000 BTUs. Essas faixas aparecem apenas no trecho da Daikin. Além disso, os trechos não mostram explicitamente que as faixas citadas são para ambientes sem sol direto. Versão sustentável: A tabela da Daikin associa ambientes de 16 a 20 m² a 12.000 BTUs e de 21 a 25 m² a 18.000 BTUs. A Consul orienta considerar a metragem, pessoas, equipamentos eletrônicos e exposição direta ao sol no cálculo; segundo ela, comprar BTUs de menos mantém o compressor trabalhando no limite, enquanto BTUs demais podem resfriar rapidamente sem retirar adequadamente a umidade."
+    },
+    {
+      "ref": "especificacoes-12000-btus#2",
+      "msg": "OVERSTATED. Os trechos indicam 220 V para os produtos ou entradas citados da Philco e da Midea, mas não sustentam a generalização de que todos os modelos de 12.000 BTUs funcionam nessa voltagem. Versão sustentável: Os trechos citados dos catálogos da Philco e da Midea indicam tensão ou voltagem de 220 V."
+    },
+    {
+      "ref": "especificacoes-18000-btus#0",
+      "msg": "OVERSTATED. Os trechos sustentam um modelo da Midea e um item de compras públicas com tensão de 220 V, mas não permitem generalizar para todos ou para os modelos de 18.000 BTUs. Além disso, o trecho de compras públicas não é uma declaração da Midea. Versão sustentável: Um modelo de ar-condicionado Midea de 18.000 BTUs citado tem tensão de 220 V, e um documento de compras públicas também registra voltagem de 220 V."
+    },
+    {
+      "ref": "consumo-energia-etiqueta#0",
+      "msg": "OVERSTATED. Os trechos sustentam os consumos de 751,8 kWh/ano e 822,6 kWh/ano para os respectivos modelos Midea, mas não informam que o primeiro modelo tem classificação A. Versão sustentável: No modelo de 18.000 BTUs inverter da Midea, o consumo de energia é de 751,8 kWh/ano. No modelo de 18.000 BTUs inverter Lite também da Midea, o consumo é de 822,6 kWh/ano."
+    },
+    {
+      "ref": "consumo-energia-etiqueta#1",
+      "msg": "UNSUPPORTED. O trecho sustenta que a etiqueta do Inmetro informa o consumo anual de energia em kWh/ano, mas não diz que ela informa a classificação de eficiência nem que permite comparar modelos de capacidades diferentes. Versão sustentável: A etiqueta do Inmetro informa o consumo anual de energia em kWh/ano."
+    },
+    {
+      "ref": "fatores-calculo-btus#1",
+      "msg": "OVERSTATED. O trecho citado recomenda um único ar-condicionado Daikin de 12.000 BTUs, mas o bloco generaliza a recomendação para modelos de 12.000 BTUs da marca. Versão sustentável: O ar-condicionado Daikin de 12.000 BTUs citado é recomendado para ambientes de pequeno e médio porte, como quartos, escritórios e salas de espera."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "MISATTRIBUTED. O trecho da Consul mostra a faixa de 12.000 a 18.000 BTUs para 15 a 20 m² e o valor de 18.000 BTUs, mas não mostra que esse valor se aplica especificamente a sol da tarde forte. Versão sustentável: Metragem: 16 a 20 m² | Sem sol direto: segundo a Daikin, 12.000 BTUs | Faixa de 15 a 20 m²: segundo a Consul, de 12.000 a 18.000 BTUs, incluindo 18.000 BTUs."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "MISATTRIBUTED. O trecho da Consul mostra a faixa de 12.000 a 18.000 BTUs para 15 a 20 m² e o valor de 18.000 BTUs, mas não mostra que 18.000 BTUs seja uma recomendação específica para sol da tarde forte nem para 21 a 25 m². Versão sustentável: Metragem: 21 a 25 m² | Segundo a Daikin, 18.000 BTUs. Para a faixa de 15 a 20 m², a Consul cita de 12.000 a 18.000 BTUs, incluindo 18.000 BTUs."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "UNSUPPORTED. Os trechos sustentam as fórmulas de cálculo, mas não dizem que elas se aplicam especificamente a ambientes entre 16 e 25 m². Versão sustentável: Se você não tem certeza, considere também o número de pessoas e os equipamentos eletrônicos no ambiente: calcule 600 BTUs por metro quadrado, mais 600 BTUs por pessoa adicional e 600 BTUs por equipamento eletrônico. Se houver sol direto, aumente a base para 800 BTUs por m², segundo a Consul."
+    },
+    {
+      "ref": "como-decidir#3",
+      "msg": "OVERSTATED. A Daikin cita 9.000 ou 12.000 BTUs para quartos e salas pequenas e menciona 18.000 BTUs para uma sala, mas os trechos não dizem que 18.000 BTUs seja especificamente para salas maiores nem afirmam, nesse contexto, que ofereça maior capacidade de refrigeração. Versão sustentável: Segundo a Daikin, modelos de 9.000 ou 12.000 BTUs são citados para quartos e salas pequenas, enquanto 18.000 BTUs é citado para uma sala."
+    }
+  ],
+  "usage": {
+    "input_tokens": 20663,
+    "output_tokens": 1471
+  }
+}
