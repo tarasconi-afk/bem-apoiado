@@ -1,0 +1,69 @@
+{
+  "status": "EDITOR_ADJUST",
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "como-decidir#2"
+    ],
+    "decision_criteria": [
+      "Escolha um climatizador se quer apenas refrescar levemente o ambiente, sem refrigerar ou aquecer de verdade.",
+      "Prefira o climatizador se valoriza instalação simples, portabilidade e uso em regiões ou ambientes secos.",
+      "Escolha um ar-condicionado se precisa resfriar ou aquecer o ambiente de forma efetiva.",
+      "Para o ar-condicionado, confira a capacidade em BTU conforme a metragem do cômodo: até 15 m², 9.000 BTU/h; de 15 a 20 m², 12.000 BTU/h; de 20 a 30 m², 18.000 BTU/h; de 30 a 40 m², 24.000 BTU/h.",
+      "Ajuste a capacidade do ar-condicionado considerando sol direto, pessoas adicionais e aparelhos eletrônicos ligados.",
+      "Evite capacidade excessiva, que pode resfriar sem retirar adequadamente a umidade, e capacidade insuficiente, que pode fazer o compressor trabalhar continuamente.",
+      "No anúncio do climatizador, confira a área de cobertura e o volume do reservatório de água.",
+      "No ar-condicionado portátil, confira se há janela para direcionar a saída de ar quente; nos modelos Split, Janela, Piso Teto e Cassete, verifique a necessidade de instalação por técnico qualificado.",
+      "Confira a etiqueta ENCE do ar-condicionado para consultar capacidade de refrigeração e consumo de energia.",
+      "Verifique a instalação elétrica, a fiação compatível e as tomadas disponíveis antes de comprar.",
+      "Considere a manutenção: abastecimento e limpeza do reservatório do climatizador e limpeza periódica do filtro e condensador do ar-condicionado."
+    ],
+    "missing": [
+      "Uma tabela do fabricante relacionando modelos de climatizador, área de cobertura e condições de umidade do ambiente.",
+      "Consumo de energia comparável dos climatizadores e dos modelos de ar-condicionado analisados, com dados das respectivas etiquetas ou fichas técnicas.",
+      "Informação dos fabricantes sobre o desempenho do climatizador em ambientes úmidos e sobre a função de desumidificação do ar-condicionado.",
+      "Requisitos específicos de tensão, tomada, disjuntor e instalação para os modelos comparados.",
+      "Indicação clara de quais modelos de ar-condicionado também aquecem, já que nem todo aparelho oferece ciclo quente."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: responde diretamente à escolha entre climatizador e ar-condicionado e oferece critérios concretos de compra, especialmente a tabela de BTU por metragem, os fatores de ajuste e os dados de portabilidade, cobertura e reservatório. Há alguma repetição entre os blocos sobre a limitação do climatizador e a instalação do ar-condicionado, mas ela não compromete a utilidade; faltam apenas detalhes comparáveis de consumo, umidade, requisitos elétricos e modelos com aquecimento.",
+    "filler_ratio": 0.058823529411764705,
+    "model_opinion": true
+  },
+  "review_before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha a capacidade do ar-condicionado pela metragem do ambiente, acrescentando BTU por pessoa, eletrônico ligado e incidência de sol.",
+      "Para ambientes de até 15 m², a tabela da Midea indica 9.000 BTU/h; de 15 a 20 m², 12.000 BTU/h; de 20 a 30 m², 18.000 BTU/h; e de 30 a 40 m², 24.000 BTU/h.",
+      "Evite escolher um ar-condicionado superdimensionado ou subdimensionado, pois isso pode prejudicar a retirada de umidade ou aumentar o esforço e o consumo do compressor.",
+      "Confira na ficha ou na etiqueta ENCE a capacidade de refrigeração em kW e o consumo de energia do ar-condicionado.",
+      "Considere o climatizador quando a instalação simples, a portabilidade e o uso em ambientes dentro da área de cobertura declarada forem prioridades.",
+      "No climatizador, confira a área de cobertura e o volume do reservatório: o Ventisol CLI45 PRO cobre de 20 m² a 60 m² e tem tanque de 45 litros; o Cadence CompactAr tem 8,4 litros; e o Midea AKAF1_OUT, até 4,5 litros sem bolsas de gelo.",
+      "Verifique se o ar-condicionado exige saída de ar para o exterior, instalação técnica e fiação compatível; o portátil pode direcionar o ar quente para uma janela.",
+      "Considere a frequência de limpeza do filtro e os cuidados com o reservatório de água antes da compra."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Uma regra comparativa e direta dizendo quando escolher climatizador e quando escolher ar-condicionado, considerando a necessidade de resfriamento, a umidade do ambiente, a portabilidade e a instalação.",
+      "Informação do fabricante sobre o desempenho do climatizador em ambientes de baixa umidade e explicação simples de que o climatizador não substitui o ar-condicionado em todos os cenários.",
+      "Informação do fabricante sobre a função de desumidificação do ar-condicionado.",
+      "Dados de consumo e eficiência de modelos de climatizador, para permitir uma comparação prática com os aparelhos de ar-condicionado.",
+      "Especificações de voltagem, tipo de tomada e demais requisitos elétricos dos modelos apresentados."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável porque oferece critérios concretos para dimensionar o ar-condicionado e conferir área, reservatório, instalação, etiqueta e manutenção. Porém, responde apenas parcialmente à comparação principal: a resposta curta não diz claramente em que situação escolher climatizador ou ar-condicionado, e a tabela de decisão cobre apenas o ar-condicionado.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}

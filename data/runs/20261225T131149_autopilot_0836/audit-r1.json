@@ -1,0 +1,128 @@
+{
+  "findings": [
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho da Ventisol sustenta apenas a oscilação horizontal. A informação sobre a base de fixação vem do FNDE e se refere aos ventiladores escolares entregues; além disso, esse trecho não diz que a base é uma exigência geral para todo ventilador de parede. Portanto, atribuir essa afirmação à Ventisol e apresentá-la como regra geral excede as evidências citadas.",
+      "fix": "O ventilador de coluna oferece ajuste de altura e inclinação vertical, segundo a Mallory. Em ventiladores escolares entregues no contexto citado pelo FNDE, há uma base de fixação à parede; a Ventisol informa que seu ventilador de parede tem oscilação horizontal automática. A escolha pode considerar o espaço disponível e a necessidade de ajustar a direção do ar."
+    },
+    {
+      "ref": "medidas-coluna#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-coluna#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-parede#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam as medidas e os diâmetros, mas não dizem explicitamente que as alturas são medidas 'quando instalado'. Além disso, o trecho de 50 cm não identifica expressamente um 'outro modelo'.",
+      "fix": "A especificação cita um ventilador de parede de 60 cm com altura mínima de 0,91 m e máxima de 1,61 m, e também registra um diâmetro de 50 cm."
+    },
+    {
+      "ref": "medidas-parede#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "desempenho-vazao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "desempenho-vazao#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho sobre o ventilador de parede de 60 cm é de uma especificação do Comprasnet, classificada como teste independente, e não da Ventisol. Portanto, não há base para dizer que essa informação é “segundo a Ventisol”.",
+      "fix": "Segundo uma especificação de compras públicas, um ventilador de parede de 60 cm informa vazão de 150 m³/min, equivalente a 2,5 m³/s."
+    },
+    {
+      "ref": "consumo-energia-ruido#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-energia-ruido#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho confirma campos de consumo para velocidades baixa, média e alta, mas não diz que a tabela permite comparar modelos de coluna e parede. A utilidade para avaliar o custo operacional é uma conclusão prática compatível com os dados.",
+      "fix": "Ao comparar modelos, observe na tabela os campos de consumo mensal para as velocidades baixa, média e alta. Esses dados podem ajudar a avaliar o custo operacional de cada opção."
+    },
+    {
+      "ref": "seguranca-instalacao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "seguranca-instalacao#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A descrição de inclinação e oscilação do ventilador de 60 cm vem do trecho do Comprasnet, não da Ventisol. Além disso, o trecho apresenta uma especificação de compras públicas, não comprova que um produto específico efetivamente tenha essas características.",
+      "fix": "A especificação de compras públicas descreve um ventilador de parede de 60 cm com inclinação para frente e para trás e oscilação para a direita e para a esquerda. Separadamente, segundo a Ventisol, o modelo Steel 50 cm possui oscilação horizontal automática."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos da Mallory descrevem características de modelos específicos, mas não dizem que se deve escolher um ventilador de coluna quando se deseja regular a altura ou direcionar o ar verticalmente. Além disso, “inclinação vertical regulável” é mais específico que o trecho, que apenas menciona inclinação vertical.",
+      "fix": "Tipo: Coluna | Quando escolher: pode ser útil quando você precisa de ajuste de altura ou inclinação vertical, características declaradas pela Mallory no modelo Éolo. | O que conferir na ficha: ajuste de altura, inclinação vertical, vazão em m³/s e diâmetro da hélice."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A Ventisol declara oscilação horizontal automática, mas não afirma a condição de escolha apresentada nem que o usuário deve ter uma parede disponível. Os demais itens, como inclinação, diâmetro, vazão e requisitos de fixação, aparecem em trechos do Comprasnet e do FNDE, não como informações da Ventisol.",
+      "fix": "Tipo: Parede | Quando escolher: quando houver uma parede disponível para instalação e o modelo oferecer oscilação horizontal. | O que conferir na ficha: inclinação e oscilação, diâmetro da hélice, vazão e requisitos de fixação na parede, conforme as especificações consultadas."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A especificação do ventilador de parede de 60 cm vem do Comprasnet, não da Mallory; portanto, “segundo a Mallory” atribui à fabricante uma informação que ela não forneceu. O trecho da Mallory também menciona inclinação vertical, mas não usa expressamente “regulável”.",
+      "fix": "Se você quer direcionar o ar verticalmente, pode considerar um ventilador de coluna com inclinação vertical, característica declarada pela Mallory no modelo Éolo. Um ventilador de parede de 60 cm, conforme especificação do Comprasnet, tem inclinação para frente e para trás e oscilação para direita e esquerda."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "MISATTRIBUTED. O trecho da Ventisol sustenta apenas a oscilação horizontal. A informação sobre a base de fixação vem do FNDE e se refere aos ventiladores escolares entregues; além disso, esse trecho não diz que a base é uma exigência geral para todo ventilador de parede. Portanto, atribuir essa afirmação à Ventisol e apresentá-la como regra geral excede as evidências citadas. Versão sustentável: O ventilador de coluna oferece ajuste de altura e inclinação vertical, segundo a Mallory. Em ventiladores escolares entregues no contexto citado pelo FNDE, há uma base de fixação à parede; a Ventisol informa que seu ventilador de parede tem oscilação horizontal automática. A escolha pode considerar o espaço disponível e a necessidade de ajustar a direção do ar."
+    },
+    {
+      "ref": "medidas-parede#0",
+      "msg": "OVERSTATED. Os trechos sustentam as medidas e os diâmetros, mas não dizem explicitamente que as alturas são medidas 'quando instalado'. Além disso, o trecho de 50 cm não identifica expressamente um 'outro modelo'. Versão sustentável: A especificação cita um ventilador de parede de 60 cm com altura mínima de 0,91 m e máxima de 1,61 m, e também registra um diâmetro de 50 cm."
+    },
+    {
+      "ref": "desempenho-vazao#1",
+      "msg": "MISATTRIBUTED. O trecho sobre o ventilador de parede de 60 cm é de uma especificação do Comprasnet, classificada como teste independente, e não da Ventisol. Portanto, não há base para dizer que essa informação é “segundo a Ventisol”. Versão sustentável: Segundo uma especificação de compras públicas, um ventilador de parede de 60 cm informa vazão de 150 m³/min, equivalente a 2,5 m³/s."
+    },
+    {
+      "ref": "consumo-energia-ruido#1",
+      "msg": "UNSUPPORTED. O trecho confirma campos de consumo para velocidades baixa, média e alta, mas não diz que a tabela permite comparar modelos de coluna e parede. A utilidade para avaliar o custo operacional é uma conclusão prática compatível com os dados. Versão sustentável: Ao comparar modelos, observe na tabela os campos de consumo mensal para as velocidades baixa, média e alta. Esses dados podem ajudar a avaliar o custo operacional de cada opção."
+    },
+    {
+      "ref": "seguranca-instalacao#1",
+      "msg": "MISATTRIBUTED. A descrição de inclinação e oscilação do ventilador de 60 cm vem do trecho do Comprasnet, não da Ventisol. Além disso, o trecho apresenta uma especificação de compras públicas, não comprova que um produto específico efetivamente tenha essas características. Versão sustentável: A especificação de compras públicas descreve um ventilador de parede de 60 cm com inclinação para frente e para trás e oscilação para a direita e para a esquerda. Separadamente, segundo a Ventisol, o modelo Steel 50 cm possui oscilação horizontal automática."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "MISATTRIBUTED. Os trechos da Mallory descrevem características de modelos específicos, mas não dizem que se deve escolher um ventilador de coluna quando se deseja regular a altura ou direcionar o ar verticalmente. Além disso, “inclinação vertical regulável” é mais específico que o trecho, que apenas menciona inclinação vertical. Versão sustentável: Tipo: Coluna | Quando escolher: pode ser útil quando você precisa de ajuste de altura ou inclinação vertical, características declaradas pela Mallory no modelo Éolo. | O que conferir na ficha: ajuste de altura, inclinação vertical, vazão em m³/s e diâmetro da hélice."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "MISATTRIBUTED. A Ventisol declara oscilação horizontal automática, mas não afirma a condição de escolha apresentada nem que o usuário deve ter uma parede disponível. Os demais itens, como inclinação, diâmetro, vazão e requisitos de fixação, aparecem em trechos do Comprasnet e do FNDE, não como informações da Ventisol. Versão sustentável: Tipo: Parede | Quando escolher: quando houver uma parede disponível para instalação e o modelo oferecer oscilação horizontal. | O que conferir na ficha: inclinação e oscilação, diâmetro da hélice, vazão e requisitos de fixação na parede, conforme as especificações consultadas."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "MISATTRIBUTED. A especificação do ventilador de parede de 60 cm vem do Comprasnet, não da Mallory; portanto, “segundo a Mallory” atribui à fabricante uma informação que ela não forneceu. O trecho da Mallory também menciona inclinação vertical, mas não usa expressamente “regulável”. Versão sustentável: Se você quer direcionar o ar verticalmente, pode considerar um ventilador de coluna com inclinação vertical, característica declarada pela Mallory no modelo Éolo. Um ventilador de parede de 60 cm, conforme especificação do Comprasnet, tem inclinação para frente e para trás e oscilação para direita e esquerda."
+    }
+  ]
+}

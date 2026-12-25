@@ -1,0 +1,450 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Um climatizador portátil oferece instalação simples e pode ser levado para outros cômodos, segundo a Elgin. Para definir a capacidade em BTU de um ar-condicionado, considere a metragem do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ligados, conforme Consul e Midea.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_3f164cc17b10",
+        "clm_234d239892eb",
+        "clm_3d1ed2c95004"
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Refresca levemente",
+          "claim_ids": [
+            "clm_111a12e0e592"
+          ]
+        },
+        {
+          "text": "Segundo a Elgin, refresca, mas não chega a resfriar nem aquecer",
+          "claim_ids": [
+            "clm_b8cc33437323"
+          ]
+        },
+        {
+          "text": "Não especificado nos trechos citados",
+          "claim_ids": []
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Funciona melhor em regiões secas",
+          "claim_ids": [
+            "clm_111a12e0e592"
+          ]
+        },
+        {
+          "text": "Segundo a Philco, funciona melhor em regiões secas",
+          "claim_ids": [
+            "clm_111a12e0e592"
+          ]
+        },
+        {
+          "text": "Segundo a Philco, o modo Dry reduz a umidade em dias abafados e chuvosos",
+          "claim_ids": [
+            "clm_72a46bb362df"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#5",
+      "action": "replace",
+      "text": "Verifique na ENCE a capacidade de refrigeração em kW. O Inmetro informa que o consumo de energia se baseia nos resultados de um ciclo normalizado de 1 hora por dia por mês.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_89f6c31b222f",
+        "clm_5dc116944998"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Climatizador ou ar-condicionado: qual escolher",
+    "description": "Escolha entre climatizador e ar-condicionado pela função que você precisa (refrescar ou refrigerar), metragem do ambiente.",
+    "verdict": {
+      "text": "Um climatizador portátil oferece instalação simples e pode ser levado para outros cômodos, segundo a Elgin. Para definir a capacidade em BTU de um ar-condicionado, considere a metragem do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ligados, conforme Consul e Midea.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_3f164cc17b10",
+        "clm_234d239892eb",
+        "clm_3d1ed2c95004"
+      ]
+    },
+    "sections": [
+      {
+        "id": "capacidade-climatizador",
+        "heading": "Capacidade do climatizador: área e reservatório",
+        "blocks": [
+          {
+            "text": "A Ventisol indica área de cobertura de 20 m² a 60 m² para o climatizador CLI45 PRO. O reservatório comporta 45 litros; o Cadence CompactAr possui tanque de 8,4 litros; e a Midea AKAF1_OUT comporta até 4,5 litros de água sem bolsas de gelo.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_ebb160422eef",
+              "clm_de41da90502b",
+              "clm_2ce8ff75a8c3",
+              "clm_23726090cb68"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "capacidade-ar-condicionado",
+        "heading": "Capacidade do ar-condicionado: BTU e consumo de energia",
+        "blocks": [
+          {
+            "text": "O ar-condicionado deve ser escolhido pela capacidade de refrigeração em BTU, segundo a Consul. A Consul recomenda 600 BTU por m² do ambiente como base, mais 600 BTU por pessoa adicional, 600 BTU por eletrônico ligado e 800 BTU por m² se houver sol direto.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_8de1a3fcdb7a"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Consul, escolher muitos BTU pode deixar o ambiente frio, mas com sensação úmida e pegajosa, porque o ciclo é curto demais para retirar a umidade do ar. Escolher poucos BTU faz o compressor trabalhar continuamente, podendo superaquecer e gastar muita energia.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5dbdb54f7281"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A etiqueta ENCE informa a capacidade de refrigeração em kW e o consumo de energia com base nos resultados de um ciclo normalizado. A nova etiqueta facilita identificar a eficiência de produtos com compressor inverter, segundo o Inmetro.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_89f6c31b222f",
+              "clm_7155bc373dd4"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "requisitos-instalacao",
+        "heading": "O que conferir na instalação",
+        "blocks": [
+          {
+            "text": "Para o ar-condicionado portátil, a Philco informa que a instalação pode ser feita pelo usuário, direcionando a saída de ar quente para uma janela. Modelos Split, Janela e Piso Teto devem ser instalados por técnico qualificado, de preferência da rede credenciada Philco.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_e258be420458",
+              "clm_65acaac9c190"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Antes de instalar um ar-condicionado, o Inmetro recomenda verificar se a fiação elétrica está compatível com o equipamento e se há quantidade adequada de tomadas disponíveis.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5b6304ed2710"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "manutencao-limpeza",
+        "heading": "Manutenção: limpeza e troca de água",
+        "blocks": [
+          {
+            "text": "No climatizador, é necessário manter o nível de água do reservatório dentro do limite máximo, segundo a Cadence. A Midea informa que o tanque removível facilita o abastecimento e a limpeza.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_5f071aef248d",
+              "clm_5ebcaad029c9"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No ar-condicionado, o filtro deve ser limpo a cada uma ou duas semanas em ambientes com muita poeira, ou pelo menos uma vez por mês nos demais casos, segundo a Philco. A Daikin recomenda limpar o condensador com escova de pelos ou aspirador de pó, tomando cuidado para não encostar na fiação elétrica.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_90e809fc1dcb",
+              "clm_2ae70494c80b"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Para limpeza, a Daikin orienta usar pano úmido com detergente neutro e nunca álcool. Deixe o filtro secar naturalmente na sombra ou use pano seco.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_36008a060785"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Climatizador vs. ar-condicionado: o que cada um faz",
+            "columns": [
+              "Função",
+              "Climatizador",
+              "Ar-condicionado"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Refresca levemente",
+                    "claim_ids": [
+                      "clm_111a12e0e592"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Elgin, refresca, mas não chega a resfriar nem aquecer",
+                    "claim_ids": [
+                      "clm_b8cc33437323"
+                    ]
+                  },
+                  {
+                    "text": "Não especificado nos trechos citados",
+                    "claim_ids": []
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Aquece o ambiente",
+                    "claim_ids": [
+                      "clm_b8cc33437323"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Elgin, não",
+                    "claim_ids": [
+                      "clm_b8cc33437323"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Midea, sim; alguns modelos têm função aquecimento",
+                    "claim_ids": [
+                      "clm_e1a7717842e5"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Funciona melhor em regiões secas",
+                    "claim_ids": [
+                      "clm_111a12e0e592"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Philco, funciona melhor em regiões secas",
+                    "claim_ids": [
+                      "clm_111a12e0e592"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Philco, o modo Dry reduz a umidade em dias abafados e chuvosos",
+                    "claim_ids": [
+                      "clm_72a46bb362df"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Instalação e portabilidade",
+                    "claim_ids": [
+                      "clm_3f164cc17b10"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Elgin, portátil; pode ser levado entre cômodos sem obra",
+                    "claim_ids": [
+                      "clm_3f164cc17b10"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Philco, modelos Split, Janela e Piso Teto exigem técnico qualificado; portátil precisa de saída para janela",
+                    "claim_ids": [
+                      "clm_65acaac9c190",
+                      "clm_e258be420458"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Segundo a Elgin, o climatizador tem instalação simples e pode ser levado para qualquer cômodo sem uma adaptação ou instalação planejada.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3f164cc17b10"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo Consul e Midea, a definição da capacidade em BTU deve considerar a metragem do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ligados.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_234d239892eb",
+              "clm_3d1ed2c95004"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "kind": "table",
+            "caption": "Capacidade em BTU recomendada pela Midea conforme a metragem",
+            "columns": [
+              "Metragem",
+              "Capacidade recomendada",
+              "Ambientes típicos"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Até 15 m²",
+                    "claim_ids": [
+                      "clm_a3c1b2739786"
+                    ]
+                  },
+                  {
+                    "text": "9.000 BTU/h",
+                    "claim_ids": [
+                      "clm_a3c1b2739786"
+                    ]
+                  },
+                  {
+                    "text": "Dormitórios e home offices",
+                    "claim_ids": [
+                      "clm_a3c1b2739786"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "15 a 20 m²",
+                    "claim_ids": [
+                      "clm_a3c1b2739786"
+                    ]
+                  },
+                  {
+                    "text": "12.000 BTU/h",
+                    "claim_ids": [
+                      "clm_a3c1b2739786"
+                    ]
+                  },
+                  {
+                    "text": "Quartos amplos e salas pequenas",
+                    "claim_ids": [
+                      "clm_a3c1b2739786"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "20 a 30 m²",
+                    "claim_ids": [
+                      "clm_a3c1b2739786"
+                    ]
+                  },
+                  {
+                    "text": "18.000 BTU/h",
+                    "claim_ids": [
+                      "clm_a3c1b2739786"
+                    ]
+                  },
+                  {
+                    "text": "Salas de estar e ambientes integrados",
+                    "claim_ids": [
+                      "clm_a3c1b2739786"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "30 a 40 m²",
+                    "claim_ids": [
+                      "clm_a3c1b2739786"
+                    ]
+                  },
+                  {
+                    "text": "24.000 BTU/h",
+                    "claim_ids": [
+                      "clm_a3c1b2739786"
+                    ]
+                  },
+                  {
+                    "text": "Salas amplas e cômodos com muito sol",
+                    "claim_ids": [
+                      "clm_a3c1b2739786"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Se você escolher climatizador, observe que o fabricante declara a área de cobertura, segundo a Ventisol. No climatizador CLI45 PRO da Ventisol, a área indicada é de 20 m² a 60 m², com reservatório de 45 litros.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_ebb160422eef",
+              "clm_de41da90502b"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Verifique na ENCE a capacidade de refrigeração em kW. O Inmetro informa que o consumo de energia se baseia nos resultados de um ciclo normalizado de 1 hora por dia por mês.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_89f6c31b222f",
+              "clm_5dc116944998"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "UNSUPPORTED. Os trechos da Elgin sustentam instalação simples e portabilidade, mas não dizem que o climatizador serve para quem quer apenas refrescar o ambiente. A parte sobre BTUs está sustentada pelos trechos da Consul e da Midea. Versão sustentável: Um climatizador portátil oferece instalação simples e pode ser levado para outros cômodos, segundo a Elgin. Para definir a capacidade em BTU de um ar-condicionado, considere a metragem do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ligados, conforme Consul e Midea."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "UNSUPPORTED. Os trechos sustentam que o climatizador refresca levemente e não refrigera nem aquece, mas nenhum trecho citado afirma que o ar-condicionado refrigera o ambiente. Versão sustentável: Função: refresca levemente; climatizador: segundo a Elgin, refresca, mas não chega a resfriar ou aquecer; ar-condicionado: não especificado nos trechos citados."
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "msg": "UNSUPPORTED. O trecho da Philco diz que o climatizador funciona melhor em regiões secas, mas não afirma que ele remove umidade do ar. A redução de umidade é atribuída apenas ao modo Dry do ar-condicionado. Versão sustentável: Função: redução da umidade do ar; climatizador: segundo a Philco, funciona melhor em regiões secas; ar-condicionado: segundo a Philco, o modo Dry reduz a umidade em dias abafados e chuvosos."
+    },
+    {
+      "ref": "como-decidir#5",
+      "msg": "UNSUPPORTED. O trecho informa que a capacidade de refrigeração em kW é destinada à informação na ENCE e que o consumo se baseia no ciclo normalizado, mas não afirma que o consumo de energia deve ser verificado na etiqueta ENCE. Versão sustentável: Verifique na ENCE a capacidade de refrigeração em kW. O Inmetro informa que o consumo de energia se baseia nos resultados de um ciclo normalizado de 1 hora por dia por mês."
+    }
+  ],
+  "usage": {
+    "input_tokens": 19025,
+    "output_tokens": 709
+  }
+}

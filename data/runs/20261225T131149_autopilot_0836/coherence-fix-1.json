@@ -1,0 +1,61 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "O ventilador de coluna oferece ajuste de altura e inclinação vertical, segundo a Mallory, enquanto um ventilador de parede pode ter oscilação e inclinação, segundo especificações do Comprasnet. A escolha depende do espaço disponível: a coluna ocupa chão, a parede fica fixa na parede.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_0dbcf694d61d",
+        "clm_227dba161675",
+        "clm_033ec5d78324"
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "action": "replace",
+      "text": "",
+      "basis": "framing",
+      "claim_ids": [],
+      "cells": [
+        {
+          "text": "Coluna",
+          "claim_ids": []
+        },
+        {
+          "text": "Ajuste de altura e inclinação vertical, segundo a Mallory.",
+          "claim_ids": [
+            "clm_0dbcf694d61d",
+            "clm_227dba161675",
+            "clm_17eda2cbbdf2"
+          ]
+        },
+        {
+          "text": "Altura mínima e máxima, inclinação vertical, oscilação, vazão em m³/s, diâmetro da hélice.",
+          "claim_ids": [
+            "clm_0dbcf694d61d",
+            "clm_227dba161675",
+            "clm_0a794cba7159",
+            "clm_166c57fc93fd"
+          ]
+        }
+      ],
+      "caption": "Características de cada tipo de ventilador",
+      "columns": [
+        "Tipo",
+        "O que oferece segundo os fabricantes",
+        "O que conferir na ficha"
+      ]
+    }
+  ],
+  "kept": false,
+  "audited": [
+    "verdict",
+    "como-decidir#0.r0",
+    "como-decidir#1",
+    "como-decidir#2"
+  ],
+  "still": [
+    "como-decidir#0.r0: OVERSTATED"
+  ]
+}

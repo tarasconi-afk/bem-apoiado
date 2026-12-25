@@ -1,0 +1,474 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "O ventilador de coluna oferece ajuste de altura e inclinação vertical, segundo a Mallory; o de parede requer uma base de fixação na parede e oferece oscilação horizontal, segundo a Ventisol. Escolha conforme o seu espaço disponível e a necessidade de ajustar a direção do ar.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_0dbcf694d61d",
+        "clm_227dba161675",
+        "clm_056727a07791",
+        "clm_569bf8621b28",
+        "clm_31138627de2b"
+      ]
+    },
+    {
+      "ref": "medidas-coluna#0",
+      "action": "replace",
+      "text": "Segundo a Ventisol, o ventilador de coluna Turbo 6P 40cm tem 121 cm de altura. No modelo Ventisol 60cm, a fabricante informa 175 cm de altura, 80 cm de comprimento e 80 cm de largura.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_071d8f97e68a",
+        "clm_28061b0d681c",
+        "clm_2b31efe2d410"
+      ]
+    },
+    {
+      "ref": "medidas-coluna#1",
+      "action": "replace",
+      "text": "Segundo o catálogo da Mallory, o ventilador de coluna Delfos TS+ mede 490 × 200 × 625 mm e pesa 6,3 kg.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_224c8578b34e"
+      ]
+    },
+    {
+      "ref": "medidas-parede#0",
+      "action": "replace",
+      "text": "O ventilador de parede de 60 cm, conforme a especificação de compras públicas, tem altura mínima de 0,91 m e máxima de 1,61 m quando instalado. Outro modelo foi especificado com diâmetro de hélice de 50 cm.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_033ec5d78324",
+        "clm_1b2f412010a5"
+      ]
+    },
+    {
+      "ref": "medidas-parede#1",
+      "action": "replace",
+      "text": "Para ventiladores escolares entregues, conforme documento citado, a base de fixação à parede é de aço carbono coberta por capa preta. Verifique na ficha técnica do modelo escolhido os requisitos de instalação, se essa informação estiver disponível.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_569bf8621b28"
+      ]
+    },
+    {
+      "ref": "desempenho-vazao#0",
+      "action": "replace",
+      "text": "A Mallory declara vazão de 1,21 m³/s para o Chronos, que tem 3 velocidades, e de 1,00 m³/s para o Éolo. O Max Control da Mallory declara vazão de 1,11 m³/s.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_0a794cba7159",
+        "clm_0bb2588d3771",
+        "clm_35e05c913c9b",
+        "clm_0daf783b6b93"
+      ]
+    },
+    {
+      "ref": "desempenho-vazao#1",
+      "action": "replace",
+      "text": "Segundo a Ventisol, o modelo New de 50 cm declara vazão de 1,04 m³/s. Em uma especificação de compras públicas, um ventilador de parede de 60 cm informa vazão de 150 m³/min, equivalente a 2,5 m³/s.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_1c5240532eab",
+        "clm_033ec5d78324"
+      ]
+    },
+    {
+      "ref": "consumo-energia-ruido#0",
+      "action": "replace",
+      "text": "A Mallory informa consumo de 3,33 kWh/mês para o Chronos e para o Éolo; na página do Éolo, a fabricante também declara classificação de eficiência A. A tabela do Inmetro apresenta campos de consumo mensal e classificação de eficiência para ventiladores.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_109f9175cb45",
+        "clm_19c329db2d97",
+        "clm_0cc83d3ba625",
+        "clm_150bbd99b850"
+      ]
+    },
+    {
+      "ref": "consumo-energia-ruido#1",
+      "action": "replace",
+      "text": "Ao comparar modelos de coluna e parede, observe na tabela os campos de consumo mensal para as velocidades baixa, média e alta. Esses dados podem ajudar a avaliar o custo operacional de cada opção.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_0ec0db7decd5"
+      ]
+    },
+    {
+      "ref": "seguranca-instalacao#0",
+      "action": "replace",
+      "text": "Segundo a Ventisol, o modelo 60cm possui fusível térmico, descrito pela fabricante como dispositivo de segurança do motor.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_350fbed177f2"
+      ]
+    },
+    {
+      "ref": "seguranca-instalacao#1",
+      "action": "replace",
+      "text": "Em ventiladores escolares entregues no contexto citado, a base de fixação à parede é de aço carbono.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_569bf8621b28"
+      ]
+    },
+    {
+      "ref": "seguranca-instalacao#2",
+      "action": "replace",
+      "text": "Um ventilador de parede de 60 cm, conforme especificação de compras públicas, apresenta inclinação para frente e para trás e oscilação para direita e esquerda. Segundo a Ventisol, o modelo Steel 50 cm possui oscilação horizontal automática.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_033ec5d78324",
+        "clm_31138627de2b"
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Coluna",
+          "claim_ids": []
+        },
+        {
+          "text": "Segundo a Mallory, se você precisa regular a altura do fluxo de ar ou direcionar o ar verticalmente.",
+          "claim_ids": [
+            "clm_0dbcf694d61d",
+            "clm_227dba161675"
+          ]
+        },
+        {
+          "text": "Altura mínima e máxima ajustáveis; inclinação vertical regulável; vazão em m³/s; diâmetro da hélice.",
+          "claim_ids": [
+            "clm_0dbcf694d61d",
+            "clm_227dba161675",
+            "clm_0a794cba7159",
+            "clm_166c57fc93fd"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Parede",
+          "claim_ids": []
+        },
+        {
+          "text": "Se você tem uma parede disponível para instalar uma base de fixação e pode usar oscilação horizontal.",
+          "claim_ids": [
+            "clm_569bf8621b28",
+            "clm_31138627de2b"
+          ]
+        },
+        {
+          "text": "Inclinação e oscilação; diâmetro da hélice; vazão em m³/s; requisitos de fixação na parede.",
+          "claim_ids": [
+            "clm_033ec5d78324",
+            "clm_31138627de2b"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "replace",
+      "text": "Se você quer direcionar o ar verticalmente, escolha um ventilador de coluna com inclinação vertical regulável: a Mallory declara inclinação vertical no modelo Éolo. Um ventilador de parede de 60 cm, conforme especificação de compras públicas, tem inclinação para frente e para trás e oscilação para direita e esquerda.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_227dba161675",
+        "clm_033ec5d78324"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Ventilador de coluna ou de parede: qual escolher",
+    "description": "Compare ventilador de coluna e de parede pelos critérios de instalação, medidas, vazão de ar e segurança para decidir qual se encaixa no seu espaço.",
+    "verdict": {
+      "text": "O ventilador de coluna oferece ajuste de altura e inclinação vertical, segundo a Mallory; o de parede requer uma base de fixação na parede e oferece oscilação horizontal, segundo a Ventisol. Escolha conforme o seu espaço disponível e a necessidade de ajustar a direção do ar.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_0dbcf694d61d",
+        "clm_227dba161675",
+        "clm_056727a07791",
+        "clm_569bf8621b28",
+        "clm_31138627de2b"
+      ]
+    },
+    "sections": [
+      {
+        "id": "medidas-coluna",
+        "heading": "Medidas do ventilador de coluna",
+        "blocks": [
+          {
+            "text": "Segundo a Ventisol, o ventilador de coluna Turbo 6P 40cm tem 121 cm de altura. No modelo Ventisol 60cm, a fabricante informa 175 cm de altura, 80 cm de comprimento e 80 cm de largura.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_071d8f97e68a",
+              "clm_28061b0d681c",
+              "clm_2b31efe2d410"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo o catálogo da Mallory, o ventilador de coluna Delfos TS+ mede 490 × 200 × 625 mm e pesa 6,3 kg.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_224c8578b34e"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "medidas-parede",
+        "heading": "Medidas e instalação do ventilador de parede",
+        "blocks": [
+          {
+            "text": "O ventilador de parede de 60 cm, conforme a especificação de compras públicas, tem altura mínima de 0,91 m e máxima de 1,61 m quando instalado. Outro modelo foi especificado com diâmetro de hélice de 50 cm.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_033ec5d78324",
+              "clm_1b2f412010a5"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Para ventiladores escolares entregues, conforme documento citado, a base de fixação à parede é de aço carbono coberta por capa preta. Verifique na ficha técnica do modelo escolhido os requisitos de instalação, se essa informação estiver disponível.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_569bf8621b28"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "desempenho-vazao",
+        "heading": "Vazão de ar e velocidades",
+        "blocks": [
+          {
+            "text": "A Mallory declara vazão de 1,21 m³/s para o Chronos, que tem 3 velocidades, e de 1,00 m³/s para o Éolo. O Max Control da Mallory declara vazão de 1,11 m³/s.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0a794cba7159",
+              "clm_0bb2588d3771",
+              "clm_35e05c913c9b",
+              "clm_0daf783b6b93"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Segundo a Ventisol, o modelo New de 50 cm declara vazão de 1,04 m³/s. Em uma especificação de compras públicas, um ventilador de parede de 60 cm informa vazão de 150 m³/min, equivalente a 2,5 m³/s, segundo a Ventisol.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1c5240532eab",
+              "clm_033ec5d78324"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "consumo-energia-ruido",
+        "heading": "Consumo de energia e eficiência",
+        "blocks": [
+          {
+            "text": "A Mallory informa consumo de 3,33 kWh/mês para o Chronos e para o Éolo; na página do Éolo, a fabricante também declara classificação de eficiência A. A tabela do Inmetro apresenta campos de consumo mensal e classificação de eficiência para ventiladores.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_109f9175cb45",
+              "clm_19c329db2d97",
+              "clm_0cc83d3ba625",
+              "clm_150bbd99b850"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Ao comparar modelos de coluna e parede, observe na tabela os campos de consumo mensal para as velocidades baixa, média e alta. Esses dados podem ajudar a avaliar o custo operacional de cada opção.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_0ec0db7decd5"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "seguranca-instalacao",
+        "heading": "Requisitos de segurança e instalação",
+        "blocks": [
+          {
+            "text": "Segundo a Ventisol, o modelo 60cm possui fusível térmico, descrito pela fabricante como dispositivo de segurança do motor.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_350fbed177f2"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Um ventilador de parede de 60 cm, conforme especificação de compras públicas, apresenta inclinação para frente e para trás e oscilação para direita e esquerda, segundo a Ventisol. Segundo a Ventisol, o modelo Steel 50 cm possui oscilação horizontal automática.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_033ec5d78324",
+              "clm_31138627de2b"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "Critérios de escolha entre ventilador de coluna e de parede",
+            "columns": [
+              "Tipo",
+              "Quando escolher",
+              "O que conferir na ficha"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Coluna",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Mallory, se você precisa regular a altura do fluxo de ar ou direcionar o ar verticalmente.",
+                    "claim_ids": [
+                      "clm_0dbcf694d61d",
+                      "clm_227dba161675"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Mallory, altura mínima e máxima ajustáveis; inclinação vertical regulável; vazão em m³/s; diâmetro da hélice.",
+                    "claim_ids": [
+                      "clm_0dbcf694d61d",
+                      "clm_227dba161675",
+                      "clm_0a794cba7159",
+                      "clm_166c57fc93fd"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Parede",
+                    "claim_ids": []
+                  },
+                  {
+                    "text": "Segundo a Ventisol, se você tem uma parede disponível para instalar uma base de fixação e pode usar oscilação horizontal.",
+                    "claim_ids": [
+                      "clm_569bf8621b28",
+                      "clm_31138627de2b"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Ventisol, inclinação e oscilação; diâmetro da hélice; vazão em m³/s; requisitos de fixação na parede.",
+                    "claim_ids": [
+                      "clm_033ec5d78324",
+                      "clm_31138627de2b"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Se você quer regular a altura do fluxo de ar, escolha um ventilador de coluna: o modelo Éolo da Mallory declara altura ajustável entre 1,12 m e 1,30 m; o Chronos também possui ajuste de altura.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0dbcf694d61d",
+              "clm_227dba161675",
+              "clm_056727a07791"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você quer direcionar o ar verticalmente, escolha um ventilador de coluna com inclinação vertical regulável: a Mallory declara inclinação vertical no modelo Éolo. Um ventilador de parede de 60 cm, conforme especificação de compras públicas, tem inclinação para frente e para trás e oscilação para direita e esquerda, segundo a Mallory.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_227dba161675",
+              "clm_033ec5d78324"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "UNSUPPORTED. Os trechos não sustentam a recomendação de escolher ventilador de parede quando há base de fixação e ventilador de coluna quando não há instalação possível, nem dizem que essa é uma orientação da Ventisol e da Mallory. Também não sustentam que o ventilador de parede seja fixo ou ocupe menos espaço no piso. Apenas o ajuste de altura e a inclinação vertical do modelo de coluna estão explicitamente apoiados. Versão sustentável: Os trechos sustentam apenas: “O Ventilador de Coluna Chronos tem ajuste de altura e inclinação vertical, segundo a Mallory; os trechos sobre ventiladores de parede mencionam uma base de fixação e oscilação horizontal.”"
+    },
+    {
+      "ref": "medidas-coluna#0",
+      "msg": "MISATTRIBUTED. As medidas aparecem como fatos gerais, mas os trechos citados são declarações da fabricante Ventisol e o bloco não atribui as informações à marca. Versão sustentável: Segundo a Ventisol, o ventilador de coluna Turbo 6P 40cm tem 121 cm de altura. No modelo Ventisol 60cm, a fabricante informa 175 cm de altura, 80 cm de comprimento e 80 cm de largura."
+    },
+    {
+      "ref": "medidas-coluna#1",
+      "msg": "MISATTRIBUTED. As dimensões e o peso aparecem como fatos gerais, mas o trecho citado é informação do catálogo da fabricante Mallory e o bloco não atribui os dados à marca. Versão sustentável: Segundo o catálogo da Mallory, o ventilador de coluna Mallory Delfos TS+ mede 490 × 200 × 625 mm e pesa 6,3 kg."
+    },
+    {
+      "ref": "medidas-parede#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam o diâmetro de 60 cm, as alturas mínima e máxima e o diâmetro de 50 cm, mas não dizem que o modelo de 50 cm tem alcance de braço variável. Versão sustentável: O ventilador de parede de 60 cm, conforme a especificação citada, tem altura mínima de 0,91 m e máxima de 1,61 m quando instalado. Outro modelo foi especificado com diâmetro de hélice de 50 cm."
+    },
+    {
+      "ref": "medidas-parede#1",
+      "msg": "OVERSTATED. O trecho informa que ventiladores escolares entregues têm uma base de fixação à parede de aço carbono com capa preta. Ele não sustenta uma exigência geral para todo ventilador de parede nem menciona tipo de parede suportada ou distância mínima de obstáculos. Versão sustentável: Para ventiladores escolares entregues, o trecho citado descreve uma base de fixação à parede de aço carbono coberta por capa preta. Verifique na ficha técnica do modelo escolhido os requisitos de instalação, se essa informação estiver disponível."
+    },
+    {
+      "ref": "desempenho-vazao#0",
+      "msg": "OVERSTATED. Os trechos sustentam 1,00 m³/s para o Éolo, mas não sustentam a faixa de 1,00 a 1,21 m³/s nem que o Éolo tenha 3 velocidades. A evidência de 3 velocidades refere-se ao Chronos, não ao Éolo. Versão sustentável: A Mallory declara vazão de 1,21 m³/s para o Chronos e de 1,00 m³/s para o Éolo; o Chronos citado tem 3 velocidades. O Max Control declara vazão de 1,11 m³/s."
+    },
+    {
+      "ref": "desempenho-vazao#1",
+      "msg": "MISATTRIBUTED. A vazão de 150 m³/min do ventilador de parede de 60 cm aparece em uma especificação do Comprasnet, não em um trecho da Ventisol. Portanto, não é possível atribuí-la à Ventisol com base nas evidências citadas. Versão sustentável: O modelo Ventisol New de 50 cm declara vazão de 1,04 m³/s. Em uma especificação de compras públicas, um ventilador de parede de 60 cm informa vazão de 150 m³/min, equivalente a 2,5 m³/s."
+    },
+    {
+      "ref": "consumo-energia-ruido#0",
+      "msg": "MISATTRIBUTED. Os valores de consumo do Chronos e do Éolo, assim como a classificação A do Éolo, aparecem nos trechos como informações publicadas pela Mallory, mas o bloco os apresenta como fatos gerais sem atribuição à fabricante. Além disso, os trechos do Inmetro mostram os campos de consumo e classificação, mas não dizem explicitamente que a etiqueta ENCE “declara” essas informações. Versão sustentável: A Mallory informa consumo de 3,33 kWh/mês para o Chronos e para o Éolo; na página do Éolo, a fabricante também declara classificação de eficiência A. A tabela do Inmetro apresenta campos de consumo mensal e classificação de eficiência para ventiladores."
+    },
+    {
+      "ref": "consumo-energia-ruido#1",
+      "msg": "OVERSTATED. O trecho citado apresenta campos de consumo para as velocidades baixa, média e alta, mas não afirma que isso seja uma exigência do Inmetro. A conclusão sobre avaliar o custo operacional é uma inferência prática aceitável, porém “conforme exigência” excede a evidência. Versão sustentável: Ao comparar modelos de coluna e parede, observe na tabela os campos de consumo mensal para as velocidades baixa, média e alta. Esses dados podem ajudar a avaliar o custo operacional de cada opção."
+    },
+    {
+      "ref": "seguranca-instalacao#0",
+      "msg": "MISATTRIBUTED. Os trechos da Ventisol mencionam fusível térmico e segurança do motor apenas para o modelo Ventisol 60cm; não sustentam a afirmação sobre o Turbo 6P. Além disso, a alegação é apresentada como fato geral, sem atribuição à fabricante. Versão sustentável: Segundo a Ventisol, o modelo Ventisol 60cm possui fusível térmico, descrito pela fabricante como dispositivo de segurança do motor."
+    },
+    {
+      "ref": "seguranca-instalacao#1",
+      "msg": "OVERSTATED. O trecho trata da base de fixação de ventiladores escolares entregues e informa que ela é de aço carbono, não de uma exigência geral para todo ventilador de parede. Também não sustenta que se deva verificar se a parede suporta a carga do modelo. Versão sustentável: Em ventiladores escolares entregues no contexto citado, a base de fixação à parede é descrita como feita de aço carbono."
+    },
+    {
+      "ref": "seguranca-instalacao#2",
+      "msg": "UNSUPPORTED. Os trechos não mencionam braço de extensão, variação conforme o modelo ou orientação de instalação, nem dizem que essas informações sejam apresentadas pela Ventisol. Eles apenas registram oscilação e inclinação em uma descrição de produto e oscilação horizontal automática em outra. Versão sustentável: As descrições citadas informam oscilação para a direita e a esquerda e inclinação para frente e para trás em um ventilador de parede de 60 cm; a Ventisol descreve oscilação horizontal automática no modelo Steel 50 cm."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "MISATTRIBUTED. Os trechos não dizem que Ventisol ou Mallory recomendam escolher o modelo de coluna quando não é possível instalar uma base na parede. Eles sustentam ajuste de altura, inclinação vertical e, em um modelo, vazão, mas não sustentam todos os critérios atribuídos à Mallory, como diâmetro da hélice e peso. Versão sustentável: A Mallory informa, para modelos citados, ajuste de altura e inclinação vertical; um modelo declara vazão de 1,21 m³/s. Remova a atribuição às marcas sobre a impossibilidade de instalação na parede e os itens de diâmetro e peso, ou cite trechos que os sustentem."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "MISATTRIBUTED. A base de fixação na parede aparece em um documento do FNDE, não em trecho da Ventisol. Os trechos também não dizem que a Ventisol recomenda escolher o ventilador de parede para liberar espaço de piso nem que orienta conferir todos os critérios listados; a inclinação aparece no trecho do Comprasnet, enquanto o trecho da Ventisol citado mostra apenas oscilação horizontal. Versão sustentável: Diga que há modelos de parede com base de fixação e que um edital descreve oscilação, inclinação, vazão e diâmetro; atribua cada informação à fonte correspondente, sem dizer que a Ventisol recomenda esses critérios."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "MISATTRIBUTED. Os trechos sustentam que o Éolo declara inclinação vertical e que há sistema de oscilação, mas não identificam o modelo AIR TIMER TS+ no trecho do catálogo. Portanto, a afirmação específica sobre esse modelo não pode ser atribuída ao trecho citado. A recomendação de conferir inclinação e oscilação em ventiladores de parede é mais ampla que o único exemplo de modelo de parede citado. Versão sustentável: Diga que a Mallory declara inclinação vertical no Éolo e, em trecho de catálogo, menciona inclinação vertical regulável e sistema de oscilação, sem atribuir esse trecho ao AIR TIMER TS+. Para ventiladores de parede, diga apenas que um modelo descrito no Comprasnet tem inclinação e oscilação."
+    }
+  ],
+  "usage": {
+    "input_tokens": 21044,
+    "output_tokens": 2296
+  }
+}

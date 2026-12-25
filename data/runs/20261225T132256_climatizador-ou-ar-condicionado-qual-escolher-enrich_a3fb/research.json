@@ -1,0 +1,193 @@
+{
+  "run_id": "20261225T132256_climatizador-ou-ar-condicionado-qual-escolher-enrich_a3fb",
+  "topic": "climatizador-ou-ar-condicionado-qual-escolher",
+  "accepted": [
+    {
+      "claim_id": "clm_ebb160422eef",
+      "question_id": "q_capacidade_ambiente",
+      "source_id": "src_20faf9bc447b",
+      "new": true
+    },
+    {
+      "claim_id": "clm_de41da90502b",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_20faf9bc447b",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ebb160422eef",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_20faf9bc447b",
+      "new": false
+    },
+    {
+      "claim_id": "clm_461a3a8cef81",
+      "question_id": "q_restricao_instalacao",
+      "source_id": "src_20faf9bc447b",
+      "new": true
+    },
+    {
+      "claim_id": "clm_4a932b4076d7",
+      "question_id": "q_cuidado_manutencao",
+      "source_id": "src_20faf9bc447b",
+      "new": true
+    },
+    {
+      "claim_id": "clm_5ebcaad029c9",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_9b1f087dce2c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_5ebcaad029c9",
+      "question_id": "q_cuidado_manutencao",
+      "source_id": "src_9b1f087dce2c",
+      "new": false
+    },
+    {
+      "claim_id": "clm_de260f149eff",
+      "question_id": "q_cuidado_manutencao",
+      "source_id": "src_9b1f087dce2c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_cf4dd01bad33",
+      "question_id": "q_restricao_instalacao",
+      "source_id": "src_9b1f087dce2c",
+      "new": true
+    },
+    {
+      "claim_id": "clm_23726090cb68",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_0ae8493327e9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a89115eaf823",
+      "question_id": "q_cuidado_manutencao",
+      "source_id": "src_0ae8493327e9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_b11234e914b0",
+      "question_id": "q_cuidado_manutencao",
+      "source_id": "src_0ae8493327e9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_e7c8907187ed",
+      "question_id": "q_restricao_instalacao",
+      "source_id": "src_0ae8493327e9",
+      "new": true
+    },
+    {
+      "claim_id": "clm_6b6b838f2979",
+      "question_id": "q_capacidade_ambiente",
+      "source_id": "src_370a796031b8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_cc2a197bfae0",
+      "question_id": "q_capacidade_ambiente",
+      "source_id": "src_370a796031b8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_518b6a860b5b",
+      "question_id": "q_capacidade_ambiente",
+      "source_id": "src_370a796031b8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_e258be420458",
+      "question_id": "q_restricao_instalacao",
+      "source_id": "src_370a796031b8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_65646e407045",
+      "question_id": "q_restricao_instalacao",
+      "source_id": "src_370a796031b8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_65acaac9c190",
+      "question_id": "q_restricao_instalacao",
+      "source_id": "src_370a796031b8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_90e809fc1dcb",
+      "question_id": "q_cuidado_manutencao",
+      "source_id": "src_370a796031b8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_72a46bb362df",
+      "question_id": "q_uso_umidade",
+      "source_id": "src_370a796031b8",
+      "new": true
+    },
+    {
+      "claim_id": "clm_111a12e0e592",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_370a796031b8",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_0ae8493327e9",
+      "question_id": "q_cuidado_manutencao",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "possui um filtro colmeia, que proporciona um resfriamento mais eficiente e combate as impurezas do ambiente"
+    }
+  ],
+  "coverage": {
+    "q_capacidade_ambiente": 4,
+    "q_opcao_ar_condicionado": 0,
+    "q_opcao_climatizador": 5,
+    "q_uso_umidade": 1,
+    "q_restricao_instalacao": 6,
+    "q_cuidado_manutencao": 6,
+    "q_etiqueta_ence": 0
+  },
+  "unanswered": [
+    "q_opcao_ar_condicionado",
+    "q_etiqueta_ence"
+  ],
+  "usage": {
+    "input_tokens": 10894,
+    "output_tokens": 2966,
+    "calls": 4
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_20faf9bc447b",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    },
+    {
+      "source_id": "src_9b1f087dce2c",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.92
+    },
+    {
+      "source_id": "src_0ae8493327e9",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.96
+    },
+    {
+      "source_id": "src_370a796031b8",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.8
+    }
+  ],
+  "credits": 36.893358959999986
+}

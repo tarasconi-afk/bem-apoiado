@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "caso_sem_orientacao",
+      "ref": "verdict",
+      "problem": "O leitor que considera um ventilador de parede é informado sobre características e instalação, mas não recebe uma orientação de escolha nem um critério do que conferir para esse tipo na seção “Como decidir”.",
+      "fix": "Na seção “Como decidir”, incluir uma orientação para o ventilador de parede, como conferir na ficha a fixação, a inclinação e a oscilação do modelo escolhido; ou retirar a menção a essa opção da resposta curta."
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "como-decidir#0.r0",
+      "problem": "A tabela promete critérios de escolha entre ventilador de coluna e de parede, mas traz uma linha apenas para o tipo coluna e não apresenta a opção de parede.",
+      "fix": "Mudar o título da tabela para indicar que ela reúne critérios para escolher um ventilador de coluna, ou tirar da promessa a comparação entre coluna e parede."
+    }
+  ],
+  "usage": {
+    "input_tokens": 26892,
+    "output_tokens": 5187,
+    "calls": 3
+  }
+}
