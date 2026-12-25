@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "composicao-pecas#0",
+      "problem": "A seção promete quantas peças e quais medidas tem cada tamanho, mas não apresenta a composição nem as medidas do tamanho queen.",
+      "fix": "Mudar o título para deixar claro que a seção traz exemplos de composição e medidas de jogos solteiro, casal e king, sem prometer todos os tamanhos."
+    },
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "O título promete as medidas de cada peça do jogo de cama, mas a página não informa a composição e as medidas de cada peça para todos os tamanhos, especialmente o queen.",
+      "fix": "Reescrever a promessa para algo como “Tamanhos de jogo de cama: medidas do colchão e do lençol com elástico”, que é o que a página compara de forma completa."
+    }
+  ],
+  "usage": {
+    "input_tokens": 48336,
+    "output_tokens": 7925,
+    "calls": 3
+  }
+}

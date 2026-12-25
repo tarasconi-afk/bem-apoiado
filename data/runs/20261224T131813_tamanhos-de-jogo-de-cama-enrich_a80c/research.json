@@ -1,0 +1,181 @@
+{
+  "run_id": "20261224T131813_tamanhos-de-jogo-de-cama-enrich_a80c",
+  "topic": "tamanhos-de-jogo-de-cama",
+  "accepted": [
+    {
+      "claim_id": "clm_7e4fa304f934",
+      "question_id": "q_etiqueta_composicao_cuidado",
+      "source_id": "src_f4d937cf47aa",
+      "new": true
+    },
+    {
+      "claim_id": "clm_2008718c9581",
+      "question_id": "q_etiqueta_composicao_cuidado",
+      "source_id": "src_f4d937cf47aa",
+      "new": true
+    },
+    {
+      "claim_id": "clm_034053252d4b",
+      "question_id": "q_etiqueta_composicao_cuidado",
+      "source_id": "src_9058e9ff2e6b",
+      "new": true
+    },
+    {
+      "claim_id": "clm_3683c6845ba2",
+      "question_id": "q_etiqueta_composicao_cuidado",
+      "source_id": "src_971414be489d",
+      "new": false
+    },
+    {
+      "claim_id": "clm_d282dd7b407c",
+      "question_id": "q_etiqueta_composicao_cuidado",
+      "source_id": "src_971414be489d",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ad5a45057fb1",
+      "question_id": "q_etiqueta_composicao_cuidado",
+      "source_id": "src_971414be489d",
+      "new": false
+    },
+    {
+      "claim_id": "clm_1c30a0025fdd",
+      "question_id": "q_medida_colchao_por_tamanho",
+      "source_id": "src_96e063d7f0fa",
+      "new": true
+    },
+    {
+      "claim_id": "clm_5ea2e853ab09",
+      "question_id": "q_medida_colchao_por_tamanho",
+      "source_id": "src_96e063d7f0fa",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a9a169ddc896",
+      "question_id": "q_diferenca_queen_casal_king",
+      "source_id": "src_96e063d7f0fa",
+      "new": true
+    },
+    {
+      "claim_id": "clm_2a9be8830661",
+      "question_id": "q_diferenca_queen_casal_king",
+      "source_id": "src_96e063d7f0fa",
+      "new": true
+    },
+    {
+      "claim_id": "clm_2536240e4ba4",
+      "question_id": "q_medida_colchao_por_tamanho",
+      "source_id": "src_96e063d7f0fa",
+      "new": true
+    },
+    {
+      "claim_id": "clm_1faee61b22c9",
+      "question_id": "q_medida_colchao_por_tamanho",
+      "source_id": "src_96e063d7f0fa",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f5f39dc4d13a",
+      "question_id": "q_medida_colchao_por_tamanho",
+      "source_id": "src_96e063d7f0fa",
+      "new": true
+    },
+    {
+      "claim_id": "clm_fc6e9463c375",
+      "question_id": "q_medida_colchao_por_tamanho",
+      "source_id": "src_96e063d7f0fa",
+      "new": true
+    },
+    {
+      "claim_id": "clm_fdf4c3d96cd5",
+      "question_id": "q_medida_colchao_por_tamanho",
+      "source_id": "src_96e063d7f0fa",
+      "new": true
+    },
+    {
+      "claim_id": "clm_0489ab119809",
+      "question_id": "q_medida_colchao_por_tamanho",
+      "source_id": "src_96e063d7f0fa",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_971414be489d",
+      "question_id": "q_etiqueta_composicao_cuidado",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Os produtos têxteis de procedência nacional ou estrangeira destinados a comercialização deverão apresentar, obrigatoriamente, as seguintes informações: a) Nome ou razão social ou marca registrada, no "
+    },
+    {
+      "source_id": "src_96e063d7f0fa",
+      "question_id": "q_diferenca_queen_casal_king",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Comparativo de tamanhos: casal, queen e king: Tamanho Casal, Largura: 138 cm\nComparativo de tamanhos: casal, queen e king: Tamanho Queen size, Largura: 158 cm\nComparativo de tamanhos: casal, queen e k"
+    }
+  ],
+  "coverage": {
+    "q_medida_colchao_por_tamanho": 8,
+    "q_altura_maxima_elastico": 0,
+    "q_medidas_lencol_cima_fronha": 0,
+    "q_pecas_incluidas": 0,
+    "q_etiqueta_composicao_cuidado": 6,
+    "q_diferenca_queen_casal_king": 2
+  },
+  "unanswered": [
+    "q_altura_maxima_elastico",
+    "q_medidas_lencol_cima_fronha",
+    "q_pecas_incluidas"
+  ],
+  "usage": {
+    "input_tokens": 22076,
+    "output_tokens": 2971,
+    "calls": 6
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_f4d937cf47aa",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.93
+    },
+    {
+      "source_id": "src_9058e9ff2e6b",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.54
+    },
+    {
+      "source_id": "src_971414be489d",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.68
+    },
+    {
+      "source_id": "src_971414be489d",
+      "chunk": 1,
+      "keep": true,
+      "p_useful": 0.68
+    },
+    {
+      "source_id": "src_971414be489d",
+      "chunk": 2,
+      "keep": false,
+      "p_useful": 0.07
+    },
+    {
+      "source_id": "src_96e063d7f0fa",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.95
+    },
+    {
+      "source_id": "src_96e063d7f0fa",
+      "chunk": 1,
+      "keep": true,
+      "p_useful": 0.98
+    }
+  ],
+  "credits": 20.718257040000005
+}

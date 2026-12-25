@@ -1,0 +1,60 @@
+{
+  "score_before": 3,
+  "score_after": 3,
+  "kept": true,
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": false,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Quem dorme de lado deve escolher um travesseiro mais alto para preencher o espaço entre a cabeça e o colchão.",
+      "Quem dorme de costas deve escolher uma altura intermediária.",
+      "Quem dorme de bruços deve escolher um travesseiro mais baixo.",
+      "A altura deve permitir que o pescoço fique alinhado, com ângulo de 90 graus para quem dorme de lado.",
+      "A posição de bruços não é a mais recomendada para dormir."
+    ],
+    "missing": [
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Faixas de altura em centímetros declaradas pelos fabricantes para travesseiros baixos, médios e altos.",
+      "Orientação para conferir no anúncio ou na ficha técnica a altura real, o material de enchimento e a possibilidade de ajuste.",
+      "Critérios para adaptar a escolha à altura do colchão e ao espaço entre a cabeça e o colchão."
+    ],
+    "publishable": true,
+    "summary": "A página responde diretamente à dúvida e oferece uma regra simples por posição de dormir, com orientação concreta para escolher alto, médio ou baixo. Pode ser publicada, mas ainda não conduz completamente à compra porque não informa alturas em centímetros nem diz o que conferir na ficha do produto.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": false,
+    "reader_problems": [],
+    "filler_refs": [
+      "saude-postura-profissional#0"
+    ],
+    "decision_criteria": [
+      "Quem dorme de lado deve escolher um travesseiro mais alto para preencher o espaço entre a cabeça e o colchão.",
+      "Quem dorme de costas deve escolher uma altura intermediária.",
+      "Quem dorme de bruços deve escolher um travesseiro mais baixo.",
+      "A altura deve manter o pescoço alinhado; para quem dorme de lado, a página orienta buscar um ângulo de 90 graus.",
+      "A posição de bruços não é apontada como a mais recomendada para dormir."
+    ],
+    "missing": [
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Faixas de altura em centímetros para traduzir alto, médio e baixo em uma escolha verificável no anúncio.",
+      "Orientação para considerar a largura dos ombros, a firmeza do colchão e se o travesseiro perde altura com o uso.",
+      "Informações de ficha técnica sobre enchimento, densidade, cuidados e vida útil, caso disponíveis em fontes primárias.",
+      "Indicação clara do que conferir na embalagem ou no anúncio além da posição de dormir."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável porque responde diretamente à dúvida com uma regra simples por posição de dormir e oferece critérios concretos. Porém, não conduz completamente à compra: faltam medidas em centímetros e uma orientação explícita para conferir a altura real no anúncio ou na ficha técnica.",
+    "filler_ratio": 0.25,
+    "model_opinion": true
+  }
+}
