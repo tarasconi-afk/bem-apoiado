@@ -116,9 +116,9 @@ export const cycleBadge = (state: string) => (state === 'falhou' ? '<span class=
 function liveWarning(): string {
   const s = readJson(join(STATE_DIR, 'live-site.json')) as { checked_at: string; live: string; main: string; main_at?: string } | null;
   if (!s || !s.live || s.live === s.main) return '';
-  // Implantação leva alguns minutos depois de cada envio ao main: só avisa se passou de 15 min.
-  if (s.main_at && Date.parse(s.checked_at) - Date.parse(s.main_at) < 15 * 60_000) return '';
-  return `<p class="flash" style="border-color:var(--bad)">Site público em versão antiga (<code>${esc(s.live.slice(0, 7))}</code>; main em <code>${esc(s.main.slice(0, 7))}</code>, conferido ${esc(fmt(new Date(s.checked_at)))}). Mais de 15 min: a implantação automática da Hostinger não disparou (hPanel → Sites → Git → Implantar).</p>`;
+  // A publicação leva de 10 a 18 min e recomeça a cada envio ao main: só avisa se passou de 40 min (igual a painel-acao.sh).
+  if (s.main_at && Date.parse(s.checked_at) - Date.parse(s.main_at) < 40 * 60_000) return '';
+  return `<p class="flash" style="border-color:var(--bad)">Site público em versão antiga (<code>${esc(s.live.slice(0, 7))}</code>; main em <code>${esc(s.main.slice(0, 7))}</code>, conferido ${esc(fmt(new Date(s.checked_at)))}). Publicação atrasada, mais de 40 min: confira no GitHub (Actions) se ela ainda está rodando ou falhou; se terminou sem erro, implante no hPanel → Sites → Git → Implantar.</p>`;
 }
 
 // Versão que está rodando (último commit do main na VPS): o editor sabe se o envio mais recente já chegou.

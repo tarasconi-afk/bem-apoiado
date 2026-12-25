@@ -109,13 +109,16 @@ live_check() {
   local sha at
   sha=$(git rev-parse HEAD); at=$(git log -1 --format=%cI)
   printf '{"checked_at":"%s","live":"%s","main":"%s","main_at":"%s"}\n' "$(date -u +%FT%TZ)" "$live" "$sha" "$at" > /var/lib/bem-apoiado/live-site.json
-  # Mesma regra do aviso do painel: só é problema depois de 15 min, porque a implantação leva alguns minutos.
+  # Mesma regra do aviso do painel: só é problema depois de 40 min. A publicação leva de 10 a 18 min, e um
+  # envio novo cancela a que está rodando; com 15 min, 24/12 teve alarme falso com o site ainda sendo montado.
   # Em 21/10 e em 27/10 o site ficou parado numa versão antiga, e isso só aparecia para quem abrisse o painel.
-  if [ -n "$live" ] && [ "$live" != "$sha" ] && [ $(( $(date +%s) - $(date -d "$at" +%s 2>/dev/null || date +%s) )) -gt 900 ]; then
+  if [ -n "$live" ] && [ "$live" != "$sha" ] && [ $(( $(date +%s) - $(date -d "$at" +%s 2>/dev/null || date +%s) )) -gt 2400 ]; then
     "$REPO/scripts/alerta.sh" site-atrasado "Bem Apoiado: o site está numa versão antiga" \
       "O site publicado está em ${live:0:7} e o main em ${sha:0:7}, enviado em $at.
 
-A implantação automática da Hostinger não disparou. No hPanel: Sites, Git, Implantar." || true
+A publicação está atrasada: passou de 40 minutos. Confira primeiro se ela ainda está rodando ou se falhou: https://github.com/tarasconi-afk/bem-apoiado/actions
+
+Se a última terminou sem erro e o site continua na versão antiga, a Hostinger não implantou. No hPanel: Sites, Git, Implantar." || true
   fi
 }
 
