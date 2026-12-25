@@ -1,0 +1,50 @@
+{
+  "slug": "ventilador-de-coluna-ou-de-parede-qual-escolher",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 276426,
+    "output_tokens": 51301,
+    "calls": 72
+  },
+  "credits": 22.87117968,
+  "review": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": false,
+    "purchase_path": false,
+    "reader_problems": [
+      "Não há uma regra clara ligada ao espaço: a página não diz quando priorizar uma parede livre e quando priorizar área livre no piso.",
+      "O termo técnico “vazão em m³/s” aparece sem explicação para leigos.",
+      "A menção a ventiladores escolares e ao FNDE desvia da decisão de compra doméstica.",
+      "Os dados misturam modelos, fabricantes e uma especificação de compras públicas, dificultando uma comparação direta."
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha um ventilador de coluna se precisar regular a altura do fluxo de ar; o Mallory Éolo permite ajuste entre 1,12 m e 1,30 m.",
+      "Considere um ventilador de coluna se quiser direcionar o ar verticalmente por meio da inclinação ajustável.",
+      "Considere um ventilador de parede se o modelo oferecer oscilação horizontal automática, como declarada para o Ventisol Steel 50 cm.",
+      "Confira na ficha o diâmetro da hélice, a vazão de ar, o número de velocidades e os ajustes de direção.",
+      "Compare o consumo mensal e a classificação de eficiência na tabela do Inmetro.",
+      "Confira as medidas do equipamento antes da compra, incluindo altura do modelo de coluna e diâmetro do modelo de parede."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Para o leitor leigo: Não há uma regra clara ligada ao espaço: a página não diz quando priorizar uma parede livre e quando priorizar área livre no piso.",
+      "Para o leitor leigo: O termo técnico “vazão em m³/s” aparece sem explicação para leigos.",
+      "Para o leitor leigo: A menção a ventiladores escolares e ao FNDE desvia da decisão de compra doméstica.",
+      "Para o leitor leigo: Os dados misturam modelos, fabricantes e uma especificação de compras públicas, dificultando uma comparação direta.",
+      "Uma regra do fabricante relacionando área livre no piso, parede disponível, altura do pé-direito e tipo de ventilador.",
+      "Orientação clara para escolher o ventilador de parede quando o piso é limitado e para escolher o de coluna quando não há parede adequada para fixação.",
+      "Requisitos completos de instalação do ventilador de parede, incluindo tipo de fixação, carga suportada, distância de tomadas e estabilidade da parede.",
+      "Ficha técnica comparável de modelos de coluna e parede, com diâmetro da hélice, vazão, alcance, velocidades, oscilação e consumo.",
+      "Explicação simples do que significa vazão de ar e de como comparar esse valor entre modelos."
+    ],
+    "publishable": false,
+    "summary": "A página oferece alguns critérios úteis, como ajuste de altura e inclinação no ventilador de coluna e oscilação no de parede, mas não responde rapidamente à escolha principal. Falta a regra prática baseada no espaço disponível, os dados são de modelos e fontes diferentes e há jargão sem explicação; por isso, não está pronta para publicação.",
+    "filler_ratio": 0,
+    "model_opinion": false
+  }
+}

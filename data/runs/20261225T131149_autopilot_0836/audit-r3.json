@@ -1,0 +1,104 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-coluna#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-coluna#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-parede#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-parede#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "desempenho-vazao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "desempenho-vazao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-energia-ruido#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-energia-ruido#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "seguranca-instalacao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "seguranca-instalacao#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A descrição do ventilador de parede de 60 cm está no trecho do Comprasnet, não em uma fonte da Ventisol. Portanto, atribuí-la à Ventisol é incorreto. A afirmação sobre o modelo Steel 50 cm e a oscilação horizontal automática está corretamente atribuída à Ventisol.",
+      "fix": "A especificação de compras públicas descreve um ventilador de parede de 60 cm com inclinação para frente e para trás e oscilação para a direita e para a esquerda, segundo o Comprasnet. Separadamente, segundo a Ventisol, o modelo Steel 50 cm possui oscilação horizontal automática."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos dizem que o modelo tem ajuste de altura, mas não afirmam que ele ajusta a altura do fluxo de ar. Essa formulação pode sugerir uma propriedade diferente da documentada.",
+      "fix": "Quando você precisa ajustar a altura do ventilador. A Mallory declara ajuste de altura no modelo Éolo."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "seguranca-instalacao#1",
+      "msg": "MISATTRIBUTED. A descrição do ventilador de parede de 60 cm está no trecho do Comprasnet, não em uma fonte da Ventisol. Portanto, atribuí-la à Ventisol é incorreto. A afirmação sobre o modelo Steel 50 cm e a oscilação horizontal automática está corretamente atribuída à Ventisol. Versão sustentável: A especificação de compras públicas descreve um ventilador de parede de 60 cm com inclinação para frente e para trás e oscilação para a direita e para a esquerda, segundo o Comprasnet. Separadamente, segundo a Ventisol, o modelo Steel 50 cm possui oscilação horizontal automática."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "OVERSTATED. Os trechos dizem que o modelo tem ajuste de altura, mas não afirmam que ele ajusta a altura do fluxo de ar. Essa formulação pode sugerir uma propriedade diferente da documentada. Versão sustentável: Quando você precisa ajustar a altura do ventilador. A Mallory declara ajuste de altura no modelo Éolo."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "findings": [
+    {
+      "ref": "medidas-coluna#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-coluna#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-parede#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "desempenho-vazao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-energia-ruido#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "seguranca-instalacao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-parede#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "desempenho-vazao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "consumo-energia-ruido#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "seguranca-instalacao#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A descrição do ventilador de parede de 60 cm está no trecho do Comprasnet, não em uma fonte da Ventisol. Portanto, atribuí-la à Ventisol é incorreto. A afirmação sobre o modelo Steel 50 cm e a oscilação horizontal automática está corretamente atribuída à Ventisol.",
+      "fix": "A especificação de compras públicas descreve um ventilador de parede de 60 cm com inclinação para frente e para trás e oscilação para a direita e para a esquerda, segundo o Comprasnet. Separadamente, segundo a Ventisol, o modelo Steel 50 cm possui oscilação horizontal automática."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho da Ventisol citado informa apenas oscilação horizontal automática. Ele não sustenta a condição de haver uma parede disponível, nem atribui à Ventisol inclinação, diâmetro, vazão ou requisitos de fixação. Esses últimos dados aparecem, em parte, no trecho do Comprasnet, que não informa requisitos de fixação.",
+      "fix": "A Ventisol declara oscilação horizontal automática. Em uma especificação do Comprasnet para um ventilador de parede de 60 cm, aparecem oscilação para direita e esquerda, inclinação para frente e para trás e vazão de 150 m³/min."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "seguranca-instalacao#1",
+      "msg": "MISATTRIBUTED. A descrição do ventilador de parede de 60 cm está no trecho do Comprasnet, não em uma fonte da Ventisol. Portanto, atribuí-la à Ventisol é incorreto. A afirmação sobre o modelo Steel 50 cm e a oscilação horizontal automática está corretamente atribuída à Ventisol. Versão sustentável: A especificação de compras públicas descreve um ventilador de parede de 60 cm com inclinação para frente e para trás e oscilação para a direita e para a esquerda, segundo o Comprasnet. Separadamente, segundo a Ventisol, o modelo Steel 50 cm possui oscilação horizontal automática."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "MISATTRIBUTED. O trecho da Ventisol citado informa apenas oscilação horizontal automática. Ele não sustenta a condição de haver uma parede disponível, nem atribui à Ventisol inclinação, diâmetro, vazão ou requisitos de fixação. Esses últimos dados aparecem, em parte, no trecho do Comprasnet, que não informa requisitos de fixação. Versão sustentável: A Ventisol declara oscilação horizontal automática. Em uma especificação do Comprasnet para um ventilador de parede de 60 cm, aparecem oscilação para direita e esquerda, inclinação para frente e para trás e vazão de 150 m³/min."
+    }
+  ]
+}

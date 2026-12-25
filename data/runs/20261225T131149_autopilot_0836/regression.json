@@ -1,0 +1,69 @@
+{
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "certificacao-inmetro#1"
+    ],
+    "decision_criteria": [
+      "Compare a altura da base, a altura dos pés e a altura total sem o colchão; a Bellona chega a 33 cm e o Box Baú da King Koil a 43,5 cm nos exemplos citados.",
+      "Confira se a largura da base é compatível com o colchão: as faixas informadas variam conforme o tamanho, como 78 a 108 cm para solteiro e 128 a 138 cm para casal.",
+      "Verifique na ficha a capacidade de carga e se o limite inclui o colchão: a Probel informa 150 kg por pessoa com colchão, enquanto a Ortobom informa 150 kg além do peso do colchão.",
+      "Se precisa de espaço para guardar objetos, confira se a base tem baú e qual é a altura interna; o modelo citado da King Koil tem 25 cm de altura útil.",
+      "Confira o material da estrutura, do revestimento, do suporte do colchão e dos pés, pois esses itens variam entre os modelos.",
+      "Verifique como a base é montada e, em modelos baú, se a abertura usa sistema basculante com pistões.",
+      "Leia o prazo, a cobertura e as condições da garantia; a Ortobom informa três meses de garantia legal para a base e exclui problemas ligados a uso ou posicionamento inadequado.",
+      "Não presuma que a base tenha certificação compulsória do Inmetro: a página distingue a base não acoplada dos colchões, que são os produtos abrangidos pelos regulamentos citados."
+    ],
+    "missing": [
+      "Uma tabela comparando, para cada tamanho de base, largura, comprimento, altura da estrutura, altura dos pés e altura total.",
+      "Medidas de comprimento declaradas pelos fabricantes para cada tamanho e confirmação mais ampla da compatibilidade entre base e colchão.",
+      "Informação de capacidade de carga para mais modelos, deixando explícito em todos os casos se o peso máximo inclui o colchão.",
+      "Informação do fabricante sobre o encaixe ou a fixação entre base, estrado e cabeceira, não apenas instruções gerais de montagem.",
+      "Termos completos de garantia de mais de um fabricante, incluindo prazo total, cobertura e exclusões."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: responde ao que conferir na compra com exemplos concretos de altura, compatibilidade, capacidade de carga, baú, materiais, montagem e garantia. A resposta curta já orienta a comparar a altura da estrutura e dos pés na ficha, e o bloco “Como decidir” transforma os dados em regras práticas. Falta uma tabela completa por tamanho, especialmente com comprimentos e medidas exatas, mas isso não impede a decisão básica.",
+    "filler_ratio": 0.0625,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "como-decidir#3"
+    ],
+    "decision_criteria": [
+      "Some a altura da base à altura dos pés para saber a altura total sem colchão; no Bellona, são 23 cm + 10 cm = 33 cm.",
+      "Considere a tolerância informada pelo fabricante: a Ortobom admite variação de até 1 cm nas dimensões finais.",
+      "Confira se a largura da base é compatível com o colchão; a Ortobom informa faixas diferentes para solteiro, casal, queen, king e superking.",
+      "Confira a capacidade de carga e se ela inclui o peso do colchão: a Probel informa 150 kg por pessoa com colchão, enquanto a Ortobom informa 150 kg além do peso do colchão no Bellona.",
+      "Se precisar de espaço interno, escolha um modelo com baú e confira a altura útil do compartimento; o Box Baú King Koil citado tem 25 cm.",
+      "Compare os materiais declarados na ficha, como estrutura de madeira de reflorestamento, suporte de EPS, tecidos do revestimento e tipo de pé.",
+      "Confira como a base é montada e aberta: há modelos com pés rosqueáveis ou aparafusados e baú com pistões pneumáticos.",
+      "Leia a garantia e as condições de uso, incluindo a exigência de manter a base alinhada ao colchão e apoiada em piso estável."
+    ],
+    "missing": [
+      "Comprimento e altura de cada tamanho de base, com medidas de pelo menos dois fabricantes, para comparação direta com o colchão.",
+      "Informação clara sobre se a capacidade de carga é por pessoa ou total e se sempre inclui o colchão em cada modelo.",
+      "Lista do que acompanha a base, como pés, kit de montagem, colchão, cabeceira ou outros acessórios.",
+      "Instruções completas de montagem e de fixação entre base, colchão, estrado e cabeceira.",
+      "Comparação dos prazos, coberturas e exclusões de garantia de pelo menos dois fabricantes.",
+      "Explicação mais direta sobre quando a certificação do Inmetro do colchão, mas não da base separada, muda a compra."
+    ],
+    "publishable": true,
+    "summary": "A página é útil e publicável porque oferece números concretos para altura, compatibilidade, capacidade de carga, baú, materiais, montagem e garantia. Porém, responde apenas parcialmente à dúvida ampla sobre o que conferir: faltam principalmente os comprimentos por tamanho, uma comparação mais completa entre fabricantes e informações sobre o que vem incluído. Os blocos sobre a altura e a capacidade repetem o veredito, e o trecho sobre conforto do colchão não ajuda a escolher a base.",
+    "filler_ratio": 0.058823529411764705,
+    "model_opinion": true
+  },
+  "score_before": 4,
+  "score_after": 3.5
+}

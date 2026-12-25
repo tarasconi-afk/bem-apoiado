@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "manutencao-limpeza#0",
+      "problem": "A seção promete orientar sobre troca de água, mas os blocos apenas falam sobre não ultrapassar o nível máximo e sobre abastecer e limpar o tanque.",
+      "fix": "Mudar o título para algo como “Manutenção e limpeza do climatizador e do ar-condicionado”, retirando a promessa de troca de água."
+    }
+  ],
+  "usage": {
+    "input_tokens": 27176,
+    "output_tokens": 4259,
+    "calls": 3
+  }
+}

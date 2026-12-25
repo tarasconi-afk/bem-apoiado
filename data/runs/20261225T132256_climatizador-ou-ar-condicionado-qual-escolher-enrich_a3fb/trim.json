@@ -1,0 +1,85 @@
+{
+  "removed": [
+    "como-decidir#0.r3",
+    "como-decidir#1",
+    "como-decidir#2",
+    "como-decidir#4"
+  ],
+  "before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "como-decidir#0.r3",
+      "como-decidir#1",
+      "como-decidir#2",
+      "como-decidir#4"
+    ],
+    "decision_criteria": [
+      "Escolha o climatizador se a prioridade for instalação simples e portabilidade entre cômodos.",
+      "Escolha o ar-condicionado quando precisar dimensionar a refrigeração pela metragem, incidência de sol, número de pessoas e eletrônicos.",
+      "Para o ar-condicionado, use como referência 600 BTU por m², mais 600 BTU por pessoa adicional, 600 BTU por eletrônico e 800 BTU por m² com sol direto, conforme a regra citada da Consul.",
+      "Compare a metragem com a tabela de BTU da Midea: até 15 m², 9.000 BTU/h; 15 a 20 m², 12.000 BTU/h; 20 a 30 m², 18.000 BTU/h; 30 a 40 m², 24.000 BTU/h.",
+      "No climatizador, confira na ficha a área de cobertura e o tamanho do reservatório; o Ventisol CLI45 PRO é indicado para 20 m² a 60 m² e tem reservatório de 45 litros.",
+      "Confira a instalação: ar-condicionado portátil precisa direcionar o ar quente para uma janela, enquanto modelos Split, Janela e Piso Teto exigem técnico qualificado.",
+      "Verifique a fiação, a voltagem e as tomadas antes de comprar o ar-condicionado.",
+      "Confira a ENCE do ar-condicionado para consultar a capacidade de refrigeração em kW e o consumo baseado no ciclo normalizado.",
+      "Considere a manutenção: o climatizador exige controle do nível e limpeza da água e do reservatório; o ar-condicionado exige limpeza periódica do filtro e do condensador."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Uma regra direta comparando os casos de uso: climatizador para ambientes secos e quando a prioridade é portabilidade, e ar-condicionado quando a prioridade é reduzir efetivamente a temperatura, especialmente em locais úmidos.",
+      "Informação de fabricante sobre o desempenho do climatizador em ambientes de baixa umidade e sobre sua limitação em ambientes úmidos.",
+      "Dados de consumo e eficiência dos modelos de ar-condicionado efetivamente comparados, em vez de apenas a explicação geral da ENCE.",
+      "Informações equivalentes de voltagem, consumo e instalação para os modelos de climatizador comparados.",
+      "Orientação mais clara sobre a função de desumidificação do ar-condicionado e quando ela deve pesar na escolha.",
+      "Uma resposta curta com a regra de decisão e dados concretos, em até três frases, para resolver a comparação antes dos detalhes técnicos."
+    ],
+    "publishable": false,
+    "summary": "A página reúne critérios concretos de capacidade, instalação, portabilidade, manutenção e consulta à ENCE, portanto ajuda na compra. Porém, responde apenas parcialmente à comparação principal: a resposta curta não diz claramente qual produto escolher em cada situação e não explica a diferença de desempenho do climatizador em relação ao ar-condicionado, sobretudo conforme a umidade do ambiente. É publicável, mas deveria receber uma resposta curta mais decisiva e explicitar essa principal diferença.",
+    "filler_ratio": 0.18181818181818182,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [
+      "A resposta curta não diz diretamente em quais situações vale escolher o climatizador e em quais vale escolher o ar-condicionado.",
+      "Faltam critérios simples sobre o desempenho esperado: o ar-condicionado refrigera mais e controla melhor a temperatura, enquanto o climatizador depende das condições do ambiente e da umidade."
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha o climatizador se a prioridade for instalação simples e possibilidade de levar o aparelho para outros cômodos.",
+      "Para o climatizador, confira na ficha a área de cobertura indicada pelo fabricante e o volume do reservatório de água.",
+      "Escolha a capacidade do ar-condicionado conforme a metragem do ambiente, acrescentando capacidade para pessoas, eletrônicos e incidência de sol.",
+      "Como referência da Midea, ambientes de até 15 m² usam 9.000 BTU/h; de 15 a 20 m², 12.000 BTU/h; de 20 a 30 m², 18.000 BTU/h; e de 30 a 40 m², 24.000 BTU/h.",
+      "Evite escolher um ar-condicionado com capacidade muito acima ou abaixo da necessidade, pois isso pode prejudicar o conforto e aumentar o consumo.",
+      "Confira na etiqueta ENCE a capacidade de refrigeração em kW e o consumo de energia.",
+      "Verifique se o ar-condicionado portátil pode direcionar o ar quente para uma janela e se modelos Split, Janela e Piso Teto exigem instalação técnica.",
+      "Antes da instalação do ar-condicionado, confira a compatibilidade da fiação elétrica e a disponibilidade de tomadas.",
+      "No climatizador, confira o limite de água do reservatório e as orientações de abastecimento e limpeza.",
+      "No ar-condicionado, verifique a frequência de limpeza do filtro e as instruções para limpeza do condensador."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Para o leitor leigo: A resposta curta não diz diretamente em quais situações vale escolher o climatizador e em quais vale escolher o ar-condicionado.",
+      "Para o leitor leigo: Faltam critérios simples sobre o desempenho esperado: o ar-condicionado refrigera mais e controla melhor a temperatura, enquanto o climatizador depende das condições do ambiente e da umidade.",
+      "Uma regra direta comparando os casos de uso: quando escolher climatizador e quando escolher ar-condicionado, considerando intensidade do calor, controle de temperatura e umidade do ambiente.",
+      "Informação primária sobre o desempenho do climatizador em ambientes de baixa umidade.",
+      "Informação do fabricante sobre a função de desumidificação do ar-condicionado.",
+      "Consumo de energia e capacidade de refrigeração dos modelos de ar-condicionado efetivamente comparados.",
+      "Uma explicação simples sobre o que o leitor pode esperar de refrigeração de um climatizador em comparação com um ar-condicionado.",
+      "Informações de etiqueta e eficiência energética aplicáveis aos climatizadores, caso existam para os modelos citados."
+    ],
+    "publishable": false,
+    "summary": "A página reúne dados concretos de capacidade, instalação, consumo e manutenção, mas responde apenas parcialmente à dúvida principal. Ela explica como dimensionar o ar-condicionado e informa a praticidade do climatizador, porém não oferece a regra central de escolha entre os dois nem esclarece a diferença de desempenho e umidade. Deve ser revisada antes da publicação.",
+    "filler_ratio": 0,
+    "model_opinion": false
+  }
+}

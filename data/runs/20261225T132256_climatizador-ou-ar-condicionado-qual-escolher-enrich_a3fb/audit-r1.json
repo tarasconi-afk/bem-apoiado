@@ -1,0 +1,154 @@
+{
+  "findings": [
+    {
+      "ref": "capacidade-ar-condicionado#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao-limpeza#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao-limpeza#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3.r3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#4",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos da Elgin sustentam instalação simples e portabilidade, mas não dizem que o climatizador serve para quem quer apenas refrescar o ambiente. A parte sobre BTUs está sustentada pelos trechos da Consul e da Midea.",
+      "fix": "Um climatizador portátil oferece instalação simples e pode ser levado para outros cômodos, segundo a Elgin. Para definir a capacidade em BTU de um ar-condicionado, considere a metragem do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ligados, conforme Consul e Midea."
+    },
+    {
+      "ref": "capacidade-climatizador#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-ar-condicionado#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-ar-condicionado#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "requisitos-instalacao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "requisitos-instalacao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao-limpeza#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que o climatizador refresca levemente e não refrigera nem aquece, mas nenhum trecho citado afirma que o ar-condicionado refrigera o ambiente.",
+      "fix": "Função: refresca levemente; climatizador: segundo a Elgin, refresca, mas não chega a resfriar ou aquecer; ar-condicionado: não especificado nos trechos citados."
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho da Philco diz que o climatizador funciona melhor em regiões secas, mas não afirma que ele remove umidade do ar. A redução de umidade é atribuída apenas ao modo Dry do ar-condicionado.",
+      "fix": "Função: redução da umidade do ar; climatizador: segundo a Philco, funciona melhor em regiões secas; ar-condicionado: segundo a Philco, o modo Dry reduz a umidade em dias abafados e chuvosos."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#5",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho informa que a capacidade de refrigeração em kW é destinada à informação na ENCE e que o consumo se baseia no ciclo normalizado, mas não afirma que o consumo de energia deve ser verificado na etiqueta ENCE.",
+      "fix": "Verifique na ENCE a capacidade de refrigeração em kW. O Inmetro informa que o consumo de energia se baseia nos resultados de um ciclo normalizado de 1 hora por dia por mês."
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "UNSUPPORTED. Os trechos da Elgin sustentam instalação simples e portabilidade, mas não dizem que o climatizador serve para quem quer apenas refrescar o ambiente. A parte sobre BTUs está sustentada pelos trechos da Consul e da Midea. Versão sustentável: Um climatizador portátil oferece instalação simples e pode ser levado para outros cômodos, segundo a Elgin. Para definir a capacidade em BTU de um ar-condicionado, considere a metragem do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ligados, conforme Consul e Midea."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "UNSUPPORTED. Os trechos sustentam que o climatizador refresca levemente e não refrigera nem aquece, mas nenhum trecho citado afirma que o ar-condicionado refrigera o ambiente. Versão sustentável: Função: refresca levemente; climatizador: segundo a Elgin, refresca, mas não chega a resfriar ou aquecer; ar-condicionado: não especificado nos trechos citados."
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "msg": "UNSUPPORTED. O trecho da Philco diz que o climatizador funciona melhor em regiões secas, mas não afirma que ele remove umidade do ar. A redução de umidade é atribuída apenas ao modo Dry do ar-condicionado. Versão sustentável: Função: redução da umidade do ar; climatizador: segundo a Philco, funciona melhor em regiões secas; ar-condicionado: segundo a Philco, o modo Dry reduz a umidade em dias abafados e chuvosos."
+    },
+    {
+      "ref": "como-decidir#5",
+      "msg": "UNSUPPORTED. O trecho informa que a capacidade de refrigeração em kW é destinada à informação na ENCE e que o consumo se baseia no ciclo normalizado, mas não afirma que o consumo de energia deve ser verificado na etiqueta ENCE. Versão sustentável: Verifique na ENCE a capacidade de refrigeração em kW. O Inmetro informa que o consumo de energia se baseia nos resultados de um ciclo normalizado de 1 hora por dia por mês."
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que o climatizador refresca, mas não resfria nem aquece, e listam os fatores para calcular os BTUs. Porém, não dizem que se deve escolher um ar-condicionado quando é necessário refrigerar ou aquecer; essa conclusão não está explicitamente apoiada pelos trechos citados.",
+      "fix": "Se você quer apenas refrescar o ambiente, um climatizador portátil de instalação simples pode ser levado para outros cômodos, segundo a Elgin. Para calcular os BTUs, considere a metragem do cômodo, a incidência de sol, o número de pessoas e os eletrônicos, conforme Consul e Midea."
+    },
+    {
+      "ref": "capacidade-climatizador#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que a Ventisol indica cobertura de 20 m² a 60 m², mas não dizem que Cadence e Midea indicam ambientes de até 60 m². As capacidades dos três reservatórios estão sustentadas.",
+      "fix": "A Ventisol indica área de cobertura de 20 m² a 60 m². O reservatório do Ventisol CLI45 PRO comporta 45 litros; o Cadence CompactAr tem tanque de 8,4 litros; e a Midea AKAF1_OUT comporta até 4,5 litros de água, sem bolsas de gelo."
+    },
+    {
+      "ref": "capacidade-ar-condicionado#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-ar-condicionado#1",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho da Consul diz que escolher BTUs demais pode resultar em ambiente frio e úmido, não que isso necessariamente resulta nesse efeito. O bloco transforma uma possibilidade em resultado certo.",
+      "fix": "Segundo a Consul, escolher BTUs demais pode deixar o ambiente frio, mas com sensação úmida, porque o ciclo pode ser curto demais para retirar a umidade. Escolher poucos BTUs faz o compressor trabalhar continuamente, podendo superaquecer e gastar muita energia."
+    },
+    {
+      "ref": "capacidade-ar-condicionado#2",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos citados mencionam a capacidade em kW, o consumo de energia e o ciclo normalizado de 1 hora por dia por mês, mas não informam explicitamente a unidade kWh/mês. Essa unidade foi acrescentada pelo bloco.",
+      "fix": "A etiqueta ENCE informa a capacidade de refrigeração em kW e o consumo de energia com base nos resultados de um ciclo normalizado. A nova etiqueta facilita identificar a eficiência de produtos com compressor inverter."
+    },
+    {
+      "ref": "requisitos-instalacao#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho da Elgin sustenta instalação simples, portabilidade e ausência de adaptação planejada, mas não diz que é preciso ter tomada próxima, nem que o aparelho não exige saída de ar para o exterior ou precisa apenas de local bem ventilado. Além disso, a compatibilidade da voltagem é afirmada pelo Inmetro, não pela Elgin.",
+      "fix": "Diga que o Inmetro recomenda verificar a compatibilidade da voltagem com a residência e que a Elgin descreve o climatizador como de instalação simples e portátil, sem afirmar requisitos de tomada, ventilação ou saída de ar que não aparecem nos trechos."
+    },
+    {
+      "ref": "requisitos-instalacao#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado sustenta direcionar a saída de ar quente para uma janela e a instalação dos modelos Split, Janela e Piso Teto por técnico qualificado, de preferência da rede credenciada Philco. Ele não menciona verificar se há tomada compatível.",
+      "fix": "Remova a referência à tomada ou escreva apenas: “Para o ar-condicionado portátil, a Philco informa que a instalação pode ser feita pelo usuário, direcionando a saída de ar quente para uma janela. Modelos Split, Janela e Piso Teto devem ser instalados por técnico qualificado, de preferência da rede credenciada Philco.”"
+    },
+    {
+      "ref": "requisitos-instalacao#2",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho recomenda verificar a instalação elétrica antes de receber os novos eletrodomésticos, não especificamente antes de comprar o ar-condicionado. A parte sobre verificar a compatibilidade da fiação e a quantidade de tomadas é sustentada.",
+      "fix": "Substitua “Antes de comprar ar-condicionado” por “Antes de receber ou instalar o ar-condicionado” e mantenha a recomendação de verificar a compatibilidade da fiação e a quantidade adequada de tomadas."
+    },
+    {
+      "ref": "manutencao-limpeza#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos não mostram que a Midea informa a necessidade de manter o nível de água abaixo do máximo; a Cadence faz essa afirmação. Também não há trecho da Cadence sobre tanque removível que facilite limpeza e abastecimento; essa informação aparece apenas no trecho da Midea.",
+      "fix": "A Cadence orienta não ultrapassar o nível máximo de água do reservatório. A Midea informa que o tanque removível facilita o abastecimento e a limpeza."
+    },
+    {
+      "ref": "manutencao-limpeza#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao-limpeza#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam que o climatizador refresca ou resfria levemente e não chega a resfriar, mas não dizem que o ar-condicionado reduz a temperatura do ar. Essa afirmação ficou sem apoio no material citado.",
+      "fix": "Manter apenas que, segundo a Elgin, o climatizador não chega a resfriar, e que, segundo a Philco, ele resfria levemente por evaporação da água; remover a afirmação sobre o ar-condicionado ou citar trecho que a sustente."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho da Philco não afirma que o climatizador adiciona umidade; apenas diz que ele resfria levemente por evaporação da água e funciona melhor em regiões secas. A afirmação sobre o modo Dry do ar-condicionado é sustentada.",
+      "fix": "Dizer que, segundo a Philco, o climatizador funciona melhor em regiões secas e que o modo Dry reduz a umidade do ar em dias abafados e chuvosos."
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "UNSUPPORTED",
+      "problem": "O trecho citado sustenta instalação simples e portabilidade, mas não afirma que o equipamento é um climatizador nem que a escolha deve ser feita especificamente por quem quer apenas refrescar o ambiente. A recomendação excede o trecho.",
+      "fix": "Dizer: “Segundo a Elgin, o climatizador tem instalação simples e pode ser levado para qualquer cômodo sem uma adaptação ou instalação planejada.”"
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos citados sustentam os fatores para definir a capacidade em BTU, mas não dizem que, para refrigerar ou aquecer, deve-se escolher um ar-condicionado. Essa recomendação ficou sem apoio.",
+      "fix": "Manter apenas que, segundo Consul e Midea, a definição da capacidade em BTU deve considerar metragem ou tamanho do cômodo, incidência de sol, número de pessoas e eletrônicos."
+    },
+    {
+      "ref": "como-decidir#3.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3.r3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#4",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#5",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam a capacidade de refrigeração em kW na ENCE e que o consumo se baseia em ciclo normalizado de 1 hora por dia por mês, mas não informam explicitamente que o consumo está declarado em kWh/mês. Além disso, outro trecho citado menciona consumo anual em kWh/ano, portanto a unidade mensal foi apresentada com precisão maior do que os trechos permitem.",
+      "fix": "Dizer: “Verifique na etiqueta ENCE a capacidade de refrigeração em kW e o consumo de energia. O Inmetro informa que o consumo se baseia nos resultados de um ciclo normalizado de 1 hora por dia por mês.”"
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "UNSUPPORTED. Os trechos sustentam que o climatizador refresca, mas não resfria nem aquece, e listam os fatores para calcular os BTUs. Porém, não dizem que se deve escolher um ar-condicionado quando é necessário refrigerar ou aquecer; essa conclusão não está explicitamente apoiada pelos trechos citados. Versão sustentável: Se você quer apenas refrescar o ambiente, um climatizador portátil de instalação simples pode ser levado para outros cômodos, segundo a Elgin. Para calcular os BTUs, considere a metragem do cômodo, a incidência de sol, o número de pessoas e os eletrônicos, conforme Consul e Midea."
+    },
+    {
+      "ref": "capacidade-climatizador#0",
+      "msg": "OVERSTATED. Os trechos sustentam que a Ventisol indica cobertura de 20 m² a 60 m², mas não dizem que Cadence e Midea indicam ambientes de até 60 m². As capacidades dos três reservatórios estão sustentadas. Versão sustentável: A Ventisol indica área de cobertura de 20 m² a 60 m². O reservatório do Ventisol CLI45 PRO comporta 45 litros; o Cadence CompactAr tem tanque de 8,4 litros; e a Midea AKAF1_OUT comporta até 4,5 litros de água, sem bolsas de gelo."
+    },
+    {
+      "ref": "capacidade-ar-condicionado#1",
+      "msg": "OVERSTATED. O trecho da Consul diz que escolher BTUs demais pode resultar em ambiente frio e úmido, não que isso necessariamente resulta nesse efeito. O bloco transforma uma possibilidade em resultado certo. Versão sustentável: Segundo a Consul, escolher BTUs demais pode deixar o ambiente frio, mas com sensação úmida, porque o ciclo pode ser curto demais para retirar a umidade. Escolher poucos BTUs faz o compressor trabalhar continuamente, podendo superaquecer e gastar muita energia."
+    },
+    {
+      "ref": "capacidade-ar-condicionado#2",
+      "msg": "OVERSTATED. Os trechos citados mencionam a capacidade em kW, o consumo de energia e o ciclo normalizado de 1 hora por dia por mês, mas não informam explicitamente a unidade kWh/mês. Essa unidade foi acrescentada pelo bloco. Versão sustentável: A etiqueta ENCE informa a capacidade de refrigeração em kW e o consumo de energia com base nos resultados de um ciclo normalizado. A nova etiqueta facilita identificar a eficiência de produtos com compressor inverter."
+    },
+    {
+      "ref": "requisitos-instalacao#0",
+      "msg": "MISATTRIBUTED. O trecho da Elgin sustenta instalação simples, portabilidade e ausência de adaptação planejada, mas não diz que é preciso ter tomada próxima, nem que o aparelho não exige saída de ar para o exterior ou precisa apenas de local bem ventilado. Além disso, a compatibilidade da voltagem é afirmada pelo Inmetro, não pela Elgin. Versão sustentável: Diga que o Inmetro recomenda verificar a compatibilidade da voltagem com a residência e que a Elgin descreve o climatizador como de instalação simples e portátil, sem afirmar requisitos de tomada, ventilação ou saída de ar que não aparecem nos trechos."
+    },
+    {
+      "ref": "requisitos-instalacao#1",
+      "msg": "UNSUPPORTED. O trecho citado sustenta direcionar a saída de ar quente para uma janela e a instalação dos modelos Split, Janela e Piso Teto por técnico qualificado, de preferência da rede credenciada Philco. Ele não menciona verificar se há tomada compatível. Versão sustentável: Remova a referência à tomada ou escreva apenas: “Para o ar-condicionado portátil, a Philco informa que a instalação pode ser feita pelo usuário, direcionando a saída de ar quente para uma janela. Modelos Split, Janela e Piso Teto devem ser instalados por técnico qualificado, de preferência da rede credenciada Philco.”"
+    },
+    {
+      "ref": "requisitos-instalacao#2",
+      "msg": "OVERSTATED. O trecho recomenda verificar a instalação elétrica antes de receber os novos eletrodomésticos, não especificamente antes de comprar o ar-condicionado. A parte sobre verificar a compatibilidade da fiação e a quantidade de tomadas é sustentada. Versão sustentável: Substitua “Antes de comprar ar-condicionado” por “Antes de receber ou instalar o ar-condicionado” e mantenha a recomendação de verificar a compatibilidade da fiação e a quantidade adequada de tomadas."
+    },
+    {
+      "ref": "manutencao-limpeza#0",
+      "msg": "MISATTRIBUTED. Os trechos não mostram que a Midea informa a necessidade de manter o nível de água abaixo do máximo; a Cadence faz essa afirmação. Também não há trecho da Cadence sobre tanque removível que facilite limpeza e abastecimento; essa informação aparece apenas no trecho da Midea. Versão sustentável: A Cadence orienta não ultrapassar o nível máximo de água do reservatório. A Midea informa que o tanque removível facilita o abastecimento e a limpeza."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "UNSUPPORTED. Os trechos sustentam que o climatizador refresca ou resfria levemente e não chega a resfriar, mas não dizem que o ar-condicionado reduz a temperatura do ar. Essa afirmação ficou sem apoio no material citado. Versão sustentável: Manter apenas que, segundo a Elgin, o climatizador não chega a resfriar, e que, segundo a Philco, ele resfria levemente por evaporação da água; remover a afirmação sobre o ar-condicionado ou citar trecho que a sustente."
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "msg": "UNSUPPORTED. O trecho da Philco não afirma que o climatizador adiciona umidade; apenas diz que ele resfria levemente por evaporação da água e funciona melhor em regiões secas. A afirmação sobre o modo Dry do ar-condicionado é sustentada. Versão sustentável: Dizer que, segundo a Philco, o climatizador funciona melhor em regiões secas e que o modo Dry reduz a umidade do ar em dias abafados e chuvosos."
+    },
+    {
+      "ref": "como-decidir#1",
+      "msg": "UNSUPPORTED. O trecho citado sustenta instalação simples e portabilidade, mas não afirma que o equipamento é um climatizador nem que a escolha deve ser feita especificamente por quem quer apenas refrescar o ambiente. A recomendação excede o trecho. Versão sustentável: Dizer: “Segundo a Elgin, o climatizador tem instalação simples e pode ser levado para qualquer cômodo sem uma adaptação ou instalação planejada.”"
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "UNSUPPORTED. Os trechos citados sustentam os fatores para definir a capacidade em BTU, mas não dizem que, para refrigerar ou aquecer, deve-se escolher um ar-condicionado. Essa recomendação ficou sem apoio. Versão sustentável: Manter apenas que, segundo Consul e Midea, a definição da capacidade em BTU deve considerar metragem ou tamanho do cômodo, incidência de sol, número de pessoas e eletrônicos."
+    },
+    {
+      "ref": "como-decidir#5",
+      "msg": "OVERSTATED. Os trechos sustentam a capacidade de refrigeração em kW na ENCE e que o consumo se baseia em ciclo normalizado de 1 hora por dia por mês, mas não informam explicitamente que o consumo está declarado em kWh/mês. Além disso, outro trecho citado menciona consumo anual em kWh/ano, portanto a unidade mensal foi apresentada com precisão maior do que os trechos permitem. Versão sustentável: Dizer: “Verifique na etiqueta ENCE a capacidade de refrigeração em kW e o consumo de energia. O Inmetro informa que o consumo se baseia nos resultados de um ciclo normalizado de 1 hora por dia por mês.”"
+    }
+  ]
+}
