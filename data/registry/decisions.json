@@ -765,5 +765,49 @@
     "action": "allow",
     "source_class": "regulator",
     "publisher": "Anvisa"
+  },
+  {
+    "host": "prefeitura.pbh.gov.br",
+    "confidence": 0.95,
+    "reason": "Órgão público municipal (prefeitura) que não cria nem fiscaliza regras técnicas de produtos de sono, cama, banho ou mobiliário. É administração pública genérica, não regulator qualificado.",
+    "at": "2026-12-26T01:03:27.349Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "nuclep.gov.br",
+    "confidence": 0.95,
+    "reason": "Site de compras públicas e licitações (pregão eletrônico), não é fonte primária de informações técnicas sobre produtos.",
+    "at": "2026-12-26T01:03:27.349Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "camariaenxovais.com.br",
+    "confidence": 0.92,
+    "reason": "Site oficial que afirma vender 'saindo direto da fábrica', comercializa produtos de cama e banho (lençol, enxovais) que correspondem aos tipos aceitos, e apresenta-se como fabricante com venda direta ao consumidor.",
+    "at": "2026-12-26T01:03:27.349Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "Camaria Enxovais"
+  },
+  {
+    "host": "leroymerlin.com.br",
+    "confidence": 0.95,
+    "reason": "Leroy Merlin é uma loja que revende produtos de múltiplas marcas (como Jolitex), não fabrica os produtos. É um marketplace/varejista, não uma fonte primária de manufatura.",
+    "at": "2026-12-26T01:03:27.349Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "dinspiracaohome.com.br",
+    "confidence": 0.92,
+    "reason": "Site oficial que fabrica roupas de cama e lençóis em sua fábrica em Brusque/SC, vendendo diretamente ao consumidor. Título e descrição confirmam produção própria de produtos do escopo (jogos de cama, lençóis, fronhas).",
+    "at": "2026-12-26T01:03:27.349Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "D'Inspiração Home"
   }
 ]
