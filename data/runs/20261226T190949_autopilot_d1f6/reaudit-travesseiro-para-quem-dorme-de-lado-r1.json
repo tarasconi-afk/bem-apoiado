@@ -1,0 +1,46 @@
+{
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Segundo a Duoflex, quem dorme de lado deve usar um travesseiro cuja altura se encaixe entre a cabeça e o colchão. O Travesseiro Conforto Regulável da Ortobom pode ser ajustado em duas alturas diferentes para buscar mais conforto.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_bc02525ba76b",
+        "clm_34ee745b5e83",
+        "clm_e2ea40d2ebea"
+      ]
+    },
+    {
+      "ref": "alturas-fabricantes#0",
+      "action": "replace",
+      "text": "A Duoflex recomenda travesseiros mais altos para quem dorme de lado, com altura que preencha o espaço entre a cabeça e o colchão. A Probel lista modelos específicos de 12 cm e de 14 cm como ideais para dormir de lado.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_bc02525ba76b",
+        "clm_c5267b077d94",
+        "clm_737c0cd0be7a",
+        "clm_97222d79822a",
+        "clm_af008e779265",
+        "clm_755d8f55b783"
+      ]
+    },
+    {
+      "ref": "materiais-recomendados#0",
+      "action": "replace",
+      "text": "No Travesseiro Nasa Plenitude da Probel, a espuma viscoelástica D40 com gel regulador proporciona suporte firme e excelente adaptação, envolvendo a cabeça e o pescoço, segundo o fabricante. A Duoflex informa que o Travesseiro Natural Látex é elástico, macio, resiliente, durável, mantém ventilação interna e declara que possui propriedades hipoalergênicas; o Inmetro não avalia essa propriedade. No Travesseiro Grid Tech da Luuna, o material é látex Talalay que oferece suporte e conforto com tecnologia híbrida, segundo a fabricante.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_c04222681775",
+        "clm_040d170f6500",
+        "clm_3961df101035"
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "a resposta curta não pode abrir citando a fonte (\"Segundo a Ortobom...\", \"Segundo fabricantes...\"): comece pela resposta prática (o que escolher e para quem); a fonte entra depois, se precisar."
+    }
+  ]
+}
