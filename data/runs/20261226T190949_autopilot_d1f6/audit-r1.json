@@ -1,0 +1,74 @@
+{
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "MISATTRIBUTED",
+      "problem": "As características do produto e as instruções de cuidado são apresentadas como fatos gerais, embora os trechos citados sejam declarações da Plumasul. Além disso, os trechos não sustentam afirmar que o modelo não atende a quem precisa de algodão, plumas ou “outra rotina”.",
+      "fix": "Segundo a Plumasul, o Summer Soft Touch tem tecido de microfibra 100% poliéster e enchimento de fibra de poliéster manta com gramatura de 100 g/m². A marca também informa que não se deve secá-lo em tambor nem passá-lo e que ele deve secar à sombra, sem torcer; portanto, essas são as instruções de cuidado declaradas pela fabricante."
+    },
+    {
+      "ref": "medidas-por-tamanho#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-por-tamanho#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-por-tamanho#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "medidas-por-tamanho#0.r3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidado-lavagem#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho separa “temperatura máxima de lavagem 40 °C” de “lavar a seco”. O bloco combina as duas instruções como se a lavagem a seco tivesse temperatura máxima de 40 °C, algo que a fonte não afirma.",
+      "fix": "No edredom Summer Soft Touch, a Plumasul indica temperatura máxima de lavagem de 40 °C e lavar a seco; também orienta não alvejar, não secar em tambor, secar à sombra sem torcer e não passar."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "verdict",
+      "msg": "MISATTRIBUTED. As características do produto e as instruções de cuidado são apresentadas como fatos gerais, embora os trechos citados sejam declarações da Plumasul. Além disso, os trechos não sustentam afirmar que o modelo não atende a quem precisa de algodão, plumas ou “outra rotina”. Versão sustentável: O Summer Soft Touch tem tecido de microfibra 100% poliéster e enchimento de fibra de poliéster manta com gramatura de 100 g/m², segundo a Plumasul. A marca também informa que não se deve secá-lo em tambor nem passá-lo e que ele deve secar à sombra, sem torcer; portanto, essas são as instruções de cuidado declaradas pela fabricante."
+    },
+    {
+      "ref": "cuidado-lavagem#0",
+      "msg": "MISATTRIBUTED. O trecho separa “temperatura máxima de lavagem 40 °C” de “lavar a seco”. O bloco combina as duas instruções como se a lavagem a seco tivesse temperatura máxima de 40 °C, algo que a fonte não afirma. Versão sustentável: No edredom Summer Soft Touch, a Plumasul indica temperatura máxima de lavagem de 40 °C e lavar a seco; também orienta não alvejar, não secar em tambor, secar à sombra sem torcer e não passar."
+    }
+  ]
+}
