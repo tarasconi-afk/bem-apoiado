@@ -1,0 +1,577 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Escolha uma cadeira fixa para uso ocasional de 1 a 3 horas, quando a mobilidade não for necessária; para um posto de trabalho de uso contínuo ou quando precisar acessar gavetas e elementos ao redor sem se levantar, considere uma cadeira giratória com rodízios, segundo a Flexform.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_2033d150924d",
+        "clm_088937ce0dc2"
+      ]
+    },
+    {
+      "ref": "altura-do-assento#0",
+      "action": "replace",
+      "text": "Um documento do Comprasnet especifica que o assento deve ser regulável entre 420 mm e 520 mm (42 cm a 52 cm). A Cavaletti informa que seus modelos têm regulagem de altura a gás. Confira na ficha técnica a altura atual e a faixa de ajuste do modelo escolhido.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_01476db5c52a",
+        "clm_a00e061da5c2"
+      ]
+    },
+    {
+      "ref": "medidas-totais#0",
+      "action": "replace",
+      "text": "A ficha técnica deve informar as medidas totais em centímetros ou milímetros: altura total, largura e profundidade do assento, e altura e largura do encosto. Essas medidas ajudam a conferir se a cadeira cabe no espaço disponível.",
+      "basis": "framing",
+      "claim_ids": []
+    },
+    {
+      "ref": "capacidade-de-peso#0",
+      "action": "replace",
+      "text": "Segundo a Flexform, para usuários acima de 110 kg, verifique se a capacidade de carga dos rodízios está declarada na ficha técnica e se cobre o seu peso com margem.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_840d26d7515f"
+      ]
+    },
+    {
+      "ref": "tipo-de-cadeira#0",
+      "action": "replace",
+      "text": "Segundo a Flexform, uma cadeira fixa é adequada para uso ocasional de 1 a 3 horas quando não é necessária mobilidade. Para um posto de trabalho de uso contínuo ou para acessar gavetas laterais e elementos ao redor sem levantar, escolha uma cadeira giratória com rodízios.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_2033d150924d",
+        "clm_088937ce0dc2"
+      ]
+    },
+    {
+      "ref": "altura-regulavel#0",
+      "action": "replace",
+      "text": "A Cavaletti informa que o assento possui regulagem de altura por mecanismo a gás. Um documento do Comprasnet especifica uma faixa regulável de 420 mm a 520 mm (42 cm a 52 cm), permitindo ajuste conforme a altura disponível.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_a00e061da5c2",
+        "clm_01476db5c52a"
+      ]
+    },
+    {
+      "ref": "revestimento-e-limpeza#0",
+      "action": "replace",
+      "text": "A ergocadeiras afirma que o mesh oferece melhor conforto térmico, especialmente em ambientes acima de 24 °C sem climatização constante. O PU é menos adequado nessas condições, causando desconforto entre 1 e 2 horas de uso contínuo.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_d2da5650d280",
+        "clm_b4c0ec0b28a3"
+      ]
+    },
+    {
+      "ref": "rodizios#0",
+      "action": "replace",
+      "text": "Se a penteadeira tem piso duro (cerâmica, madeira, porcelanato), a Cavaletti recomenda rodízios de PU. Para carpetes, tapetes e similares, recomenda rodízios de nylon. Confira na ficha técnica qual tipo a cadeira possui.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_b1d348813121"
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Usar 1 a 3 horas, sem necessidade de mobilidade",
+          "claim_ids": [
+            "clm_2033d150924d"
+          ]
+        },
+        {
+          "text": "Cadeira fixa, segundo a Flexform",
+          "claim_ids": [
+            "clm_2033d150924d"
+          ]
+        },
+        {
+          "text": "Altura do assento em cm",
+          "claim_ids": [
+            "clm_01476db5c52a"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Usar de forma contínua ou acessar gavetas ao redor",
+          "claim_ids": [
+            "clm_088937ce0dc2"
+          ]
+        },
+        {
+          "text": "Cadeira giratória com rodízios, segundo a Flexform",
+          "claim_ids": [
+            "clm_088937ce0dc2"
+          ]
+        },
+        {
+          "text": "Se a base é giratória e tipo de rodízio",
+          "claim_ids": [
+            "clm_b1d348813121"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Pesar mais de 110 kg",
+          "claim_ids": [
+            "clm_840d26d7515f"
+          ]
+        },
+        {
+          "text": "Cadeira com rodízios",
+          "claim_ids": [
+            "clm_840d26d7515f"
+          ]
+        },
+        {
+          "text": "Capacidade de carga declarada dos rodízios, segundo a Flexform",
+          "claim_ids": [
+            "clm_840d26d7515f"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Precisar ajustar altura conforme o espaço",
+          "claim_ids": [
+            "clm_a00e061da5c2",
+            "clm_01476db5c52a"
+          ]
+        },
+        {
+          "text": "Cadeira com regulagem de altura a gás",
+          "claim_ids": [
+            "clm_a00e061da5c2"
+          ]
+        },
+        {
+          "text": "Faixa de ajuste em cm; documento do Comprasnet especifica 42 a 52 cm",
+          "claim_ids": [
+            "clm_01476db5c52a"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#0.r7",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Cadeira com revestimento PU",
+          "claim_ids": [
+            "clm_c20e08df948e"
+          ]
+        },
+        {
+          "text": "Verificar cuidados de manutenção na ficha",
+          "claim_ids": [
+            "clm_c20e08df948e"
+          ]
+        },
+        {
+          "text": "Segundo a ergocadeiras, aplicar hidratante de couro sintético a cada 2 ou 3 meses para evitar descascamento",
+          "claim_ids": [
+            "clm_c20e08df948e"
+          ]
+        }
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Cadeira para penteadeira: qual escolher",
+    "description": "Escolha cadeira fixa ou giratória conforme o tempo de uso, confira altura do assento, capacidade de peso e revestimento na ficha técnica antes de comprar.",
+    "verdict": {
+      "text": "Escolha uma cadeira fixa para uso ocasional de 1 a 3 horas, quando a mobilidade não for necessária; para um posto de trabalho de uso contínuo ou quando precisar acessar gavetas e elementos ao redor sem se levantar, considere uma cadeira giratória com rodízios, segundo a Flexform.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_2033d150924d",
+        "clm_088937ce0dc2"
+      ]
+    },
+    "sections": [
+      {
+        "id": "altura-do-assento",
+        "heading": "Qual altura do assento conferir na ficha",
+        "blocks": [
+          {
+            "text": "Um documento do Comprasnet especifica que o assento deve ser regulável entre 420 mm e 520 mm (42 cm a 52 cm). A Cavaletti informa que seus modelos têm regulagem de altura a gás. Confira na ficha técnica a altura atual e a faixa de ajuste do modelo escolhido.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_01476db5c52a",
+              "clm_a00e061da5c2"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "medidas-totais",
+        "heading": "Medidas totais da cadeira",
+        "blocks": [
+          {
+            "text": "A ficha técnica deve informar as medidas totais em centímetros ou milímetros: altura total, largura e profundidade do assento, e altura e largura do encosto. Essas medidas ajudam a conferir se a cadeira cabe no espaço disponível.",
+            "basis": "framing",
+            "claim_ids": [],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "capacidade-de-peso",
+        "heading": "Capacidade de peso declarada",
+        "blocks": [
+          {
+            "text": "Segundo a Flexform, para usuários acima de 110 kg, verifique se a capacidade de carga dos rodízios está declarada na ficha técnica e se cobre o seu peso com margem.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_840d26d7515f"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "tipo-de-cadeira",
+        "heading": "Cadeira fixa ou giratória",
+        "blocks": [
+          {
+            "text": "Segundo a Flexform, uma cadeira fixa é adequada para uso ocasional de 1 a 3 horas quando não é necessária mobilidade. Para um posto de trabalho de uso contínuo ou para acessar gavetas laterais e elementos ao redor sem levantar, escolha uma cadeira giratória com rodízios.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_2033d150924d",
+              "clm_088937ce0dc2"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "altura-regulavel",
+        "heading": "Regulagem de altura do assento",
+        "blocks": [
+          {
+            "text": "A Cavaletti informa que o assento possui regulagem de altura por mecanismo a gás. Um documento do Comprasnet especifica uma faixa regulável de 420 mm a 520 mm (42 cm a 52 cm), permitindo ajuste conforme a altura disponível.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_a00e061da5c2",
+              "clm_01476db5c52a"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "revestimento-e-limpeza",
+        "heading": "Revestimento e cuidados de limpeza",
+        "blocks": [
+          {
+            "text": "A ergocadeiras afirma que o mesh oferece melhor conforto térmico, especialmente em ambientes acima de 24 °C sem climatização constante. O PU é menos adequado nessas condições, causando desconforto entre 1 e 2 horas de uso contínuo, segundo a ergocadeiras.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_d2da5650d280",
+              "clm_b4c0ec0b28a3"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Para mesh, a recomendação geral é limpar com pano úmido e evitar solventes, segundo a ergocadeiras. Para PU, orienta-se limpar com pano úmido e água, ocasionalmente com sabão neutro bem diluído, e hidratar com hidratante de couro sintético a cada 2 ou 3 meses para evitar descascamento, conforme a ergocadeiras.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_b3e3da9ea274",
+              "clm_37965bff6983",
+              "clm_c20e08df948e"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "rodizios",
+        "heading": "Tipo de rodízio conforme o piso",
+        "blocks": [
+          {
+            "text": "Se a penteadeira tem piso duro (cerâmica, madeira, porcelanato), a Cavaletti recomenda rodízios de PU. Para carpetes, tapetes e similares, recomenda rodízios de nylon. Confira na ficha técnica qual tipo a cadeira possui.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_b1d348813121"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "kind": "table",
+            "caption": "O que conferir na ficha conforme seu perfil",
+            "columns": [
+              "Seu perfil de uso",
+              "Tipo de cadeira",
+              "O que conferir na ficha"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Usar 1 a 3 horas, sem necessidade de mobilidade",
+                    "claim_ids": [
+                      "clm_2033d150924d"
+                    ]
+                  },
+                  {
+                    "text": "Cadeira fixa, segundo a Flexform",
+                    "claim_ids": [
+                      "clm_2033d150924d"
+                    ]
+                  },
+                  {
+                    "text": "Altura do assento em cm",
+                    "claim_ids": [
+                      "clm_01476db5c52a"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Usar de forma contínua ou acessar gavetas ao redor",
+                    "claim_ids": [
+                      "clm_088937ce0dc2"
+                    ]
+                  },
+                  {
+                    "text": "Cadeira giratória com rodízios, segundo a Flexform",
+                    "claim_ids": [
+                      "clm_088937ce0dc2"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Cavaletti, se a base é giratória e tipo de rodízio",
+                    "claim_ids": [
+                      "clm_b1d348813121"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Pesar mais de 110 kg",
+                    "claim_ids": [
+                      "clm_840d26d7515f"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Flexform, cadeira com rodízios",
+                    "claim_ids": [
+                      "clm_840d26d7515f"
+                    ]
+                  },
+                  {
+                    "text": "Capacidade de carga declarada dos rodízios, segundo a Flexform",
+                    "claim_ids": [
+                      "clm_840d26d7515f"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Precisar ajustar altura conforme o espaço",
+                    "claim_ids": [
+                      "clm_a00e061da5c2",
+                      "clm_01476db5c52a"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Cavaletti, cadeira com regulagem de altura a gás",
+                    "claim_ids": [
+                      "clm_a00e061da5c2"
+                    ]
+                  },
+                  {
+                    "text": "Faixa de ajuste em cm; documento do Comprasnet especifica 42 a 52 cm",
+                    "claim_ids": [
+                      "clm_01476db5c52a"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Piso duro (cerâmica, madeira, porcelanato)",
+                    "claim_ids": [
+                      "clm_b1d348813121"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Cavaletti, cadeira com rodízios de PU",
+                    "claim_ids": [
+                      "clm_b1d348813121"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Cavaletti, tipo de rodízio (PU ou nylon)",
+                    "claim_ids": [
+                      "clm_b1d348813121"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Piso com carpete ou tapete",
+                    "claim_ids": [
+                      "clm_b1d348813121"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Cavaletti, cadeira com rodízios de nylon",
+                    "claim_ids": [
+                      "clm_b1d348813121"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Cavaletti, tipo de rodízio (nylon ou PU)",
+                    "claim_ids": [
+                      "clm_b1d348813121"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Ambiente quente, acima de 24 °C sem climatização",
+                    "claim_ids": [
+                      "clm_d2da5650d280"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a ergocadeiras, cadeira com revestimento mesh",
+                    "claim_ids": [
+                      "clm_d2da5650d280"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a ergocadeiras, material do revestimento (mesh ou PU)",
+                    "claim_ids": [
+                      "clm_d2da5650d280"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Cadeira com revestimento PU",
+                    "claim_ids": [
+                      "clm_c20e08df948e"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a ergocadeiras, verificar cuidados de manutenção na ficha",
+                    "claim_ids": [
+                      "clm_c20e08df948e"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a ergocadeiras, aplicar hidratante de couro sintético a cada 2 ou 3 meses para evitar descascamento",
+                    "claim_ids": [
+                      "clm_c20e08df948e"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "UNSUPPORTED. Os trechos sustentam a distinção entre cadeira fixa para uso ocasional de 1 a 3 horas e cadeira giratória com rodízios para uso contínuo e acesso a elementos ao redor. Porém, não dizem para conferir altura do assento, capacidade de peso ou material do revestimento, nem que esses dados devem ser usados para decidir conforme o peso do usuário e o ambiente. Versão sustentável: Escolha uma cadeira fixa para uso ocasional de 1 a 3 horas, quando a mobilidade não for necessária; para um posto de trabalho de uso contínuo ou quando precisar acessar gavetas e elementos ao redor sem se levantar, considere uma cadeira giratória com rodízios, conforme a Flexform."
+    },
+    {
+      "ref": "altura-do-assento#0",
+      "msg": "MISATTRIBUTED. A Cavaletti não afirma que a ficha técnica deve informar a altura do assento em centímetros. O trecho da Cavaletti apenas menciona regulagem de altura a gás; a faixa de 420 a 520 mm aparece em um documento do Comprasnet. Além disso, os trechos não sustentam que essa medida determine o conforto na altura de uma penteadeira nem que a cadeira citada tenha exatamente essa faixa de ajuste. Versão sustentável: Os trechos citados permitem dizer: \"Um documento do Comprasnet exige assento regulável entre 420 mm e 520 mm, enquanto a Cavaletti informa, para o produto citado, regulagem de altura a gás. Confira na ficha técnica a altura e a faixa de ajuste do modelo.\""
+    },
+    {
+      "ref": "medidas-totais#0",
+      "msg": "FACT_IN_FRAMING. O bloco está marcado como framing, mas afirma fatos sobre a ficha técnica, as medidas da cadeira, o espaço da penteadeira e o conforto; não é apenas uma frase de transição sobre a própria página. Versão sustentável: A seguir, veja o que as fontes dizem sobre as medidas totais e como conferi-las antes da compra."
+    },
+    {
+      "ref": "capacidade-de-peso#0",
+      "msg": "UNSUPPORTED. O trecho citado não diz que a ficha técnica deve informar a capacidade máxima em kg nem recomenda escolher um modelo com capacidade superior ao peso do usuário. Ele sustenta apenas que, para usuários acima de 110 kg, deve-se verificar se a capacidade de carga dos rodízios está declarada e cobre o peso com margem. Versão sustentável: Segundo a Flexform, para usuários acima de 110 kg, verifique se a capacidade de carga dos rodízios está declarada e se cobre o peso com margem."
+    },
+    {
+      "ref": "tipo-de-cadeira#0",
+      "msg": "OVERSTATED. Os trechos sustentam cadeira fixa para uso ocasional de 1 a 3 horas sem necessidade de mobilidade e cadeira giratória com rodízios para posto de trabalho de uso contínuo, com acesso a gavetas laterais. Porém, o bloco amplia isso para qualquer uso por mais tempo, troca o contexto por uma penteadeira e acrescenta, sem apoio, que a ficha técnica deve informar se a base é fixa ou giratória e o tipo de rodízio. Versão sustentável: Segundo a Flexform, uma cadeira fixa é adequada para uso ocasional de 1 a 3 horas quando não é necessária mobilidade, enquanto uma cadeira giratória com rodízios é indicada para posto de trabalho de uso contínuo e facilita o acesso a gavetas laterais sem levantar."
+    },
+    {
+      "ref": "altura-regulavel#0",
+      "msg": "MISATTRIBUTED. A Cavaletti apenas informa que o assento tem regulagem de altura a gás; o trecho não recomenda escolher o modelo para ajustar a cadeira à penteadeira nem afirma que a regulagem acomodará diferentes penteadeiras. A faixa de 420 a 520 mm aparece em um edital do Comprasnet, não na ficha técnica da Cavaletti. Versão sustentável: A Cavaletti informa que o assento tem regulagem de altura a gás. Um edital do Comprasnet especifica uma faixa regulável de 420 mm a 520 mm (42 cm a 52 cm)."
+    },
+    {
+      "ref": "revestimento-e-limpeza#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam que a ergocadeiras considera o mesh superior em conforto térmico, especialmente acima de 24 °C sem climatização, e que o PU exige manutenção para evitar descascamento. Porém, não dizem que a ficha técnica deve informar o material, não mencionam penteadeiras e não afirmam que o PU pode ser considerado em ambiente climatizado. Essas condições foram acrescentadas ao bloco. Versão sustentável: A ergocadeiras afirma que o mesh oferece melhor conforto térmico, especialmente em ambientes acima de 24 °C sem climatização constante. Para o PU, a fonte orienta o uso de hidratante de couro sintético a cada 2 ou 3 meses para evitar descascamento."
+    },
+    {
+      "ref": "rodizios#0",
+      "msg": "UNSUPPORTED. O trecho sustenta as recomendações da Cavaletti para usar rodízios de PU em pisos duros e de nylon em carpetes, tapetes e similares, mas não diz que a ficha técnica deve informar o tipo de rodízio. Versão sustentável: Se a penteadeira tem piso duro, a Cavaletti recomenda rodízios de PU; para carpetes, tapetes e similares, recomenda rodízios de nylon."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "UNSUPPORTED. Os trechos sustentam o uso ocasional de 1 a 3 horas e a indicação de cadeira fixa quando a mobilidade não é necessária, mas não dizem que se deve conferir a altura do assento nem a capacidade de peso. Versão sustentável: Manter a indicação de cadeira fixa para uso ocasional de 1 a 3 horas sem necessidade de mobilidade e remover os itens de altura e capacidade, ou acrescentar evidências para eles."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "UNSUPPORTED. O trecho sustenta o uso contínuo, a rotação e o acesso a gavetas laterais, mas não sustenta conferir altura do assento, capacidade de peso ou tipo de rodízio. Versão sustentável: Usar: \"Para uso contínuo ou para acessar gavetas laterais e interagir ao redor, a Flexform indica cadeira giratória com rodízios; confira se a cadeira tem esse mecanismo.\""
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "msg": "OVERSTATED. A evidência orienta usuários acima de 110 kg a verificar a capacidade dos rodízios, mas não estabelece que a recomendação vale para qualquer tipo de cadeira. Versão sustentável: Substituir \"Qualquer tipo\" por \"Cadeira com rodízios\" e manter a orientação de verificar se a capacidade declarada cobre o peso com margem."
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "msg": "UNSUPPORTED. Os trechos sustentam a existência de regulagem de altura e, em outro documento, uma faixa de 420 a 520 mm, mas não relacionam a necessidade de ajuste à penteadeira. Além disso, a faixa é informada pelo Comprasnet, não pela Cavaletti. Versão sustentável: Usar: \"Para quem precisa ajustar a altura, confira se há regulagem de altura; um documento do Comprasnet especifica faixa de 420 a 520 mm.\""
+    },
+    {
+      "ref": "como-decidir#0.r7",
+      "msg": "UNSUPPORTED. Os trechos dizem que o PU retém calor e pode causar desconforto em ambientes quentes sem ar-condicionado, além de recomendar hidratante para couro sintético a cada 2 ou 3 meses para evitar descascamento. Eles não dizem que PU é a opção indicada para ambiente climatizado nem sustentam o exemplo de limpeza. Versão sustentável: Usar: \"Para uma cadeira com revestimento PU, confira na ficha os cuidados de manutenção; a ergocadeiras recomenda hidratante de couro sintético a cada 2 ou 3 meses para evitar descascamento.\""
+    }
+  ],
+  "usage": {
+    "input_tokens": 46221,
+    "output_tokens": 4275
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "model": "gpt-5.6-luna",
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "quando-faz-diferenca#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A segunda frase apresenta como fato geral a afirmação de que, para um usuário de 1,90 m, a posição fica mais alta que a referência da maioria dos apoios de cabeça, embora o trecho citado seja uma declaração da ergocadeiras. A atribuição da primeira frase não deixa claramente atribuída a segunda.",
+      "fix": "Segundo a ergocadeiras, para um usuário de 1,90 m, a posição do apoio de cabeça fica consideravelmente mais alta do que a posição de referência para a qual a maioria dos apoios de cabeça é calibrada."
+    },
+    {
+      "ref": "quando-faz-diferenca#1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Depois da atribuição inicial à ergocadeiras, as frases seguintes apresentam como fatos gerais as afirmações do fabricante sobre o encosto alto, o posicionamento na nuca, o empurrão da cabeça para frente e a altura de 60 cm a 75 cm.",
+      "fix": "Segundo a ergocadeiras, para pessoas abaixo de 1,60 m, um encosto muito alto pode posicionar o apoio de cabeça na nuca em vez do occipital e empurrar a cabeça para frente; a marca afirma que encostos entre 60 cm e 75 cm frequentemente oferecem melhor posicionamento do apoio cervical."
+    },
+    {
+      "ref": "regulagens-e-dimensoes#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "regulagens-e-dimensoes#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "regulagens-e-dimensoes#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "inclusao-e-acessorio#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "inclusao-e-acessorio#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "inclusao-e-acessorio#2",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "O bloco, embora apresentado como framing, faz uma afirmação prática sobre onde confirmar se o apoio de cabeça está listado com o modelo ou em acessórios, mas não há trecho citado que sustente essa orientação.",
+      "fix": "Remova o bloco ou acrescente uma evidência que mostre essa orientação; sem evidência, não é possível afirmar onde essa confirmação deve ser feita."
+    },
+    {
+      "ref": "peso-suportado#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "nr17-referencia#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "nr17-referencia#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos da Frisokar e da ThunderX3 apenas descrevem ajustes dos apoios; não mostram que essas marcas recomendam verificar o contato com o occipital sem empurrar a cabeça para frente. Essa orientação é sustentada apenas pelo trecho da ergocadeiras.",
+      "fix": "Procure um apoio com ajustes de altura, inclinação ou outras dimensões de posicionamento, conforme as características citadas nos produtos da Frisokar e da ThunderX3; a ergocadeiras recomenda que ele toque o occipital sem empurrar a cabeça para frente."
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ]
+}

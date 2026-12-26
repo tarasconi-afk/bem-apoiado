@@ -1,0 +1,128 @@
+{
+  "findings": [
+    {
+      "ref": "revestimento-e-limpeza#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r4",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r5",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r6",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "altura-do-assento#0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho da Cavaletti cita um produto específico, mas o bloco generaliza para “seus modelos”. Além disso, o trecho não informa a faixa de ajuste nem a altura atual do modelo.",
+      "fix": "O documento do Comprasnet especifica regulagem do assento entre 420 mm e 520 mm (42 cm a 52 cm). Na página do produto Start-Plus, a Cavaletti informa que o assento tem regulagem de altura a gás. Confira na ficha técnica do modelo escolhido a altura e a faixa de ajuste."
+    },
+    {
+      "ref": "medidas-totais#0",
+      "verdict": "FACT_IN_FRAMING",
+      "problem": "O bloco está marcado como framing, mas afirma fatos sobre o conteúdo exigido da ficha técnica, as unidades e quais medidas devem ser informadas, além de uma consequência prática sobre o uso dessas medidas. Como não há trechos citados, essas afirmações não podem ser tratadas como mero enquadramento da página.",
+      "fix": "A seguir, veja as informações disponíveis sobre as medidas totais das cadeiras."
+    },
+    {
+      "ref": "capacidade-de-peso#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "tipo-de-cadeira#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "altura-regulavel#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "revestimento-e-limpeza#0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho sustenta que o PU tem desempenho inferior e que, em ambientes quentes sem ar-condicionado, o desconforto aparece entre 1 e 2 horas. Ele não vincula esse intervalo especificamente às condições de ambientes acima de 24 °C sem climatização constante; essa associação torna a afirmação mais ampla que a evidência citada.",
+      "fix": "A ergocadeiras afirma que o mesh é superior em conforto térmico e especialmente adequado para ambientes acima de 24 °C sem climatização constante. Segundo a ergocadeiras, o PU tem desempenho térmico inferior e, em ambientes quentes sem ar-condicionado, o desconforto aparece entre 1 e 2 horas de uso contínuo."
+    },
+    {
+      "ref": "rodizios#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam as recomendações de PU para pisos duros e de nylon para carpetes, tapetes e similares, atribuídas à Cavaletti. Porém, não dizem para conferir na ficha técnica qual tipo a cadeira possui, nem mencionam penteadeira.",
+      "fix": "A Cavaletti recomenda rodízios de PU para pisos duros, como pisos amadeirados, porcelanatos e cerâmicas, e rodízios de nylon para carpetes, tapetes e similares."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O trecho da Cavaletti sustenta apenas a distinção entre tipos de rodízio e os pisos recomendados; não diz que a base é giratória. Essa parte foi atribuída à Cavaletti, embora o trecho da Flexform seja o que menciona cadeira giratória com rodízios.",
+      "fix": "O que conferir na ficha: tipo de rodízio, segundo a Cavaletti; e, se necessário, verificar se a base é giratória conforme a descrição da cadeira."
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r7",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "altura-do-assento#0",
+      "msg": "OVERSTATED. O trecho da Cavaletti cita um produto específico, mas o bloco generaliza para “seus modelos”. Além disso, o trecho não informa a faixa de ajuste nem a altura atual do modelo. Versão sustentável: O documento do Comprasnet especifica regulagem do assento entre 420 mm e 520 mm (42 cm a 52 cm). Na página do produto Start-Plus, a Cavaletti informa que o assento tem regulagem de altura a gás. Confira na ficha técnica do modelo escolhido a altura e a faixa de ajuste."
+    },
+    {
+      "ref": "medidas-totais#0",
+      "msg": "FACT_IN_FRAMING. O bloco está marcado como framing, mas afirma fatos sobre o conteúdo exigido da ficha técnica, as unidades e quais medidas devem ser informadas, além de uma consequência prática sobre o uso dessas medidas. Como não há trechos citados, essas afirmações não podem ser tratadas como mero enquadramento da página. Versão sustentável: A seguir, veja as informações disponíveis sobre as medidas totais das cadeiras."
+    },
+    {
+      "ref": "revestimento-e-limpeza#0",
+      "msg": "OVERSTATED. O trecho sustenta que o PU tem desempenho inferior e que, em ambientes quentes sem ar-condicionado, o desconforto aparece entre 1 e 2 horas. Ele não vincula esse intervalo especificamente às condições de ambientes acima de 24 °C sem climatização constante; essa associação torna a afirmação mais ampla que a evidência citada. Versão sustentável: A ergocadeiras afirma que o mesh é superior em conforto térmico e especialmente adequado para ambientes acima de 24 °C sem climatização constante. Segundo a ergocadeiras, o PU tem desempenho térmico inferior e, em ambientes quentes sem ar-condicionado, o desconforto aparece entre 1 e 2 horas de uso contínuo."
+    },
+    {
+      "ref": "rodizios#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam as recomendações de PU para pisos duros e de nylon para carpetes, tapetes e similares, atribuídas à Cavaletti. Porém, não dizem para conferir na ficha técnica qual tipo a cadeira possui, nem mencionam penteadeira. Versão sustentável: A Cavaletti recomenda rodízios de PU para pisos duros, como pisos amadeirados, porcelanatos e cerâmicas, e rodízios de nylon para carpetes, tapetes e similares."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "MISATTRIBUTED. O trecho da Cavaletti sustenta apenas a distinção entre tipos de rodízio e os pisos recomendados; não diz que a base é giratória. Essa parte foi atribuída à Cavaletti, embora o trecho da Flexform seja o que menciona cadeira giratória com rodízios. Versão sustentável: O que conferir na ficha: tipo de rodízio, segundo a Cavaletti; e, se necessário, verificar se a base é giratória conforme a descrição da cadeira."
+    }
+  ]
+}
