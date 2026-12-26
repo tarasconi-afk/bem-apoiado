@@ -1,0 +1,83 @@
+{
+  "removed": [
+    "tipo-de-cadeira#0"
+  ],
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A página usa termos como mesh, PU, rodízios e mecanismo a gás sem explicar o que significam para quem está comprando uma cadeira para penteadeira.",
+      "Parte das recomendações fala em posto de trabalho, jornadas contínuas e acesso a gavetas, desviando do contexto de uso em penteadeira.",
+      "A faixa de 42 a 52 cm vem de um documento de compra pública, não de uma recomendação específica para compatibilidade com o tampo da penteadeira."
+    ],
+    "filler_refs": [
+      "tipo-de-cadeira#0"
+    ],
+    "decision_criteria": [
+      "Para uso ocasional de 1 a 3 horas e sem necessidade de mobilidade, escolher uma cadeira fixa e conferir a altura do assento.",
+      "Para uso contínuo ou para alcançar gavetas e objetos ao redor sem se levantar, escolher uma cadeira giratória com rodízios.",
+      "Se for necessário adaptar a cadeira ao espaço disponível, conferir na ficha a regulagem de altura e a faixa de ajuste; a referência apresentada é de 42 a 52 cm.",
+      "Para usuários acima de 110 kg, conferir se a capacidade de carga dos rodízios está declarada e cobre o peso do usuário com margem.",
+      "Em piso duro, como cerâmica, porcelanato ou madeira, procurar rodízios de PU; em carpete ou tapete, rodízios de nylon.",
+      "Em ambiente quente, acima de 24 °C e sem climatização constante, o revestimento mesh tende a ser mais adequado que o PU para o conforto térmico.",
+      "Para revestimento mesh, limpar com pano úmido e evitar solventes.",
+      "Para revestimento PU, limpar com pano úmido e água ou sabão neutro diluído e verificar a recomendação de hidratação periódica para reduzir o risco de descascamento."
+    ],
+    "missing": [
+      "Para o leitor leigo: A página usa termos como mesh, PU, rodízios e mecanismo a gás sem explicar o que significam para quem está comprando uma cadeira para penteadeira.",
+      "Para o leitor leigo: Parte das recomendações fala em posto de trabalho, jornadas contínuas e acesso a gavetas, desviando do contexto de uso em penteadeira.",
+      "Para o leitor leigo: A faixa de 42 a 52 cm vem de um documento de compra pública, não de uma recomendação específica para compatibilidade com o tampo da penteadeira.",
+      "Uma tabela do fabricante relacionando a altura do tampo da penteadeira à altura adequada do assento.",
+      "Medidas declaradas pelo fabricante para altura, largura, profundidade do assento e altura do encosto dos modelos analisados.",
+      "Capacidade máxima de peso declarada para a cadeira completa, e não apenas para os rodízios.",
+      "Informação específica do fabricante sobre estabilidade, conforto e adequação do modelo ao uso em penteadeira.",
+      "Peso e medidas da embalagem ou da peça dobrada/desmontada, quando aplicável.",
+      "Explicação simples dos termos mesh, PU, rodízios e mecanismo a gás."
+    ],
+    "publishable": false,
+    "summary": "A página dá uma regra útil: cadeira fixa para uso ocasional e cadeira giratória com rodízios para uso contínuo ou com necessidade de mobilidade, além de orientar sobre altura, piso e revestimento. Porém, precisa ser reescrita para leigos, explicar os termos técnicos e aproximar as recomendações do contexto de penteadeira; também faltam dados concretos dos modelos, especialmente altura compatível, medidas e capacidade de peso.",
+    "filler_ratio": 0.0625,
+    "model_opinion": false
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "Os termos mesh, PU e mecanismo a gás aparecem sem explicação para leigos.",
+      "A maior parte das referências trata de cadeiras de escritório, o que pode confundir quem procura uma cadeira para penteadeira.",
+      "Faltam dados de um modelo específico para confirmar se a altura do assento, as dimensões e a capacidade são compatíveis com a penteadeira e com o usuário."
+    ],
+    "filler_refs": [
+      "tipo-de-cadeira#0"
+    ],
+    "decision_criteria": [
+      "Para uso ocasional de 1 a 3 horas e sem necessidade de mobilidade, escolher cadeira fixa.",
+      "Para uso contínuo ou para alcançar gavetas e objetos ao redor sem levantar, escolher cadeira giratória com rodízios.",
+      "Se for necessário adaptar a cadeira ao espaço, conferir regulagem de altura; a faixa citada é de 42 a 52 cm, mas deve ser confirmada no modelo escolhido.",
+      "Para usuários acima de 110 kg, conferir na ficha a capacidade de carga dos rodízios e se ela cobre o peso do usuário.",
+      "Em piso duro, como cerâmica, porcelanato ou madeira, preferir rodízios de PU; em carpete ou tapete, rodízios de nylon.",
+      "Em ambiente acima de 24 °C sem climatização constante, o revestimento mesh tende a ser mais confortável termicamente que o PU.",
+      "Para revestimento PU, conferir os cuidados de limpeza e manutenção, incluindo pano úmido, sabão neutro diluído e hidratação periódica indicada pelo fabricante."
+    ],
+    "missing": [
+      "Para o leitor leigo: Os termos mesh, PU e mecanismo a gás aparecem sem explicação para leigos.",
+      "Para o leitor leigo: A maior parte das referências trata de cadeiras de escritório, o que pode confundir quem procura uma cadeira para penteadeira.",
+      "Para o leitor leigo: Faltam dados de um modelo específico para confirmar se a altura do assento, as dimensões e a capacidade são compatíveis com a penteadeira e com o usuário.",
+      "Uma ficha técnica de cadeira para penteadeira com altura mínima e máxima do assento e orientação de compatibilidade com a altura do tampo.",
+      "As medidas totais do modelo, incluindo altura, largura, profundidade do assento e altura ou dimensões do encosto.",
+      "A capacidade de peso declarada pelo fabricante para a cadeira completa, e não apenas uma recomendação sobre os rodízios.",
+      "A confirmação, na ficha do modelo, de que a cadeira é fixa, giratória, dobrável ou desmontável, além do peso e das medidas para guardar ou transportar.",
+      "Informações de fabricantes de cadeiras voltadas especificamente para penteadeiras, relacionando conforto, estabilidade, regulagens e perfil de uso."
+    ],
+    "publishable": false,
+    "summary": "A página dá uma regra concreta: cadeira fixa para uso ocasional e cadeira giratória com rodízios para uso contínuo ou com necessidade de mobilidade. A resposta curta é rápida e leva o leitor a conferir altura, rodízios, revestimento e capacidade, mas a página não está adequada para publicação porque usa termos técnicos sem explicar, mistura recomendações de cadeiras de escritório e não apresenta dados de um modelo ou orientação suficiente para confirmar a compatibilidade com a penteadeira.",
+    "filler_ratio": 0.0625,
+    "model_opinion": false
+  }
+}

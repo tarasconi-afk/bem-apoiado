@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "produto_como_solucao",
+      "ref": "verdict",
+      "problem": "O leitor entende que cadeira fixa ou giratória é a solução para uma penteadeira, mas os trechos apenas relacionam esses tipos a uso ocasional ou posto de trabalho de escritório, sem dizer que atendem ao caso da penteadeira.",
+      "fix": "Reescrever a resposta como orientação geral baseada em tempo de uso e necessidade de mobilidade, sem afirmar que a fonte define a melhor cadeira para penteadeira."
+    }
+  ],
+  "usage": {
+    "input_tokens": 20884,
+    "output_tokens": 4032,
+    "calls": 3
+  }
+}
