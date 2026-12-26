@@ -765,5 +765,47 @@
     "action": "allow",
     "source_class": "regulator",
     "publisher": "Anvisa"
+  },
+  {
+    "host": "prefeitura.pbh.gov.br",
+    "confidence": 0.95,
+    "reason": "Órgão público municipal (prefeitura) não é regulator dos produtos listados, não publica normas técnicas, não testa produtos e não é fabricante. Classificado como block conforme instruções que excluem prefeituras.",
+    "at": "2026-12-25T19:04:04.506Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "nuclep.gov.br",
+    "confidence": 0.95,
+    "reason": "Site de compras públicas e licitações do governo federal, não é fonte primária de produtos ou informações técnicas sobre os itens do guia.",
+    "at": "2026-12-25T19:04:04.506Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "camariaenxovais.com.br",
+    "confidence": 0.95,
+    "reason": "Site de e-commerce/loja que revende produtos, não fabricante oficial. Descrição afirma 'saindo direto da fábrica' mas é declaração de marketing de loja, não site oficial de fabricante com identidade de marca consolidada.",
+    "at": "2026-12-25T19:04:04.506Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "leroymerlin.com.br",
+    "confidence": 0.95,
+    "reason": "Marketplace/loja de varejo que revende múltiplas marcas (como Jolitex), não fabrica produtos. Não é fonte primária aceitável.",
+    "at": "2026-12-25T19:04:04.506Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "dinspiracaohome.com.br",
+    "confidence": 0.92,
+    "reason": "Site oficial que afirma fabricar roupa de cama e lençóis em fábrica própria em Brusque/SC, vende produtos dos tipos aceitos (lençol e jogo de cama) e apresenta características de fabricante direto (oferece venda para hotelaria e Airbnb, men",
+    "at": "2026-12-25T19:04:04.506Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "D'Inspiração Home"
   }
 ]

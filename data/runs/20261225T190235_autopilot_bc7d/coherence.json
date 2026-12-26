@@ -1,0 +1,27 @@
+{
+  "findings": [
+    {
+      "check": "caso_sem_orientacao",
+      "ref": "verdict",
+      "problem": "O leitor acima de 1,80 m recebe a indicação de procurar encosto acima de 65 cm, mas a seção \"Como decidir\" não orienta esse caso nem diz o que conferir na ficha.",
+      "fix": "Incluir em \"Como decidir\" a orientação para quem mede acima de 1,80 m: conferir se o encosto ultrapassa 65 cm; ou retirar esse perfil da resposta curta."
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "limpeza-revestimento#0",
+      "problem": "A seção \"Limpeza e conservação do revestimento\" fala sobre conforto térmico, material e instruções de limpeza, mas o bloco não traz nenhuma orientação de limpeza ou conservação.",
+      "fix": "Mudar o título da seção para algo como \"Material e conforto térmico do revestimento\", ou retirar da promessa a parte sobre limpeza e conservação."
+    },
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "capacidade-peso#0",
+      "problem": "Os limites de 100, 120 e 150 kg por classe de pistão são apresentados como regra geral dos fabricantes, embora o trecho citado seja uma tabela da ThunderX3.",
+      "fix": "Atribuir os valores explicitamente à tabela ou ao produto da ThunderX3, ou limitar a orientação a conferir na ficha técnica a capacidade máxima da cadeira."
+    }
+  ],
+  "usage": {
+    "input_tokens": 25906,
+    "output_tokens": 6217,
+    "calls": 3
+  }
+}

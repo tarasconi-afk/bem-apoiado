@@ -1,0 +1,78 @@
+{
+  "before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A resposta curta não orienta quem mede entre 1,65 m e 1,80 m.",
+      "Não fica claro quais medidas caracterizam o tamanho padrão nem quando o leitor deve escolher uma cadeira plus size."
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para pessoas com menos de 1,60 m, procurar assento com altura mínima de até 44 cm e profundidade de até 48 cm.",
+      "Entre 1,60 m e 1,65 m, procurar assento com altura mínima de até 46 cm e profundidade de até 52 cm.",
+      "Para pessoas acima de 1,80 m, procurar encosto acima de 65 cm.",
+      "Se as pernas não se encaixarem nas medidas padrão para a altura, escolher assento com regulagem de profundidade.",
+      "Conferir na ficha técnica a altura do assento, a profundidade, a altura do encosto e a faixa de regulagem.",
+      "Para alturas de mesa variadas, preferir pistão com curso de pelo menos 100 mm e confirmar se o assento permite manter os cotovelos alinhados à mesa com os ombros relaxados.",
+      "Para pessoas que precisam de maior capacidade, conferir na ficha a carga máxima declarada; cadeiras plus size citadas têm capacidade de 140 a 150 kg ou superior.",
+      "Em clima quente ou uso prolongado, tela tende a ser mais confortável que courino porque retém menos calor e umidade.",
+      "Conferir o material do revestimento e as instruções de limpeza na ficha técnica."
+    ],
+    "missing": [
+      "Para o leitor leigo: A resposta curta não orienta quem mede entre 1,65 m e 1,80 m.",
+      "Para o leitor leigo: Não fica claro quais medidas caracterizam o tamanho padrão nem quando o leitor deve escolher uma cadeira plus size.",
+      "Uma tabela completa relacionando faixas de altura do usuário às medidas recomendadas da cadeira, incluindo o intervalo entre 1,65 m e 1,80 m.",
+      "Medidas reais de largura, profundidade, altura do assento e altura do encosto de modelos classificados pelo fabricante como tamanho padrão.",
+      "Medidas reais e critérios objetivos para escolher modelos grandes ou plus size, incluindo largura útil do assento e encosto.",
+      "Capacidade máxima declarada para cada modelo ou tamanho, em vez de apenas faixas gerais.",
+      "Orientação do fabricante sobre o peso ou a largura corporal que justificam a escolha do tamanho grande."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável porque oferece uma regra prática baseada em altura, profundidade, altura do assento, altura do encosto, regulagem e capacidade de carga, além de indicar o que conferir no anúncio. A resposta principal é apenas parcial: faltam orientação para a faixa de 1,65 m a 1,80 m e critérios objetivos para distinguir tamanho padrão de tamanho grande. Ainda assim, não é uma página genérica e ajuda o leitor a comprar com mais segurança.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": false,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "A seção Como decidir usa termos técnicos como “pistão a gás” e “curso de 100 mm” sem explicar claramente que se trata da faixa de movimento da regulagem de altura.",
+      "A regra de escolha só cobre pessoas com até 1,65 m e não orienta usuários mais altos.",
+      "A página não deixa claro, com medidas, quando escolher uma cadeira padrão em vez de uma cadeira grande ou plus size."
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Para pessoas com menos de 1,60 m, procurar assento com altura mínima de até 44 cm e profundidade de até 48 cm.",
+      "Para pessoas entre 1,60 m e 1,65 m, procurar assento com altura mínima de até 46 cm e profundidade de até 52 cm.",
+      "Para pernas curtas ou longas, preferir assento com profundidade ajustável e conferir o curso da regulagem na ficha técnica.",
+      "Conferir no anúncio a altura do assento, a profundidade, a largura e a altura do encosto.",
+      "Para uma cadeira plus size, conferir capacidade declarada de pelo menos 140 a 150 kg ou mais e as medidas do assento e do encosto.",
+      "Se a altura da mesa variar, procurar uma cadeira cuja regulagem permita alinhar os cotovelos à mesa com os ombros relaxados.",
+      "Em ambientes quentes ou sem ar-condicionado, tela pode ser mais adequada que courino para uso prolongado.",
+      "Conferir a classe do pistão e a carga máxima declarada; há modelos com capacidade de 100, 120, 150 ou 200 kg, conforme a ficha."
+    ],
+    "missing": [
+      "Para o leitor leigo: A seção Como decidir usa termos técnicos como “pistão a gás” e “curso de 100 mm” sem explicar claramente que se trata da faixa de movimento da regulagem de altura.",
+      "Para o leitor leigo: A regra de escolha só cobre pessoas com até 1,65 m e não orienta usuários mais altos.",
+      "Para o leitor leigo: A página não deixa claro, com medidas, quando escolher uma cadeira padrão em vez de uma cadeira grande ou plus size.",
+      "Regra de escolha para usuários com mais de 1,65 m, incluindo altura mínima e máxima do assento e profundidade recomendadas.",
+      "Tabela de fabricante relacionando altura ou medidas corporais às dimensões de cadeira padrão e plus size.",
+      "Medidas reais de largura, profundidade, altura do assento e altura do encosto de modelos padrão e grandes específicos.",
+      "Critério objetivo para decidir entre cadeira padrão e plus size, além da capacidade de peso.",
+      "Capacidade de peso declarada para cada modelo ou tamanho, em vez de exemplos de pistões e cadeiras isoladas.",
+      "Explicação simples dos termos “pistão a gás” e “curso” usados na recomendação principal."
+    ],
+    "publishable": false,
+    "summary": "A página traz critérios concretos de altura, profundidade, regulagem e capacidade, portanto é mais útil que um texto genérico. Porém, responde apenas parcialmente à escolha do tamanho padrão, não orienta quem mede mais de 1,65 m nem compara com medidas reais de modelos grandes, e usa jargão não explicado na seção Como decidir; precisa de complementação antes da publicação.",
+    "filler_ratio": 0,
+    "model_opinion": false
+  },
+  "score_before": 3.5,
+  "score_after": 2.5
+}
