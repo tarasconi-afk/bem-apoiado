@@ -1,0 +1,21 @@
+{
+  "rules": [
+    {
+      "rule": "Se você escolher ar-condicionado, calcule a capacidade em BTUs considerando a área do cômodo, o número de pessoas e a incidência de sol; depois confira se o modelo tem essa capacidade.",
+      "claim_ids": [
+        "clm_108d87d29af0",
+        "clm_2526e005b60c"
+      ]
+    }
+  ],
+  "ready": false,
+  "missing": [
+    "Uma fonte primária que diga em quais situações o ventilador de teto atende apenas à circulação do ar e em quais situações o ar-condicionado é necessário para resfriar, aquecer ou controlar a umidade do ambiente.",
+    "Uma fonte primária que compare as exigências de instalação do ventilador de teto e do ar-condicionado, incluindo quando cada opção exige obra ou técnico qualificado."
+  ],
+  "queries": [
+    "site:gov.br ventilador de teto ar-condicionado resfriar ambiente umidade escolher",
+    "site:fabricante.com.br ventilador de teto ou ar-condicionado qual escolher resfriamento umidade",
+    "site:gov.br instalação ventilador de teto ar-condicionado técnico obra"
+  ]
+}

@@ -765,5 +765,47 @@
     "action": "allow",
     "source_class": "regulator",
     "publisher": "Anvisa"
+  },
+  {
+    "host": "prefeitura.pbh.gov.br",
+    "confidence": 0.95,
+    "reason": "Órgão público municipal (prefeitura) que não cria nem fiscaliza regras técnicas de produtos de sono, cama, banho ou home office; é administração geral, não regulador do setor.",
+    "at": "2026-12-26T07:10:38.686Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "nuclep.gov.br",
+    "confidence": 0.95,
+    "reason": "Site de compras públicas e licitação (órgão estatal), não é fonte primária de fabricante, regulador, órgão normativo ou laboratório independente.",
+    "at": "2026-12-26T07:10:38.686Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "camariaenxovais.com.br",
+    "confidence": 0.95,
+    "reason": "Site de e-commerce/loja que revende produtos de cama, mesa e banho. Embora afirme 'saindo direto da fábrica', não é o site oficial de um fabricante específico e funciona como marketplace/loja varejista, não como fonte primária de um fabrica",
+    "at": "2026-12-26T07:10:38.686Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "leroymerlin.com.br",
+    "confidence": 0.95,
+    "reason": "Leroy Merlin é uma loja/marketplace que revende produtos de múltiplas marcas (como Jolitex), não é fabricante. Funciona como varejista/distribuidor, não como fonte primária de manufatura.",
+    "at": "2026-12-26T07:10:38.686Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "dinspiracaohome.com.br",
+    "confidence": 0.92,
+    "reason": "Site oficial de fabricante de roupas de cama (lençol, jogo de cama, fronhas) localizado em Brusque/SC que vende diretamente de sua fábrica, mencionando produção própria e oferecendo produtos em catálogo de e-commerce.",
+    "at": "2026-12-26T07:10:38.686Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "D'Inspiração Home"
   }
 ]
