@@ -1,0 +1,69 @@
+{
+  "score_before": 2.5,
+  "score_after": 1.5,
+  "kept": false,
+  "before": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "certificacao-inmetro#1",
+      "garantia-colchoes#1"
+    ],
+    "decision_criteria": [
+      "Se você divide a cama e não quer sentir o movimento da outra pessoa, prefira um colchão misto com molas ensacadas individualmente.",
+      "Se você escolhe um colchão de espuma, confira a densidade de cada lâmina na tabela do fabricante e relacione-a ao seu peso.",
+      "Para pessoas de 71 a 80 kg, a Castor indica D33; de 81 a 100 kg, indica D33 a D45 conforme a preferência por firmeza; acima de 100 kg, D45 ou maior.",
+      "Confira na ficha técnica a composição das camadas, pois os colchões mistos podem combinar espuma, viscoelástica e molas ensacadas, enquanto os modelos de espuma informam as lâminas e suas densidades.",
+      "Confira no anúncio o selo do Inmetro, a altura total e os prazos de garantia, que variam conforme o produto."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Uma resposta curta que compare explicitamente colchão misto com colchão de espuma e indique, no formato 'Se você..., escolha...', qual opção serve para quem divide a cama e qual conferência fazer ao escolher espuma.",
+      "Uma explicação clara de que o colchão misto combina espuma com molas, incluindo que, nos modelos com molas ensacadas, cada mola trabalha de forma independente e reduz a transferência de movimento.",
+      "Uma tabela do fabricante relacionando densidade da espuma, peso e altura do usuário, especialmente para as camadas de espuma dos colchões mistos.",
+      "Dados comparáveis de altura e garantia para modelos de espuma e mistos, atribuídos a cada fabricante, sem tratar a especificação de um único produto como regra geral.",
+      "A atualização do bloco de normas para informar que a ABNT NBR 17034:2023 é a norma em vigor para colchões e colchonetes e que, segundo o Inmetro, o regulamento de colchões de espuma indica a ABNT NBR 13579."
+    ],
+    "publishable": false,
+    "summary": "A página traz dados úteis de composição, certificação, altura, garantia e uma regra concreta para casais, mas responde apenas parcialmente à dúvida principal. A resposta curta não compara diretamente misto e espuma nem dá a regra de escolha solicitada; o bloco Como decidir compara misto com molas e a seção de normas está desatualizada. Também há dois blocos dispensáveis: o conselho genérico para procurar profissional de saúde e a repetição sobre garantia.",
+    "filler_ratio": 0.18181818181818182,
+    "model_opinion": false
+  },
+  "after": {
+    "answers_primary_query": "partial",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": false,
+    "reader_problems": [],
+    "filler_refs": [
+      "certificacao-inmetro#1",
+      "garantia-colchoes#1"
+    ],
+    "decision_criteria": [
+      "Se você divide a cama e não quer sentir o movimento da outra pessoa, prefira um modelo misto com molas ensacadas individualmente, segundo os fabricantes citados.",
+      "Confira na ficha técnica se o colchão misto combina espuma com molas e quais são as camadas e densidades declaradas.",
+      "Compare a altura total e a composição informadas para cada modelo, pois essas características variam entre os produtos.",
+      "Confira no anúncio ou na ficha o selo do Inmetro e o prazo de garantia, observando se há prazos diferentes para o conjunto, as molas e a espuma.",
+      "Se você prefere colchão de espuma, a página deveria relacionar a densidade ao seu peso e altura; essa regra não está apresentada."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "O que conferir no anúncio ou na ficha para escolher a opção certa para cada caso",
+      "Uma resposta curta que compare diretamente colchão misto e colchão de espuma e diga qual escolher em cada caso.",
+      "Uma regra de escolha para colchão de espuma baseada no peso e na densidade indicada pelo fabricante, incluindo a necessidade de conferir a altura do usuário quando aplicável.",
+      "Uma explicação clara de que o colchão misto combina espuma com molas e, nos modelos com molas ensacadas, cada mola trabalha de forma independente para reduzir a transferência de movimento.",
+      "Tabela ou declaração de fabricante relacionando densidade, peso e altura para os modelos de espuma e mistos citados.",
+      "Comparação de altura total entre modelos de espuma e mistos, sem tratar a medida de um único produto como padrão.",
+      "Atualização do bloco de normas para informar a ABNT NBR 17034:2023 como norma em vigor segundo o catálogo da ABNT e distinguir a norma indicada pelo regulamento do Inmetro para colchões de espuma."
+    ],
+    "publishable": false,
+    "summary": "A página traz dados técnicos úteis e uma orientação concreta para casais, mas não responde de modo completo à escolha entre colchão misto e de espuma. A resposta curta não apresenta uma regra para escolher espuma nem explica claramente o misto como combinação de espuma e molas; o bloco Como decidir também compara principalmente molas, não os dois tipos do título. Além disso, o bloco de normas está desatualizado e há uma recomendação médica irrelevante para a decisão de compra.",
+    "filler_ratio": 0.2,
+    "model_opinion": false
+  }
+}

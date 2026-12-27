@@ -809,5 +809,45 @@
     "action": "allow",
     "source_class": "manufacturer",
     "publisher": "D'Inspiração Home"
+  },
+  {
+    "host": "fluxcomex.com.br",
+    "confidence": 0.95,
+    "reason": "Site de consultoria de importação e logística, não é fabricante, órgão regulador, organismo de normalização ou laboratório independente de testes. É consultoria de outro setor (comércio exterior).",
+    "at": "2026-12-27T13:01:55.247Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "shop2gether.com.br",
+    "confidence": 0.95,
+    "reason": "Site é uma loja online (marketplace/e-commerce) que revende produtos de múltiplas marcas (Trussardi, San Felice). Não é fabricante, não regula, não testa nem publica normas técnicas. É fonte secundária, não primária.",
+    "at": "2026-12-27T13:01:55.247Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "lepinenxovais.com.br",
+    "confidence": 0.95,
+    "reason": "Site de e-commerce/loja que revende produtos de múltiplas marcas (como 'By The Bed'), não é fabricante. Página inicial inacessível (HTTP 403) e URL de produto confirma modelo de marketplace/varejo.",
+    "at": "2026-12-27T13:01:55.247Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "westwing.com.br",
+    "confidence": 0.95,
+    "reason": "Westwing é uma loja/marketplace que revende produtos de múltiplas marcas, não é fabricante. Embora publique guias de compra, não atende aos critérios de fonte primária (manufacturer, regulator, standard_body ou independent_test).",
+    "at": "2026-12-27T13:01:55.247Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "bellartedreams.com.br",
+    "confidence": 0.95,
+    "reason": "Site de e-commerce/loja que revende produtos de múltiplas marcas, não é fabricante oficial de nenhuma marca específica.",
+    "at": "2026-12-27T13:01:55.247Z",
+    "by": "motor",
+    "action": "block"
   }
 ]

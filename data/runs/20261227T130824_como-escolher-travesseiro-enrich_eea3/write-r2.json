@@ -1,0 +1,455 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Escolha o travesseiro considerando se a espuma é macia, média ou firme, conforme a descrição da Duoflex, levando em conta sua preferência pessoal. Verifique na identificação do produto a composição, as dimensões, o país de origem e as instruções de conservação.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_05000c70e69b",
+        "clm_caa371f05abf",
+        "clm_4f4d6ec06dfd"
+      ]
+    },
+    {
+      "ref": "como-decidir#1.r2",
+      "action": "replace",
+      "cells": [
+        {
+          "text": "Material do enchimento (espuma, fibra siliconada, látex)",
+          "claim_ids": [
+            "clm_a5ff7a54e0ec",
+            "clm_8ed84aba2d9d"
+          ]
+        },
+        {
+          "text": "O material é uma característica a conferir. Nos exemplos citados, aparecem espuma de látex natural e fibra siliconada; segundo a Duoflex, o látex natural é associado a maior ventilação e frescor.",
+          "claim_ids": [
+            "clm_a5ff7a54e0ec",
+            "clm_8ed84aba2d9d"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "como-decidir#4",
+      "action": "replace",
+      "text": "Compare a dimensão indicada na etiqueta entre os modelos. Como não há padronização regulamentada de tamanhos, confira a indicação de dimensão em vez de depender somente de uma indicação de tamanho.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_3bd4b105ec16",
+        "clm_4f4d6ec06dfd"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Como escolher travesseiro: altura, firmeza e material",
+    "description": "Escolha travesseiro pela altura em cm, firmeza (macio, médio ou firme), material do enchimento e tamanho compatível com sua fronha.",
+    "verdict": {
+      "text": "Escolha o travesseiro considerando se a espuma é macia, média ou firme, conforme a descrição da Duoflex, levando em conta sua preferência pessoal. Verifique na identificação do produto a composição, as dimensões, o país de origem e as instruções de conservação.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_05000c70e69b",
+        "clm_caa371f05abf",
+        "clm_4f4d6ec06dfd"
+      ]
+    },
+    "sections": [
+      {
+        "id": "o-que-conferir-na-etiqueta",
+        "heading": "O que conferir na etiqueta do travesseiro",
+        "blocks": [
+          {
+            "text": "Travesseiros são produtos têxteis e devem ter etiqueta obrigatória com informações que ajudam na compra e no cuidado. A etiqueta deve informar composição, tamanho ou dimensão, país de origem, identificação do fabricante ou importador e instruções de conservação, incluindo lavagem, alvejamento, secagem e passadoria.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1849b94c85e7",
+              "clm_caa371f05abf",
+              "clm_4f4d6ec06dfd"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Não tire a etiqueta da peça: ao removê-la, você pode perder a garantia caso precise trocar o produto na loja e o direito de reclamar se o tecido encolher ou manchar durante a lavagem.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_dbbe6e5a3b9a"
+            ],
+            "kind": "callout",
+            "tone": "warning"
+          },
+          {
+            "text": "As instruções de conservação na etiqueta estão relacionadas ao tipo de fibra do travesseiro. Não observá-las pode extinguir a responsabilidade civil do fornecedor em caso de problemas.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_6cf10d3f4170"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "tipos-de-material",
+        "heading": "Tipos de material de enchimento",
+        "blocks": [
+          {
+            "text": "Os fabricantes oferecem travesseiros com diferentes materiais de enchimento, segundo fabricantes como Duoflex, Probel e Orthocrin. A Duoflex apresenta espuma de látex natural e, segundo a marca, oferece maciez com total sustentação, maior ventilação e frescor. A Probel apresenta enchimentos de espuma, viscoelástico, viscoelástico D40 com gel, espuma HR com gel e fibra siliconada. A Orthocrin apresenta espuma HR descrita pela marca com firmeza e sustentação, com propriedades semelhantes ao látex natural.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_a5ff7a54e0ec",
+              "clm_2dc3ebed82a4",
+              "clm_a58b2169fded",
+              "clm_5da11d7e6717",
+              "clm_ab4e7d1ec673",
+              "clm_8ed84aba2d9d",
+              "clm_2ae334bb1511"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "altura-e-dimensoes",
+        "heading": "Altura e dimensões dos travesseiros",
+        "blocks": [
+          {
+            "text": "Não há regulamentação do Conmetro ou do Inmetro sobre a padronização dos tamanhos de produtos têxteis. Segundo a Probel, um modelo citado tem 12 cm de altura, mede 40 × 60 cm e atende a fronhas de 50 × 70 cm.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_3bd4b105ec16",
+              "clm_3e6b29eb4d51"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "kind": "table",
+            "caption": "Altura e dimensões de modelos de travesseiros",
+            "columns": [
+              "Modelo",
+              "Fabricante",
+              "Material do enchimento",
+              "Altura (cm)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Probel Paz Viscoelástico",
+                    "claim_ids": [
+                      "clm_37c35b13f8cb"
+                    ]
+                  },
+                  {
+                    "text": "Probel",
+                    "claim_ids": [
+                      "clm_37c35b13f8cb"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Probel, viscoelástico",
+                    "claim_ids": [
+                      "clm_a58b2169fded"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Probel, 12",
+                    "claim_ids": [
+                      "clm_37c35b13f8cb"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Probel Prosperidade",
+                    "claim_ids": [
+                      "clm_a270aee72e56"
+                    ]
+                  },
+                  {
+                    "text": "Probel",
+                    "claim_ids": [
+                      "clm_a270aee72e56"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Probel, espuma",
+                    "claim_ids": [
+                      "clm_a270aee72e56"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Probel, 12",
+                    "claim_ids": [
+                      "clm_a270aee72e56"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Duoflex Natural Látex",
+                    "claim_ids": [
+                      "clm_a5ff7a54e0ec"
+                    ]
+                  },
+                  {
+                    "text": "Duoflex",
+                    "claim_ids": [
+                      "clm_a5ff7a54e0ec"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Duoflex, látex natural",
+                    "claim_ids": [
+                      "clm_a5ff7a54e0ec"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Duoflex, 16",
+                    "claim_ids": [
+                      "clm_a5ff7a54e0ec"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "firmeza-do-preenchimento",
+        "heading": "Como os fabricantes classificam a firmeza",
+        "blocks": [
+          {
+            "text": "A Duoflex apresenta as categorias macio, médio e firme e afirma que espumas macias tendem a afundar mais a cabeça, enquanto as firmes tendem a sustentar mais. A Probel descreve um modelo com espuma D40 e firmeza firme. A Orthocrin descreve o Viscopillow Basic como de \"firmeza equilibrada\", macio ao toque e com suporte suficiente.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_05000c70e69b",
+              "clm_bae5b1e1c914",
+              "clm_5da11d7e6717",
+              "clm_29db4facfd94"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "garantia-cuidado-e-certificacoes",
+        "heading": "Garantia, cuidados de conservação e certificações",
+        "blocks": [
+          {
+            "text": "A Orthocrin informa 90 dias de garantia para um modelo, e a Probel informa 3 meses para outro; há também exigência de garantia mínima de 3 meses em edital de compras.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_61b14c5153e2",
+              "clm_123345a727e5",
+              "clm_35e06eb89d44"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "As instruções de cuidado variam entre os modelos citados, segundo a Ortobom. A Ortobom informa que alguns modelos permitem lavagem a até 40 °C, com processo suave quando indicado, secagem em tambor a até 60 °C e proíbem alvejamento e passadoria. Outro modelo da marca proíbe lavagem e permite limpeza profissional muito suave e secagem horizontal à sombra.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0e61133bf32b",
+              "clm_d302c7e983e4",
+              "clm_7fd8b4659dea"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A Orthocrin informa que um modelo possui certificação Pró-Espuma, certificado pelo INER, apresentada pela empresa como garantia de qualidade e segurança.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_51b5d81e7bf2"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir ao comprar",
+        "blocks": [
+          {
+            "text": "Ao escolher um travesseiro, compare estes fatores usando as fichas técnicas e a etiqueta de cada modelo.",
+            "basis": "framing",
+            "claim_ids": [],
+            "kind": "paragraph"
+          },
+          {
+            "kind": "table",
+            "caption": "O que conferir ao comparar travesseiros",
+            "columns": [
+              "O que conferir",
+              "Por quê é importante"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "text": "Altura em cm (exemplos: 12 cm, 13 cm, 16 cm)",
+                    "claim_ids": [
+                      "clm_37c35b13f8cb",
+                      "clm_038105dc4e40",
+                      "clm_a5ff7a54e0ec"
+                    ]
+                  },
+                  {
+                    "text": "A Dunlopillo descreve 13 cm como projetado para diferentes posições de sono; a Probel indica 12 cm em um modelo, e a Duoflex, 16 cm em outro.",
+                    "claim_ids": [
+                      "clm_038105dc4e40",
+                      "clm_37c35b13f8cb",
+                      "clm_a5ff7a54e0ec"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Firmeza (macio, médio ou firme)",
+                    "claim_ids": [
+                      "clm_05000c70e69b"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Duoflex, espumas macias tendem a afundar mais, enquanto as firmes tendem a sustentar mais; a escolha depende do gosto pessoal.",
+                    "claim_ids": [
+                      "clm_05000c70e69b"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Material do enchimento (espuma, fibra siliconada, látex)",
+                    "claim_ids": [
+                      "clm_a5ff7a54e0ec",
+                      "clm_8ed84aba2d9d"
+                    ]
+                  },
+                  {
+                    "text": "O material é uma característica a conferir. Nos exemplos citados, aparecem espuma de látex natural e fibra siliconada; segundo a Duoflex, o látex natural é associado a maior ventilação e frescor.",
+                    "claim_ids": [
+                      "clm_a5ff7a54e0ec",
+                      "clm_8ed84aba2d9d"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Medidas: base em cm e tamanho de fronha compatível",
+                    "claim_ids": [
+                      "clm_3e6b29eb4d51"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Probel, deve combinar com a fronha que você tem ou pretende comprar",
+                    "claim_ids": [
+                      "clm_3e6b29eb4d51"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Instruções de cuidado (lavagem, secagem, passadoria)",
+                    "claim_ids": [
+                      "clm_0e61133bf32b"
+                    ]
+                  },
+                  {
+                    "text": "Indicam os cuidados permitidos e proibidos. O Inmetro orienta que as informações da etiqueta sejam lidas e compreendidas.",
+                    "claim_ids": [
+                      "clm_6cf10d3f4170"
+                    ]
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "text": "Garantia em meses ou dias",
+                    "claim_ids": [
+                      "clm_123345a727e5"
+                    ]
+                  },
+                  {
+                    "text": "Segundo a Orthocrin, o modelo citado tem garantia de 90 dias; a Probel informa 3 meses em outro.",
+                    "claim_ids": [
+                      "clm_123345a727e5",
+                      "clm_35e06eb89d44"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Se você prefere um travesseiro menos firme, considere modelos classificados como macios ou médios; segundo a Duoflex, espumas macias tendem a afundar mais.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_05000c70e69b"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você quer um travesseiro fácil de lavar em casa, consulte a instrução específica de cada modelo, segundo a Ortobom. Nos exemplos da Ortobom, dois modelos permitem lavagem a até 40 °C, enquanto o Seis Estrelas proíbe lavagem e permite limpeza profissional muito suave.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_0e61133bf32b",
+              "clm_d302c7e983e4",
+              "clm_7fd8b4659dea"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Compare a dimensão indicada na etiqueta entre os modelos. Como não há padronização regulamentada de tamanhos, confira a indicação de dimensão em vez de depender somente de uma indicação de tamanho.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_3bd4b105ec16",
+              "clm_4f4d6ec06dfd"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Nos modelos da Probel citados, a medida é 40 × 60 cm e a ficha informa compatibilidade com fronhas de 50 × 70 cm. Para outros modelos, confira as medidas indicadas na ficha e a compatibilidade com a fronha que você tem.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_3e6b29eb4d51",
+              "clm_4cc483bf8801"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos da Duoflex sustentam considerar se a espuma é macia, média ou firme e escolher conforme a preferência pessoal, mas não dizem que a firmeza é “declarada” nem mencionam características informadas pelo fabricante em uma ficha técnica. Os trechos do Inmetro sustentam composição, país de origem, dimensão e instruções de conservação na identificação do produto, mas não necessariamente limitam essas informações a uma etiqueta em todos os casos. Versão sustentável: Escolha o travesseiro considerando se a espuma é macia, média ou firme, conforme a descrição da Duoflex, levando em conta sua preferência pessoal. Verifique na identificação do produto a composição, as dimensões, o país de origem e as instruções de conservação."
+    },
+    {
+      "ref": "como-decidir#1.r2",
+      "msg": "UNSUPPORTED. A lista inclui \"viscoelástica\", mas nenhum trecho citado menciona esse material. Os trechos sustentam espuma de látex natural e fibra siliconada, além da ideia geral de conferir o material do enchimento. Versão sustentável: O material é uma característica a conferir. Nos exemplos citados, aparecem espuma de látex natural e fibra siliconada; o látex natural é associado pela Duoflex a maior ventilação e frescor."
+    },
+    {
+      "ref": "como-decidir#4",
+      "msg": "OVERSTATED. Os trechos sustentam que não há padronização regulamentada e que a dimensão deve constar na etiqueta, mas não mencionam ficha técnica nem a comparação específica com termos como \"alto\", \"médio\" ou \"baixo\". Versão sustentável: Compare a dimensão indicada na etiqueta entre os modelos. Como não há padronização regulamentada de tamanhos, confira a indicação de dimensão em vez de depender somente de uma indicação de tamanho."
+    }
+  ],
+  "usage": {
+    "input_tokens": 18650,
+    "output_tokens": 509
+  }
+}
