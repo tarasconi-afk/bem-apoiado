@@ -809,5 +809,45 @@
     "action": "allow",
     "source_class": "manufacturer",
     "publisher": "D'Inspiração Home"
+  },
+  {
+    "host": "fluxcomex.com.br",
+    "confidence": 0.95,
+    "reason": "Consultoria de importação e logística, não é fabricante, órgão regulador, órgão de normatização ou laboratório de testes independente. Conteúdo é consultoria sobre importação de produtos, não fonte primária de informações técnicas sobre pro",
+    "at": "2026-12-27T19:04:25.525Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "shop2gether.com.br",
+    "confidence": 0.95,
+    "reason": "Site é marketplace/loja de varejo que revende produtos de múltiplas marcas (Trussardi, San Felice), não fabricante. Oferece curadoria de moda e produtos variados, caracterizando-se como revendedor e não produtor.",
+    "at": "2026-12-27T19:04:25.525Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "lepinenxovais.com.br",
+    "confidence": 0.95,
+    "reason": "Site de loja/e-commerce que revende produtos de múltiplas marcas (como 'By The Bed'), não fabricante. Página inicial inacessível (HTTP 403) e URL refere-se a produto específico de marca terceira, caracterizando marketplace ou loja de varejo",
+    "at": "2026-12-27T19:04:25.525Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "westwing.com.br",
+    "confidence": 0.95,
+    "reason": "Westwing é um marketplace/loja de varejo que revende produtos de múltiplas marcas, não fabrica os itens. Apesar de ter conteúdo guia sobre lençóis, é uma plataforma comercial de e-commerce, não uma fonte primária aceitável.",
+    "at": "2026-12-27T19:04:25.525Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "bellartedreams.com.br",
+    "confidence": 0.95,
+    "reason": "Site de e-commerce/loja que revende produtos de múltiplas marcas, não é fabricante oficial de nenhuma marca. Características de marketplace: vende vários tipos de edredons e produtos de cama sem indicar fabricação própria.",
+    "at": "2026-12-27T19:04:25.525Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
