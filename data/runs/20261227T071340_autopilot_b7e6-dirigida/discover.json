@@ -1,0 +1,571 @@
+{
+  "run_id": "20261227T071340_autopilot_b7e6-dirigida",
+  "topic": "ar-condicionado-consumo-de-energia-na-etiqueta",
+  "queries": [
+    {
+      "q": "ar-condicionado ENCE etiqueta consumo kWh/mês capacidade BTU classificação eficiência",
+      "include_domains": [
+        "inmetro.gov.br"
+      ],
+      "results": 8
+    },
+    {
+      "q": "ar-condicionado ficha técnica consumo energia modo econômico modo noturno kWh",
+      "include_domains": [
+        "britania.com.br",
+        "midea.com.br",
+        "daikin.com.br",
+        "consul.com.br",
+        "agratto.com.br"
+      ],
+      "results": 8
+    },
+    {
+      "q": "ar-condicionado capacidade recomendada metragem m² BTU seleção fabricante",
+      "include_domains": [
+        "britania.com.br",
+        "midea.com.br",
+        "daikin.com.br",
+        "consul.com.br",
+        "agratto.com.br"
+      ],
+      "results": 8
+    },
+    {
+      "q": "ENCE ar-condicionado selo Procel consumo declarado unidade mensal horária",
+      "include_domains": [
+        "inmetro.gov.br",
+        "gov.br"
+      ],
+      "results": 8
+    },
+    {
+      "q": "Programa Brasileiro Etiquetagem ar-condicionado comparar eficiência energética BTU diferentes capacidades",
+      "include_domains": [
+        "inmetro.gov.br"
+      ],
+      "results": 8
+    },
+    {
+      "q": "ar-condicionado: consumo de energia na etiqueta ficha técnica especificações",
+      "include_domains": [
+        "agratto.com.br"
+      ],
+      "results": 8
+    },
+    {
+      "q": "ar-condicionado: consumo de energia na etiqueta ficha técnica especificações",
+      "include_domains": [
+        "britania.com.br"
+      ],
+      "results": 8
+    },
+    {
+      "q": "ar-condicionado: consumo de energia na etiqueta ficha técnica especificações",
+      "include_domains": [
+        "philco.com.br"
+      ],
+      "results": 8
+    },
+    {
+      "q": "ar-condicionado: consumo de energia na etiqueta ficha técnica especificações",
+      "include_domains": [
+        "elgin.com.br"
+      ],
+      "results": 8
+    },
+    {
+      "q": "ar-condicionado: consumo de energia na etiqueta ficha técnica especificações",
+      "include_domains": [
+        "midea.com.br"
+      ],
+      "results": 8
+    },
+    {
+      "q": "ar-condicionado: consumo de energia na etiqueta ficha técnica especificações",
+      "include_domains": [
+        "daikin.com.br"
+      ],
+      "results": 8
+    }
+  ],
+  "added": [
+    {
+      "source_id": "src_df95a86be31a",
+      "url": "https://www.midea.com.br/blog/climatizacao/conforto-termico-como-escolher-ar-condicionado",
+      "publisher": "Midea",
+      "source_class": "manufacturer",
+      "created": true
+    },
+    {
+      "source_id": "src_9c44c29ebb87",
+      "url": "https://www.midea.com.br/ar-condicionado-split-inverter-24000-btu-xtreme-save-frio-midea/p",
+      "publisher": "Midea",
+      "source_class": "manufacturer",
+      "created": true
+    },
+    {
+      "source_id": "src_11c1e051d4ca",
+      "url": "https://www.midea.com.br/outlet-ar-condicionado-split-cassette-36000-btu-inverter-frio-carrier-4-vias/p",
+      "publisher": "Midea",
+      "source_class": "manufacturer",
+      "created": true
+    },
+    {
+      "source_id": "src_544f4b7ed89f",
+      "url": "https://www.midea.com.br/ar-condicionado-janela-7500-btu-mecanico-frio-midea-2/p",
+      "publisher": "Midea",
+      "source_class": "manufacturer",
+      "created": false
+    },
+    {
+      "source_id": "src_221266f175c2",
+      "url": "https://www.daikin.com.br/blog/2025/07/04/o-que-sao-btus-como-funcionam-os-btus-do-ar-condicionado/",
+      "publisher": "Daikin",
+      "source_class": "manufacturer",
+      "created": true
+    },
+    {
+      "source_id": "src_ab360c1964a0",
+      "url": "https://www.consul.com.br/facilita-consul/ihhh-agora/como-escolher-os-btus-certos-do-seu-ar-condicionado",
+      "publisher": "Consul",
+      "source_class": "manufacturer",
+      "created": false
+    }
+  ],
+  "skipped_blocked": 0,
+  "skipped_learned": 3,
+  "suggestions": [
+    {
+      "host": "www.gov.br",
+      "url": "https://www.gov.br/mj/pt-br/composicao/orgaos-especificos-singulares/secretaria-nacional-de-seguranca-publica/diretoria-de-politicas-seguranca-publica/publicacoes/Catalogo%20Orientativo%20Ar-condicionado/@@download/file",
+      "title": "Catálogo Ar-Condicionado_DPSP_SENASP_COM Capa"
+    },
+    {
+      "host": "www.procel.gov.br",
+      "url": "https://www.procel.gov.br/sites/dev/SitePages/DICAS(1).aspx",
+      "title": "DICAS"
+    },
+    {
+      "host": "pncp.gov.br",
+      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45511847000179/compras/2025/881/arquivos/2",
+      "title": "ANEXO_V__ESPECIFICAES.pdf"
+    },
+    {
+      "host": "goias.gov.br",
+      "url": "https://goias.gov.br/agehab/wp-content/uploads/sites/18/2022/03/005.2022.CONTRARRAZOES.DENTEC-9c5.pdf",
+      "title": "<u>I – DA TEMPESTIVIDADE DO RECURSO</u>"
+    },
+    {
+      "host": "www.camararibeiraopreto.sp.gov.br",
+      "url": "https://www.camararibeiraopreto.sp.gov.br/sites/default/files/licitacoes/arquivos/ANEXO%20II%20-%20TERMO%20DE%20REFERENCIA%20-%20PROC.%2021139-2025%20AQUISI%C3%87%C3%83O%20AR%20CONDICIONADO%20SPLIT_0.pdf",
+      "title": "RELATÓRIO MENSAL DO CONTROLE INTERNO"
+    },
+    {
+      "host": "site.fms.pmt.pi.gov.br",
+      "url": "https://site.fms.pmt.pi.gov.br/system/downloads/docs/1895/original_edital-de-licitacao-pe-90028-2026.pdf?1776091471=",
+      "title": "CÓDIGO UASG: 927337"
+    }
+  ],
+  "snapshot_errors": [
+    {
+      "url": "http://www.inmetro.gov.br/consumidor/pbe/condicionador_de_ar_piso_teto.pdf",
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://suporte.britania.com.br/sfsites/c/sfc/servlet.shepherd/document/download/069V200000DUVgQIAX",
+      "error": "HTTP 404 em https://suporte.britania.com.br/sfsites/c/sfc/servlet.shepherd/document/download/069V200000DUVgQIAX"
+    }
+  ],
+  "tavily_credits_month": 1677,
+  "triage": [
+    {
+      "url": "http://www.inmetro.gov.br/consumidor/pbe/condicionador_de_ar_piso_teto.pdf",
+      "p_useful": 1,
+      "keep": true
+    },
+    {
+      "url": "http://autodiscoverredirect.inmetro.gov.br/CONSUMIDOR/pbe/condicionadores.asp",
+      "p_useful": 0.18,
+      "keep": false
+    },
+    {
+      "url": "http://www.inmetro.gov.br/consumidor/pbe/ventilador_mesa.pdf",
+      "p_useful": 0.1,
+      "keep": false
+    },
+    {
+      "url": "http://www.inmetro.gov.br/legislacao/rtac/pdf/RTAC002783.pdf",
+      "p_useful": 0.25,
+      "keep": false
+    },
+    {
+      "url": "https://registro.inmetro.gov.br/consulta/detalhe.aspx?pag=1&NumeroRegistro=003491%2F2018",
+      "p_useful": 0.05,
+      "keep": false
+    },
+    {
+      "url": "https://registro.inmetro.gov.br/consulta/detalhe.aspx?pag=1&NumeroRegistro=000733%2F2020",
+      "p_useful": 0.11,
+      "keep": false
+    },
+    {
+      "url": "http://www.inmetro.gov.br/legislacao/detalhe.asp?seq_classe=1&seq_ato=2015",
+      "p_useful": 0.01,
+      "keep": false
+    },
+    {
+      "url": "https://registro.inmetro.gov.br/consulta/detalhe.aspx?pag=2&NumeroRegistro=004093%2F2016",
+      "p_useful": 0.03,
+      "keep": false
+    },
+    {
+      "url": "https://www.daikin.com.br/static/uploads/conteudos/downloads/251001114245000000.pdf",
+      "p_useful": 0.92,
+      "keep": true
+    },
+    {
+      "url": "https://loja.daikin.com.br/ar-condicionado/split-inverter/9000-btus",
+      "p_useful": 0.05,
+      "keep": false
+    },
+    {
+      "url": "https://www.daikin.com.br/static/uploads/conteudos/downloads/241015015306000000.pdf",
+      "p_useful": 0.97,
+      "keep": true
+    },
+    {
+      "url": "https://www.midea.com.br/outlet-ar-condicionado-split-inverter-12000-btu-airvolution-q-f-midea/p",
+      "p_useful": 0.9,
+      "keep": true
+    },
+    {
+      "url": "https://www.daikin.com.br/static/uploads/conteudos/produtos/190220061051000000.pdf",
+      "p_useful": 0.25,
+      "keep": false
+    },
+    {
+      "url": "https://www.midea.com.br/outlet-ar-condicionado-split-inverter-9000-btu-xtremesave-q-f-midea/p",
+      "p_useful": 0.91,
+      "keep": true
+    },
+    {
+      "url": "https://www.midea.com.br/blog/climatizacao/botao-eco-ar-condicionado-economiza",
+      "p_useful": 0.45,
+      "keep": false
+    },
+    {
+      "url": "https://www.midea.com.br/blog/climatizacao/ar-condicionado-inverter-o-que-e-como-funciona",
+      "p_useful": 0.72,
+      "keep": true
+    },
+    {
+      "url": "https://www.midea.com.br/blog/climatizacao/conforto-termico-como-escolher-ar-condicionado",
+      "p_useful": 0.94,
+      "keep": true
+    },
+    {
+      "url": "https://www.daikin.com.br/blog/2025/07/04/o-que-sao-btus-como-funcionam-os-btus-do-ar-condicionado",
+      "p_useful": 0.92,
+      "keep": true
+    },
+    {
+      "url": "https://www.consul.com.br/facilita-consul/ihhh-agora/como-escolher-os-btus-certos-do-seu-ar-condicionado",
+      "p_useful": 0.91,
+      "keep": true
+    },
+    {
+      "url": "https://www.consul.com.br/facilita-consul/bem-pensado-para-voce/como-escolher-o-ar-condicionado-ideal",
+      "p_useful": 0.95,
+      "keep": true
+    },
+    {
+      "url": "https://www.midea.com.br/ar-e-climatizacao/ar-condicionado-9000-btu",
+      "p_useful": 0.85,
+      "keep": true
+    },
+    {
+      "url": "https://www.midea.com.br/ar-e-climatizacao/cortina-de-ar",
+      "p_useful": 0.96,
+      "keep": true
+    },
+    {
+      "url": "https://www.consul.com.br/facilita-consul/bem-pensado-para-voce/guia-de-compras-como-escolher-o-ar-condicionado-certo-para-a-sua-casa",
+      "p_useful": 0.74,
+      "keep": true
+    },
+    {
+      "url": "http://www.inmetro.gov.br/imprensa/releases/PBE-jan-2012.pdf",
+      "p_useful": 0.16,
+      "keep": false
+    },
+    {
+      "url": "http://ftp.inmetro.gov.br/consumidor/pbe/condicionadores.asp?iacao=imprimir",
+      "p_useful": 0.09,
+      "keep": false
+    },
+    {
+      "url": "http://www.inmetro.gov.br/legislacao/rtac/pdf/RTAC002644.pdf",
+      "p_useful": 0.06,
+      "keep": false
+    },
+    {
+      "url": "http://autodiscoverredirect.inmetro.gov.br/imprensa/releases/consumidor_produtos_mais_eficientes.pdf",
+      "p_useful": 0.07,
+      "keep": false
+    },
+    {
+      "url": "http://autodiscoverredirect.inmetro.gov.br/CONSUMIDOR/tabelas.asp",
+      "p_useful": 0.01,
+      "keep": false
+    },
+    {
+      "url": "https://www.agratto.com.br/ar-condicionado/residencial/zen-inverter/ar-condicionado-zen-agratto-split-inverter-zicst12f-02-12kbtu",
+      "p_useful": 0.08,
+      "keep": false
+    },
+    {
+      "url": "https://www.agratto.com.br/ar-condicionado/residencial/zen-inverter/ar-condicionado-zen-agratto-split-inverter-zicst12qf-02-12kbtu",
+      "p_useful": 0.1,
+      "keep": false
+    },
+    {
+      "url": "https://www.agratto.com.br/ar-condicionado/ar-condicionado-split/condicionador-de-ar-split-liv-inverter-top-lcst9f-02i-9kbtu-agratto",
+      "p_useful": 0.03,
+      "keep": false
+    },
+    {
+      "url": "https://www.agratto.com.br/ar-condicionado/ar-condicionado-split/condicionador-de-ar-12-000-btus-frio-split-liv-inverter-top-lcst12f-02i-220v-agratto",
+      "p_useful": 0.05,
+      "keep": false
+    },
+    {
+      "url": "https://www.agratto.com.br/ar-condicionado/ar-condicionado-split/condicionador-de-ar-split-liv-inverter-lcs18f-02i-18kbtu-agratto",
+      "p_useful": 0.04,
+      "keep": false
+    },
+    {
+      "url": "https://suporte.britania.com.br/sfsites/c/sfc/servlet.shepherd/document/download/069V200000DUVgQIAX",
+      "p_useful": 0.86,
+      "keep": true
+    },
+    {
+      "url": "https://blog.britania.com.br/ventilador-ou-ar-condicionado-qual-gasta-mais",
+      "p_useful": 0.15,
+      "keep": false
+    },
+    {
+      "url": "https://blog.britania.com.br/como-escolher-tipos-de-aquecedor",
+      "p_useful": 0.02,
+      "keep": false
+    },
+    {
+      "url": "https://blog.britania.com.br/como-escolher-climatizador-ventilador-ou-ar-condicionado",
+      "p_useful": 0.01,
+      "keep": false
+    },
+    {
+      "url": "https://www.britania.com.br/063901057-caf-cp15-inox/p",
+      "p_useful": 0.02,
+      "keep": false
+    },
+    {
+      "url": "https://suporte.britania.com.br/hc/pt-br/articles/45666348178836-Como-escolher-o-ar-condicionado-correto",
+      "p_useful": 0.06,
+      "keep": false
+    },
+    {
+      "url": "https://www.britania.com.br/aquecedor-britania-ab1100n/p",
+      "p_useful": 0.02,
+      "keep": false
+    },
+    {
+      "url": "https://sac.britania.com.br/catalogos/catalogobritania_climatizacao.pdf",
+      "p_useful": 0.07,
+      "keep": false
+    },
+    {
+      "url": "https://suporte.philco.com.br/sfsites/c/sfc/servlet.shepherd/document/download/069V200000LgAOfIAN",
+      "p_useful": 0.7,
+      "keep": true
+    },
+    {
+      "url": "https://www.philco.com.br/ar%20condicionado/climatizacao?map=ft%2Ccategory-1",
+      "p_useful": 0.01,
+      "keep": false
+    },
+    {
+      "url": "https://sac.philco.com.br/catalogos/catalogophilco_arcon.pdf",
+      "p_useful": 0.8,
+      "keep": true
+    },
+    {
+      "url": "https://suporte.philco.com.br/sfc/servlet.shepherd/document/download/069V20000007frHIAQ",
+      "p_useful": 0.57,
+      "keep": true
+    },
+    {
+      "url": "https://suporte.philco.com.br/sfsites/c/sfc/servlet.shepherd/document/download/069V200000Bnk1rIAB",
+      "p_useful": 0.5,
+      "keep": true
+    },
+    {
+      "url": "https://www.philco.com.br/900W/climatizacao/ar-condicionado?map=ft%2Ccategory-1%2Ccategory-2",
+      "p_useful": 0.09,
+      "keep": false
+    },
+    {
+      "url": "https://campanhas.philco.com.br/guia-completo-de-ar-condicionado",
+      "p_useful": 0,
+      "keep": false
+    },
+    {
+      "url": "https://arcondicionado.philco.com.br",
+      "p_useful": 0.16,
+      "keep": false
+    },
+    {
+      "url": "https://blog.elgin.com.br/ar-condicionado/consumo-do-ar-condicionado",
+      "p_useful": 0.66,
+      "keep": true
+    },
+    {
+      "url": "https://blog.elgin.com.br/ar-condicionado/ar-condicionado-portatil",
+      "p_useful": 0.66,
+      "keep": true
+    },
+    {
+      "url": "https://blog.elgin.com.br/ar-condicionado/ar-condicionado-mais-economico",
+      "p_useful": 0.88,
+      "keep": true
+    },
+    {
+      "url": "https://blog.elgin.com.br/ar-condicionado/ar-condicionado-gasta-muita-energia-mito-ou-verdade",
+      "p_useful": 0.5,
+      "keep": true
+    },
+    {
+      "url": "https://www.elgin.com.br/Produtos/climatizacao/split-cassete/cassete-plus",
+      "p_useful": 0.1,
+      "keep": false
+    },
+    {
+      "url": "https://blog.elgin.com.br/energia-solar/como-economizar-energia-eletrica",
+      "p_useful": 0.13,
+      "keep": false
+    },
+    {
+      "url": "https://blog.elgin.com.br/ar-condicionado/quais-os-tipos-de-ar-condicionado",
+      "p_useful": 0.22,
+      "keep": false
+    },
+    {
+      "url": "https://blog.elgin.com.br/energia-solar/ar-condicionado-com-painel-solar-tudo-o-que-voce-precisa-saber",
+      "p_useful": 0.08,
+      "keep": false
+    },
+    {
+      "url": "https://www.midea.com.br/ar-condicionado-split-inverter-24000-btu-xtreme-save-frio-midea/p",
+      "p_useful": 0.97,
+      "keep": true
+    },
+    {
+      "url": "https://www.midea.com.br/outlet-ar-condicionado-split-cassette-36000-btu-inverter-frio-carrier-4-vias/p",
+      "p_useful": 0.97,
+      "keep": true
+    },
+    {
+      "url": "https://www.midea.com.br/ar-condicionado-janela-7500-btu-mecanico-frio-midea-2/p",
+      "p_useful": 0.97,
+      "keep": true
+    },
+    {
+      "url": "https://www.midea.com.br/ar-condicionado-janela-10000-btus-mecanico-127v-frio-midea-2335/p",
+      "p_useful": 0.97,
+      "keep": true
+    },
+    {
+      "url": "https://www.midea.com.br/outlet-ar-condicionado-janela-27000-btus-mecanico-frio-midea-2354/p",
+      "p_useful": 0.94,
+      "keep": true
+    },
+    {
+      "url": "https://www.midea.com.br/ar-condicionado-split-inverter-24000-btu-black-edition-q-f-midea/p",
+      "p_useful": 0.93,
+      "keep": true
+    },
+    {
+      "url": "https://www.midea.com.br/ar-condicionado-split-inverter-18000-btu-black-edition-q-f-midea/p",
+      "p_useful": 0.94,
+      "keep": true
+    },
+    {
+      "url": "https://www.daikin.com.br/blog/2024/01/26/qual-e-o-ar-condicionado-mais-economico-descubra-aqui-2",
+      "p_useful": 0.64,
+      "keep": true
+    },
+    {
+      "url": "https://www.daikin.com.br/blog/2020/07/22/atualizacao-na-etiquetagem-inmetro-para-ar-condicionado",
+      "p_useful": 0.76,
+      "keep": true
+    },
+    {
+      "url": "https://www.daikin.com.br/blog/2025/07/21/idrs-o-que-e-para-que-serve",
+      "p_useful": 0.87,
+      "keep": true
+    },
+    {
+      "url": "https://www.daikin.com.br/blog/2025/02/03/eficiencia-energetica-do-ar-condicionado-entenda",
+      "p_useful": 0.61,
+      "keep": true
+    },
+    {
+      "url": "https://www.daikin.com.br/blog/2022/11/07/quanto-gasta-um-ar-condicionado",
+      "p_useful": 0.91,
+      "keep": true
+    },
+    {
+      "url": "https://www.daikin.com.br/static/uploads/conteudos/produtos/191014023205000000.pdf",
+      "p_useful": 0.69,
+      "keep": true
+    }
+  ],
+  "sitemaps": [
+    {
+      "host": "agratto.com.br",
+      "urls": 0,
+      "picked": []
+    },
+    {
+      "host": "britania.com.br",
+      "urls": 0,
+      "picked": []
+    },
+    {
+      "host": "philco.com.br",
+      "urls": 0,
+      "picked": []
+    },
+    {
+      "host": "elgin.com.br",
+      "urls": 0,
+      "picked": []
+    },
+    {
+      "host": "midea.com.br",
+      "urls": 0,
+      "picked": []
+    },
+    {
+      "host": "daikin.com.br",
+      "urls": 0,
+      "picked": []
+    },
+    {
+      "host": "consul.com.br",
+      "urls": 0,
+      "picked": []
+    }
+  ],
+  "llm_credits": 13.087617360000001
+}
