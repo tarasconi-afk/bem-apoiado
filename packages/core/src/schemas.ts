@@ -203,7 +203,8 @@ export const Product = z.object({
   spec_claim_ids: z.array(ClaimId),
   // Prova de disponibilidade capturada (obrigatória nos níveis manufacturer e listing).
   availability_claim_id: ClaimId.optional(),
-  editor: z.object({ checked_at: z.iso.date() }).optional(),
+  // `by` só existe quando a conferência NÃO foi do editor (28/12: PM a pedido do dono); o site então não diz "pelo editor".
+  editor: z.object({ checked_at: z.iso.date(), by: z.string().optional() }).optional(),
   added_at: z.iso.date(),
 }).refine((p) => (p.evidence === 'editor' ? !!p.editor : !!p.availability_claim_id), { message: 'produto sem prova: anúncio capturado ou conferência do editor' });
 export type Product = z.infer<typeof Product>;

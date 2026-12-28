@@ -88,6 +88,7 @@ export interface ProductCard {
   // Nível "só anúncio": trecho literal do anúncio que descreve o tipo (quem afirma é o vendedor).
   listingQuote: string | null;
   checkedAt: string;
+  checkedByEditor: boolean;
   // Prova só pelo índice de busca (página do anúncio bloqueada): o cartão não afirma disponibilidade.
   searchOnly: boolean;
   // Escolhido pelo editor (link colado no painel): o cartão diz isso e manda conferir preço e estoque.
@@ -143,6 +144,7 @@ export function productsFor(page: PageSpec): ProductCard[] {
         return { statement: citacaoSemAlegacao(c.quote, NICHE.forbidden_terms).texto, sourceUrl: s.final_url, publisher: s.publisher };
       }).filter((x) => x.statement),
       listingQuote: p.evidence === 'listing' ? idx.claims.get(p.availability_claim_id!)!.quote : null,
+      checkedByEditor: p.evidence === 'editor' && !p.editor!.by,
       checkedAt: p.evidence === 'editor' ? p.editor!.checked_at : idx.claims.get(p.availability_claim_id!)!.captured_at,
       searchOnly: p.evidence !== 'editor' && idx.sources.get(idx.claims.get(p.availability_claim_id!)!.source_id)?.note === SEARCH_INDEX_NOTE,
       editorPick: p.evidence === 'editor',

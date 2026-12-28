@@ -179,7 +179,7 @@ const jsonLd = [
                   </div>
                   <div class="product-buy">
                     <a class={`btn product-cta${THEME.cta.style === 'contorno' ? ' contorno' : ''}`} href={card.url} rel="sponsored nofollow noopener" target="_blank">{THEME.cta.label} <span aria-hidden="true">↗</span></a>
-                    <span class="product-checked">{card.editorPick ? 'Conferido pelo editor em' : card.searchOnly ? 'Anúncio encontrado em' : 'Anúncio conferido em'} {dataCurta(card.checkedAt)}; preço e estoque podem mudar</span>
+                    <span class="product-checked">{card.checkedByEditor ? 'Conferido pelo editor em' : card.searchOnly ? 'Anúncio encontrado em' : 'Anúncio conferido em'} {dataCurta(card.checkedAt)}; preço e estoque podem mudar</span>
                   </div>
                 </li>
               ))}

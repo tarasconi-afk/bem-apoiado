@@ -851,5 +851,45 @@
     "action": "unsure",
     "source_class": "manufacturer",
     "publisher": "Bell'Arte Dreams"
+  },
+  {
+    "host": "edromania.com.br",
+    "confidence": 0.9,
+    "reason": "Site de blog/conteúdo que promove produtos, não fonte primária confiável. Página inicial inacessível (HTTP 403) e URL indica blog de artigos promocionais, não dados técnicos ou testes independentes.",
+    "at": "2026-12-28T19:12:26.611Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "vidaecor.com.br",
+    "confidence": 0.95,
+    "reason": "Site é uma loja virtual que revende produtos de múltiplas marcas, não fabrica seus próprios produtos. Caracteriza-se como marketplace/e-commerce, não como fonte primária de fabricante.",
+    "at": "2026-12-28T19:12:26.611Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "reyabogado.com",
+    "confidence": 0.95,
+    "reason": "Site de consultoria jurídica que publica conteúdo genérico sobre normas técnicas, não é fabricante, regulador, órgão de normalização ou laboratório de testes independentes de produtos de sono, cama, banho, clima ou home office.",
+    "at": "2026-12-28T19:12:26.611Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "entib.org.br",
+    "confidence": 0.95,
+    "reason": "ENTIB é uma biblioteca digital de normas técnicas (não publica normas próprias), focada em equipamentos eletromédicos (setor diferente: saúde), não fabricando produtos de colchão, cama, banho ou clima.",
+    "at": "2026-12-28T19:12:26.611Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "aldo.com.br",
+    "confidence": 0.95,
+    "reason": "Aldo é distribuidora de energia solar, setor diferente dos produtos do guia de compra (cama, banho, clima do quarto, home office). Não fabrica produtos de sono, cama, banho ou mobiliário.",
+    "at": "2026-12-28T19:12:26.611Z",
+    "by": "motor",
+    "action": "block"
   }
 ]

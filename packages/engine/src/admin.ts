@@ -577,7 +577,7 @@ function productsHtml(): string {
       const age = days(p.editor!.checked_at);
       const left = EDITOR_PICK_MAX_AGE_DAYS - age;
       soon = age > 30;
-      when = `${esc(p.editor!.checked_at.slice(5).split('-').reverse().join('/'))} · ${left > 0 ? `vence em ${left} dia(s)` : 'vencido'}${soon ? ' <span class="b bad">reconferir</span>' : ''}`;
+      when = `${esc(p.editor!.checked_at.slice(5).split('-').reverse().join('/'))}${p.editor!.by ? ` (${esc(p.editor!.by.split(',')[0]!)})` : ''} · ${left > 0 ? `vence em ${left} dia(s)` : 'vencido'}${soon ? ' <span class="b bad">reconferir</span>' : ''}`;
     } else {
       const at = claims.get(p.availability_claim_id ?? '')?.captured_at ?? p.added_at;
       const left = 7 - days(at);
