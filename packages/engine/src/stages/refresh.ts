@@ -3,12 +3,12 @@ import { join } from 'node:path';
 import { AVAILABILITY_MAX_AGE_DAYS, Claim, checkProduct, normalizeForMatch, quoteAppearsIn, type Product, type Source } from '@bem-apoiado/core';
 import { loadNiche } from '../niche.ts';
 import { writeStage } from '../runs.ts';
-import { creditsThisMonth, MONTHLY_CREDIT_CAP, webSearch } from '../search.ts';
+import { haCotaTavily, webSearch } from '../search.ts';
 import { snapshotFromSearch } from '../snapshot.ts';
 import { loadRegistry } from './discover.ts';
 import { buildIndex, CLAIMS_DIR, DATA, loadProducts, PRODUCTS_DIR, readState, sourceText, writeJson, writeState } from '../store.ts';
 import { claimIdFor } from './research.ts';
-import { brandProblem, captureListing, kindExcluded } from './products.ts';
+import { brandProblem, captureListing, kindExcluded, registerListingOnly } from './products.ts';
 import { semEstoque } from '../listing-stock.ts';
 
 // Renovação da disponibilidade: cada produto tem o anúncio recapturado antes de a prova envelhecer
@@ -114,8 +114,10 @@ export async function refreshProducts(
   // continua com a prova antiga; sem isto o ciclo recapturaria (e pagaria) todo dia.
   const tried = readState<Record<string, string>>('products-refresh.json', {});
   for (const p of loadProducts()) {
-    // Escolha do editor não é relida: ele mesmo reconfere pelo painel.
-    if (p.evidence === 'editor') continue;
+    if (p.evidence === 'editor') {
+      await assumirEscolhaDoEditor(p, report, tried, now, runId, capture, idx, labels);
+      continue;
+    }
     const excluded = kindExcluded(p.label, p.kind);
     if (excluded) {
       const why = `subtipo de outro propósito ("${excluded}")`;
@@ -141,7 +143,7 @@ export async function refreshProducts(
       report.retired.push({ asin: p.asin, reason: 'prova de disponibilidade inexistente' });
       continue;
     }
-    if (creditsThisMonth() >= MONTHLY_CREDIT_CAP) {
+    if (!haCotaTavily()) {
       // Sem cota de busca: só tira do ar o que já venceu; o resto espera o próximo mês.
       if (expired) {
         retire(p, 'prova vencida e cota mensal do Tavily esgotada', now);
@@ -199,6 +201,33 @@ export async function refreshProducts(
   writeState('products-refresh.json', tried);
   writeStage(runId, 'refresh-products', report);
   return report;
+}
+
+// ESCOLHA DO EDITOR PERTO DE VENCER (28/12/2026, PM): 16 cartões venceram juntos porque só o editor reconferia. Depois de
+// EDITOR_RELER_DIAS o motor lê o anúncio; com marca, modelo e tipo no texto e sem aviso de falta de estoque, o produto
+// passa ao nível "só anúncio" e entra na renovação automática. A data do editor nunca é renovada pelo motor, e leitura
+// que não comprova não retira nada: o cartão só some se vencer sem reconferência.
+export const EDITOR_RELER_DIAS = 30;
+async function assumirEscolhaDoEditor(p: Product, report: RefreshReport, tried: Record<string, string>, now: Date, runId: string, capture: Capture, idx: ReturnType<typeof buildIndex>, labels: Map<string, string>): Promise<void> {
+  if (ageDays(p.editor?.checked_at ?? '1970-01-01', now) < EDITOR_RELER_DIAS) return;
+  const key = `editor:${p.asin}`;
+  if (tried[key] && ageDays(tried[key]!, now) < REFRESH_AFTER_DAYS) return;
+  if (!haCotaTavily()) return;
+  tried[key] = now.toISOString();
+  const fresh = await capture(p.asin);
+  const falha = typeof fresh === 'string' ? fresh : capturaSemAnuncio(sourceText(fresh.id) ?? '', p.brand) ? 'anúncio não capturado: página sem o anúncio' : null;
+  if (falha || typeof fresh === 'string') {
+    report.kept.push({ asin: p.asin, reason: `escolha do editor: ${falha}` });
+    return;
+  }
+  const model = p.label.startsWith(p.brand) ? p.label.slice(p.brand.length).trim() : p.label;
+  const r = await registerListingOnly({ brand: p.brand, model, kind: p.kind, asin: p.asin, listing: fresh, runId }, idx, labels.get(p.kind) ?? p.kind);
+  if (!r.ok) {
+    report.kept.push({ asin: p.asin, reason: `escolha do editor: ${r.reason}` });
+    return;
+  }
+  writeJson(join(PRODUCTS_DIR, `${p.asin}.json`), { ...r.product, label: p.label, added_at: p.added_at });
+  report.refreshed.push({ asin: p.asin, claim_id: r.product.availability_claim_id! });
 }
 
 // REATIVAÇÃO (08/12/2026, PM): aposentados desde 01/11 por "trecho mudou" ou "sem estoque" podem ter saído pela moldura

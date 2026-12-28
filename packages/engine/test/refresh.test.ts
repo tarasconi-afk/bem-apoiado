@@ -92,6 +92,45 @@ describe('renovação da disponibilidade', () => {
   });
 });
 
+describe('escolha do editor perto de vencer', () => {
+  const pick = (asin: string, checkedAt: string) => {
+    mkdirSync(join(root, 'data/products'), { recursive: true });
+    writeFileSync(productFile(asin), JSON.stringify({ asin, label: 'Emma Original 25', brand: 'Emma', kind: 'espuma', evidence: 'editor', spec_claim_ids: [], editor: { checked_at: checkedAt }, added_at: '2026-10-20' }));
+  };
+  const texto = (l: string, extra = '') => `# ${l}\nR$ 1.299,00\nR$ 99,90 · R$ 49,90\n${extra}\n` + 'texto do anúncio '.repeat(20);
+  it('o motor assume a renovação quando o anúncio comprova; senão mantém a escolha e a data do editor', async () => {
+    pick('B0000000E1', '2026-10-01'); // comprova → só anúncio
+    pick('B0000000E2', '2026-10-01'); // sem estoque → fica como estava
+    pick('B0000000E3', '2026-10-01'); // página genérica → fica como estava
+    pick('B0000000E4', '2026-11-01'); // conferido há 9 dias: nem lê
+    pick('B0000000E5', '2026-10-01'); // outro tipo de produto no anúncio → fica como estava
+    const calls: string[] = [];
+    const capture = async (asin: string) => {
+      calls.push(asin);
+      if (asin === 'B0000000E1') return source(asin, texto('Colchão de Espuma Emma Original 25 cm Casal'));
+      if (asin === 'B0000000E2') return source(asin, texto('Colchão de Espuma Emma Original 25 cm Casal', 'Nenhuma oferta em destaque disponível'));
+      if (asin === 'B0000000E5') return source(asin, texto('Travesseiro Emma Original 25 cm'));
+      return source(asin, 'política de devolução '.repeat(20));
+    };
+    const r = await refreshProducts('run_editor', { now: NOW }, capture, async () => null);
+    expect(calls).not.toContain('B0000000E4');
+    expect(r.refreshed.map((x) => x.asin)).toEqual(['B0000000E1']);
+    expect(read(productFile('B0000000E1'))).toMatchObject({ evidence: 'listing', label: 'Emma Original 25', added_at: '2026-10-20' });
+    expect(read(productFile('B0000000E1')).editor).toBeUndefined();
+    for (const a of ['B0000000E2', 'B0000000E3', 'B0000000E5']) expect(read(productFile(a))).toMatchObject({ evidence: 'editor', editor: { checked_at: '2026-10-01' } });
+    calls.length = 0;
+    await refreshProducts('run_editor2', { now: new Date(NOW.getTime() + 86_400_000) }, capture, async () => null);
+    expect(calls).not.toContain('B0000000E2');
+  });
+  it('conferência vencida avisa e não trava; o resto continua travando', async () => {
+    const { separarVencidos } = await import('@bem-apoiado/core');
+    const v = (code: string) => ({ code, where: 'product:x', detail: '' });
+    const r = separarVencidos([v('PRODUCT_EDITOR_STALE'), v('PRODUCT_AVAILABILITY_STALE'), v('PRODUCT_PROMO_LABEL')]);
+    expect(r.warnings).toHaveLength(2);
+    expect(r.blocking.map((x) => x.code)).toEqual(['PRODUCT_PROMO_LABEL']);
+  });
+});
+
 describe('renovação com a página do anúncio bloqueada', () => {
   it('leitura falha mas o anúncio está no índice de busca: renova pelo índice em vez de retirar', async () => {
     product('B000000007', 31); // prova vencida, leitura bloqueada

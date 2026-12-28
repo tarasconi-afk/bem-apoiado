@@ -106,6 +106,10 @@ const PROMO = /\b(melhor|top|imbatível|perfeito|campeão|número 1|nº 1|n°1|r
 // Disponibilidade mais velha que isso precisa de nova captura antes de exibir o produto.
 export const AVAILABILITY_MAX_AGE_DAYS = 30;
 
+// Vencimento é questão de tempo, não de integridade: o site esconde o cartão (productsFor) e nada mais para.
+const VENCIDOS = new Set(['PRODUCT_AVAILABILITY_STALE', 'PRODUCT_EDITOR_STALE']);
+export const separarVencidos = (v: Violation[]) => ({ warnings: v.filter((x) => VENCIDOS.has(x.code)), blocking: v.filter((x) => !VENCIDOS.has(x.code)) });
+
 export function checkProduct(p: Product, idx: EvidenceIndex, now = new Date(), kindLabel?: string, forbidden: string[] = []): Violation[] {
   const out: Violation[] = [];
   const where = `product:${p.asin}`;

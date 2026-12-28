@@ -1,5 +1,5 @@
 import { parseArgs } from 'node:util';
-import { checkClaim, checkPage, checkProduct, SourceClass, TopicBrief, type Violation } from '@bem-apoiado/core';
+import { checkClaim, checkPage, checkProduct, separarVencidos, SourceClass, TopicBrief, type Violation } from '@bem-apoiado/core';
 import { z } from 'zod';
 import { callJson, creditsSpent, setRunBudget } from './llm.ts';
 import { MODELS, type Role } from './models.ts';
@@ -69,12 +69,13 @@ async function main(): Promise<number> {
       }
       // Disponibilidade vencida é questão de tempo, não de integridade: o site esconde o cartão
       // (productsFor) e a manutenção do ciclo renova ou retira o produto. Avisa, mas não trava o deploy.
-      const warnings = violations.filter((v) => v.code === 'PRODUCT_AVAILABILITY_STALE');
-      const blocking = violations.filter((v) => v.code !== 'PRODUCT_AVAILABILITY_STALE');
+      // 28/12: a escolha do editor vencida (45 dias) segue a mesma regra. De 27 a 28/12 ela travou deploy, vereditos e
+      // fila do site inteiro, e o painel promete só que o cartão sai até reconferir.
+      const { warnings, blocking } = separarVencidos(violations);
       for (const v of warnings) console.warn(`! ${v.code} ${v.where} ${v.detail} (cartão oculto)`);
       for (const v of blocking) console.error(`✗ ${v.code} ${v.where} ${v.detail}`);
       console.log(
-        `validate: ${idx.sources.size} fontes, ${idx.claims.size} evidências, ${products.length} produtos, ${pages.length} páginas, ${blocking.length} violações${warnings.length ? `, ${warnings.length} produto(s) com disponibilidade vencida` : ''}`,
+        `validate: ${idx.sources.size} fontes, ${idx.claims.size} evidências, ${products.length} produtos, ${pages.length} páginas, ${blocking.length} violações${warnings.length ? `, ${warnings.length} produto(s) com conferência vencida` : ''}`,
       );
       return blocking.length === 0 ? 0 : 1;
     }

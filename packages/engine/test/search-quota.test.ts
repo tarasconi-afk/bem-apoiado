@@ -1,4 +1,4 @@
-import { mkdtempSync, rmSync } from 'node:fs';
+import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -45,6 +45,23 @@ describe('várias chaves Tavily', () => {
     expect(typeof nova).not.toBe('string');
     expect(tavilyKeys().map((k: { id: string }) => k.id)[0]).toBe('env');
     expect(tavilyKeys()).toHaveLength(2);
+    zera();
+  });
+
+  it('há cota enquanto UMA conta tiver folga, mesmo com o total acima do teto de uma', async () => {
+    zera();
+    const { addKey } = await import('../src/secrets.ts');
+    const { haCotaTavily } = await import('../src/search.ts');
+    const k = addKey('tavily', 'tvly-dev-abcdefghij1234567890', 'segunda conta') as { id: string };
+    const uso = (env: number, outra: number) => {
+      const m = new Date().toISOString().slice(0, 7);
+      writeFileSync(join(process.env.BEM_STATE_DIR!, 'tavily-usage.json'), JSON.stringify({ [m]: env + outra }));
+      writeFileSync(join(process.env.BEM_STATE_DIR!, 'tavily-usage-by-key.json'), JSON.stringify({ [m]: { env, [k.id]: outra } }));
+    };
+    uso(100, 30);
+    expect(haCotaTavily()).toBe(true);
+    uso(100, 100);
+    expect(haCotaTavily()).toBe(false);
     zera();
   });
 

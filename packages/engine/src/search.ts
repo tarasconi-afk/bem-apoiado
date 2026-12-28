@@ -97,6 +97,15 @@ function pickKey(): VaultKey {
   return free;
 }
 
+// Ainda há conta Tavily com folga? 28/12: a renovação de produtos comparava o total de TODAS as contas com o teto de UMA
+// (1.713 > 1.400) e parou de reler anúncio com 1.087 buscas livres na segunda conta.
+export function haCotaTavily(): boolean {
+  const keys = keysOf('tavily');
+  if (!keys.length) return creditsThisMonth() < MONTHLY_CREDIT_CAP;
+  const used = usageByKey();
+  return keys.some((k) => (used[k.id] ?? 0) + 1 <= MONTHLY_CREDIT_CAP);
+}
+
 // A conta pode acabar antes do nosso contador (crédito gasto fora do motor). Quando a própria Tavily diz que a
 // cota acabou, a chave é dada por esgotada no mês e a próxima assume, em vez de o motor ficar insistindo nela.
 function exhaust(keyId: string, file = BY_KEY, cap = MONTHLY_CREDIT_CAP): void {

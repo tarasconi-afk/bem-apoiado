@@ -589,7 +589,7 @@ export function brandFromListing(text: string): { brand: string; strong: boolean
 
 // Nível "só anúncio": sem ficha oficial. O cartão mostra apenas o tipo "anunciado como", com a linha
 // literal do anúncio que contém as palavras do tipo. Nenhuma especificação.
-async function registerListingOnly(
+export async function registerListingOnly(
   a: { brand: string; model: string; kind: string; asin: string; listing: Source; runId: string },
   idx: ReturnType<typeof buildIndex>,
   kindLabel: string,
