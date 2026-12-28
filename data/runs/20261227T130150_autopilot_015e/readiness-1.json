@@ -1,0 +1,20 @@
+{
+  "rules": [
+    {
+      "rule": "Se você vive em uma região seca e vai usar o aparelho em um ambiente pequeno, escolha um climatizador, segundo a orientação da Philco.",
+      "claim_ids": [
+        "clm_111a12e0e592"
+      ]
+    }
+  ],
+  "ready": false,
+  "missing": [
+    "Orientação de fabricante ou norma que compare diretamente ventilador e climatizador, indicando quando o ventilador é preferível ao climatizador — por exemplo, conforme umidade do ambiente, necessidade de abastecer água e efeito esperado no resfriamento.",
+    "Critérios de uso do ventilador para ambientes secos ou úmidos e para quem quer apenas circulação de ar, sem depender de água."
+  ],
+  "queries": [
+    "site:philco.com.br OR site:consul.com.br OR site:midea.com.br ventilador ou climatizador umidade ambiente seco comparação",
+    "site:*.com.br fabricante climatizador ambientes úmidos ventilador circulação de ar",
+    "manual fabricante climatizador ventilação ambiente úmido abastecimento de água ventilador"
+  ]
+}

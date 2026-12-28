@@ -813,43 +813,41 @@
   {
     "host": "fluxcomex.com.br",
     "confidence": 0.95,
-    "reason": "Site de consultoria de importação e logística, não é fabricante, órgão regulador, organismo de normatização ou laboratório de testes independente. Oferece serviços de consultoria e análise, não produz produtos ou publica normas técnicas.",
-    "at": "2026-12-27T07:14:34.638Z",
+    "reason": "Site de consultoria de importação e logística, não é fabricante, órgão regulador, organismo de normalização ou laboratório independente de testes. É consultoria de outro setor (comércio exterior).",
+    "at": "2026-12-27T13:01:55.247Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "shop2gether.com.br",
     "confidence": 0.95,
-    "reason": "Marketplace/loja de revenda que comercializa produtos de múltiplas marcas (Trussardi, San Felice), não é fabricante nem órgão regulador.",
-    "at": "2026-12-27T07:14:34.638Z",
+    "reason": "Site é uma loja online (marketplace/e-commerce) que revende produtos de múltiplas marcas (Trussardi, San Felice). Não é fabricante, não regula, não testa nem publica normas técnicas. É fonte secundária, não primária.",
+    "at": "2026-12-27T13:01:55.247Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "lepinenxovais.com.br",
     "confidence": 0.95,
-    "reason": "Loja varejista que revende produtos de várias marcas, não é fabricante. URL mostra produto 'By The Bed' de terceiro sendo comercializado pela Lepin.",
-    "at": "2026-12-27T07:14:34.638Z",
+    "reason": "Site de e-commerce/loja que revende produtos de múltiplas marcas (como 'By The Bed'), não é fabricante. Página inicial inacessível (HTTP 403) e URL de produto confirma modelo de marketplace/varejo.",
+    "at": "2026-12-27T13:01:55.247Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "westwing.com.br",
     "confidence": 0.95,
-    "reason": "Westwing é uma loja/marketplace que revende produtos de múltiplas marcas, não fabrica. Seu conteúdo é de guia de compra comercial, não fonte primária sobre fabricação ou regulação de produtos.",
-    "at": "2026-12-27T07:14:34.638Z",
+    "reason": "Westwing é uma loja/marketplace que revende produtos de múltiplas marcas, não é fabricante. Embora publique guias de compra, não atende aos critérios de fonte primária (manufacturer, regulator, standard_body ou independent_test).",
+    "at": "2026-12-27T13:01:55.247Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "bellartedreams.com.br",
-    "confidence": 0.72,
-    "reason": "Site oficial de marca que fabrica edredons e produtos de cama; página específica sobre edredom de fibra de silicone indica produção direta, embora faltem confirmações adicionais de fabricação.",
-    "at": "2026-12-27T07:14:34.638Z",
+    "confidence": 0.95,
+    "reason": "Site de e-commerce/loja que revende produtos de múltiplas marcas, não é fabricante oficial de nenhuma marca específica.",
+    "at": "2026-12-27T13:01:55.247Z",
     "by": "motor",
-    "action": "unsure",
-    "source_class": "manufacturer",
-    "publisher": "Bell'Arte Dreams"
+    "action": "block"
   }
 ]

@@ -1,0 +1,152 @@
+{
+  "run_id": "20261227T130150_autopilot_015e-dirigida",
+  "topic": "climatizador-ou-ventilador-qual-escolher",
+  "accepted": [
+    {
+      "claim_id": "clm_56e020fe5ec3",
+      "question_id": "q_area_indicada",
+      "source_id": "src_fabb291c48d5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_862a9220aea9",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_fabb291c48d5",
+      "new": true
+    },
+    {
+      "claim_id": "clm_66023c9b65f6",
+      "question_id": "q_limpeza_reservatorio",
+      "source_id": "src_0112cb018e59",
+      "new": true
+    },
+    {
+      "claim_id": "clm_bf3d87983a4d",
+      "question_id": "q_limpeza_reservatorio",
+      "source_id": "src_0112cb018e59",
+      "new": true
+    },
+    {
+      "claim_id": "clm_26faafe2a4f0",
+      "question_id": "q_aviso_umidade",
+      "source_id": "src_0112cb018e59",
+      "new": true
+    },
+    {
+      "claim_id": "clm_819f10ff9c97",
+      "question_id": "q_aviso_umidade",
+      "source_id": "src_0112cb018e59",
+      "new": true
+    },
+    {
+      "claim_id": "clm_4b8c4dc34dad",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_0112cb018e59",
+      "new": true
+    },
+    {
+      "claim_id": "clm_a650b6793c8a",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_0112cb018e59",
+      "new": true
+    },
+    {
+      "claim_id": "clm_9e1618a0e957",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_590cc71c69fb",
+      "new": true
+    },
+    {
+      "claim_id": "clm_0ec014e3483a",
+      "question_id": "q_opcao_climatizador",
+      "source_id": "src_590cc71c69fb",
+      "new": true
+    },
+    {
+      "claim_id": "clm_b533ec4b18a9",
+      "question_id": "q_limpeza_reservatorio",
+      "source_id": "src_590cc71c69fb",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_0112cb018e59",
+      "question_id": "q_limpeza_reservatorio",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Se o filtro não for limpo por um longo período, isso pode resultar em redução do fluxo de ar e aumento de ruído durante a utilização."
+    },
+    {
+      "source_id": "src_0112cb018e59",
+      "question_id": "q_limpeza_reservatorio",
+      "reason": "QUOTE_NOT_IN_SOURCE",
+      "quote": "Se o reservatório de água mostrar sinais de calcificação, remova a calcificação usando um agente descalcificante comercial."
+    },
+    {
+      "source_id": "src_0112cb018e59",
+      "question_id": "q_aviso_umidade",
+      "reason": "CLAIM_SOURCE_CLASS_NOT_ALLOWED",
+      "quote": "Não utilize o aparelho em locais muito úmidos, instale-o em um local seco para evitar umidade e/ou ferrugem."
+    },
+    {
+      "source_id": "src_0112cb018e59",
+      "question_id": "q_aviso_umidade",
+      "reason": "CLAIM_SOURCE_CLASS_NOT_ALLOWED",
+      "quote": "Não utilize este aparelho muito próximo a água, por exemplo, em um porão úmido, próximo a piscinas ou locais semelhantes."
+    }
+  ],
+  "coverage": {
+    "q_area_indicada": 1,
+    "q_opcao_climatizador": 5,
+    "q_opcao_ventilador": 0,
+    "q_ence_desempenho": 0,
+    "q_aviso_umidade": 2,
+    "q_limpeza_reservatorio": 3
+  },
+  "unanswered": [
+    "q_opcao_ventilador",
+    "q_ence_desempenho"
+  ],
+  "usage": {
+    "input_tokens": 15331,
+    "output_tokens": 1721,
+    "calls": 4
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_a7ca05de5c0f"
+  ],
+  "triage": [
+    {
+      "source_id": "src_fabb291c48d5",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    },
+    {
+      "source_id": "src_a7ca05de5c0f",
+      "chunk": 0,
+      "keep": false,
+      "p_useful": 0.29
+    },
+    {
+      "source_id": "src_0112cb018e59",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.99
+    },
+    {
+      "source_id": "src_0112cb018e59",
+      "chunk": 1,
+      "keep": true,
+      "p_useful": 0.94
+    },
+    {
+      "source_id": "src_590cc71c69fb",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.97
+    }
+  ],
+  "credits": 6.964424880000002
+}
