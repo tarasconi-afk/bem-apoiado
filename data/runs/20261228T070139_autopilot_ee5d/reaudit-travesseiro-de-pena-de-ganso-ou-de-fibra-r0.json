@@ -1,0 +1,71 @@
+{
+  "model": "gpt-5.6-luna",
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "o-que-conferir-na-etiqueta#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "o-que-conferir-na-etiqueta#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "cuidados-de-lavagem-por-tipo#0",
+      "verdict": "UNSUPPORTED",
+      "problem": "Os trechos sustentam as instruções do Hug. Para o Pluma de Ganso Plus, porém, não dizem que a secagem em tambor é proibida nem que são permitidos apenas os métodos mencionados; afirmam proibição de lavagem, alvejamento e passadoria, além de permitirem secagem na horizontal à sombra e limpeza a seco.",
+      "fix": "No Pluma de Ganso Plus da Ortobom, a etiqueta proíbe lavagem, alvejamento e passadoria; permite secagem na horizontal à sombra e limpeza a seco."
+    },
+    {
+      "ref": "composicao-declarada#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos citados são de dois produtos da Ortobom, mas o bloco atribui a segunda informação à Simmons. Portanto, a afirmação sobre a Simmons não é sustentada pelas evidências citadas.",
+      "fix": "Na ficha da Ortobom, o travesseiro de pluma de ganso declara enchimento de 100% de plumas de ganso. No modelo Pluma de Ganso Plus da Ortobom, a ficha também informa enchimento de 100% de plumas de ganso."
+    },
+    {
+      "ref": "composicao-declarada#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "dimensoes-informadas#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos são especificações declaradas pelos fabricantes, mas o bloco apresenta as dimensões como fatos gerais, sem atribuí-las explicitamente às respectivas marcas.",
+      "fix": "Segundo a Simmons, o travesseiro Pluma de Ganso mede 50 × 70 cm. Segundo a Ortobom, o modelo Pluma de Ganso Plus mede 90 × 50 cm e o Hug mede 140 × 50 cm. Segundo a Probel, o Conect Comfort mede 40 × 60 cm."
+    },
+    {
+      "ref": "recomendacao-troca#0",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "O trecho sobre o uso prolongado ser fonte de contaminação por microrganismos é uma alegação de saúde/segurança, e a atribuição à Duoflex não a torna permitida pelas regras do site.",
+      "fix": "Segundo a Duoflex, a vida útil média de um travesseiro é de cerca de cinco anos, e a marca recomenda trocá-lo a cada dois anos."
+    },
+    {
+      "ref": "como-decidir#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam declarações específicas para o Castor Sleep Fibras, a fibra do Ortobom Seis Estrelas e o kit de travesseiros de penas de ganso da Plumasul. O texto amplia a evidência da Plumasul para “seus travesseiros de penas de ganso” em geral.",
+      "fix": "Se alergia pesa na sua escolha, veja se o fabricante declara o modelo antialérgico: a Castor declara isso no Sleep Fibras, a Ortobom declara a fibra siliconada do Seis Estrelas antialérgica e a Plumasul declara o kit de travesseiros de penas de ganso citado como antialérgico e antiácaro. O Inmetro não avalia essa propriedade. Como há declarações nos produtos de fibra e de penas citados, o enchimento sozinho não decide."
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos trazem declarações de maciez para produtos específicos da Castor e da Probel, não uma regra geral de que toda fibra siliconada oferece maciez. A conclusão sobre o suporte baixo do Seis Estrelas é sustentada apenas para esse modelo.",
+      "fix": "Nos produtos citados, os fabricantes associam a fibra siliconada à maciez: a Castor informa toque macio no Sleep Fibras, e a Probel informa maciez e leveza em seu modelo. Para suporte baixo, a Ortobom indica o Seis Estrelas para quem busca esse tipo de suporte."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "MISATTRIBUTED",
+      "problem": "Os trechos mostram “instruções de cuidado”, mas não mostram que elas estejam em uma “etiqueta”. Além disso, a conclusão de que a etiqueta, e não o enchimento, decide é uma síntese editorial, não uma afirmação feita pelos fabricantes.",
+      "fix": "Se você precisa lavar o travesseiro em casa, consulte as instruções de cuidado do modelo; os exemplos mostram que as regras variam entre produtos. No Hug da Ortobom, as instruções permitem lavagem até 40 °C em processo suave e secagem em tambor até 60 °C. Para o produto de penas de ganso citado da Plumasul, constam temperatura máxima de lavagem de 40 °C e indicação de lavar a seco; os modelos de pluma de ganso citados da Ortobom e da Simmons proíbem lavagem à água e permitem limpeza a seco e secagem natural."
+    }
+  ]
+}
