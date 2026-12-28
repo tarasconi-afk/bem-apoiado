@@ -1,0 +1,71 @@
+{
+  "run_id": "20261226T191501_base-para-cama-box-o-que-conferir-enrich_c71f",
+  "topic": "base-para-cama-box-o-que-conferir",
+  "accepted": [
+    {
+      "claim_id": "clm_955ceaf411bb",
+      "question_id": "q_garantia_declarada",
+      "source_id": "src_2237ca8a4f25",
+      "new": true
+    },
+    {
+      "claim_id": "clm_3a6c9a81c1e8",
+      "question_id": "q_materiais_estrutura",
+      "source_id": "src_2237ca8a4f25",
+      "new": true
+    },
+    {
+      "claim_id": "clm_5b6cace2012b",
+      "question_id": "q_materiais_estrutura",
+      "source_id": "src_2237ca8a4f25",
+      "new": true
+    },
+    {
+      "claim_id": "clm_520dad15fc92",
+      "question_id": "q_dimensoes_padrao",
+      "source_id": "src_2237ca8a4f25",
+      "new": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "q_dimensoes_padrao": 1,
+    "q_capacidade_carga": 0,
+    "q_materiais_estrutura": 2,
+    "q_norma_abnt_aplicavel": 0,
+    "q_sistema_encaixe": 0,
+    "q_garantia_declarada": 1,
+    "q_certificacao_inmetro": 0,
+    "q_ajuste_7efb9c53": 0,
+    "q_ajuste_3d2de01b": 0
+  },
+  "unanswered": [
+    "q_capacidade_carga",
+    "q_norma_abnt_aplicavel",
+    "q_sistema_encaixe",
+    "q_certificacao_inmetro",
+    "q_ajuste_7efb9c53",
+    "q_ajuste_3d2de01b"
+  ],
+  "usage": {
+    "input_tokens": 1891,
+    "output_tokens": 517,
+    "calls": 1
+  },
+  "errors": [],
+  "skipped_sources": [
+    "src_6a60b368e8c9",
+    "src_6051d9159d14",
+    "src_b9ddeed6d9f5",
+    "src_65fefc48001f"
+  ],
+  "triage": [
+    {
+      "source_id": "src_2237ca8a4f25",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    }
+  ],
+  "credits": 15.057707040000002
+}

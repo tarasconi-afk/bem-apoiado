@@ -1,0 +1,89 @@
+{
+  "model": "gpt-5.6-luna",
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "O trecho sobre formar um ângulo de 90 graus no pescoço sugere uma orientação de postura, e a regra do site proíbe esse tipo de alegação mesmo quando atribuída à Duoflex.",
+      "fix": "Segundo a Duoflex, quem dorme de lado deve usar um travesseiro cuja altura se encaixe entre a cabeça e o colchão. O Travesseiro Conforto Regulável da Ortobom pode ser ajustado em duas alturas diferentes para buscar mais conforto."
+    },
+    {
+      "ref": "alturas-fabricantes#0",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos da Probel identificam modelos específicos de 12 cm e de 14 cm como ideais para quem dorme de lado; não sustentam a generalização de que modelos de toda a faixa de 12 a 14 cm sejam listados pela Probel como ideais. As orientações sobre travesseiro mais alto e ângulo de 90 graus são atribuídas e sustentadas pela Duoflex.",
+      "fix": "A Duoflex recomenda travesseiros mais altos para quem dorme de lado, com altura que preencha o espaço entre a cabeça e o colchão e forme um ângulo de 90 graus no pescoço. A Probel lista modelos específicos de 12 cm e de 14 cm como ideais para dormir de lado."
+    },
+    {
+      "ref": "materiais-recomendados#0",
+      "verdict": "SAFETY_CLAIM",
+      "problem": "O bloco reproduz a propriedade “hipoalergênicas” atribuída pela Duoflex, mas não informa que o Inmetro não avalia essa propriedade, como exige a regra do site. As demais afirmações estão sustentadas pelos trechos citados.",
+      "fix": "No Travesseiro Nasa Plenitude da Probel, a espuma viscoelástica D40 com gel regulador proporciona suporte firme e excelente adaptação, envolvendo a cabeça e o pescoço, segundo o fabricante. A Duoflex informa que o Travesseiro Natural Látex é elástico, macio, resiliente, durável, mantém ventilação interna e declara que possui propriedades hipoalergênicas; o Inmetro não avalia essa propriedade. No Travesseiro Grid Tech da Luuna, o material é látex Talalay que oferece suporte e conforto com tecnologia híbrida, segundo a fabricante."
+    },
+    {
+      "ref": "altura-regulavel#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "altura-regulavel#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "etiqueta-inmetro#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "etiqueta-inmetro#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "etiqueta-inmetro#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#4",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ]
+}

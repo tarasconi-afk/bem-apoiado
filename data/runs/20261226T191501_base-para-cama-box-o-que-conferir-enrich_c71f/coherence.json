@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "verdict",
+      "problem": "O leitor pode entender que toda base box solteiro suporta 150 kg por pessoa, mas o trecho dá esse valor apenas para o modelo Base Box Solteiro Probel Luxo Jacquard.",
+      "fix": "Dizer que o modelo Base Box Solteiro Probel Luxo Jacquard suporta 150 kg por pessoa, desde que haja um colchão sobre a base; para outros modelos, orientar a conferir o suporte na ficha técnica."
+    },
+    {
+      "check": "secao_nao_entrega",
+      "ref": "certificacao-inmetro#0",
+      "problem": "A seção promete explicar a certificação exigida para a base box, mas os trechos tratam de colchões e colchonetes de espuma e de seus requisitos de conformidade.",
+      "fix": "Mudar o título para algo como \"Informações do Inmetro sobre colchões e colchonetes de espuma\" ou tirar essa promessa da página."
+    }
+  ],
+  "usage": {
+    "input_tokens": 16734,
+    "output_tokens": 3236,
+    "calls": 3
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "findings": [
+    {
+      "ref": "garantia-termos#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "garantia-termos#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "garantia-termos#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "garantia-termos#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "OVERSTATED",
+      "problem": "O trecho sustenta as dimensões de 26 cm, 88 cm e 188 cm do modelo Probel, mas não diz que a altura é especificamente “sem pés”.",
+      "fix": "Tamanho: Solteiro | Comprimento: 188 cm | Largura: 88 cm | Altura: 26 cm | Fabricante: Probel."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "OVERSTATED",
+      "problem": "O título do documento apresenta as dimensões 138 × 188 × 26 cm, mas o trecho não informa que a altura é “sem pés”.",
+      "fix": "Tamanho: Casal | Comprimento: 188 cm | Largura: 138 cm | Altura: 26 cm | Fabricante: Probel."
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "MISATTRIBUTED",
+      "problem": "O texto sugere que Probel e Ortobom informam o peso suportado por pessoa, mas o trecho da Ortobom citado trata apenas do prazo de garantia; somente a Probel informa a capacidade de 150 kg por pessoa. ",
+      "fix": "Segundo a Probel, a base box solteiro suporta 150 kg por pessoa desde que haja um colchão sobre a base. Segundo a Ortobom, a garantia legal para a base é de 3 meses a partir da data de aquisição."
+    },
+    {
+      "ref": "materiais-estrutura-interna#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "materiais-estrutura-interna#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "materiais-estrutura-interna#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "sistema-encaixe-fixacao#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "sistema-encaixe-fixacao#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "garantia-termos#1",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que o “produto” pode ser menor ou maior que o colchão, mas não especificam que se trata da base. Essa identificação acrescenta uma precisão que não aparece no trecho citado.",
+      "fix": "Segundo a Ortobom, a empresa é responsável por defeitos de fabricação comprovados pela assistência técnica, desde que o produto seja utilizado adequadamente. O documento também lista como posicionamento inadequado situações como o produto ser menor ou maior que o colchão e haver imperfeições no piso que afetem a estabilidade."
+    },
+    {
+      "ref": "certificacao-inmetro#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "certificacao-inmetro#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "como-decidir#0.r0",
+      "msg": "OVERSTATED. O trecho sustenta as dimensões de 26 cm, 88 cm e 188 cm do modelo Probel, mas não diz que a altura é especificamente “sem pés”. Versão sustentável: Tamanho: Solteiro | Comprimento: 188 cm | Largura: 88 cm | Altura: 26 cm | Fabricante: Probel."
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "msg": "OVERSTATED. O título do documento apresenta as dimensões 138 × 188 × 26 cm, mas o trecho não informa que a altura é “sem pés”. Versão sustentável: Tamanho: Casal | Comprimento: 188 cm | Largura: 138 cm | Altura: 26 cm | Fabricante: Probel."
+    },
+    {
+      "ref": "verdict",
+      "msg": "MISATTRIBUTED. O texto sugere que Probel e Ortobom informam o peso suportado por pessoa, mas o trecho da Ortobom citado trata apenas do prazo de garantia; somente a Probel informa a capacidade de 150 kg por pessoa.  Versão sustentável: A base box solteiro suporta 150 kg por pessoa desde que haja um colchão sobre a base, segundo a Probel. Segundo a Ortobom, a garantia legal para a base é de 3 meses a partir da data de aquisição."
+    },
+    {
+      "ref": "garantia-termos#1",
+      "msg": "OVERSTATED. Os trechos sustentam que o “produto” pode ser menor ou maior que o colchão, mas não especificam que se trata da base. Essa identificação acrescenta uma precisão que não aparece no trecho citado. Versão sustentável: Segundo a Ortobom, a empresa é responsável por defeitos de fabricação comprovados pela assistência técnica, desde que o produto seja utilizado adequadamente. O documento também lista como posicionamento inadequado situações como o produto ser menor ou maior que o colchão e haver imperfeições no piso que afetem a estabilidade."
+    }
+  ]
+}
