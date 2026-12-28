@@ -20,7 +20,9 @@ const Out = z.object({ links: z.array(z.object({ label: z.string(), query: z.str
 
 const SYSTEM = `Você cria buscas na Amazon Brasil para um guia de compra. O leitor é leigo, acabou de ler o resumo do guia e quer ver opções.
 Devolva de 1 a 3 buscas, cada uma para uma ESCOLHA diferente que o guia ensina a fazer (em página que compara tipos, uma por tipo; senão, pelos critérios principais: tipo, tamanho, firmeza, regulagem).
-- "query": como um consumidor comum digita na Amazon: o produto + 1 ou 2 características de escolha (2 a 5 palavras, minúsculas, sem marca). Ex.: "colchão espuma d33 casal", "cadeira escritório apoio de braço regulável", "travesseiro alto firme".
+- "query": como um consumidor comum digita na Amazon: o produto + 1 ou 2 características de escolha (2 a 5 palavras, minúsculas; sem marca, salvo em guia de um modelo). Ex.: "colchão espuma d33 casal", "cadeira escritório apoio de braço regulável", "travesseiro alto firme".
+- Busca curta acha produto; frase descritiva não acha: nunca "para quem dorme de lado firme macio", "peso máximo suportado", "instalação simples". Só palavras que aparecem no título de um anúncio, em português e sem erro.
+- Guia de um MODELO (título com marca e nome): a 1ª busca é só marca + modelo (ex.: "toalha karsten provence", "cadeira flexform dot"); a 2ª, a mesma marca; a 3ª, o acessório ou o tipo.
 - "label": o que o leitor vai encontrar, em palavras do dia a dia, sem termo técnico (ex.: "Cadeiras com braço e altura reguláveis").
 Nunca use: jargão (nome de mecanismo, norma, "antropométrico"), instrução de lavagem, medida exata em cm a não ser tamanho padrão de cama, "melhor", "top", "barato", "oferta", promessa de saúde ou de resultado.`;
 

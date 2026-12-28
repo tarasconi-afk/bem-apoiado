@@ -5,7 +5,7 @@
   "title": "Lençol de malha ou de algodão: qual escolher",
   "description": "Compare composição, gramatura, contagem de fios, altura compatível com colchão, cuidados de lavagem e encolhimento entre lençol de malha e lençol de algodão.",
   "primary_query": "lençol de malha ou de algodão",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-28",
   "verdict": {
     "text": "Malha também pode ser de algodão: a Altenburg tem lençol de malha fio penteado 100% algodão. Se você quer algodão com contagem de fios declarada, escolha percal ou cetim: há exemplos de percal de 200 e 300 fios e de cetim de algodão de 400 fios.",
     "basis": "reasoning",
@@ -21,14 +21,16 @@
   "sections": [
     {
       "id": "composicao-malha",
-      "heading": "Composição e especificação da malha",
+      "heading": "O que é lençol de malha",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Segundo a Altenburg, o lençol de malha é feito de malha fio penteado 100% algodão.",
+          "text": "A malha é um tecido de tricô: tem elasticidade e toque parecido com o de uma camiseta, diz a Altenburg, que faz a sua em 100% algodão de fio penteado. A Appel também vende malha 100% algodão penteado, com 140 g/m².",
           "basis": "evidence",
           "claim_ids": [
-            "clm_fa0ff9d2cd81"
+            "clm_fa0ff9d2cd81",
+            "clm_583cbd55512b",
+            "clm_2152d70bd5aa"
           ]
         }
       ]
@@ -55,110 +57,13 @@
       "heading": "Cuidados de lavagem, secagem e passadoria",
       "blocks": [
         {
-          "kind": "table",
-          "caption": "Instruções de conservação por tipo de tecido",
-          "columns": [
-            "Cuidado",
-            "Lençol de algodão (exemplos)"
-          ],
-          "rows": [
-            {
-              "cells": [
-                {
-                  "text": "Temperatura de lavagem",
-                  "claim_ids": []
-                },
-                {
-                  "text": "Segundo fabricantes como Trussardi, Teka e Karsten, 40°C a 60°C máximo",
-                  "claim_ids": [
-                    "clm_5066a0185c92",
-                    "clm_12c191e1c6a8",
-                    "clm_8f9e6a975c07",
-                    "clm_acfac29b6570"
-                  ]
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "text": "Alvejante",
-                  "claim_ids": []
-                },
-                {
-                  "text": "Segundo a Teka, varia: alguns permitem, outros proíbem",
-                  "claim_ids": [
-                    "clm_0102678ce439",
-                    "clm_12c191e1c6a8"
-                  ]
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "text": "Secagem",
-                  "claim_ids": []
-                },
-                {
-                  "text": "Segundo a Trussardi, secagem em varal; segundo Teka e Karsten, secagem em tambor até 60°C",
-                  "claim_ids": [
-                    "clm_5066a0185c92",
-                    "clm_0102678ce439",
-                    "clm_8f9e6a975c07"
-                  ]
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "text": "Passar a ferro",
-                  "claim_ids": []
-                },
-                {
-                  "text": "Segundo fabricantes como Teka, Karsten e Trussardi, até 110°C ou 150°C conforme produto",
-                  "claim_ids": [
-                    "clm_0102678ce439",
-                    "clm_12c191e1c6a8",
-                    "clm_8f9e6a975c07",
-                    "clm_5066a0185c92"
-                  ]
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "text": "Lavagem a seco",
-                  "claim_ids": []
-                },
-                {
-                  "text": "Segundo a Teka e a Karsten, proibida",
-                  "claim_ids": [
-                    "clm_0102678ce439",
-                    "clm_12c191e1c6a8",
-                    "clm_8f9e6a975c07"
-                  ]
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "text": "Outras recomendações",
-                  "claim_ids": []
-                },
-                {
-                  "text": "Segundo a Teka, lavar com cores similares e evitar amaciante em excesso; segundo a Appel, usar sabão neutro",
-                  "claim_ids": [
-                    "clm_0102678ce439",
-                    "clm_12c191e1c6a8",
-                    "clm_2c618a1ff1dc"
-                  ]
-                }
-              ]
-            }
+          "kind": "paragraph",
+          "text": "Na malha, a Appel pede para evitar água quente, que encolhe o tecido, e secar à sombra para preservar a elasticidade. Nos lençóis de algodão, o limite muda por modelo: o Bossa 300 fios, da Karsten, aceita lavagem a até 60 °C, e o Portello 300 fios, da Trussardi, a até 40 °C.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_f467b149dbc8",
+            "clm_8f9e6a975c07",
+            "clm_5066a0185c92"
           ]
         }
       ]
@@ -169,7 +74,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "No modelo consultado da Appel, o tecido passa por pré-encolhimento durante a fabricação, mas pode sofrer redução de cerca de 3% na primeira lavagem.",
+          "text": "Algodão pode encolher um pouco: o lençol Cotton Dreams, da Appel, passa por pré-encolhimento na fabricação e ainda assim pode reduzir cerca de 3% na primeira lavagem, o que a marca considera normal em produtos 100% algodão.",
           "basis": "evidence",
           "claim_ids": [
             "clm_9fde95a8415f"
@@ -183,62 +88,34 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Se você quer uma composição clara de malha, escolha lençol de malha fio penteado 100% algodão, segundo a Altenburg.",
+          "text": "Se você quer um lençol que estique e dispense o ferro de passar, a Altenburg descreve sua malha de fio penteado 100% algodão como elástica e como dispensando o ferro de passar.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_fa0ff9d2cd81"
+            "clm_fa0ff9d2cd81",
+            "clm_583cbd55512b",
+            "clm_3624c2dd1c27"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Confira na ficha a contagem de fios e a composição, segundo a Altenburg e a Appel. A Altenburg apresenta percal 200 fios 100% algodão e cetim de algodão 400 fios; a Appel apresenta percal 300 fios 100% algodão.",
+          "text": "Se você sente calor, a Appel descreve seu percal de algodão como fresco em dias quentes; há também opções de percal 200 fios da Altenburg e 300 fios da Appel. Se gosta de brilho suave, há o cetim de algodão 400 fios da Altenburg.",
           "basis": "evidence",
           "claim_ids": [
             "clm_0e47e3881cb5",
             "clm_34ea99b443a3",
-            "clm_16cf629ece08"
-          ]
-        },
-        {
-          "kind": "table",
-          "caption": "Medidas e altura de lençol com elástico: malha vs. algodão (confira na ficha do produto)",
-          "columns": [
-            "Tamanho",
-            "Lençol de malha (Altenburg)",
-            "Lençol de algodão (confira altura)"
-          ],
-          "rows": [
-            {
-              "cells": [
-                {
-                  "text": "Queen",
-                  "claim_ids": [
-                    "clm_31809dc35d6e"
-                  ]
-                },
-                {
-                  "text": "1,58 m × 1,98 m × 40 cm",
-                  "claim_ids": [
-                    "clm_31809dc35d6e"
-                  ]
-                },
-                {
-                  "text": "Modelos Karsten citados: 30 cm ou 40 cm de altura",
-                  "claim_ids": [
-                    "clm_0105c7d61b30",
-                    "clm_5bb535e91d3d"
-                  ]
-                }
-              ]
-            }
+            "clm_16cf629ece08",
+            "clm_313436808276",
+            "clm_09767184ffcd"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Confira na ficha se o lençol foi pré-encolhido, segundo a Appel. No modelo consultado, o tecido passa por pré-encolhimento, mas pode ocorrer redução de cerca de 3% na primeira lavagem, considerada normal para produtos 100% algodão, segundo a Appel.",
+          "text": "Antes de fechar a compra, compare a altura da aba com a do colchão: na malha da Altenburg, solteiro e casal têm 30 cm, e queen e king, 40 cm. No algodão, muda por modelo: a Karsten tem queen com 30 cm (Tesso) e com 40 cm (Ayla).",
           "basis": "evidence",
           "claim_ids": [
-            "clm_9fde95a8415f"
+            "clm_2ebe3c497dd4",
+            "clm_0105c7d61b30",
+            "clm_5bb535e91d3d"
           ]
         }
       ]
@@ -246,7 +123,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261031T011035_autopilot_3603+reaudit:20261203T131510_autopilot_389f+editor:20261222T222712_lencol-de-malha-ou-de-algodao-editor_0468",
+    "run_id": "20261031T011035_autopilot_3603+reaudit:20261203T131510_autopilot_389f+editor:20261222T222712_lencol-de-malha-ou-de-algodao-editor_0468+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

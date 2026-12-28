@@ -5,13 +5,15 @@
   "title": "Mola ensacada ou bonnel: qual escolher",
   "description": "Compare molas ensacadas e bonnel. Veja as diferenças, para quem cada uma é indicada, durabilidade e como decidir entre elas.",
   "primary_query": "colchão de molas ensacadas ou bonnel",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Molas ensacadas são indicadas para pessoas mais pesadas e casais, enquanto molas bonnel podem ser uma alternativa mais econômica, especialmente para quem dorme sozinho, segundo a Maxflex. A Probel informa que a duração normalmente varia de 5 anos no molejo bonnel a 10 anos nos demais molejos.",
+    "text": "Escolha molas ensacadas se você divide a cama ou é mais pesado: o movimento de uma pessoa não se espalha pelo colchão. Fique com a bonnel se você dorme sozinho e quer gastar menos, sabendo que ela dura menos: normalmente 5 anos, contra até 10 anos das outras molas, segundo a Probel.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_2232cea82468",
-      "clm_ad751aa495ec"
+      "clm_ad751aa495ec",
+      "clm_2518e62f2894",
+      "clm_ed627363ec7f"
     ]
   },
   "sections": [
@@ -38,38 +40,15 @@
       ]
     },
     {
-      "id": "diferenca-construcao",
-      "heading": "Diferenças na construção",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Molas ensacadas têm revestimento individual de TNT de alta gramatura e são unidas por colagem (Hot Melt), sem conexão mecânica entre elas, segundo a Maxflex. O molejo bonnel tem formato bicônico, conforme a Probel.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_d8faafc76fb7",
-            "clm_1b81a321a301"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Um exemplo de mola ensacada é o modelo pocket pró, com 196 molas por metro quadrado, feitas em aço carbono temperado de 2 mm de bitola e 23 cm de altura, segundo a Probel.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_305e295b0070"
-          ]
-        }
-      ]
-    },
-    {
       "id": "para-quem-cada-tipo",
       "heading": "Para quem cada tipo é indicado",
       "blocks": [
         {
           "kind": "table",
-          "caption": "Indicação de tipo de mola conforme o uso, segundo fabricantes",
+          "caption": "Qual mola escolher em cada situação",
           "columns": [
             "Situação",
-            "Razão"
+            "Mola indicada e motivo"
           ],
           "rows": [
             {
@@ -142,17 +121,8 @@
     },
     {
       "id": "durabilidade-garantia",
-      "heading": "Durabilidade e garantia",
+      "heading": "Garantia das molas, da espuma e do tecido",
       "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "A Probel informa que o molejo tradicional bonnel normalmente dura 5 anos e que os demais molejos podem durar até 10 anos. A Maxflex informa que colchões apenas de espuma duram em média 4 a 5 anos, enquanto os de molas Marshall podem durar até o dobro.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_ad751aa495ec",
-            "clm_326d3b333287"
-          ]
-        },
         {
           "kind": "paragraph",
           "text": "O colchão Probel Excede Premium tem garantia de 12 meses para molas e espuma e de 3 meses para o tecido, segundo a Probel. O colchão Gazin Provence tem garantia de 1 ano, segundo a Gazin.",
@@ -179,27 +149,22 @@
         },
         {
           "kind": "paragraph",
-          "text": "Se você é casal com diferença de peso, prefira molas ensacadas: segundo a Probel, cada mola se adapta melhor às curvas do corpo e a menor interação entre as molas diminui a vibração de um lado para o outro; a Maxflex as considera ideais para casais com diferença acentuada de peso.",
+          "text": "Se você dorme sozinho e quer economizar, a bonnel atende, mas confira o peso: a Maxflex diz que ela suporta até 90 kg. Há modelo que declara mais, como o Provence, da Gazin, com 120 kg por pessoa.",
           "basis": "reasoning",
           "claim_ids": [
-            "clm_ad4126e9715c",
-            "clm_0a0521b00293"
+            "clm_2232cea82468",
+            "clm_7c6e67194d07",
+            "clm_51449d880f00",
+            "clm_e97d193a6800"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Se você dorme sozinho e quer economizar, as molas bonnel podem ser uma alternativa mais em conta, segundo a Maxflex.",
+          "text": "Se você quer que o colchão dure mais, vá de ensacada: a Probel estima 5 anos para a bonnel e 10 anos para os demais molejos, e a Maxflex também descreve a bonnel como menos durável.",
           "basis": "reasoning",
           "claim_ids": [
-            "clm_2232cea82468"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Se durabilidade é sua prioridade, observe que, segundo a Probel, colchões de molas normalmente duram de 5 anos no molejo bonnel a 10 anos nos demais molejos.",
-          "basis": "reasoning",
-          "claim_ids": [
-            "clm_ad751aa495ec"
+            "clm_ad751aa495ec",
+            "clm_59186416e4c4"
           ]
         },
         {
@@ -215,7 +180,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261113T012256_colchao-de-molas-ensacadas-ou-bonnel-enrich_4453+snippet:20261120T070437_autopilot_e771+snippet:20261204T131136_autopilot_035d",
+    "run_id": "20261113T012256_colchao-de-molas-ensacadas-ou-bonnel-enrich_4453+snippet:20261120T070437_autopilot_e771+snippet:20261204T131136_autopilot_035d+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

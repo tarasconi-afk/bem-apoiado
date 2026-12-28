@@ -13,11 +13,17 @@ import { styleIssues } from './page.ts';
 // Evidência já guardada (22/12): o texto pode terminar com "[+clm_x, clm_y]" para LIGAR ao bloco fatos que o motor já
 // coletou e a página não usou (a definição de "colchão misto" do Inmetro ficou 6 semanas guardada e fora da página que
 // recebe essa busca). Só acrescenta; id inexistente é recusado pelo gate e o auditor julga o bloco com os trechos novos.
-const LIGAR = /\s*\[\+\s*(clm_[a-z0-9]+(?:\s*,\s*clm_[a-z0-9]+)*)\s*\]$/;
-export function separarEvidencias(raw: string): { text: string; ligar: string[] } {
-  const t = raw.replace(/\s+/g, ' ').trim();
-  const m = LIGAR.exec(t);
-  return m ? { text: t.slice(0, m.index).trim(), ligar: m[1]!.split(',').map((x) => x.trim()) } : { text: t, ligar: [] };
+// Retirada (28/12): "[-clm_y]" no fim, antes ou depois do "[+…]". Bloco reescrito com fonte certa continuava citando a
+// errada (tabela de duração citando a tabela de peso da Castor). Bloco nunca fica sem nenhuma evidência por esta via.
+const MARCA = /\s*\[([+-])\s*(clm_[a-z0-9_]+(?:\s*,\s*clm_[a-z0-9_]+)*)\s*\]$/;
+export function separarEvidencias(raw: string): { text: string; ligar: string[]; tirar: string[] } {
+  let text = raw.replace(/\s+/g, ' ').trim();
+  const ids: Record<string, string[]> = { '+': [], '-': [] };
+  for (let m = MARCA.exec(text); m; m = MARCA.exec(text)) {
+    ids[m[1]!]!.push(...m[2]!.split(',').map((x) => x.trim()));
+    text = text.slice(0, m.index).trim();
+  }
+  return { text, ligar: ids['+']!, tirar: ids['-']! };
 }
 
 export type ManualEditOutcome =
@@ -40,8 +46,11 @@ export function applyTextEdits(d: Draft, edits: Record<string, string>): { draft
   const blocos: { sec: string; bloco: number }[] = [];
   const secao = (id: string) => draft.sections.find((s) => s.id === id);
   for (const [ref, raw] of Object.entries(edits)) {
-    const { text, ligar } = separarEvidencias(raw);
-    const somar = (ids: string[]) => [...new Set([...ids, ...ligar])];
+    const { text, ligar, tirar } = separarEvidencias(raw);
+    const somar = (ids: string[]) => {
+      const n = [...new Set([...ids, ...ligar])].filter((x) => !tirar.includes(x));
+      return n.length ? n : ids;
+    };
     // Título e descrição para o Google (06/11): sem fonte citada, passam só pelas regras de forma (tamanho, travessão,
     // número na descrição que não está no título).
     if (ref === 'title' || ref === 'description') {

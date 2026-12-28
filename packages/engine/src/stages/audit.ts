@@ -31,7 +31,14 @@ A nota "o Inmetro não avalia essa propriedade" (ou equivalente sobre o regulado
 SAFETY_CLAIM se julga pelo TEXTO do bloco, não pelo conteúdo dos trechos citados: citar um trecho de fabricante que fala de saúde não é violação se o bloco não repete nem sugere a alegação. Orientar a procurar um profissional de saúde é permitido pela regra e não precisa de trecho.
 
 Blocos "reasoning" podem tirar conclusões práticas, desde que a conclusão decorra diretamente dos trechos citados.
-Para todo veredito diferente de SUPPORTED, explique em "problem" o que exatamente excede os trechos e proponha em "fix" uma versão mais estreita que os trechos sustentariam.`;
+
+ORIENTAÇÃO AO LEITOR NÃO É AFIRMAÇÃO SOBRE A FONTE:
+- Frase que diz ao leitor o que conferir, medir ou comparar ("confira a altura na ficha", "compare a tabela de medidas com o seu tamanho", "meça o colchão antes de comprar") é método, não fato: SUPPORTED sem trecho literal, desde que NÃO diga o que a fonte contém ou deixa de conter e NÃO acrescente número, recurso, condição ou resultado.
+- Recomendação condicionada ("se você precisa de X, escolha Y") é SUPPORTED quando os trechos sustentam a relação entre X e Y (ex.: a faixa de peso de cada densidade); não exija que a fonte diga literalmente "escolha".
+- Especificação declarada de um modelo ou linha NOMEADOS ("Blanket 300, da Kacyumara: microfibra, 280 g/m²", uma linha da tabela "Medidas do Castor X") é dado do produto, não fato geral: NÃO é MISATTRIBUTED por faltar "segundo a <marca>"; a legenda da tabela ou o modelo nomeado bastam. MISATTRIBUTED é para alegação ou posição do fabricante ("mais fresco", "ideal para", "dura mais") apresentada como verdade geral; numa tabela, a legenda que nomeia as marcas ("segundo Simmons e Probel") atribui todas as linhas.
+- Continua reprovável: conselho que embute fato sem trecho, generalização ("sempre", "nunca", "todos", "qualquer"), afirmação sobre o que a fonte NÃO diz, e caracterização de utilidade ou desempenho que nenhum trecho dá.
+EXPLICAÇÃO DE TERMO PARA O LEIGO: parênteses ou aposto que dizem, em palavras do dia a dia, o que uma peça, tecido ou medida É ("gramatura (peso do tecido por metro quadrado)", "fronha de 50x70 cm (a mais comum)" NÃO entra aqui, porque afirma frequência) são linguagem, não afirmação sobre a fonte: SUPPORTED, desde que a explicação NÃO traga número, marca, vantagem, desempenho, resultado nem condição de uso.
+Para todo veredito diferente de SUPPORTED, explique em "problem" o que exatamente excede os trechos e proponha em "fix" uma versão mais estreita que os trechos sustentariam, pronta para publicar: escrita para quem vai comprar, com a escolha prática primeiro e a marca no fim da frase ("…, segundo a Castor"), sem "trechos", "citados", "evidência" nem instrução ao redator.`;
 
 export interface AuditFinding {
   ref: string;

@@ -45,6 +45,9 @@ Regras do gate (o código recusa a página sem ler o conteúdo; cada uma custa u
 - Resposta curta ("verdict"): no máximo 3 frases; começa pela resposta prática (o que escolher e para quem), nunca por "Segundo…", "De acordo com…", "Conforme…", nem por norma, regulador ou anexo; a fonte entra no fim da frase ("…, segundo a Castor").
 - Nunca escreva "trecho" em nenhuma forma ("trechos citados", "nos trechos", "o trecho menciona"), nem "fichas citadas" ou "evidência citada": diga quem afirma ("segundo a Ortobom", "na ficha da Probel"). Não afirme o que a fonte deixa de informar: ausência não se prova.
 - Título "A ou B": a resposta curta ou o "Como decidir" dizem quando escolher A e quando escolher B, com o dado da fonte.
+- Norma e regulador (Inmetro, ABNT, NR-17, etiqueta obrigatória) não ganham seção própria nem resposta curta: no máximo UMA frase na página, dentro do "Como decidir", e só se virar algo a olhar na loja. Exceção: a dúvida do título é sobre o selo ou a etiqueta.
+- O mesmo dado (número, faixa, medida) aparece no máximo em dois lugares da página. Tabela que só repete o parágrafo, ou que responde "como o modelo X oferece", sai.
+- Atribuição em tabela vai na LEGENDA ("Indicação de peso, segundo a Castor"), nunca em cada célula; no parágrafo, uma atribuição por fonte. Conselho nosso ("meça antes de comprar") não leva "segundo a marca".
 - Tabela: pelo menos 2 linhas; nenhuma célula "não informado" ou "confira…"; uma coluna é um modelo só; só cite "a tabela abaixo" na seção em que ela está.
 - Duas orientações "Se você…" com a mesma condição não podem coexistir: junte ou diga outra situação.
 - Nenhum bloco repete outro; nenhum travessão (—); parágrafo com no máximo 70 palavras; página com no máximo 1400.

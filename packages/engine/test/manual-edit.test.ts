@@ -26,6 +26,13 @@ describe('edição manual', () => {
     expect(applyTextEdits(d, { verdict: 'Veja a nota [1] no fim [clm_c]' }).draft.verdict.claim_ids).toEqual(['clm_a']);
   });
 
+  it('[-clm_y] tira do bloco a evidência que não sustenta mais o texto, junto ou não de [+clm_x], e nunca deixa o bloco sem nenhuma', () => {
+    const r = applyTextEdits(d, { verdict: 'Troca de fonte. [+clm_c] [-clm_a]', 's1#0': 'Só tirar. [-clm_b]' });
+    expect(r.draft.verdict).toEqual({ text: 'Troca de fonte.', basis: 'reasoning', claim_ids: ['clm_c'] });
+    expect((r.draft as any).sections[0].blocks[0]).toMatchObject({ text: 'Só tirar.', claim_ids: ['clm_b'] });
+    expect(applyTextEdits(d, { verdict: 'Ordem trocada. [-clm_a] [+clm_c]' }).draft.verdict.claim_ids).toEqual(['clm_c']);
+  });
+
   it('edita cabeçalho, célula, coluna e legenda da tabela, e marca só as linhas alteradas', () => {
     const r = applyTextEdits(d, { 's1#cabecalho': 'Peso suportado', 's1#1.r0.c1': 'y novo [+clm_z]' });
     expect(r.changed).toEqual(['s1#cabecalho', 's1#1.r0']);

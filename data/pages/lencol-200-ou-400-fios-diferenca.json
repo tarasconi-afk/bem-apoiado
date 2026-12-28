@@ -5,9 +5,9 @@
   "title": "Diferença entre lençol 200 e 400 fios",
   "description": "Compare lençóis de 200 e 400 fios pela composição e tipo de tecido. Tabela ajuda você a decidir qual escolher.",
   "primary_query": "lençol 200 ou 400 fios: diferença",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "A contagem de fios é o número total de fios entrelaçados por polegada quadrada de tecido, segundo a Karsten. Entre os produtos citados, há lençóis de 200 fios em percal 100% algodão e em percal com 60% algodão e 40% poliéster; os produtos de 400 fios citados são de cetim de algodão e 100% algodão. Confira a ficha do produto para verificar a composição e o tipo de tecido.",
+    "text": "Quem sente calor deve ficar com 200 fios em percal de algodão, que a Appel descreve como fresco em dias quentes. Suba para 400 fios se quer toque mais macio: a Karsten diz que mais fios costumam dar mais maciez, e a Altenburg tem cetim de algodão com essa contagem. Nos dois casos, leia a composição: há percal de 200 fios com 40% de poliéster.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_e21a98c50eb9",
@@ -15,7 +15,10 @@
       "clm_465807185089",
       "clm_2cfa2e0f4661",
       "clm_34ea99b443a3",
-      "clm_99f996a73047"
+      "clm_99f996a73047",
+      "clm_313436808276",
+      "clm_3c322283a158",
+      "clm_0846c5289ec6"
     ]
   },
   "sections": [
@@ -29,6 +32,15 @@
           "basis": "evidence",
           "claim_ids": [
             "clm_e21a98c50eb9"
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Geralmente, quanto maior a contagem, mais macio e resistente é o lençol, segundo a Karsten. A Trussardi acrescenta que, com mais fios, a linha é mais fina e a trama, mais fechada.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_3c322283a158",
+            "clm_0846c5289ec6"
           ]
         }
       ]
@@ -71,10 +83,11 @@
         },
         {
           "kind": "paragraph",
-          "text": "Segundo Karsten, tecidos feitos com 300 fios são classificados como cetim e têm fibras mais longas.",
+          "text": "O número não define o tecido sozinho: a Karsten classifica como cetim os seus lençóis de 300 fios, enquanto a Appel vende um percal de 300 fios. Leia na ficha o tipo de tecido, além da contagem.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_6c135c238c9e"
+            "clm_6c135c238c9e",
+            "clm_16cf629ece08"
           ]
         }
       ]
@@ -132,7 +145,7 @@
             {
               "cells": [
                 {
-                  "text": "Nos modelos Creta da Altenburg: 400 fios",
+                  "text": "400 fios (linha Creta, da Altenburg)",
                   "claim_ids": [
                     "clm_34ea99b443a3",
                     "clm_9962d6b294b4"
@@ -158,26 +171,29 @@
         },
         {
           "kind": "paragraph",
-          "text": "Se você prefere percal, confira se a ficha declara essa trama. Segundo a Appel, o percal se mantém fresco em dias quentes. Nos exemplos citados, há modelos de 200 fios declarados como percal.",
+          "text": "Se você sente calor, escolha 200 fios com \"percal\" e \"100% algodão\" na ficha. A Appel descreve o percal de algodão como fresco em dias quentes, e a Buddemeyer diz que o percal é muito respirável e seca rápido.",
           "basis": "reasoning",
           "claim_ids": [
             "clm_313436808276",
             "clm_45e7bd3b1c58",
-            "clm_2cfa2e0f4661"
+            "clm_2cfa2e0f4661",
+            "clm_35887e6649c3"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Se você prefere cetim de algodão, procure um modelo de 400 fios que declare explicitamente \"cetim de algodão\" na ficha, como o modelo Creta da Altenburg.",
+          "text": "Se você quer toque mais macio e o brilho suave que a Altenburg descreve no cetim, escolha 400 fios em cetim de algodão, como a linha Creta, da própria marca.",
           "basis": "reasoning",
           "claim_ids": [
             "clm_34ea99b443a3",
-            "clm_9962d6b294b4"
+            "clm_9962d6b294b4",
+            "clm_09767184ffcd",
+            "clm_3c322283a158"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Se você quer 100% algodão, confira a composição na ficha. Nos exemplos citados, há lençóis de 200 fios da Appel com 100% algodão e com 60% algodão mais 40% poliéster, e um modelo de 400 fios da Altenburg declarado como 100% algodão.",
+          "text": "Se você faz questão de algodão puro, não compare só o número. Na Appel, dois percais de 200 fios são diferentes: o Cotton Dreams é 100% algodão e o Hotel Deluxe tem 40% de poliéster. O Creta de 400 fios, da Altenburg, é 100% algodão.",
           "basis": "reasoning",
           "claim_ids": [
             "clm_45e7bd3b1c58",
@@ -192,7 +208,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261027T190318_autopilot_104f+editor:20261027T194241_lencol-200-ou-400-fios-diferenca-ajuste_a0e1+snippet:20261118T190137_autopilot_9c87+snippet:20261202T190908_autopilot_89c9",
+    "run_id": "20261027T190318_autopilot_104f+editor:20261027T194241_lencol-200-ou-400-fios-diferenca-ajuste_a0e1+snippet:20261118T190137_autopilot_9c87+snippet:20261202T190908_autopilot_89c9+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
