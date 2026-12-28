@@ -809,5 +809,47 @@
     "action": "allow",
     "source_class": "manufacturer",
     "publisher": "D'Inspiração Home"
+  },
+  {
+    "host": "fluxcomex.com.br",
+    "confidence": 0.95,
+    "reason": "Consultoria de importação e logística, não fabricante, órgão regulador, organismo de normas ou laboratório de testes independente. Conteúdo é consultoria comercial sobre conformidade, não fonte primária de pesquisa técnica ou testes de prod",
+    "at": "2026-12-28T07:02:04.679Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "shop2gether.com.br",
+    "confidence": 0.95,
+    "reason": "Site é uma loja de varejo (marketplace/e-commerce) que revende produtos de múltiplas marcas, não fabrica produtos. Título e conteúdo confirmam ser plataforma de curadoria e venda de moda e produtos diversos, não fonte primária de manufatura",
+    "at": "2026-12-28T07:02:04.679Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "lepinenxovais.com.br",
+    "confidence": 0.95,
+    "reason": "Site de e-commerce/loja que revende produtos (jogo de cama marca 'By The Bed'), não é fabricante oficial de marca que produz esses itens.",
+    "at": "2026-12-28T07:02:04.679Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "westwing.com.br",
+    "confidence": 0.95,
+    "reason": "Westwing é uma loja/marketplace que revende produtos de múltiplas marcas, não é fabricante. Embora publique conteúdo de guia de compra, funciona como varejo e não como fonte primária autorizada.",
+    "at": "2026-12-28T07:02:04.679Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "bellartedreams.com.br",
+    "confidence": 0.72,
+    "reason": "Site oficial que apresenta produtos de edredom (tipo listado), com páginas de produtos específicos. Porém, sem confirmação visual clara de fabricação própria versus revenda, a confiança fica moderada.",
+    "at": "2026-12-28T07:02:04.679Z",
+    "by": "motor",
+    "action": "unsure",
+    "source_class": "manufacturer",
+    "publisher": "Bell'Arte Dreams"
   }
 ]
