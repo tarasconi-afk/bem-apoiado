@@ -809,5 +809,47 @@
     "action": "allow",
     "source_class": "manufacturer",
     "publisher": "D'Inspiração Home"
+  },
+  {
+    "host": "fluxcomex.com.br",
+    "confidence": 0.95,
+    "reason": "Site de consultoria de importação e logística, não é fabricante, regulador, órgão normalizador nem laboratório de testes independente. Enquadra-se como consultoria, que é bloqueada conforme critérios.",
+    "at": "2026-12-28T13:11:33.975Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "shop2gether.com.br",
+    "confidence": 0.95,
+    "reason": "Marketplace/loja de varejo que revende produtos de múltiplas marcas (Trussardi, San Felice), não é fabricante ou produtor.",
+    "at": "2026-12-28T13:11:33.975Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "lepinenxovais.com.br",
+    "confidence": 0.95,
+    "reason": "Site de e-commerce/loja que revende produtos (jogo de cama marca 'By The Bed'), não fabrica. Página inicial inacessível (HTTP 403) e URL indica marketplace de varejo.",
+    "at": "2026-12-28T13:11:33.975Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "westwing.com.br",
+    "confidence": 0.95,
+    "reason": "Westwing é uma loja/marketplace de decoração e produtos para casa que revende várias marcas, não fabrica produtos. O site é uma plataforma de e-commerce, não uma fonte primária autorizada como fabricante, regulador, órgão normativo ou labor",
+    "at": "2026-12-28T13:11:33.975Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "bellartedreams.com.br",
+    "confidence": 0.72,
+    "reason": "Site apresenta-se como marca própria com produto específico (edredom de fibra de silicone), tipicamente indica fabricante ou marca que comercializa produtos desta categoria, porém sem confirmação explícita de fabricação própria no título ou",
+    "at": "2026-12-28T13:11:33.975Z",
+    "by": "motor",
+    "action": "unsure",
+    "source_class": "manufacturer",
+    "publisher": "Bell'Arte Dreams"
   }
 ]
