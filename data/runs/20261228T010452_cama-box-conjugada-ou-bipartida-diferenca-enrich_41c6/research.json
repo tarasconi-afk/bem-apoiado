@@ -1,0 +1,142 @@
+{
+  "run_id": "20261228T010452_cama-box-conjugada-ou-bipartida-diferenca-enrich_41c6",
+  "topic": "cama-box-conjugada-ou-bipartida-diferenca",
+  "accepted": [
+    {
+      "claim_id": "clm_154dcd50214f",
+      "question_id": "q_base_inteira_ou_bipartida",
+      "source_id": "src_04df93ccf91e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_3d72384edae3",
+      "question_id": "q_medidas_totais",
+      "source_id": "src_04df93ccf91e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_90f006d269d3",
+      "question_id": "q_estrutura",
+      "source_id": "src_04df93ccf91e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_ef545ca42dce",
+      "question_id": "q_estrutura",
+      "source_id": "src_04df93ccf91e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_b1d251a88d46",
+      "question_id": "q_suporte_peso",
+      "source_id": "src_04df93ccf91e",
+      "new": true
+    },
+    {
+      "claim_id": "clm_fe61f55f62ce",
+      "question_id": "q_base_inteira_ou_bipartida",
+      "source_id": "src_e4a9009fbae3",
+      "new": true
+    },
+    {
+      "claim_id": "clm_5489fcf8d68d",
+      "question_id": "q_medidas_totais",
+      "source_id": "src_e4a9009fbae3",
+      "new": true
+    },
+    {
+      "claim_id": "clm_0e0b201087b9",
+      "question_id": "q_estrutura",
+      "source_id": "src_e4a9009fbae3",
+      "new": true
+    },
+    {
+      "claim_id": "clm_1501af49d8c7",
+      "question_id": "q_suporte_peso",
+      "source_id": "src_e4a9009fbae3",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f7af144a98f4",
+      "question_id": "q_base_inteira_ou_bipartida",
+      "source_id": "src_1da3e9bb81b6",
+      "new": true
+    },
+    {
+      "claim_id": "clm_f7af144a98f4",
+      "question_id": "q_medidas_totais",
+      "source_id": "src_1da3e9bb81b6",
+      "new": false
+    },
+    {
+      "claim_id": "clm_750bf42c24e6",
+      "question_id": "q_suporte_peso",
+      "source_id": "src_1da3e9bb81b6",
+      "new": true
+    }
+  ],
+  "rejected": [
+    {
+      "source_id": "src_04df93ccf91e",
+      "question_id": "q_aviso_passagem",
+      "reason": "CLAIM_SOURCE_CLASS_NOT_ALLOWED",
+      "quote": "*ATENÇÃO: Verifique se as dimensões dos produtos passam por elevadores, portas, escadas e corredores. Não nos responsabilizamos pelo transporte dos produtos por escadas, guinchos, içamentos ou quaisqu"
+    },
+    {
+      "source_id": "src_04df93ccf91e",
+      "question_id": "q_estrutura",
+      "reason": "SCHEMA: Too small: expected string to have >=12 characters",
+      "quote": "Pés: PVC"
+    },
+    {
+      "source_id": "src_e4a9009fbae3",
+      "question_id": "q_aviso_passagem",
+      "reason": "CLAIM_SOURCE_CLASS_NOT_ALLOWED",
+      "quote": "*ATENÇÃO: Verifique se as dimensões dos produtos passam por elevadores, portas, escadas e corredores. Não nos responsabilizamos pelo transporte dos produtos por escadas, guinchos, içamentos ou quaisqu"
+    },
+    {
+      "source_id": "src_e4a9009fbae3",
+      "question_id": "q_estrutura",
+      "reason": "SCHEMA: Too small: expected string to have >=12 characters",
+      "quote": "Pés: PVC"
+    }
+  ],
+  "coverage": {
+    "q_base_inteira_ou_bipartida": 3,
+    "q_medidas_totais": 3,
+    "q_aviso_passagem": 0,
+    "q_estrutura": 3,
+    "q_suporte_peso": 3
+  },
+  "unanswered": [
+    "q_aviso_passagem"
+  ],
+  "usage": {
+    "input_tokens": 5563,
+    "output_tokens": 1778,
+    "calls": 3
+  },
+  "errors": [],
+  "skipped_sources": [],
+  "triage": [
+    {
+      "source_id": "src_04df93ccf91e",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    },
+    {
+      "source_id": "src_e4a9009fbae3",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 1
+    },
+    {
+      "source_id": "src_1da3e9bb81b6",
+      "chunk": 0,
+      "keep": true,
+      "p_useful": 0.96
+    }
+  ],
+  "credits": 2.3605312800000005
+}
