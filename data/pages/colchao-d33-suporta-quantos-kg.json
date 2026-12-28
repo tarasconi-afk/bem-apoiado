@@ -2,10 +2,10 @@
   "slug": "colchao-d33-suporta-quantos-kg",
   "page_type": "buying_guide",
   "status": "approved",
-  "title": "Colchão D33 suporta quantos kg: peso por densidade",
-  "description": "Saiba qual peso corporal é indicado para colchão D33 segundo fabricantes, que peso cada modelo declara suportar e o que o Inmetro exige informar na etiqueta.",
+  "title": "Colchão D33 suporta quantos kg? Veja o limite por modelo",
+  "description": "Veja quantos quilos por pessoa os colchões D33 suportam em cada marca, para qual peso a densidade é indicada e quando preferir uma maior.",
   "primary_query": "colchão D33 suporta quantos kg",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-28",
   "verdict": {
     "text": "A capacidade varia conforme o modelo: nos modelos citados, um colchão D33 da Probel suporta até 100 kg por pessoa, enquanto outro suporta 120 kg por pessoa. A Castor indica densidade D33 para pessoas de 71 a 80 kg e densidade de 33 a 45 para pessoas de 81 a 100 kg, conforme a preferência por firmeza. O Inmetro lista a densidade nominal da espuma entre as informações obrigatórias do produto; verifique as informações específicas do modelo escolhido.",
     "basis": "reasoning",
@@ -24,33 +24,12 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "D33 indica densidade média de 33 kg/m³, segundo a Castor, que afirma que essa espuma oferece conforto e durabilidade.",
+          "text": "No colchão D33, cada metro cúbico da espuma tem 33 quilos, segundo a Ortobom. Esse número é a densidade; o peso suportado por pessoa aparece à parte na ficha, como os 120 kg do Pró Saúde Extra, da mesma marca.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_0468e47e6472"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "o-inmetro-nao-regula-peso",
-      "heading": "O que o Inmetro exige declarar sobre densidade",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "O Inmetro exige a informação da densidade nominal das lâminas de espuma, em kg/m³, e, para colchões compostos ou mistos, as respectivas espessuras.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_0a61647d4d99"
-          ]
-        },
-        {
-          "kind": "callout",
-          "tone": "info",
-          "text": "O Inmetro informa que, quando o fornecedor declara voluntariamente funcionalidades de colchões mistos, essas características não foram avaliadas pelo processo de certificação.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_12fe52564da9"
+            "clm_0468e47e6472",
+            "clm_834ae54f95d5",
+            "clm_844138b91c59"
           ]
         }
       ]
@@ -61,13 +40,17 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Segundo as páginas dos fabricantes, o peso suportado nos modelos citados varia entre 100 e 120 kg por pessoa: o Guarda Costas da Probel indica 100 kg; o PróIntense da Probel e o Pró Saúde Extra da Ortobom indicam 120 kg por pessoa.",
+          "text": "A mesma densidade aparece com limites diferentes: com espuma D33, a Ortobom declara 100 kg por pessoa no Iso 1.0.0, 120 kg no Pró Saúde Extra e 150 kg no Pró Força, que junta duas lâminas de 33 kg/m³ a uma placa de aglomerado de espuma.",
           "basis": "evidence",
           "claim_ids": [
             "clm_e67e70b8c024",
             "clm_82de267dddca",
             "clm_844138b91c59",
-            "clm_90a10abb23ff"
+            "clm_90a10abb23ff",
+            "clm_62304ae485e3",
+            "clm_302ff9c5b94e",
+            "clm_7eed3d2f5446",
+            "clm_68dc934e738d"
           ]
         }
       ]
@@ -78,7 +61,7 @@
       "blocks": [
         {
           "kind": "table",
-          "caption": "Peso suportado declarado em modelos D33 à venda",
+          "caption": "Peso suportado por pessoa em colchões D33",
           "columns": [
             "Modelo e marca",
             "Tamanho",
@@ -88,19 +71,19 @@
             {
               "cells": [
                 {
-                  "text": "Ortobom Colchão Pro Saude Extra Solteiro",
+                  "text": "Ortobom Pró Saúde Extra",
                   "claim_ids": [
                     "clm_844138b91c59"
                   ]
                 },
                 {
-                  "text": "Segundo a Ortobom, solteiro",
+                  "text": "Solteiro",
                   "claim_ids": [
                     "clm_844138b91c59"
                   ]
                 },
                 {
-                  "text": "Segundo a Ortobom, 120 kg",
+                  "text": "120 kg",
                   "claim_ids": [
                     "clm_844138b91c59"
                   ]
@@ -110,43 +93,24 @@
             {
               "cells": [
                 {
-                  "text": "Probel PróIntense (solteiro)",
+                  "text": "Probel PróIntense",
                   "claim_ids": [
                     "clm_82de267dddca"
                   ]
                 },
                 {
-                  "text": "Segundo a Probel, solteiro (88 × 188 cm)",
+                  "text": "Solteiro (88 × 188 cm) e queen",
                   "claim_ids": [
-                    "clm_82de267dddca"
-                  ]
-                },
-                {
-                  "text": "Segundo a Probel, 120 kg",
-                  "claim_ids": [
-                    "clm_82de267dddca"
-                  ]
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "text": "Probel PróIntense (queen)",
-                  "claim_ids": [
+                    "clm_82de267dddca",
                     "clm_5991ef54006b"
                   ]
                 },
                 {
-                  "text": "Segundo a Probel, queen",
+                  "text": "120 kg; na versão solteiro de 28 cm de altura, 100 kg",
                   "claim_ids": [
-                    "clm_5991ef54006b"
-                  ]
-                },
-                {
-                  "text": "Segundo a Probel, 120 kg",
-                  "claim_ids": [
-                    "clm_5991ef54006b"
+                    "clm_82de267dddca",
+                    "clm_5991ef54006b",
+                    "clm_a917fb3cfba7"
                   ]
                 }
               ]
@@ -160,15 +124,17 @@
                   ]
                 },
                 {
-                  "text": "Segundo a Probel, casal (138 × 188 cm)",
+                  "text": "Casal (138 × 188 cm)",
                   "claim_ids": [
                     "clm_e67e70b8c024"
                   ]
                 },
                 {
-                  "text": "Segundo a Probel, 100 kg",
+                  "text": "100 kg ou 120 kg: a Probel informa os dois números na mesma página",
                   "claim_ids": [
-                    "clm_e67e70b8c024"
+                    "clm_e67e70b8c024",
+                    "clm_1a3849026040",
+                    "clm_1570f35ee035"
                   ]
                 }
               ]
@@ -204,10 +170,11 @@
         },
         {
           "kind": "paragraph",
-          "text": "Confira as densidades nominais da espuma em kg/m³ e, se o colchão for composto ou misto, as espessuras de cada lâmina, conforme as informações obrigatórias do produto e da embalagem.",
+          "text": "Na ficha do modelo, confira o peso suportado por pessoa. No produto ou na embalagem, veja a densidade de cada camada de espuma, em kg/m³; se o colchão for composto ou misto, a espessura das camadas também é informação obrigatória.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_0a61647d4d99"
+            "clm_0a61647d4d99",
+            "clm_844138b91c59"
           ]
         }
       ]
@@ -215,7 +182,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261111T131421_autopilot_68e6+edit:20261111T131421_autopilot_68e6+reaudit:20261111T131421_autopilot_68e6+reaudit:20261211T190901_autopilot_09d8",
+    "run_id": "20261111T131421_autopilot_68e6+edit:20261111T131421_autopilot_68e6+reaudit:20261111T131421_autopilot_68e6+reaudit:20261211T190901_autopilot_09d8+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

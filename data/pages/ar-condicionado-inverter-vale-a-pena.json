@@ -5,9 +5,9 @@
   "title": "Ar-condicionado inverter vale a pena: compare pela eficiência",
   "description": "Saiba quando escolher inverter ou convencional pela classificação ENCE, consumo de energia e horas de uso diário. Confira os dados na etiqueta antes de comprar.",
   "primary_query": "ar-condicionado inverter vale a pena",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Inverter vale a pena se você usa o ar-condicionado várias horas ao dia: ajusta a velocidade do compressor para manter a temperatura estável, consumindo menos e fazendo menos ruído que o convencional, que liga e desliga em potência máxima, segundo a Midea e a Daikin. Mas a eficiência varia entre modelos, então confira sempre a classificação ENCE e o consumo de energia na ficha de cada aparelho antes de decidir.",
+    "text": "Vale a pena se você usa o ar várias horas por dia: o compressor do inverter varia a velocidade em vez de ligar e desligar em potência máxima, e por isso consome menos e faz menos ruído, segundo a Midea. O Inmetro cita estudos de fabricantes em que um inverter pode gerar 47% de economia de energia. Antes de comprar, compare a letra da etiqueta e o consumo anual.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_5bb55b466e9f",
@@ -18,7 +18,8 @@
       "clm_0053d9047068",
       "clm_44c6c47d33db",
       "clm_7e2409aa0593",
-      "clm_8d7268847c54"
+      "clm_8d7268847c54",
+      "clm_8d724e93d1dc"
     ]
   },
   "sections": [
@@ -48,25 +49,32 @@
     },
     {
       "id": "comparar-consumo-etiqueta",
-      "heading": "O que comparar na etiqueta ENCE",
+      "heading": "O que comparar na etiqueta de energia",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "O consumo informado na documentação do Inmetro é baseado nos resultados de um ciclo normalizado de 1 hora por dia durante um mês.",
+          "text": "Comece pela letra: A é a que gasta menos energia. Depois compare o consumo anual, em kWh, que também vem na etiqueta do Inmetro colada no aparelho.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_5dc116944998"
+            "clm_5dc116944998",
+            "clm_6b36461df8fe",
+            "clm_74ec87e4827f"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Na tabela do Inmetro, o mesmo modelo Springer Carrier de 24.000 BTUs tem classificação D tanto na versão só frio quanto na quente/frio (ciclo reverso). No de 36.000 BTUs, a versão só frio tem classificação C e a quente/frio, D. Por isso, compare a etiqueta de cada modelo, e não só o tipo de aparelho.",
+          "text": "Compare a etiqueta também entre dois inverter. Nos de 18.000 BTU da Midea, o AirVolution tem classificação A e declara 751,8 kWh por ano, enquanto o Inverter Lite tem classificação C e declara 822,6 kWh.",
           "basis": "evidence",
           "claim_ids": [
             "clm_0053d9047068",
             "clm_4aaf45592bff",
             "clm_13d5b53db8c9",
-            "clm_44c6c47d33db"
+            "clm_44c6c47d33db",
+            "clm_720f0cee458b",
+            "clm_8badfc9a5f9a",
+            "clm_666165eccd65",
+            "clm_3da03107ff6c",
+            "clm_1a5f8127dc94"
           ]
         }
       ]
@@ -106,21 +114,6 @@
       ]
     },
     {
-      "id": "funcoes-disponiveis",
-      "heading": "Funções e controles encontrados nos aparelhos",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Segundo a Philco, os aparelhos oferecem controle de ventilação com opções de alta, baixa, média e automática. A função Dormir ajusta automaticamente as melhores condições para o ambiente durante a noite.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_0c2120063803",
-            "clm_10d1c380e4b0"
-          ]
-        }
-      ]
-    },
-    {
       "id": "como-decidir",
       "heading": "O que conferir na ficha do ar-condicionado",
       "blocks": [
@@ -149,7 +142,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261207T190132_autopilot_d036+editor:20261207T191024_ar-condicionado-inverter-vale-a-pena-autocorrecao_f7f3+editor:20261208T122129_ar-condicionado-inverter-vale-a-pena-editor_abeb",
+    "run_id": "20261207T190132_autopilot_d036+editor:20261207T191024_ar-condicionado-inverter-vale-a-pena-autocorrecao_f7f3+editor:20261208T122129_ar-condicionado-inverter-vale-a-pena-editor_abeb+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

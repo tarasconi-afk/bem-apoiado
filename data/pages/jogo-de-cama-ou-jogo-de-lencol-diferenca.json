@@ -7,12 +7,14 @@
   "primary_query": "jogo de cama ou jogo de lençol: diferença",
   "updated_at": "2026-12-28",
   "verdict": {
-    "text": "A composição varia entre modelos. Segundo a Sultan, um jogo de cama completo inclui 1 lençol de baixo, 1 lençol de cima e 2 fronhas; no modelo Mael da Döhler, a embalagem contém 1 lençol com elástico e 1 fronha, sem lençol de cima.",
+    "text": "A diferença está nas peças, e o nome não garante o lençol de cima: procure por ele na lista de itens. O jogo de cama completo tem lençol de baixo, lençol de cima e 2 fronhas, segundo a Sultan, mas a Altenburg vende um de casal com 1 lençol de elástico e 2 fronhas. O jogo de lençol Mael, de solteiro, da Döhler, traz 1 lençol e 1 fronha.",
     "basis": "evidence",
     "claim_ids": [
       "clm_4571b01f12ee",
       "clm_6fb70e4146d3",
-      "clm_8720c3563c60"
+      "clm_8720c3563c60",
+      "clm_26b537ac21d0",
+      "clm_91a3934c1699"
     ]
   },
   "sections": [
@@ -319,7 +321,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "Se você dispensa o lençol de cima, os jogos de lençol Allan (casal, 3 peças) e Mael (solteiro, 2 peças), da Döhler, já resolvem: vêm com um lençol e as fronhas.",
+          "text": "Se você dispensa o lençol de cima, os jogos de lençol da Döhler já resolvem: o Allan, de casal, vem com 1 lençol e 2 fronhas, e o Mael, de solteiro, com 1 lençol e 1 fronha.",
           "basis": "evidence",
           "claim_ids": [
             "clm_91a3934c1699",
@@ -331,7 +333,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261110T070250_autopilot_bf82+editor:20261110T070846_jogo-de-cama-ou-jogo-de-lencol-diferenca-autocorrecao_f9fb+editor:20261110T070922_jogo-de-cama-ou-jogo-de-lencol-diferenca-autocorrecao_6098+editor:20261110T111241_jogo-de-cama-ou-jogo-de-lencol-diferenca-ajuste_a686+reaudit:20261110T114812_autopilot_a467+editor:20261110T122759_jogo-de-cama-ou-jogo-de-lencol-diferenca-ajuste_9b56+editor:pm-auditoria-profunda-20261228",
+    "run_id": "20261110T070250_autopilot_bf82+editor:20261110T070846_jogo-de-cama-ou-jogo-de-lencol-diferenca-autocorrecao_f9fb+editor:20261110T070922_jogo-de-cama-ou-jogo-de-lencol-diferenca-autocorrecao_6098+editor:20261110T111241_jogo-de-cama-ou-jogo-de-lencol-diferenca-ajuste_a686+reaudit:20261110T114812_autopilot_a467+editor:20261110T122759_jogo-de-cama-ou-jogo-de-lencol-diferenca-ajuste_9b56+editor:pm-auditoria-profunda-20261228+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

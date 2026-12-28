@@ -7,7 +7,7 @@
   "primary_query": "travesseiro de pena de ganso ou de fibra",
   "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Escolha pelo seu critério: confira na ficha técnica quais características o fabricante declara para o modelo. Se quer maciez, a fibra siliconada oferece isso segundo Castor e Probel; se busca também suporte baixo, o Seis Estrelas da Ortobom é descrito assim. Se precisa lavar em casa, a etiqueta decide: o Hug permite lavagem suave a até 40 °C, o modelo de penas de ganso da Plumasul também permite até 40 °C, mas o modelo da Simmons proíbe lavar à água.",
+    "text": "Só lave em casa se a etiqueta permitir: o kit de penas de ganso aceita lavagem normal a até 40 °C, enquanto os modelos de pluma de ganso citados da Ortobom e da Simmons não podem ser lavados com água e permitem limpeza a seco. Para fibra de poliéster, a lavagem na máquina é geralmente possível, mas confirme a etiqueta, segundo a Appel.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_af3514f27ebf",
@@ -17,68 +17,58 @@
       "clm_3fb7b71e5656",
       "clm_b04b84e830d4",
       "clm_b6c57b914764",
-      "clm_444f49032317"
+      "clm_444f49032317",
+      "clm_63e0427b9f1b",
+      "clm_439eebde3cf1",
+      "clm_d4bce71cf4c6",
+      "clm_e6cff81946e9"
     ]
   },
   "sections": [
     {
-      "id": "o-que-conferir-na-etiqueta",
-      "heading": "O que a etiqueta têxtil deve informar sobre composição",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "A etiqueta têxtil do Inmetro exige que apareçam o nome das fibras e seu percentual de participação, em ordem decrescente e com igual destaque.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_f320e9d0a6af",
-            "clm_d7f8e50c91f7"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "A etiqueta deve informar cuidados de conservação relativos a lavagem, alvejamento à base de cloro, secagem, passadoria a ferro e limpeza a seco, em forma de símbolos e/ou textos.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_d0e930280b39"
-          ]
-        }
-      ]
-    },
-    {
       "id": "cuidados-de-lavagem-por-tipo",
-      "heading": "Instruções de cuidado na etiqueta: modelo Hug de fibra",
+      "heading": "O que diz a etiqueta de cada modelo sobre lavar",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "No Hug da Ortobom, a etiqueta permite lavagem suave até 40 °C, secagem em tambor até 60 °C e passadoria até 110 °C sem vapor, mas proíbe alvejamento e limpeza a seco. No Pluma de Ganso Plus da Ortobom, a etiqueta proíbe lavagem, alvejamento e passadoria; permite secagem na horizontal à sombra e limpeza a seco.",
+          "text": "No Pluma de Ganso Plus, não lave; faça limpeza a seco e seque na horizontal, à sombra, conforme as instruções da Ortobom. O kit de 100% penas de ganso pode ser lavado a até 40 °C, lavado a seco e seco em tambor, segundo a Plumasul. Para fibra siliconada, o Essence Plus pode ser lavado a até 40 °C, enquanto o Seis Estrelas não pode ser lavado, segundo a Ortobom.",
           "basis": "evidence",
           "claim_ids": [
             "clm_3fb7b71e5656",
-            "clm_d4bce71cf4c6"
+            "clm_d4bce71cf4c6",
+            "clm_b04b84e830d4",
+            "clm_fb1e9c7458ba",
+            "clm_7fd8b4659dea",
+            "clm_dccb3f57a8b5",
+            "clm_1f913a20798b",
+            "clm_e6cff81946e9"
           ]
         }
       ]
     },
     {
       "id": "composicao-declarada",
-      "heading": "Composição de penas e plumas de ganso declarada pelos fabricantes",
+      "heading": "Pluma, pena ou fibra: o que diz a ficha",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Na ficha da Ortobom, o travesseiro de pluma de ganso declara enchimento de 100% de plumas de ganso. No modelo Pluma de Ganso Plus da Ortobom, a ficha também informa enchimento de 100% de plumas de ganso.",
+          "text": "Leia o enchimento na ficha, porque pluma e pena aparecem como materiais diferentes. O Pluma de Ganso e o Pluma de Ganso Plus, da Ortobom, têm enchimento 100% plumas de ganso; o kit da Plumasul é 100% penas de ganso.",
           "basis": "evidence",
           "claim_ids": [
             "clm_9ba2684f8015",
-            "clm_6228f8bb172f"
+            "clm_6228f8bb172f",
+            "clm_e6cff81946e9"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Para fibra sintética, no Hug da Ortobom a ficha declara fibra siliconada 100% poliéster. No Conect Comfort da Probel, a ficha informa que o enchimento é fibra siliconada, mas não especifica a composição percentual.",
+          "text": "Entre os de fibra, o Essence Plus, da Ortobom, usa fibra siliconada 100% poliéster com toque de pluma, e o Conect Comfort, da Probel, usa fibra siliconada, que a marca descreve como macia e leve.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_3bd128d38af6",
-            "clm_1054bc9ab913"
+            "clm_1054bc9ab913",
+            "clm_dccb3f57a8b5",
+            "clm_028565c29a29",
+            "clm_4b33eb7f5234"
           ]
         }
       ]
@@ -89,13 +79,16 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Segundo a Simmons, o travesseiro Pluma de Ganso mede 50 × 70 cm. Segundo a Ortobom, o modelo Pluma de Ganso Plus mede 90 × 50 cm e o Hug mede 140 × 50 cm. Segundo a Probel, o Conect Comfort mede 40 × 60 cm.",
+          "text": "O Pluma de Ganso, da Simmons, mede 50x70 cm, medida de travesseiro padrão segundo a Appel. O Pluma de Ganso Plus e o Essence Plus medem 50x90 cm, segundo a Ortobom; o Essence Plus tem enchimento de fibra siliconada. O Conect Comfort mede 40x60 cm e atende a fronhas de 50x70 cm, segundo a Probel.",
           "basis": "evidence",
           "claim_ids": [
             "clm_042b85d24b34",
             "clm_a430d3eb214c",
             "clm_b3a4f0e241fb",
-            "clm_1cea45ecc3aa"
+            "clm_1cea45ecc3aa",
+            "clm_fb71f529d313",
+            "clm_545795af3d96",
+            "clm_dccb3f57a8b5"
           ]
         }
       ]
@@ -106,10 +99,13 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Segundo a Duoflex, a vida útil média de um travesseiro é de cerca de cinco anos, e a marca recomenda trocá-lo a cada dois anos.",
+          "text": "Troque a cada dois anos, como recomenda a Duoflex. A marca diz que plumas, penas e fibras tendem a durar menos que o látex e aponta deformações, manchas, odor e perda de sustentação como sinais de desgaste que pedem a troca.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_baf2ba0de4d8"
+            "clm_baf2ba0de4d8",
+            "clm_4ecc8b464f28",
+            "clm_91611c0d2d44",
+            "clm_ba57dd91a12a"
           ]
         }
       ]
@@ -120,7 +116,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Se alergia pesa na sua escolha, veja se o fabricante declara o modelo antialérgico: a Castor declara isso no Sleep Fibras, a Ortobom declara a fibra siliconada do Seis Estrelas antialérgica e a Plumasul declara o kit de travesseiros de penas de ganso citado como antialérgico e antiácaro. O Inmetro não avalia essa propriedade. Como há declarações nos produtos de fibra e de penas citados, o enchimento sozinho não decide.",
+          "text": "Se alergia pesa na sua escolha, o enchimento sozinho não decide: a Castor declara antialérgico o Sleep Fibras, de fibra, e a Plumasul declara o mesmo do kit de penas de ganso. O Inmetro não avalia essa propriedade.",
           "basis": "evidence",
           "claim_ids": [
             "clm_8a04d840bc88",
@@ -130,23 +126,26 @@
         },
         {
           "kind": "paragraph",
-          "text": "Nos produtos citados, os fabricantes associam a fibra siliconada à maciez: a Castor informa toque macio no Sleep Fibras, e a Probel informa maciez e leveza em seu modelo. Para suporte baixo, a Ortobom indica o Seis Estrelas para quem busca esse tipo de suporte.",
+          "text": "Se maciez vem primeiro, os dois tipos servem: a Ortobom classifica o Pluma de Ganso como macio, e a Castor descreve o toque macio do Sleep Fibras, de fibra. Para suporte baixo, a Ortobom indica o Seis Estrelas, de fibra siliconada.",
           "basis": "evidence",
           "claim_ids": [
             "clm_af3514f27ebf",
             "clm_4b33eb7f5234",
-            "clm_8849524808df"
+            "clm_8849524808df",
+            "clm_4390138502c0",
+            "clm_1f913a20798b"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Se você precisa lavar o travesseiro em casa, consulte as instruções de cuidado do modelo; as regras variam entre produtos. No Hug da Ortobom, permite-se lavagem até 40°C e secagem em tambor até 60°C. Para o kit de penas de ganso da Plumasul, a temperatura máxima é 40°C e recomenda-se lavar a seco. Modelos de pluma de ganso da Ortobom e Simmons proíbem lavagem à água.",
+          "text": "Se você precisa lavar em casa, descarte os de pluma de ganso da Ortobom e da Simmons, que proíbem lavar com água. Ficam o kit de penas de ganso da Plumasul, que aceita até 40 °C, e os de fibra com lavagem liberada na etiqueta, como o Essence Plus, da Ortobom, a até 40 °C e com secagem em tambor a até 60 °C.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_3fb7b71e5656",
             "clm_b04b84e830d4",
             "clm_439eebde3cf1",
-            "clm_444f49032317"
+            "clm_444f49032317",
+            "clm_fb1e9c7458ba",
+            "clm_dccb3f57a8b5"
           ]
         }
       ]
@@ -154,7 +153,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261028T131047_autopilot_4a9d+editor:20261028T132257_travesseiro-de-pena-de-ganso-ou-de-fibra-autocorrecao_a4a9+editor:20261112T123442_travesseiro-de-pena-de-ganso-ou-de-fibra-ajuste_802f+editor:20261112T132920_travesseiro-de-pena-de-ganso-ou-de-fibra-editor_3ffc+editor:20261112T171508_travesseiro-de-pena-de-ganso-ou-de-fibra-editor_eb92+snippet:20261120T011137_autopilot_8082+reaudit:20261228T070139_autopilot_ee5d",
+    "run_id": "20261028T131047_autopilot_4a9d+editor:20261028T132257_travesseiro-de-pena-de-ganso-ou-de-fibra-autocorrecao_a4a9+editor:20261112T123442_travesseiro-de-pena-de-ganso-ou-de-fibra-ajuste_802f+editor:20261112T132920_travesseiro-de-pena-de-ganso-ou-de-fibra-editor_3ffc+editor:20261112T171508_travesseiro-de-pena-de-ganso-ou-de-fibra-editor_eb92+snippet:20261120T011137_autopilot_8082+reaudit:20261228T070139_autopilot_ee5d+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

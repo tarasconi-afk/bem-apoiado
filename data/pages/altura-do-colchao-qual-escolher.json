@@ -2,12 +2,12 @@
   "slug": "altura-do-colchao-qual-escolher",
   "page_type": "buying_guide",
   "status": "approved",
-  "title": "Altura do colchão: qual escolher",
-  "description": "Escolha a altura do colchão conforme a base, o espaço disponível e se vai usar pillow top. Confira as medidas separadamente na ficha.",
+  "title": "Altura do colchão: quantos cm escolher para a sua cama",
+  "description": "Some base, pés e colchão para saber a altura final da cama. Veja quanto soma o pillow top, quanto a medida pode variar e se o lençol vai vestir.",
   "primary_query": "altura do colchão: qual escolher",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Escolha a altura do colchão pela altura total que você quer na cama: some colchão, base e pés. Nos exemplos da Gazin, a base mede 27 cm e os pés, 12 cm. Se for usar pillow top, conte a camada extra: 5 cm de espuma no modelo citado da Ortobom e 7 cm na capa da Simmons.",
+    "text": "Escolha pela altura da cama pronta: some base, pés e colchão. No Los Angeles Plus, da Gazin, 27 cm de base, 12 cm de pés e 23 cm de colchão resultam em 62 cm; no Twins, da Gazin, 27 cm de base, 12 cm de pés e 34 cm de colchão resultam em 73 cm. Se usar pillow top, acrescente 5 cm no HR Gel, da Ortobom, ou 7 cm na capa Pillow Top, da Simmons.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_2fca2df86cfc",
@@ -15,38 +15,15 @@
       "clm_96d271721e73",
       "clm_067647993c88",
       "clm_2e6c89f76417",
-      "clm_1ad5d6ee4a23"
+      "clm_1ad5d6ee4a23",
+      "clm_f4a7b9544104"
     ]
   },
   "sections": [
     {
-      "id": "pillow-top-altura",
-      "heading": "Pillow top e altura: quanto adiciona",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Segundo a Ortobom, o pillow top é uma camada extra de conforto com elástico nas laterais. A Ortobom informa que no pillow top HR Gel a lâmina de espuma mede 5,0 cm. A Simmons informa que sua capa pillow top adiciona uma camada extra de 7 cm de conforto.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_070d1e8dcda0",
-            "clm_067647993c88",
-            "clm_1ad5d6ee4a23"
-          ]
-        }
-      ]
-    },
-    {
       "id": "medida-altura-norma",
-      "heading": "Como a norma mede a altura e qual tolerância aceita",
+      "heading": "Quanto a altura pode variar do anunciado",
       "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Segundo o Inmetro, a altura total do colchão deve ser medida com uma régua sem escala apoiada longitudinalmente no centro, ultrapassando as extremidades. Mede-se a distância entre a superfície de apoio e a parte inferior da régua nas duas extremidades, e considera-se a média dos valores encontrados.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_4d2e4c5dba3c"
-          ]
-        },
         {
           "kind": "paragraph",
           "text": "A altura do colchão pode variar de -0,5 a 1,5 cm em relação à dimensão declarada pelo fabricante. Isso significa que um colchão anunciado como 30 cm pode ter entre 29,5 cm e 31,5 cm na prática.",
@@ -66,90 +43,21 @@
       ]
     },
     {
-      "id": "camadas-altura",
-      "heading": "Quais camadas compõem cada altura de colchão",
-      "blocks": [
-        {
-          "kind": "table",
-          "caption": "Composição de camadas conforme a altura (modelos à venda)",
-          "columns": [
-            "Modelo e altura",
-            "Camadas de espuma",
-            "Outras camadas"
-          ],
-          "rows": [
-            {
-              "cells": [
-                {
-                  "text": "Probel Excede Premium Casal, 30 cm",
-                  "claim_ids": [
-                    "clm_b862a962d9f5",
-                    "clm_ef78b3dc5710"
-                  ]
-                },
-                {
-                  "text": "Matelassê D20 cilíndrica, estofamento D33, estofamento de alta densidade ≥ D65",
-                  "claim_ids": [
-                    "clm_b862a962d9f5"
-                  ]
-                },
-                {
-                  "text": "Pillow Super, molas ensacadas",
-                  "claim_ids": [
-                    "clm_6afa7c7b5007",
-                    "clm_b862a962d9f5"
-                  ]
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "text": "Ortobom Orion Casal",
-                  "claim_ids": [
-                    "clm_126cf1ac348c"
-                  ]
-                },
-                {
-                  "text": "Hipermacia gel D24, alta resiliência gel D50 (5,0 cm), convencional D33 (5,0 cm)",
-                  "claim_ids": [
-                    "clm_126cf1ac348c"
-                  ]
-                },
-                {
-                  "text": "Molas ensacadas (média 180 molas/m²), revestimento malha poliéster",
-                  "claim_ids": [
-                    "clm_126cf1ac348c"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "kind": "callout",
-          "tone": "info",
-          "text": "Confira nas marcações a densidade nominal de cada lâmina de espuma em kg/m³ e, para colchões compostos ou mistos, as respectivas espessuras.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_0a61647d4d99"
-          ]
-        }
-      ]
-    },
-    {
       "id": "base-box-altura",
       "heading": "Altura da base ou box: como somar com o colchão",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Segundo as páginas dos fabricantes, a base mede 27 cm nos dois modelos Gazin citados e 26 cm na base box da Probel. Nos modelos Gazin mencionados, os pés medem 12 cm. A King Koil informa um Box Baú com 37 cm de altura mais 6,5 cm de pés, totalizando 43,5 cm sem colchão. Para estimar a altura total da cama, some as medidas informadas no anúncio do produto.",
+          "text": "Na King Koil, a base baú deixa a cama mais alta: são 37 cm no Box Baú contra 25 cm na Cama Elegance. Conte também os pés: 6 cm em um kit de box baú da Probel, 12 cm nos conjuntos da Gazin e 13 cm no Foam Fire Retardant, da Castor.",
           "basis": "evidence",
           "claim_ids": [
             "clm_2fca2df86cfc",
             "clm_791f36163335",
             "clm_130a08f7c1a0",
-            "clm_2e2ed191bc33"
+            "clm_2e2ed191bc33",
+            "clm_bd2061bcd8ba",
+            "clm_7eb339fdd6b4",
+            "clm_77a99f779c93"
           ]
         }
       ]
@@ -160,7 +68,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Se você já definiu a altura total desejada para a cama, escolha a altura do colchão que, somada à base e aos pés, atinja esse total, segundo a Gazin. Confira as três medidas separadamente na ficha do produto.",
+          "text": "Meça uma cama em que você senta e levanta bem, do chão ao topo do colchão. Desconte a base e os pés: o que sobra é a altura do colchão. Para chegar a 65 cm com base de 27 cm e pés de 12 cm, por exemplo, o colchão tem 26 cm, como no New York HF, da Gazin.",
           "basis": "reasoning",
           "claim_ids": [
             "clm_2fca2df86cfc",
@@ -170,22 +78,13 @@
         },
         {
           "kind": "paragraph",
-          "text": "Se você pretende usar um pillow top ou uma capa pillow top, considere a medida adicional informada na ficha do produto. Nos produtos Ortobom citados, a lâmina de espuma mede 5 cm; a Simmons informa que sua capa adiciona 7 cm.",
+          "text": "Se for usar pillow top, conte a camada extra: 5 cm de espuma no HR Gel, da Ortobom, 7 cm na capa da Simmons e 10 cm no My Cloud, da Americanflex.",
           "basis": "evidence",
           "claim_ids": [
             "clm_067647993c88",
             "clm_2e6c89f76417",
-            "clm_1ad5d6ee4a23"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Se a cama já tem base e pés definidos, escolha entre as alturas de colchão disponíveis conforme o espaço restante até a altura total desejada, em vez de comparar apenas a altura do colchão isoladamente, segundo a Gazin.",
-          "basis": "reasoning",
-          "claim_ids": [
-            "clm_2fca2df86cfc",
-            "clm_791f36163335",
-            "clm_96d271721e73"
+            "clm_1ad5d6ee4a23",
+            "clm_a6fc865835c0"
           ]
         },
         {
@@ -286,13 +185,21 @@
               ]
             }
           ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Antes de comprar um colchão alto, veja se o lençol veste. Na linha Malha Fio Penteado, da Altenburg, o lençol com elástico tem 30 cm de altura no solteiro e no casal e 40 cm no queen e no king.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_2ebe3c497dd4"
+          ]
         }
       ]
     }
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261025T191432_autopilot_b82a+edit:20261025T191432_autopilot_b82a+editor:20261026T121223_altura-do-colchao-qual-escolher-ajuste_b8b3+reaudit:20261026T191217_autopilot_9411+reaudit:20261126T010631_autopilot_ee2c+editor:20261222T223516_altura-do-colchao-qual-escolher-editor_8e9b",
+    "run_id": "20261025T191432_autopilot_b82a+edit:20261025T191432_autopilot_b82a+editor:20261026T121223_altura-do-colchao-qual-escolher-ajuste_b8b3+reaudit:20261026T191217_autopilot_9411+reaudit:20261126T010631_autopilot_ee2c+editor:20261222T223516_altura-do-colchao-qual-escolher-editor_8e9b+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

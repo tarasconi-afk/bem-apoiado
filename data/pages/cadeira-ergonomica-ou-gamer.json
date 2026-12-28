@@ -5,14 +5,17 @@
   "title": "Cadeira ergonômica ou gamer: qual escolher",
   "description": "Compare regulagens, peso suportado e garantia entre cadeira de escritório e gamer para decidir sem cair em nome de produto.",
   "primary_query": "cadeira ergonômica ou gamer",
-  "updated_at": "2026-10-23",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "A escolha entre cadeira de escritório e gamer depende das regulagens que cada modelo oferece, não do nome: uma gamer com apoio lombar ajustável, profundidade de assento regulável e mecanismo sincronizado pode servir para trabalhar o dia todo tão bem quanto uma ergonômica, segundo a Flexform. Em qualquer uma, confira o peso máximo suportado e a garantia de estrutura e mecanismo.",
+    "text": "Para passar muitas horas sentado, escolha a ergonômica com encosto de tela, que deixa o ar circular; a maioria das gamers usa couro sintético, que retém calor e umidade, segundo o site ErgoCadeiras. A gamer também pode servir para jornadas longas se tiver apoio lombar ajustável, profundidade do assento regulável e mecanismo sincronizado, segundo a Flexform. Confira cada regulagem na ficha.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_04a5e310b9f4",
       "clm_e8cc2dafbc8c",
-      "clm_3c8923e99ac3"
+      "clm_3c8923e99ac3",
+      "clm_0c697bd87ab1",
+      "clm_fd80df20f047",
+      "clm_832b248a7da8"
     ]
   },
   "sections": [
@@ -48,7 +51,7 @@
     },
     {
       "id": "o-que-a-nr17-pede",
-      "heading": "O que a NR-17 lista para cadeiras de trabalho",
+      "heading": "O que a NR-17 pede da cadeira de teleatendimento",
       "blocks": [
         {
           "kind": "paragraph",
@@ -61,7 +64,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "A altura do assento deve ser ajustável entre 37 e 50 centímetros em relação ao piso para que os pés fiquem bem apoiados. Procure esses números na ficha técnica.",
+          "text": "Para postos de atendimento por telefone, a NR-17 pede assento com altura ajustável entre 37 e 50 centímetros em relação ao piso. Use essa faixa como referência ao ler a ficha técnica.",
           "basis": "evidence",
           "claim_ids": [
             "clm_41a4004759fb"
@@ -97,10 +100,12 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "A Flexform Dot oferece 5 anos de garantia. A garantia de uma cadeira deve cobrir a estrutura e os mecanismos, não apenas peças cosméticas.",
+          "text": "A Flexform Dot tem 5 anos de garantia. As gamer Delta e Sigma 2 Pro, da mesma marca, têm 7 anos.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_845d4ec3b96a"
+            "clm_845d4ec3b96a",
+            "clm_79359dc296f2",
+            "clm_2b690536fc7b"
           ]
         },
         {
@@ -130,10 +135,11 @@
         },
         {
           "kind": "paragraph",
-          "text": "Se você quer uma cadeira apenas para descanso ou uso ocasional: uma cadeira de escritório básica com regulagem de altura pode ser suficiente, sem necessidade de apoio lombar ajustável ou profundidade regulável, segundo a Flexform.",
+          "text": "Se você trabalha até 6 horas por dia na cadeira, as diferenças de apoio lombar, ventilação e formato do assento pesam menos, segundo o site ErgoCadeiras. Mesmo assim, confira as regulagens: um modelo operativo pode ter apenas o ajuste de altura, avisa a Flexform.",
           "basis": "reasoning",
           "claim_ids": [
-            "clm_23f73d86cd89"
+            "clm_23f73d86cd89",
+            "clm_0511027dea9a"
           ]
         },
         {
@@ -144,23 +150,34 @@
           "claim_ids": [
             "clm_832b248a7da8"
           ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Antes de escolher uma gamer, olhe dois pontos que o site ErgoCadeiras aponta na maioria delas: o couro sintético, que retém calor e umidade, e a almofada lombar removível, presa por elásticos. No mecanismo, procure o sincronizado: a Flexform Alpha 2 Pro, por exemplo, declara regulagem sincronizada entre encosto e assento e 5 posições de bloqueio.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_0c697bd87ab1",
+            "clm_3d2a1ddf756c",
+            "clm_9e5a5157e3e2",
+            "clm_e8cc2dafbc8c"
+          ]
         }
       ]
     }
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261023T131539_cadeira-ergonomica-ou-gamer-enrich_a79a",
+    "run_id": "20261023T131539_cadeira-ergonomica-ou-gamer-enrich_a79a+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
     "review": {
       "answers_primary_query": "yes",
       "concrete_guidance": true,
-      "reader_fit": true,
-      "quick_answer": true,
       "filler_ratio": 0,
       "criteria": 8,
+      "reader_fit": true,
+      "quick_answer": true,
       "rule_publishable": true
     }
   }

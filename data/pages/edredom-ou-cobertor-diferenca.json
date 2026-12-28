@@ -3,7 +3,7 @@
   "page_type": "decision_compare",
   "status": "approved",
   "title": "Edredom ou cobertor: diferença e qual escolher",
-  "description": "Edredom tem enchimento separado do tecido; cobertor é uma peça de tecido mais grosso. Confira a composição e gramatura na ficha.",
+  "description": "Edredom tem enchimento entre dois tecidos e dá volume; cobertor é uma peça de tecido mais grosso. Veja qual escolher e como lavar cada um.",
   "primary_query": "edredom ou cobertor: diferença",
   "updated_at": "2026-12-28",
   "verdict": {
@@ -25,7 +25,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Segundo a Karsten, há edredons confeccionados com percal 100% algodão de 180 fios e enchimento de poliéster, que não entra em contato com a pele; esse enchimento oferece volume equilibrado e aquecimento.",
+          "text": "Na Karsten, há edredom de percal 100% algodão de 180 fios com enchimento de poliéster, que dá volume equilibrado e aquecimento, segundo a marca. Esse recheio não entra em contato com a pele.",
           "basis": "evidence",
           "claim_ids": [
             "clm_3b9562b062c2",
@@ -40,6 +40,14 @@
           "claim_ids": [
             "clm_0e86ea4ea87b"
           ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Para o frio, compare a gramatura do enchimento: quanto maior ela é, mais volumoso e quente é o edredom, segundo a Altenburg.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_f0ec8975c863"
+          ]
         }
       ]
     },
@@ -49,7 +57,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "As páginas dos fabricantes informam que o Blanket 300 é de microfibra 100% poliéster, com gramatura de 280 g/m², e que o Desert é de plush flanel fleece double layer, com gramatura de 400 g/m², segundo a Kacyumara e a Altenburg.",
+          "text": "Compare a gramatura (peso por metro quadrado) na ficha: a Kacyumara declara 280 g/m² no Blanket 300, de microfibra 100% poliéster, e a Altenburg, 400 g/m² no Desert, de plush flanel fleece em camada dupla.",
           "basis": "evidence",
           "claim_ids": [
             "clm_6566a6168fcc",
@@ -96,10 +104,11 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Se você prefere uma peça de tecido mais grosso, confira os cobertores. Segundo Karsten, o cobertor é geralmente feito de lã, poliéster ou manta acrílica.",
+          "text": "Se você prefere uma peça de tecido mais grosso, escolha o cobertor, geralmente feito de lã, poliéster ou manta acrílica, segundo a Karsten. Se quer mais volume, vá de edredom, que a marca descreve como a peça mais volumosa, com enchimento.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_48dd2f674dac"
+            "clm_48dd2f674dac",
+            "clm_c343cf271464"
           ]
         },
         {
@@ -127,7 +136,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261028T210250_autopilot_aa8f+editor:20261028T211334_edredom-ou-cobertor-diferenca-autocorrecao_ecb2+editor:20261028T221027_edredom-ou-cobertor-diferenca-ajuste_ab7f+editor:20261029T080813_edredom-ou-cobertor-diferenca-ajuste_8d91+editor:20261125T134429_edredom-ou-cobertor-diferenca-editor_bcda+editor:pm-auditoria-profunda-20261228",
+    "run_id": "20261028T210250_autopilot_aa8f+editor:20261028T211334_edredom-ou-cobertor-diferenca-autocorrecao_ecb2+editor:20261028T221027_edredom-ou-cobertor-diferenca-ajuste_ab7f+editor:20261029T080813_edredom-ou-cobertor-diferenca-ajuste_8d91+editor:20261125T134429_edredom-ou-cobertor-diferenca-editor_bcda+editor:pm-auditoria-profunda-20261228+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

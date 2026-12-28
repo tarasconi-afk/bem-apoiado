@@ -2,10 +2,10 @@
   "slug": "base-box-bau-vale-a-pena",
   "page_type": "buying_guide",
   "status": "approved",
-  "title": "Base box baú: peso suportado, medidas e garantia",
-  "description": "Confira o peso que cada modelo suporta, as medidas internas e externas, o mecanismo de abertura do baú, e a garantia antes de comprar.",
+  "title": "Base box baú vale a pena? Peso, medidas e garantia",
+  "description": "Veja quando o baú compensa, quanto a cama sobe, o espaço que sobra por dentro, o peso que a base aguenta e a garantia antes de comprar.",
   "primary_query": "base box baú vale a pena",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-28",
   "verdict": {
     "text": "Uma base box baú pode ser considerada quando você precisa guardar objetos sob a cama e quer uma abertura facilitada, segundo a Probel e a Simmons. Confira no anúncio o peso suportado (há modelos para 120 kg por pessoa e modelos para 150 kg por pessoa desde que haja colchão sobre a base), as medidas externas e internas, o tipo de pistão e o prazo de garantia na estrutura e no tecido.",
     "basis": "reasoning",
@@ -24,22 +24,12 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "O fabricante declara o peso suportado em duas formas: alguns informam a capacidade com colchão sobre a base, outros sem especificar, segundo a Probel e a Ortobom. No modelo Probel Luxo Suede, a capacidade é 150 kg por pessoa desde que haja colchão sobre a base. No modelo Probel Cairo Ultra Gel, a capacidade declarada é 120 kg por pessoa, sem menção clara ao colchão. A Ortobom Bellona declara 150 kg além do peso do colchão, indicando que essa capacidade se soma ao peso do colchão.",
+          "text": "No Luxo Suede, os 150 kg por pessoa valem desde que haja um colchão sobre a base, segundo a Probel. No Bellona Kit Completo, os 150 kg são além do peso do colchão, segundo a Ortobom.",
           "basis": "evidence",
           "claim_ids": [
             "clm_dbbbd39f50ec",
             "clm_e05fce5db49d",
             "clm_286a835dbfa3"
-          ]
-        },
-        {
-          "kind": "callout",
-          "tone": "info",
-          "text": "Confira na ficha técnica se a capacidade declarada inclui ou exclui o peso do colchão, pois fabricantes nem sempre deixam claro, segundo a Probel. Isso importa se você pesa próximo ao limite.",
-          "basis": "reasoning",
-          "claim_ids": [
-            "clm_dbbbd39f50ec",
-            "clm_e05fce5db49d"
           ]
         }
       ]
@@ -90,21 +80,6 @@
           "claim_ids": [
             "clm_7eb339fdd6b4",
             "clm_7bd6c0ea9ef0"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "materiais-estrado-revestimento",
-      "heading": "Materiais do revestimento",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "No Box Baú Simmons Brook, o revestimento é linho Brooks cinza 100% poliéster com cantoneira Simmons cacau. A Castor informa revestimento corano marrom no Box Baú Original.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_49878ddf424b",
-            "clm_e5ba0588b2d5"
           ]
         }
       ]
@@ -165,7 +140,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "Se o peso dos usuários estiver próximo do limite, escolha um modelo cuja capacidade declarada atenda a esse peso, segundo a Probel. Há modelos como o Probel Luxo Suede que suportam 150 kg por pessoa (desde que haja colchão sobre a base), enquanto outros, como o Probel Cairo Ultra Gel, suportam 120 kg por pessoa. Confira se o fabricante informa se a capacidade inclui o colchão.",
+          "text": "Se alguém passa de 120 kg, descarte os modelos com esse limite, como o kit Cairo Ultra Gel, da Probel. O Luxo Suede, da mesma marca, declara 150 kg por pessoa, desde que haja colchão sobre a base.",
           "basis": "evidence",
           "claim_ids": [
             "clm_dbbbd39f50ec",
@@ -174,7 +149,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "Se você tem pouca altura livre no quarto ou prefere uma cama mais baixa, confira a altura total da base e dos pés antes de escolher, segundo a Simmons e a King Koil. A Simmons informa altura total de 42 cm (35 cm de estrutura mais 7 cm de pés em madeira), enquanto a King Koil declara 43,5 cm de altura sem colchão.",
+          "text": "Se você prefere cama baixa, some as alturas antes de escolher: o Box Baú Brook, da Simmons, tem 42 cm com os pés, e o da King Koil, 43,5 cm sem o colchão. Com um colchão de 30 cm por cima, os dois passam de 70 cm.",
           "basis": "evidence",
           "claim_ids": [
             "clm_7bd6c0ea9ef0",
@@ -186,17 +161,17 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261203T191951_base-box-bau-vale-a-pena-enrich_c47f+editor:20261203T192328_base-box-bau-vale-a-pena-autocorrecao_9643",
+    "run_id": "20261203T191951_base-box-bau-vale-a-pena-enrich_c47f+editor:20261203T192328_base-box-bau-vale-a-pena-autocorrecao_9643+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
     "review": {
       "answers_primary_query": "yes",
       "concrete_guidance": true,
-      "reader_fit": true,
-      "quick_answer": true,
       "filler_ratio": 0,
       "criteria": 7,
+      "reader_fit": true,
+      "quick_answer": true,
       "rule_publishable": true
     }
   }

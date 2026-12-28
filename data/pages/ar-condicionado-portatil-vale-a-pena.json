@@ -5,9 +5,9 @@
   "title": "Ar-condicionado portátil vale a pena: quando escolher",
   "description": "Saiba quando um ar-condicionado portátil compensa: confira ruído, dimensionamento de BTUs, manutenção e se cabe perto de uma janela.",
   "primary_query": "ar-condicionado portátil vale a pena",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Vale a pena considerar o portátil se você mora de aluguel, muda de casa com frequência ou não pode fazer instalação fixa: segundo a Midea, ele pode ser transferido entre cômodos e é indicado para ambientes menores. Segundo a Midea, se a prioridade é silêncio e economia, o split inverter atende melhor; a Consul afirma que portáteis geralmente produzem ruídos acima de 50 decibéis. Para escolher a capacidade, Midea e Philco recomendam considerar a área, a incidência de sol, o número de pessoas e os eletrônicos.",
+    "text": "Se você mora de aluguel ou muda com frequência, o portátil pode ser uma opção indicada; ele não exige instalação fixa nem obra e deve ficar perto de uma janela, segundo a Midea e a Philco. Se puder instalar um split inverter, prefira-o quando busca mais silêncio e economia, segundo a Midea. O portátil geralmente produz ruídos acima de 50 decibéis, segundo a Consul.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_df6510714f9c",
@@ -54,10 +54,12 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "A Philco informa que alguns modelos podem interromper o funcionamento quando o reservatório de água atinge sua capacidade máxima; verifique se ele está cheio.",
+          "text": "Há dois tipos, segundo a Elgin: o que junta água num reservatório, para esvaziar a cada 24 a 48 horas, e o que reaproveita essa água. Nos com reservatório, a Philco avisa que alguns param de funcionar quando ele enche.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_406fd668907a"
+            "clm_406fd668907a",
+            "clm_6c17426985e1",
+            "clm_8fd78d0773cb"
           ]
         },
         {
@@ -73,14 +75,15 @@
     },
     {
       "id": "capacidade-modelos",
-      "heading": "Faixa de BTUs para ambientes de 12 a 15 m²",
+      "heading": "Que tamanho de cômodo ele atende",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "A Consul associa ambientes de 12 a 15 m² à faixa de 9.000 a 12.000 BTUs, incluindo ar-condicionado de 12.000 BTUs.",
+          "text": "Para um cômodo de 12 a 15 m², procure de 9.000 a 12.000 BTUs, segundo a Consul. Entre os portáteis, o Springer Midea MPH tem 12.000 BTU/h e é indicado pela marca para ambientes de tamanho médio.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_9fc8a612a4f1"
+            "clm_9fc8a612a4f1",
+            "clm_732020e33c67"
           ]
         }
       ]
@@ -110,23 +113,12 @@
         },
         {
           "kind": "paragraph",
-          "text": "Se quer climatizar um cômodo pequeno, confira se a capacidade em BTU atende à área, à incidência de sol, ao número de pessoas e aos eletrônicos do ambiente; a metragem é ponto de partida, mas não define sozinha, segundo a Midea e a Philco.",
-          "basis": "reasoning",
-          "claim_ids": [
-            "clm_df6510714f9c",
-            "clm_108d87d29af0",
-            "clm_b0ae5bd609f4",
-            "clm_3d1ed2c95004"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Se não quer lidar com a possibilidade de interrupção quando o reservatório atingir a capacidade máxima e com a limpeza periódica dos filtros, considere esses procedimentos antes de escolher o portátil: alguns modelos podem interromper o funcionamento nessa situação, e Philco e Elgin indicam a limpeza periódica do filtro.",
+          "text": "Veja se você topa a rotina: esvaziar o reservatório a cada 24 a 48 horas, nos modelos que têm um, segundo a Elgin, e limpar o filtro ao menos uma vez por mês, ou a cada uma ou duas semanas se há muita poeira, segundo a Philco.",
           "basis": "reasoning",
           "claim_ids": [
             "clm_406fd668907a",
             "clm_9be6a323bd02",
-            "clm_3f79bbcc0832"
+            "clm_6c17426985e1"
           ]
         }
       ]
@@ -134,7 +126,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261208T190051_autopilot_85fb+editor:20261208T190814_ar-condicionado-portatil-vale-a-pena-autocorrecao_0a39+editor:20261209T123431_ar-condicionado-portatil-vale-a-pena-editor_c74f",
+    "run_id": "20261208T190051_autopilot_85fb+editor:20261208T190814_ar-condicionado-portatil-vale-a-pena-autocorrecao_0a39+editor:20261209T123431_ar-condicionado-portatil-vale-a-pena-editor_c74f+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

@@ -7,11 +7,15 @@
   "primary_query": "colchão firme ou macio",
   "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Escolha a densidade pelo seu peso: até 60 kg, a Castor indica densidades 23 a 26; de 61 a 80 kg, 28 a 33; acima de 80 kg, 33 a 45 ou mais. Quem dorme de lado pode buscar uma superfície que alivie a pressão em ombros e quadris, segundo a King Koil.",
+    "text": "Escolha uma superfície mais rígida se você dorme de costas ou de bruços, segundo a King Koil. Pessoas mais leves podem usar densidade menor e mais macia; pessoas mais pesadas precisam de densidade maior e mais firme, segundo a Castor.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_73d2f4e03662",
-      "clm_8375684de149"
+      "clm_8375684de149",
+      "clm_de5ef377abd9",
+      "clm_20ba50c38123",
+      "clm_d184f20b4f60",
+      "clm_eb0b4f1fb0b2"
     ]
   },
   "sections": [
@@ -21,17 +25,19 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Segundo a Probel, o nível intermediário equilibra os níveis macio e firme, oferecendo conforto médio que se ajusta aos pontos de maior pressão do corpo. O nível firme alcança maior sustentação da pressão exercida sobre sua superfície. Segundo a Simmons, colchão firme tem nível de firmeza menor que extra firme, com suporte reforçado mas mantendo um toque de conforto.",
+          "text": "O macio é para quem gosta de afundar levemente no colchão; o firme dá suporte reforçado, com um toque de conforto; e o extra firme é bem rígido, segundo a Simmons. Entre o macio e o firme fica o intermediário, que equilibra os dois, segundo a Probel.",
           "basis": "evidence",
           "claim_ids": [
             "clm_06a1ede67b4e",
             "clm_59415671d398",
-            "clm_762261aaf868"
+            "clm_762261aaf868",
+            "clm_e07399bba2ae",
+            "clm_5c98f6485237"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Segundo a Castor, as molas Pocket são ensacadas individualmente, trabalham de forma independente e se adaptam aos pontos de pressão do corpo. A Simmons afirma que o nível de conforto depende de toda a composição do colchão, e não apenas do seu elemento principal.",
+          "text": "Não escolha só pelo tipo de mola: o nível de conforto depende de toda a composição do colchão, e não do elemento principal, segundo a Simmons. As molas Pocket, da Castor, são ensacadas uma a uma, trabalham de forma independente e se adaptam aos pontos de pressão do corpo, segundo a marca.",
           "basis": "evidence",
           "claim_ids": [
             "clm_9fcdf632b9cd",
@@ -47,13 +53,14 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "A densidade da espuma corresponde à quantidade de espuma por metro cúbico e tem relação direta com a firmeza do colchão, segundo a Castor. A Probel oferece densidades que variam de D18, ideal para crianças, até D60 ou AG60, recomendadas para pessoas com maior peso ou que prefiram uma superfície mais firme. Segundo a Ortobom, a espuma viscoelástica se adapta ao corpo, enquanto espumas macia e extra firme garantem suporte e estabilidade.",
+          "text": "Na espuma, quanto maior a densidade (quantidade de espuma por metro cúbico), mais firme é o colchão, segundo a Castor. As opções vão de D18, ideal para crianças, até D60, para quem pesa mais ou prefere uma superfície mais firme, segundo a Probel.",
           "basis": "evidence",
           "claim_ids": [
             "clm_73b978419d75",
             "clm_1ad133d2b40c",
             "clm_3659f2b0d80a",
-            "clm_24abae38612d"
+            "clm_24abae38612d",
+            "clm_eb0b4f1fb0b2"
           ]
         }
       ]
@@ -185,7 +192,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261021T212103_autopilot_ebf5+editor:20261022T003150_colchao-firme-ou-macio-ajuste_57c6+editor:20261022T003658_colchao-firme-ou-macio-ajuste_1c87+editor:20261022T004041_colchao-firme-ou-macio-ajuste_af0c+editor:20261022T011253_pedido_e54d+editor:20261022T012727_pedido_2a2c+editor:20261022T012840_pedido_cea0+editor:finalizacao-tabela+repeticao-removida+editor:20261026T122755_colchao-firme-ou-macio-ajuste_70ff+editor:20261027T151711_colchao-firme-ou-macio-ajuste_b23e+snippet:20261127T190537_autopilot_732f+editor:20261203T082938_colchao-firme-ou-macio-ajuste_f4c6+editor:pm-auditoria-profunda-20261228",
+    "run_id": "20261021T212103_autopilot_ebf5+editor:20261022T003150_colchao-firme-ou-macio-ajuste_57c6+editor:20261022T003658_colchao-firme-ou-macio-ajuste_1c87+editor:20261022T004041_colchao-firme-ou-macio-ajuste_af0c+editor:20261022T011253_pedido_e54d+editor:20261022T012727_pedido_2a2c+editor:20261022T012840_pedido_cea0+editor:finalizacao-tabela+repeticao-removida+editor:20261026T122755_colchao-firme-ou-macio-ajuste_70ff+editor:20261027T151711_colchao-firme-ou-macio-ajuste_b23e+snippet:20261127T190537_autopilot_732f+editor:20261203T082938_colchao-firme-ou-macio-ajuste_f4c6+editor:pm-auditoria-profunda-20261228+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

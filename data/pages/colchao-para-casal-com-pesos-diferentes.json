@@ -5,20 +5,23 @@
   "title": "Colchão para casal com pesos diferentes",
   "description": "Veja qual densidade escolher conforme o peso de cada pessoa e como as molas ensacadas reduzem movimento na cama.",
   "primary_query": "colchão para casal com pesos diferentes",
-  "updated_at": "2026-11-25",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Para casal com pesos diferentes, escolha pela densidade indicada para cada pessoa: segundo a Castor, até 50 kg densidade 23, de 51 a 60 kg densidade 26, de 61 a 70 kg densidade 28, de 71 a 80 kg densidade 33, de 81 a 100 kg densidade 33 a 45, acima de 100 kg densidade 45 ou maior. Colchões de molas ensacadas reduzem a transferência de movimento entre vocês, segundo Ortobom e Simmons.",
+    "text": "Prefira molas ensacadas: segundo a Probel, elas diminuem a vibração de um lado para o outro e são ideais para casais com pesos diferentes. Se a diferença passa de 20 kg, pode valer um colchão com espuma acima de D40, dependendo do peso de quem pesa mais, segundo a Maxflex. Na ficha, confira se o peso suportado por pessoa cobre o mais pesado.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_03538692a465",
       "clm_0522b96db922",
-      "clm_2bfe0b0f071c"
+      "clm_2bfe0b0f071c",
+      "clm_ad4126e9715c",
+      "clm_0a0521b00293",
+      "clm_3f4b55591b8f"
     ]
   },
   "sections": [
     {
       "id": "densidade-por-peso",
-      "heading": "Densidade conforme o peso de cada pessoa",
+      "heading": "Se for de espuma: a densidade de cada um",
       "blocks": [
         {
           "kind": "table",
@@ -128,23 +131,12 @@
         },
         {
           "kind": "paragraph",
-          "text": "A tabela da Castor indica a densidade correspondente ao peso de cada pessoa. Se um de vocês pesa 70 kg e o outro 85 kg, confira na tabela qual densidade cada faixa recomenda e use esse dado para decidir qual colchão escolher, segundo a Castor.",
+          "text": "Exemplo pela tabela da Castor: quem pesa 70 kg fica no D28, e quem pesa 85 kg, na faixa de D33 a D45. Num colchão de espuma para os dois, o D33 entra na faixa de quem pesa mais e é o mais próximo do D28.",
           "basis": "reasoning",
           "claim_ids": [
             "clm_03538692a465",
             "clm_1205fed30228",
             "clm_85a0052e1579"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "A Probel indica alguns modelos para casais com biotipos diferentes; em uma ficha de produto citada, informa suporte de 150 kg por pessoa.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_2a055dd30f43",
-            "clm_cd04855fe4e4",
-            "clm_d764d3890d66",
-            "clm_c1ce97ad6576"
           ]
         }
       ]
@@ -155,46 +147,30 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Escolha um colchão de molas ensacadas individualmente, segundo fabricantes como Ortobom, Simmons e Castor. Segundo Ortobom, Simmons e Castor, esse tipo de mola reduz a transferência de movimento entre o casal, pois cada mola trabalha independentemente.",
+          "text": "Escolha molas ensacadas, em que cada mola fica no próprio saquinho de tecido e trabalha separada. Isso diminui o movimento que passa de um lado para o outro, segundo Ortobom, Simmons e Castor.",
           "basis": "evidence",
           "claim_ids": [
             "clm_0522b96db922",
             "clm_2bfe0b0f071c",
             "clm_78163da83401",
-            "clm_96d010e677f5"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Segundo a Probel, o molejo Bonnel oferece resistência progressiva: quanto maior o peso, maior a resistência.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_1b81a321a301"
+            "clm_96d010e677f5",
+            "clm_df2880298d16"
           ]
         }
       ]
     },
     {
       "id": "colchoes-dupla-face",
-      "heading": "Colchões com dupla face (dois lados diferentes)",
+      "heading": "Dupla face não é um lado para cada pessoa",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Segundo a Ortobom, o Iso Dupla Face tem dois lados com diferentes níveis de firmeza: espuma D33 de um lado, que garante maior sustentação, e espuma D28 do outro, que proporciona toque mais macio. Segundo a Castor, o Elite D33/D28 funciona da mesma forma, permitindo que você escolha qual lado usar.",
+          "text": "No Elite D33/D28, da Castor, vocês escolhem qual das duas faces usar. No Iso Dupla Face, da Ortobom, uma face é D33, de maior sustentação, e a outra é D28, de toque mais macio, com limite de 80 kg por pessoa. Se um de vocês passa disso, procure outro modelo.",
           "basis": "evidence",
           "claim_ids": [
             "clm_fdf114a5b7ad",
-            "clm_4fea12bba9a6"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "O Iso Dupla Face da Ortobom tem espuma D33 de um lado e D28 do outro, e a Ortobom informa suporte de até 80 kg por pessoa em cada lado. Segundo a Castor, no Elite a densidade D33 é mais firme e adequada para peso médio a elevado, enquanto a D28 é mais macia e adequada para peso leve a médio.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_fdf114a5b7ad",
-            "clm_0c43575ffa3b",
-            "clm_ef14b707e1e9"
+            "clm_4fea12bba9a6",
+            "clm_0c43575ffa3b"
           ]
         }
       ]
@@ -205,45 +181,12 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Nos modelos citados, a Probel informa 200 kg por pessoa para o Robuste, e a Gazin informa 120 kg por pessoa para o Provence e até 200 kg por pessoa para o Power Black. Confira a ficha técnica do modelo escolhido.",
+          "text": "O Robuste, da Probel, de molas ensacadas, suporta 200 kg por pessoa. Na Gazin, o Power Black suporta até 200 kg por pessoa, e o Provence, 120 kg. Confira o número na ficha do tamanho que vocês vão comprar.",
           "basis": "evidence",
           "claim_ids": [
             "clm_2f5ab7b63a18",
             "clm_51449d880f00",
             "clm_e43567560f71"
-          ]
-        },
-        {
-          "kind": "callout",
-          "tone": "info",
-          "text": "Probel e Gazin informam valores de peso máximo por pessoa em seus respectivos modelos. Use esses dados como referência e consulte a ficha técnica do modelo escolhido.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_2f5ab7b63a18",
-            "clm_51449d880f00"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tipos-mola",
-      "heading": "Como funcionam as molas ensacadas",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Molas ensacadas são envolvidas individualmente em sacos de tecido, permitindo que cada uma trabalhe de forma independente, segundo a Castor. Isso reduz o impacto do movimento de um lado no outro, segundo Castor.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_df2880298d16"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "A Probel declara que esse colchão se adapta ao corpo de cada pessoa; a Duoflex declara que seu sistema oferece suporte e resistência para pessoas de até 150 kg com biótipos diferentes.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_04bccc35f45b",
-            "clm_66dbf6c35b65"
           ]
         }
       ]
@@ -254,13 +197,14 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Para pessoas acima de 100 kg, a Castor recomenda densidade D45 ou maior. O Guarda Costas da Probel informa suporte de até 150 kg por pessoa; verifique na ficha técnica se ele é adequado aos dois usuários, inclusive ao mais leve.",
+          "text": "Comece pelo peso suportado por pessoa e confira se ele cobre quem pesa mais. Em espuma, o D45 Guarda Costas, da Probel, suporta até 150 kg por pessoa, e a marca o indica também para casais com biotipos (portes físicos) diferentes.",
           "basis": "reasoning",
           "claim_ids": [
             "clm_03538692a465",
             "clm_1205fed30228",
             "clm_87b27d434320",
-            "clm_c1ce97ad6576"
+            "clm_c1ce97ad6576",
+            "clm_d764d3890d66"
           ]
         },
         {
@@ -276,23 +220,14 @@
         },
         {
           "kind": "paragraph",
-          "text": "Se o casal tem biotipos diferentes, procure na ficha técnica uma indicação de que o modelo é destinado a esse perfil, segundo a Probel e a Duoflex. Probel e Duoflex declaram essa característica em alguns modelos.",
+          "text": "Na ficha, procure a indicação para casais com biotipos diferentes. O Excede Premium, da Probel, de molas ensacadas, traz essa indicação e suporta 120 kg por pessoa.",
           "basis": "evidence",
           "claim_ids": [
             "clm_2a055dd30f43",
             "clm_cd04855fe4e4",
             "clm_d764d3890d66",
-            "clm_66dbf6c35b65"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Confira o peso máximo suportado por pessoa na ficha técnica, como informam Probel e Gazin em seus modelos citados. A Castor apresenta recomendações de densidade por faixa de peso; limite de peso e densidade são informações distintas a considerar na escolha.",
-          "basis": "reasoning",
-          "claim_ids": [
-            "clm_2f5ab7b63a18",
-            "clm_51449d880f00",
-            "clm_03538692a465"
+            "clm_66dbf6c35b65",
+            "clm_8c8bfcb2c257"
           ]
         }
       ]
@@ -300,7 +235,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261116T071728_colchao-para-casal-com-pesos-diferentes-enrich_e409+editor:20261116T072143_colchao-para-casal-com-pesos-diferentes-autocorrecao_d631+editor:20261116T072230_colchao-para-casal-com-pesos-diferentes-autocorrecao_ae66+snippet:20261121T071336_autopilot_991d+editor:20261125T133449_colchao-para-casal-com-pesos-diferentes-editor_3fd5",
+    "run_id": "20261116T071728_colchao-para-casal-com-pesos-diferentes-enrich_e409+editor:20261116T072143_colchao-para-casal-com-pesos-diferentes-autocorrecao_d631+editor:20261116T072230_colchao-para-casal-com-pesos-diferentes-autocorrecao_ae66+snippet:20261121T071336_autopilot_991d+editor:20261125T133449_colchao-para-casal-com-pesos-diferentes-editor_3fd5+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

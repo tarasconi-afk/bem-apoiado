@@ -3,16 +3,18 @@
   "page_type": "decision_compare",
   "status": "approved",
   "title": "Climatizador ou ar-condicionado: qual escolher",
-  "description": "Escolha climatizador para refrescar ou ar-condicionado para refrigerar e aquecer. Confira metragem, sol, pessoas e eletrônicos para dimensionar.",
+  "description": "Climatizador só refresca e vai melhor em lugar seco; ar-condicionado baixa a temperatura do quarto. Veja qual atende ao seu caso antes de comprar.",
   "primary_query": "climatizador ou ar-condicionado: qual escolher",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Escolha o climatizador se você quer refrescar o ambiente: segundo a Elgin, ele refresca, mas não refrigera nem aquece. Se precisa refrigerar o quarto, escolha o ar-condicionado e calcule os BTUs considerando a metragem, a incidência de sol, o número de pessoas e os eletrônicos, como indicam Midea e Consul.",
+    "text": "Escolha o climatizador se você mora em região seca e quer refrescar um ambiente pequeno, onde ele funciona melhor, segundo a Philco. Para resfriar o quarto, escolha o ar-condicionado: o climatizador refresca, mas não chega a resfriar o ambiente, avisa a Elgin.",
     "basis": "evidence",
     "claim_ids": [
       "clm_b8cc33437323",
       "clm_3d1ed2c95004",
-      "clm_234d239892eb"
+      "clm_234d239892eb",
+      "clm_111a12e0e592",
+      "clm_3b1ebb283d46"
     ]
   },
   "sections": [
@@ -22,17 +24,21 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "O ar-condicionado requer que as saídas de ar da unidade externa estejam sempre desbloqueadas para trocar ar corretamente, conforme a Elgin informa.",
+          "text": "Se você busca resfriamento e aquecimento, há modelos de ar-condicionado que oferecem os dois, como o Split Inverter de 9.000 BTUs, segundo a Daikin.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_f8c61860d8e3"
+            "clm_f8c61860d8e3",
+            "clm_111a12e0e592",
+            "clm_fca7f83b2314",
+            "clm_b8cc33437323",
+            "clm_3b1ebb283d46"
           ]
         }
       ]
     },
     {
       "id": "capacidade-e-area",
-      "heading": "Qual é a capacidade de cada modelo",
+      "heading": "BTUs do ar-condicionado e tanque do climatizador",
       "blocks": [
         {
           "kind": "paragraph",
@@ -42,14 +48,6 @@
             "clm_5696b9b3b9da",
             "clm_7aa40f664fc4",
             "clm_9fc8a612a4f1"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Segundo a Philco, a tabela indica até 28 m² com sol da manhã e até 20 m² com sol da tarde ou o dia todo.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_f5bbc3ad7aaf"
           ]
         },
         {
@@ -64,30 +62,19 @@
     },
     {
       "id": "consumo-de-energia",
-      "heading": "Consumo de energia declarado",
+      "heading": "Quanto cada um gasta de energia",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "No Split Inverter 12.000 BTU Black, a Midea informa consumo de 447,2 kWh por ano e classificação energética A.",
+          "text": "A diferença de potência é grande: o climatizador Ventisol CLIN16, de 16 litros, tem 130 W, e um ar-condicionado de 9.000 BTUs da Philco usa 814 W para refrigerar, cerca de seis vezes esse valor.",
           "basis": "evidence",
           "claim_ids": [
             "clm_18e267aa3559",
             "clm_b41a4cf09955",
-            "clm_7f9ec4907294"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "instalacao-e-voltagem",
-      "heading": "Requisitos de instalação e voltagem",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "A Philco informa a indicação de disjuntor de 16 A.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_d741934df168"
+            "clm_7f9ec4907294",
+            "clm_3f6bd53588b8",
+            "clm_54bc38025d92",
+            "clm_2b363980a651"
           ]
         }
       ]
@@ -106,14 +93,6 @@
             "clm_8a87814675d8",
             "clm_36008a060785",
             "clm_59efb7bfb4bc"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "No Split Inverter 12.000 BTU Black da Midea, o filtro deve ser limpo após 240 horas de uso e substituído após 2.880 horas de uso, segundo a sinalização da unidade interna.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_15d4077789a2"
           ]
         }
       ]
@@ -140,17 +119,6 @@
         },
         {
           "kind": "paragraph",
-          "text": "Se escolher um ar-condicionado, considere o tamanho do cômodo, a incidência de sol, o número de pessoas e os eletrônicos ligados para determinar a capacidade necessária em BTUs. Segundo a Consul, escolher muitos BTUs pode deixar o ambiente frio mas úmido, pois o ciclo é curto e não remove umidade; escolher poucos BTUs faz o compressor trabalhar no limite, superaquecer e gastar mais energia.",
-          "basis": "reasoning",
-          "claim_ids": [
-            "clm_3d1ed2c95004",
-            "clm_5355737c6192",
-            "clm_234d239892eb",
-            "clm_5dbdb54f7281"
-          ]
-        },
-        {
-          "kind": "paragraph",
           "text": "Como referência para o cálculo de BTU, a Consul indica 600 BTU para cada metro quadrado do ambiente; acrescente 600 BTU para cada pessoa adicional além da primeira, 600 BTU para cada equipamento eletrônico ligado (TV, computador), e aumente para 800 BTU por m² se o ambiente receber sol direto. Para 12 m² em um quarto casal padrão, a Consul apresenta os valores de 9.000 e 12.000 BTU.",
           "basis": "evidence",
           "claim_ids": [
@@ -163,7 +131,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261208T070336_autopilot_cf4d+editor:20261208T071300_climatizador-ou-ar-condicionado-qual-escolher-autocorrecao_68f5+editor:20261208T123600_climatizador-ou-ar-condicionado-qual-escolher-editor_6c4e+reaudit:20261208T190051_autopilot_85fb",
+    "run_id": "20261208T070336_autopilot_cf4d+editor:20261208T071300_climatizador-ou-ar-condicionado-qual-escolher-autocorrecao_68f5+editor:20261208T123600_climatizador-ou-ar-condicionado-qual-escolher-editor_6c4e+reaudit:20261208T190051_autopilot_85fb+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

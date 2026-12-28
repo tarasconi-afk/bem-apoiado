@@ -5,7 +5,7 @@
   "title": "Lençol de microfibra ou algodão: qual escolher",
   "description": "Algodão é mais fresco e respirável; microfibra seca rápido, amassa pouco e esquenta mais. Veja qual escolher pelo calor do quarto e como ler a ficha.",
   "primary_query": "lençol de microfibra ou de algodão: qual escolher",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-28",
   "verdict": {
     "text": "Escolha percal de algodão se você sente calor à noite: a Appel o descreve como fresco em dias quentes. Escolha microfibra se quer um lençol que seca rápido e amassa pouco, ou que retém mais calor no inverno, segundo a Appel.",
     "basis": "reasoning",
@@ -22,15 +22,6 @@
       "id": "composicao-fibra",
       "heading": "O que muda na composição entre os dois tipos",
       "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Segundo o Inmetro, o nome de cada fibra deve vir acompanhado de seu percentual em massa, informado em ordem decrescente e com igual destaque.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_055cf59ece8e",
-            "clm_0e5f8661d994"
-          ]
-        },
         {
           "kind": "paragraph",
           "text": "A Altenburg informa um produto de percal 200 fios 100% algodão e outro de cetim 300 fios; a Karsten informa um produto de percal 160 fios 100% algodão; e a Teka informa um produto 100% algodão com 200 fios.",
@@ -109,20 +100,6 @@
       ]
     },
     {
-      "id": "propriedades-declaradas",
-      "heading": "Propriedade hipoalergênica declarada",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "A Karsten declara que o algodão é hipoalergênico e suave ao contato com a pele; essa é uma afirmação do fabricante, não avaliada pelo Inmetro. Se isso importar na sua escolha, verifique essa informação na ficha do produto.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_07da92eefe2c"
-          ]
-        }
-      ]
-    },
-    {
       "id": "como-decidir",
       "heading": "Como decidir",
       "blocks": [
@@ -161,13 +138,23 @@
             "clm_b0b0d7c4159e",
             "clm_df5a51ce428b"
           ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Se bolinhas incomodam, veja um algodão de fio penteado, como o do lençol Atlantis, da Döhler, que a marca descreve como resistente à formação de bolinhas. Na microfibra, a Appel orienta lavar o jogo Duo separado de toalhas, jeans e outras peças ásperas.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_7a3c9c2e3ce1",
+            "clm_f5abc24c833b",
+            "clm_f2030cf2afb7"
+          ]
         }
       ]
     }
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261210T190740_autopilot_3926+edit:20261210T190740_autopilot_3926+editor:20261211T124101_lencol-de-microfibra-ou-de-algodao-qual-escolher-editor_7fde",
+    "run_id": "20261210T190740_autopilot_3926+edit:20261210T190740_autopilot_3926+editor:20261211T124101_lencol-de-microfibra-ou-de-algodao-qual-escolher-editor_7fde+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

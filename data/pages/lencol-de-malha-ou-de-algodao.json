@@ -3,11 +3,11 @@
   "page_type": "decision_compare",
   "status": "approved",
   "title": "Lençol de malha ou de algodão: qual escolher",
-  "description": "Compare composição, gramatura, contagem de fios, altura compatível com colchão, cuidados de lavagem e encolhimento entre lençol de malha e lençol de algodão.",
+  "description": "Malha estica e tem toque de camiseta; percal de algodão é fresco em dias quentes. Veja como escolher, lavar sem encolher e acertar a altura do lençol.",
   "primary_query": "lençol de malha ou de algodão",
   "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Malha também pode ser de algodão: a Altenburg tem lençol de malha fio penteado 100% algodão. Se você quer algodão com contagem de fios declarada, escolha percal ou cetim: há exemplos de percal de 200 e 300 fios e de cetim de algodão de 400 fios.",
+    "text": "Escolha malha se você quer um lençol que estica, tem toque de camiseta e dispensa o ferro, segundo a Altenburg; escolha percal de algodão se quer um lençol fresco em dias quentes, segundo a Appel. Malha também pode ser 100% algodão, como a de fio penteado da Altenburg. Na lavagem, siga a etiqueta: na malha da Appel, a orientação é evitar água quente, para não encolher o tecido.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_fa0ff9d2cd81",
@@ -15,7 +15,11 @@
       "clm_4c05e2ee082d",
       "clm_0e47e3881cb5",
       "clm_34ea99b443a3",
-      "clm_16cf629ece08"
+      "clm_16cf629ece08",
+      "clm_583cbd55512b",
+      "clm_3624c2dd1c27",
+      "clm_313436808276",
+      "clm_f467b149dbc8"
     ]
   },
   "sections": [
@@ -41,7 +45,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Para lençol de algodão, os fabricantes informam o tipo de tecido e a contagem de fios, segundo a Altenburg e a Appel. A Altenburg oferece percal 200 fios 100% algodão. A Appel oferece percal 200 fios (60% algodão e 40% poliéster) e percal 300 fios 100% algodão. A Altenburg também oferece cetim 400 fios 100% algodão.",
+          "text": "Confira a composição, porque percal nem sempre é só algodão: a Appel tem um de 200 fios com 60% algodão e 40% poliéster e outro de 300 fios 100% algodão. Na Altenburg, o percal de 200 fios é 100% algodão, e há também cetim de algodão com 400 fios.",
           "basis": "evidence",
           "claim_ids": [
             "clm_0e47e3881cb5",
@@ -88,7 +92,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Se você quer um lençol que estique e dispense o ferro de passar, a Altenburg descreve sua malha de fio penteado 100% algodão como elástica e como dispensando o ferro de passar.",
+          "text": "Se você quer um lençol que estica e dispensa o ferro de passar, escolha malha: é assim que a Altenburg descreve a dela, de fio penteado 100% algodão.",
           "basis": "evidence",
           "claim_ids": [
             "clm_fa0ff9d2cd81",
@@ -98,14 +102,15 @@
         },
         {
           "kind": "paragraph",
-          "text": "Se você sente calor, a Appel descreve seu percal de algodão como fresco em dias quentes; há também opções de percal 200 fios da Altenburg e 300 fios da Appel. Se gosta de brilho suave, há o cetim de algodão 400 fios da Altenburg.",
+          "text": "Se você quer um lençol fresco em dias quentes, escolha percal de algodão, que a Appel descreve assim e vende com 200 e com 300 fios. Se prefere brilho suave, vá de cetim: a Altenburg tem um de algodão com 400 fios.",
           "basis": "evidence",
           "claim_ids": [
             "clm_0e47e3881cb5",
             "clm_34ea99b443a3",
             "clm_16cf629ece08",
             "clm_313436808276",
-            "clm_09767184ffcd"
+            "clm_09767184ffcd",
+            "clm_45e7bd3b1c58"
           ]
         },
         {
@@ -123,7 +128,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261031T011035_autopilot_3603+reaudit:20261203T131510_autopilot_389f+editor:20261222T222712_lencol-de-malha-ou-de-algodao-editor_0468+editor:pm-auditoria-profunda-20261228",
+    "run_id": "20261031T011035_autopilot_3603+reaudit:20261203T131510_autopilot_389f+editor:20261222T222712_lencol-de-malha-ou-de-algodao-editor_0468+editor:pm-auditoria-profunda-20261228+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

@@ -3,15 +3,20 @@
   "page_type": "buying_guide",
   "status": "approved",
   "title": "Lençol que não faz bolinha: como escolher",
-  "description": "A Karsten afirma que o algodão egípcio de fibras longas impede bolinhas. Veja composição, tecido e a lavagem em ciclo delicado que preserva o lençol.",
+  "description": "Veja o que procurar na ficha (fio penteado, algodão egípcio ou antipilling), quais lençóis trazem isso e como lavar para não criar bolinhas.",
   "primary_query": "lençol que não faz bolinha: como escolher",
   "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Se a prioridade é reduzir bolinhas, considere um lençol de algodão egípcio com fibras longas, pois a Karsten afirma que essas fibras impedem a formação de bolinhas. Seguindo a recomendação da Karsten, prefira ciclos leves ou delicados para ajudar a preservar as fibras e o acabamento.",
+    "text": "Escolha o lençol que traga na ficha “fio penteado”, “algodão egípcio” ou “antipilling” (acabamento contra bolinhas). O fio penteado evita bolinhas, segundo a Trussardi, e as fibras longas do algodão egípcio impedem que elas se formem, segundo a Karsten. Dois exemplos: o percal Matiza, da Karsten, de fio penteado e antipilling, e o Satinée, da Kacyumara, de algodão egípcio e antipilling.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_3b58b95388a9",
-      "clm_e1cfe9872384"
+      "clm_e1cfe9872384",
+      "clm_758272e87d8d",
+      "clm_c741eb3cd9b1",
+      "clm_7c86bdda3ed1",
+      "clm_f2c058989ab3",
+      "clm_de10743bd190"
     ]
   },
   "sections": [
@@ -21,7 +26,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Percal não quer dizer 100% algodão: o Percal 200 Fios Hotel Deluxe, da Appel, tem 60% algodão e 40% poliéster. A Appel afirma que o atrito forma bolinhas em poliéster.",
+          "text": "Percal não quer dizer 100% algodão: o Percal 200 Fios Hotel Deluxe, da Appel, tem 60% algodão e 40% poliéster. No poliéster, é o atrito que forma a bolinha, segundo a marca. Confira a composição na ficha antes de comprar.",
           "basis": "evidence",
           "claim_ids": [
             "clm_22ea1fca089c",
@@ -78,22 +83,25 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Procure na ficha uma destas indicações: “fio penteado”, que passou pela remoção de fibras curtas, como explica a Döhler; “algodão egípcio”, cujas fibras longas a Karsten associa à menor formação de bolinhas; ou “antipilling”, associado no anúncio à ausência de bolinhas.",
+          "text": "Procure na ficha uma destas três indicações: “fio penteado”, que passou pela remoção de fibras curtas e resiste à formação de bolinhas, segundo a Döhler; “algodão egípcio”, de fibras longas, que impedem as bolinhas, segundo a Karsten; ou “antipilling”, o acabamento que evita bolinhas, também segundo a Karsten.",
           "basis": "evidence",
           "claim_ids": [
             "clm_3b58b95388a9",
             "clm_7a3c9c2e3ce1",
             "clm_de10743bd190",
-            "clm_f2c058989ab3"
+            "clm_f2c058989ab3",
+            "clm_7c86bdda3ed1"
           ]
         },
         {
           "kind": "paragraph",
-          "text": "Em instruções para peças de poliéster ou microfibra, a Appel orienta virar a peça do avesso e lavá-la separadamente de toalhas, jeans e outras peças ásperas.",
+          "text": "Se você ficar com a microfibra, cuide da lavagem: no jogo Toque de Algodão Duo, a Appel orienta lavar separado de toalhas, jeans e outras peças ásperas para reduzir as bolinhas.",
           "basis": "evidence",
           "claim_ids": [
             "clm_5b2d59ef651f",
-            "clm_f2030cf2afb7"
+            "clm_f2030cf2afb7",
+            "clm_58597b9e67bb",
+            "clm_082ae034b767"
           ]
         }
       ]
@@ -101,7 +109,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261109T010649_autopilot_3f71+edit:20261109T010649_autopilot_3f71+snippet:20261126T190753_autopilot_3a8e+editor:20261203T123806_lencol-que-nao-faz-bolinha-como-escolher-editor_193f+editor:pm-auditoria-profunda-20261228",
+    "run_id": "20261109T010649_autopilot_3f71+edit:20261109T010649_autopilot_3f71+snippet:20261126T190753_autopilot_3a8e+editor:20261203T123806_lencol-que-nao-faz-bolinha-como-escolher-editor_193f+editor:pm-auditoria-profunda-20261228+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

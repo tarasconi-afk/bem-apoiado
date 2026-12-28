@@ -3,16 +3,17 @@
   "page_type": "decision_compare",
   "status": "approved",
   "title": "Colchão ou colchonete: qual a diferença",
-  "description": "Entenda a diferença entre colchão e colchonete pela espessura, densidade, estrutura interna e uso indicado pelo fabricante e regulador.",
+  "description": "Colchonete é fino, colchão é grosso: veja as espessuras de cada um, qual serve para dormir todo dia e quando o colchonete basta.",
   "primary_query": "colchão ou colchonete: diferença",
-  "updated_at": "2026-11-14",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Se o uso principal for exercícios, alongamentos, abdominais, yoga ou meditação, escolha um colchonete com indicação explícita para essas atividades, como o All Day da Ortobom; não use essa indicação para concluir que ele substitui um colchão de cama. Se o uso for contínuo para dormir na cama, escolha um colchão cuja ficha declare indicação para uso diário, como o Novo Ouro Spring da Ortobom, em vez de usar apenas a indicação de atividades físicas de um colchonete.",
+    "text": "Para dormir todas as noites, escolha um colchão; para exercício, alongamento e yoga, um colchonete, como o All Day, da Ortobom. Para não confundir os dois, compare a espessura: pelas regras do Inmetro, o colchonete tem de 4 a 8 cm, e a espuma do colchão de uso geral, no mínimo 12 cm.",
     "basis": "evidence",
     "claim_ids": [
       "clm_236e8653cdaf",
       "clm_24fecb6e5460",
-      "clm_fc30de0ee1ff"
+      "clm_fc30de0ee1ff",
+      "clm_9a7058aacd44"
     ]
   },
   "sections": [
@@ -20,15 +21,6 @@
       "id": "espessura-e-estrutura",
       "heading": "Espessura e estrutura interna",
       "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "A etiqueta do Inmetro exige que seja declarado o tipo do produto: se colchão (tradicional, box conjugado, auxiliar ou misto) ou colchonete.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_03f4e6488b5d",
-            "clm_2e4286473950"
-          ]
-        },
         {
           "kind": "paragraph",
           "text": "Para colchonetes, a espessura mínima é medida com o revestimento; para colchões, sem o revestimento.",
@@ -49,36 +41,12 @@
       ]
     },
     {
-      "id": "densidade",
-      "heading": "Densidade: o que conferir",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "O Inmetro exige que a etiqueta declare a densidade nominal de cada lâmina de espuma em kg/m³, incluindo as respectivas espessuras para colchões compostos ou mistos.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_02cbe4b5e0bf",
-            "clm_0a61647d4d99"
-          ]
-        }
-      ]
-    },
-    {
       "id": "cuidados-conservacao",
       "heading": "Cuidados de conservação",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "O Inmetro inclui cuidados mínimos para conservação entre as informações obrigatórias que devem constar no produto e na embalagem de colchões e colchonetes.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_06281792169b",
-            "clm_fa98d8717bc7"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "No colchonete All Day da Ortobom, a capa não deve ser lavada, alvejada, secada em tambor ou passada; deve ser seca na horizontal à sombra e pode receber limpeza a úmido profissional muito suave.",
+          "text": "O colchonete All Day, da Ortobom, não pode ser lavado, passado nem ir à secadora. A marca permite só limpeza profissional a úmido, muito suave, e secagem na horizontal, à sombra.",
           "basis": "evidence",
           "claim_ids": [
             "clm_8135a7df5fc8"
@@ -99,29 +67,6 @@
           "basis": "evidence",
           "claim_ids": [
             "clm_084fcd7b230e"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "propriedades-declaradas",
-      "heading": "O que o Inmetro avalia e não avalia",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "O Inmetro avalia apenas a espuma flexível de poliuretano, o revestimento e a chapa dura de colchões e colchonetes. Outras propriedades e materiais declarados pelo fabricante, como antialérgico, antibacteriano ou funcionalidades terapêuticas, não são avaliadas.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_7a0b6fd747e5"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Se o fabricante declara funcionalidades como terapêutico ou ortopédico em colchões mistos, o manual do produto deve incluir aviso de que essas características não foram avaliadas pelo processo de certificação do Inmetro.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_12fe52564da9",
-            "clm_1f103cb0418d"
           ]
         }
       ]
@@ -217,7 +162,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "Se o uso principal for dormir contínuo na cama, escolha um colchão cuja ficha declare indicação para uso diário, segundo a Ortobom.",
+          "text": "Para dormir todas as noites, considere o Novo Ouro Spring, descrito pela Ortobom como ideal para esse uso; segundo a marca, ele não afunda nem desgasta com o uso diário.",
           "basis": "reasoning",
           "claim_ids": [
             "clm_fc30de0ee1ff"
@@ -237,17 +182,17 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261114T070920_autopilot_4216+edit:20261114T070920_autopilot_4216",
+    "run_id": "20261114T070920_autopilot_4216+edit:20261114T070920_autopilot_4216+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
     "review": {
       "answers_primary_query": "yes",
       "concrete_guidance": true,
-      "reader_fit": true,
-      "quick_answer": true,
       "filler_ratio": 0.1111111111111111,
       "criteria": 7,
+      "reader_fit": true,
+      "quick_answer": true,
       "rule_publishable": true
     }
   }

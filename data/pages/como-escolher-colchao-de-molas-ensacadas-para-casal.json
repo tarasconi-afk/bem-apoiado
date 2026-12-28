@@ -5,9 +5,9 @@
   "title": "Como escolher colchão de molas ensacadas para casal",
   "description": "Escolha colchão de molas ensacadas para casal pelo peso de cada pessoa, firmeza desejada e se precisa reduzir movimento.",
   "primary_query": "como escolher colchão de molas ensacadas para casal",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Escolha um colchão de molas ensacadas pelo peso de cada pessoa: confira se ambos estão dentro da capacidade declarada pelo fabricante, segundo fabricantes como Maxflex, Probel e Ortobom. Se um dos parceiros se mexe muito ou acordam com o movimento um do outro, priorize um modelo que declare movimento independente com molas ensacadas individualmente. Se preferem sensação macia, escolha um classificado como Macio ou Plush; se querem equilíbrio, escolha Intermediário.",
+    "text": "Comece pelo peso: cada um de vocês precisa caber no limite por pessoa, que vai de 110 kg no Imperial Soft a 200 kg no Robuste, os dois da Probel. Depois escolha a firmeza na ficha: macio, intermediário ou firme. Para um não acordar com o outro, confirme que as molas são ensacadas individualmente, porque elas evitam que o movimento de uma pessoa interfira no sono da outra, segundo a Ortobom.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_0a0521b00293",
@@ -20,7 +20,9 @@
       "clm_04426077d722",
       "clm_06a1ede67b4e",
       "clm_0a66e8780156",
-      "clm_e1fa8c6b4f51"
+      "clm_e1fa8c6b4f51",
+      "clm_0937e7b90149",
+      "clm_2f5ab7b63a18"
     ]
   },
   "sections": [
@@ -30,14 +32,15 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "A Probel e a Ortobom informam a capacidade de suporte em quilos por pessoa nos modelos citados. Nesses exemplos, os valores variam de 110 kg a 150 kg por pessoa, segundo a Probel e a Ortobom. Confira na ficha técnica do modelo escolhido qual é a capacidade declarada para cada um de vocês.",
+          "text": "Compare o limite com o peso de cada um, e não com o do casal somado, porque ele é declarado por pessoa. A Probel informa 110 kg no Imperial Soft e no Máximus Plus e 200 kg no Robuste; a Ortobom, 120 kg no Pró Saúde Superpocket e 150 kg no Liberty.",
           "basis": "evidence",
           "claim_ids": [
             "clm_1e902a8a9ec4",
             "clm_058f0392a3fc",
             "clm_052fb7d7ccc1",
             "clm_0369f2edd05f",
-            "clm_0937e7b90149"
+            "clm_0937e7b90149",
+            "clm_2f5ab7b63a18"
           ]
         }
       ]
@@ -48,13 +51,14 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "A Simmons descreve seus colchões como Plush (mais macio e acolhedor), Intermediário (equilíbrio entre suporte e maciez) e Firme (maior sustentação estrutural). Nos exemplos citados, a Probel informa nível Macio para o Imperial Soft e nível Intermediário para o Máximus Plus. A Ortobom informa nível Firme para o Ortopédico Premium.",
+          "text": "Os nomes mudam de uma marca para outra. Na Simmons, plush é o mais macio, intermediário equilibra suporte e maciez e firme dá mais sustentação. Na Probel, o Imperial Soft é macio, o Máximus Plus é intermediário e o Sigma Plus é extra firme.",
           "basis": "evidence",
           "claim_ids": [
             "clm_04426077d722",
             "clm_0a66e8780156",
             "clm_e1fa8c6b4f51",
-            "clm_0684506b4203"
+            "clm_0684506b4203",
+            "clm_6a39a8b44a5f"
           ]
         }
       ]
@@ -79,26 +83,17 @@
     },
     {
       "id": "certificacao-inmetro",
-      "heading": "O que o Inmetro exige informar e o que não é avaliado nos colchões de molas",
+      "heading": "Procure o selo do Inmetro",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Colchões de molas estão excluídos dos requisitos de certificação compulsória do Inmetro. Para esses colchões, o regulador exige informar as dimensões do produto em altura, comprimento e largura, e os cuidados mínimos para sua conservação.",
+          "text": "O colchão de molas também passa pela certificação obrigatória do Inmetro, em um regulamento próprio. Antes de comprar, confira se o selo está no produto; o Imperial Soft e o Máximus Plus, da Probel, trazem essa certificação na ficha.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_0e570f4c735f",
-            "clm_cea0f7be4fe7",
-            "clm_428f3a59aa20"
-          ]
-        },
-        {
-          "kind": "callout",
-          "tone": "info",
-          "text": "Se o colchão tiver revestimento de napa, courvin ou plástico, ou lâminas de látex, a etiqueta deve informar que esses materiais não foram avaliados pelo Inmetro.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_0d80479f422e",
-            "clm_3eb48304fdae"
+            "clm_3a2242197a7b",
+            "clm_8130fa45b4fe",
+            "clm_397ddda9228a",
+            "clm_be5c59b90b6e"
           ]
         }
       ]
@@ -176,17 +171,24 @@
             {
               "cells": [
                 {
-                  "text": "Se ambos pesam até 110 kg por pessoa",
+                  "text": "Se um de vocês pesa mais de 110 kg",
                   "claim_ids": [
                     "clm_1e902a8a9ec4",
-                    "clm_058f0392a3fc"
+                    "clm_058f0392a3fc",
+                    "clm_052fb7d7ccc1",
+                    "clm_0937e7b90149"
                   ]
                 },
                 {
-                  "text": "Segundo a Probel, capacidade de suporte declarada por pessoa em kg. Escolha um modelo que suporte pelo menos o peso de cada um.",
+                  "text": "Descarte os modelos de 110 kg por pessoa e procure os de 120 kg, como o Pró Saúde Superpocket, de 150 kg, como o Liberty, ambos da Ortobom, ou de 200 kg, como o Robuste, da Probel.",
                   "claim_ids": [
                     "clm_1e902a8a9ec4",
-                    "clm_058f0392a3fc"
+                    "clm_058f0392a3fc",
+                    "clm_052fb7d7ccc1",
+                    "clm_0937e7b90149",
+                    "clm_2f5ab7b63a18",
+                    "clm_ece7ed265f76",
+                    "clm_0522b96db922"
                   ]
                 }
               ]
@@ -254,7 +256,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261205T191435_autopilot_c3ed+edit:20261205T191435_autopilot_c3ed+reaudit:20261206T191335_autopilot_d962",
+    "run_id": "20261205T191435_autopilot_c3ed+edit:20261205T191435_autopilot_c3ed+reaudit:20261206T191335_autopilot_d962+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

@@ -3,24 +3,25 @@
   "page_type": "decision_compare",
   "status": "approved",
   "title": "Ar-condicionado 12.000 ou 18.000 BTUs: qual escolher",
-  "description": "Compare 12.000 e 18.000 BTUs pela metragem do ambiente, insolação e consumo de energia. Veja especificações técnicas e requisitos de instalação para decidir.",
+  "description": "Ar-condicionado 12.000 ou 18.000 BTUs: escolha pela metragem do cômodo, pelo sol que bate nele e pelo consumo de energia de cada modelo.",
   "primary_query": "ar-condicionado 12000 ou 18000 btus: qual escolher",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "A escolha depende da metragem do ambiente: segundo a Daikin, ambientes de 16 a 20 m² pedem 12.000 BTUs e de 21 a 25 m² indicam 18.000 BTUs. A Consul orienta considerar também número de pessoas, eletrônicos e exposição ao sol no cálculo. Comprar BTUs de menos força o compressor a trabalhar no limite, enquanto demais pode resfriar rápido mas sem remover adequadamente a umidade.",
+    "text": "De 16 a 20 m², escolha 12.000 BTUs; de 21 a 25 m², 18.000 BTUs, pela tabela da Daikin. A da Midea é parecida: 12.000 de 15 a 20 m² e 18.000 de 20 a 30 m². No limite entre os dois, sol direto, mais pessoas e eletrônicos ligados pesam a favor do de 18.000, porque a Consul soma BTUs por esses fatores.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_5234371aa795",
       "clm_577d1cb65771",
       "clm_234d239892eb",
       "clm_2ef812486a33",
-      "clm_5dbdb54f7281"
+      "clm_5dbdb54f7281",
+      "clm_a3c1b2739786"
     ]
   },
   "sections": [
     {
       "id": "especificacoes-12000-btus",
-      "heading": "Especificações técnicas do modelo de 12.000 BTUs",
+      "heading": "Quanto espaço ocupa um split de 12.000",
       "blocks": [
         {
           "kind": "paragraph",
@@ -29,62 +30,25 @@
           "claim_ids": [
             "clm_679401d186b5"
           ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "No modelo de 12.000 BTUs da Midea, a unidade interna mede 49,5 cm de altura, 79,2 cm de largura e 46,9 cm de profundidade, com vazão de ar de 826 m³/h.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_90702958ed4f",
-            "clm_77deb7874392"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "A página da Midea informa voltagem de 220V para um modelo de 12.000 BTUs. O catálogo da Philco registra tensão de 220V.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_ed74c0d32730",
-            "clm_1918c1741df0"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "especificacoes-18000-btus",
-      "heading": "Especificações técnicas do modelo de 18.000 BTUs",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Um modelo de ar-condicionado Midea de 18.000 BTUs informa tensão de 220V. Um documento do Comprasnet também registra voltagem de 220V.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_010dd499b30a",
-            "clm_27df291fae95"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "No modelo de 18.000 BTUs da Daikin em sistema multi-split, há 2 evaporadoras de 12.000 BTUs cada e 1 condensadora de 18.000 BTUs, operando em 220 volts. A unidade condensadora requer aproximadamente 0,735 m² de espaço para instalação, segundo a Daikin.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_8b7dde454fa5",
-            "clm_2bb974873ba1"
-          ]
         }
       ]
     },
     {
       "id": "consumo-energia-etiqueta",
-      "heading": "Consumo de energia segundo a etiqueta ENCE",
+      "heading": "Quanto cada um gasta de energia",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Segundo a Midea, o modelo de 18.000 BTUs inverter consome 751,8 kWh/ano; no modelo de 18.000 BTUs inverter Lite também da Midea, o consumo informado é de 822,6 kWh/ano.",
+          "text": "Na Midea, o split inverter AI AirVolution de 12.000 BTU declara 415,2 kWh por ano e o AirVolution de 18.000, 751,8 kWh. Entre os de 18.000 também há diferença: o Lite gasta 822,6 kWh e tem etiqueta C, contra A do AirVolution.",
           "basis": "evidence",
           "claim_ids": [
             "clm_8badfc9a5f9a",
-            "clm_3da03107ff6c"
+            "clm_3da03107ff6c",
+            "clm_15d7b34c9215",
+            "clm_c1dcf3eee93d",
+            "clm_1a5f8127dc94",
+            "clm_666165eccd65",
+            "clm_720f0cee458b"
           ]
         },
         {
@@ -119,7 +83,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Se você não tem certeza, considere também o número de pessoas e os equipamentos eletrônicos no ambiente: calcule 600 BTUs por metro quadrado, mais 600 BTUs por pessoa adicional e 600 BTUs por equipamento eletrônico (TV, computador), segundo a Consul. Se houver sol direto, aumente a base para 800 BTUs por m², segundo a Consul.",
+          "text": "Faça a conta da Consul: 600 BTU por m² (800 se bate sol direto), mais 600 por pessoa além da primeira e 600 por eletrônico ligado. Num cômodo de 20 m² com duas pessoas e uma TV, dá 13.200 BTU; com sol direto, 17.200, já perto do aparelho de 18.000.",
           "basis": "evidence",
           "claim_ids": [
             "clm_2ef812486a33"
@@ -138,17 +102,17 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261225T070340_autopilot_12ea+edit:20261225T070340_autopilot_12ea",
+    "run_id": "20261225T070340_autopilot_12ea+edit:20261225T070340_autopilot_12ea+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
     "review": {
       "answers_primary_query": "yes",
       "concrete_guidance": true,
-      "reader_fit": true,
-      "quick_answer": true,
       "filler_ratio": 0,
       "criteria": 7,
+      "reader_fit": true,
+      "quick_answer": true,
       "rule_publishable": true
     }
   }

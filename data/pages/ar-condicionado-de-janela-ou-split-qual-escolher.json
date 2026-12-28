@@ -3,16 +3,20 @@
   "page_type": "decision_compare",
   "status": "approved",
   "title": "Ar-condicionado de janela ou split: qual escolher",
-  "description": "Escolha entre janela e split pela instalação necessária, nível de ruído e espaço disponível. Confira medidas, voltagem e requisitos de cada tipo.",
+  "description": "Ar-condicionado de janela é bom quando já existe o nicho na parede; o split ganha em silêncio. Compare instalação, ruído e consumo antes de comprar.",
   "primary_query": "ar-condicionado de janela ou split: qual escolher",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Se o quarto já tem o nicho na parede, o de janela é a opção de instalação mais simples, sem grandes obras, segundo a Consul. Se o quarto não tem esse buraco na parede ou se você busca mais silêncio interno, considere o split: a condensadora fica fora da casa e a Consul o descreve como mais silencioso.",
+    "text": "Escolha o de janela se o quarto já tem o nicho na parede, porque a instalação dispensa grandes obras; sem nicho, ou se você quer mais silêncio, vá de split, segundo a Consul. Compare também o consumo: entre dois modelos de 12.000 BTU da Midea, o split inverter AI AirVolution declara 415,2 kWh por ano e o de janela, 932 kWh.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_6334060a99f3",
       "clm_f3b0eb12a8e1",
-      "clm_b3390758a2eb"
+      "clm_b3390758a2eb",
+      "clm_795d598fa969",
+      "clm_f50b765e04c2",
+      "clm_15d7b34c9215",
+      "clm_c1dcf3eee93d"
     ]
   },
   "sections": [
@@ -34,6 +38,14 @@
           "basis": "evidence",
           "claim_ids": [
             "clm_f3b0eb12a8e1"
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Conte com um técnico nos dois casos: a Philco orienta que split e janela sejam instalados por profissional qualificado, de preferência da rede credenciada da marca.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_65acaac9c190"
           ]
         }
       ]
@@ -61,50 +73,9 @@
       ]
     },
     {
-      "id": "requisitos-eletricos",
-      "heading": "Requisitos elétricos",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "A Midea informa que nos modelos Split Inverter 12000 BTU Black Q/F e Split Inverter 12000 BTUs AI Ecomaster, a voltagem é de 220V. No catálogo da Philco, consta tensão de 220V.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_0466d0db5c15",
-            "clm_34ee5f488be8",
-            "clm_1918c1741df0"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "O catálogo da Philco informa disjuntor de 16 A.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_d741934df168"
-          ]
-        }
-      ]
-    },
-    {
       "id": "limpeza-manutencao",
       "heading": "Limpeza e manutenção do filtro",
       "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "No Split Inverter 12000 BTU Black Q/F da Midea, o filtro deve ser limpo após 240 horas de uso e substituído após 2.880 horas de uso, quando a unidade interna indica essa necessidade.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_15d4077789a2"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Para limpeza geral do ar-condicionado split, a Daikin recomenda remover e limpar o filtro de ar, limpar as lâminas de ventilação e parte externa com pano úmido e detergente neutro, nunca álcool. O filtro deve secar naturalmente na sombra ou ser seco com pano. Para o condensador, use escova de pelos ou aspirador de pó, tomando cuidado para não encostar na fiação elétrica.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_36008a060785",
-            "clm_2ae70494c80b"
-          ]
-        },
         {
           "kind": "paragraph",
           "text": "A Elgin recomenda limpar o filtro do ar-condicionado a cada duas semanas. Os filtros devem ser lavados com água morna ou detergente neutro e um pano, e deixados secar naturalmente. Nunca utilize álcool ou solvente, pois pode danificar o aparelho.",
@@ -114,20 +85,12 @@
             "clm_d5222b3fceaf",
             "clm_59efb7bfb4bc"
           ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "A frequência de limpeza sugerida pela Daikin no manual de operação é geralmente semanal para os filtros e mensal para o condensador.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_8a87814675d8"
-          ]
         }
       ]
     },
     {
       "id": "conforto-regulagens",
-      "heading": "Conforto e regulagens do ar-condicionado split",
+      "heading": "O que o split inverter acrescenta",
       "blocks": [
         {
           "kind": "paragraph",
@@ -137,24 +100,6 @@
             "clm_3b1ebb283d46",
             "clm_e33b1737328b",
             "clm_ecc56204b9f4"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Segundo a Philco, a função Dormir ajusta automaticamente a melhor condição para o ambiente durante a noite. Segundo a Midea, a função Dormir ajusta automaticamente a temperatura durante o sono, e a função Turbo opera em capacidade máxima para atingir a temperatura programada em menos tempo.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_10d1c380e4b0",
-            "clm_1d8d7e8c79b9",
-            "clm_3eff5d809c1e"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "O ar-condicionado split oferece controle de ventilação com opções de alta, baixa, média e automática, segundo a Philco.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_0c2120063803"
           ]
         }
       ]
@@ -180,13 +125,26 @@
             "clm_b3390758a2eb",
             "clm_a1245eaff6be"
           ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Se a conta de luz pesa na escolha, compare a etiqueta de energia. Entre dois modelos de 12.000 BTU da Midea, o de janela tem classificação B e consumo de 932 kWh por ano, e o split inverter AI AirVolution tem classificação A e consumo de 415,2 kWh por ano.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_726c4a73f3ca",
+            "clm_f2b16ace480a",
+            "clm_795d598fa969",
+            "clm_15d7b34c9215",
+            "clm_f50b765e04c2",
+            "clm_c1dcf3eee93d"
+          ]
         }
       ]
     }
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261209T070635_autopilot_7796+edit:20261209T070635_autopilot_7796+editor:20261209T122753_ar-condicionado-de-janela-ou-split-qual-escolher-editor_c54e",
+    "run_id": "20261209T070635_autopilot_7796+edit:20261209T070635_autopilot_7796+editor:20261209T122753_ar-condicionado-de-janela-ou-split-qual-escolher-editor_c54e+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

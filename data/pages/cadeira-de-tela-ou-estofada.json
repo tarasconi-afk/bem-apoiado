@@ -3,36 +3,42 @@
   "page_type": "decision_compare",
   "status": "approved",
   "title": "Cadeira de tela ou estofada: como escolher",
-  "description": "Compare cadeira de tela e estofada pelas regulagens, material, capacidade de carga e o que conferir no anúncio antes de comprar.",
+  "description": "Cadeira de tela é a escolha para lugar quente e limpa fácil; a estofada serve com ar-condicionado. Veja o que conferir em cada uma antes de comprar.",
   "primary_query": "cadeira de tela ou estofada",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Escolha uma cadeira de tela quando priorizar ventilação em usos prolongados; considere uma cadeira estofada quando quiser espuma e opções de revestimento. Confira na ficha técnica o material e, se informado, a densidade da espuma; para uso diário de 8 horas, a Flexform indica verificar a faixa de 45 a 55 kg/m³.",
+    "text": "Escolha tela se você trabalha mais de 4 horas sem ar-condicionado: a trama aberta deixa o ar circular, e esse é o único material que o site ErgoCadeiras recomenda nessa condição. Com ar-condicionado constante, a estofada em tecido ou PU (couro sintético) de qualidade também serve, segundo o site. Nela, confira a densidade da espuma: a Flexform indica de 45 a 55 kg/m³ para 8 horas por dia.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_4f59795df3d3",
       "clm_b8de95003ec1",
-      "clm_338d4e70e583"
+      "clm_338d4e70e583",
+      "clm_adae471e45ac",
+      "clm_fcc206d2e0f3",
+      "clm_5f7d8169bbb0",
+      "clm_7e8bc89d784b"
     ]
   },
   "sections": [
     {
       "id": "identificar-no-anuncio",
-      "heading": "O que o anúncio deve informar para identificar o tipo de cadeira",
+      "heading": "Só o encosto é de tela ou o assento também?",
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Segundo a moveis-schuster, o código 118.106.06 corresponde a uma cadeira com assento estofado e encosto em tela, enquanto o código 118.106.03 corresponde a uma cadeira com assento e encosto em tela natural. Verifique qual configuração está indicada para o produto.",
+          "text": "Confira no anúncio, porque a maioria das cadeiras de tela tem o assento de espuma revestida de tecido ou couro, segundo o site ErgoCadeiras. Se você transpira muito sentado, procure tela também no assento: a Flexform explica que o ar passa por baixo, onde o calor mais incomoda.",
           "basis": "evidence",
           "claim_ids": [
-            "clm_615d8c7804b3"
+            "clm_615d8c7804b3",
+            "clm_4f6a6eee98db",
+            "clm_e3e43ab1f07d"
           ]
         }
       ]
     },
     {
       "id": "especificacoes-tela",
-      "heading": "Especificações técnicas da cadeira de tela",
+      "heading": "Como reconhecer uma boa tela",
       "blocks": [
         {
           "kind": "paragraph",
@@ -46,7 +52,7 @@
     },
     {
       "id": "especificacoes-estofada",
-      "heading": "Especificações técnicas da cadeira estofada",
+      "heading": "O que a estofada oferece",
       "blocks": [
         {
           "kind": "paragraph",
@@ -54,42 +60,6 @@
           "basis": "evidence",
           "claim_ids": [
             "clm_b8de95003ec1"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Segundo a Flexform, se a ficha técnica declarar a densidade da espuma, verifique se ela está na faixa de 45 a 55 kg/m³ para uso diário de 8 horas.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_338d4e70e583"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "regulagens-oferecidas",
-      "heading": "Regulagens que cada tipo de cadeira oferece",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "A Flexform lista como regulagens que determinam ergonomia verificável a altura do assento por pistão a gás, o apoio lombar ajustável em altura, a profundidade do assento, a inclinação do encosto e o apoio de braços ajustável.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_53bde72caca1"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "referencias-nr17",
-      "heading": "Referências da NR-17 para conferir no anúncio",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Segundo a NR-17, um assento adequado deve ter altura regulável à estatura do trabalhador, encosto com forma levemente adaptada ao corpo para proteção da região lombar, base com pouca ou nenhuma conformação e borda frontal arredondada.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_11fcb7102cbd"
           ]
         }
       ]
@@ -100,11 +70,13 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Se você prioriza ventilação em uso prolongado, verifique se a cadeira tem encosto ou assento em tela. A ThunderX3 descreve a Yama3 como tendo material de malha respirável; ao avaliar uma cadeira de tela, a ergocadeiras recomenda conferir se a tensão é uniforme em toda a superfície.",
+          "text": "Acima de 24 °C e sem climatização constante, vá de tela, que o site ErgoCadeiras considera superior nessa condição: o ar circula pelo encosto e, nos modelos com tela também no assento, por ele. Com o ar-condicionado ligado 8 horas por dia, boa parte dessa vantagem some, segundo o mesmo site.",
           "basis": "reasoning",
           "claim_ids": [
             "clm_4f59795df3d3",
-            "clm_0d08f45d350c"
+            "clm_0d08f45d350c",
+            "clm_93a522f26dd8",
+            "clm_5f7d8169bbb0"
           ]
         },
         {
@@ -115,13 +87,23 @@
             "clm_b8de95003ec1",
             "clm_338d4e70e583"
           ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Se a limpeza pesa na escolha, a tela leva vantagem: basta pano úmido, sem solvente, enquanto o tecido absorve líquidos e acumula poeira e pelos com mais facilidade. O couro sintético (PU) pode começar a descascar entre 12 e 24 meses sem manutenção ou em local quente e úmido. As três orientações são do site ErgoCadeiras.",
+          "basis": "evidence",
+          "claim_ids": [
+            "clm_e1dd4969fa0c",
+            "clm_23981091afab",
+            "clm_ccedab5de3c7"
+          ]
         }
       ]
     }
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261025T131127_autopilot_33a9+editor:20261103T125056_cadeira-de-tela-ou-estofada-ajuste_01b3+reaudit:20261205T011422_autopilot_d964",
+    "run_id": "20261025T131127_autopilot_33a9+editor:20261103T125056_cadeira-de-tela-ou-estofada-ajuste_01b3+reaudit:20261205T011422_autopilot_d964+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

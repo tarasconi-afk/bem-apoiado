@@ -3,11 +3,11 @@
   "page_type": "buying_guide",
   "status": "approved",
   "title": "Como escolher cadeira de escritório: ajustes e segurança",
-  "description": "Guia prático para escolher cadeira de escritório conferindo altura do assento, profundidade, apoio lombar, braços e capacidade de carga na ficha técnica.",
+  "description": "Veja quais ajustes a cadeira de escritório precisa ter, quanta folga de peso procurar e qual mecanismo escolher para passar o dia sentado.",
   "primary_query": "como escolher cadeira de escritório",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Escolha uma cadeira cuja ficha mostre as regulagens que você vai usar (altura do assento, profundidade, apoio lombar e braços) e uma capacidade de carga com folga para o seu peso. Como referência, o anexo da NR-17 para teleatendimento pede assento regulável entre 37 e 50 cm, profundidade de 38 a 46 cm e braços reguláveis de 20 a 25 cm acima do assento.",
+    "text": "Escolha uma cadeira com altura do assento, apoio lombar e braços reguláveis e capacidade de carga com folga: quem pesa 110 kg deve buscar 130 kg ou mais, segundo o site ErgoCadeiras. Procure assento que regule entre 37 e 50 cm do chão, faixa da NR-17 para teleatendimento. Para jornada de 8 horas ou mais, a Flexform indica mecanismo relax ou sincronizado, em que encosto e assento se movem juntos.",
     "basis": "evidence",
     "claim_ids": [
       "clm_be7789c3d30e",
@@ -16,13 +16,15 @@
       "clm_7a77f71ba816",
       "clm_cbaba2452ea9",
       "clm_d2f50e9c0cfb",
-      "clm_4588e6d3292e"
+      "clm_4588e6d3292e",
+      "clm_c92d9a709e25",
+      "clm_2cefb39e1ca6"
     ]
   },
   "sections": [
     {
       "id": "o-que-a-norma-exige",
-      "heading": "Requisitos de segurança e funcionalidade da norma",
+      "heading": "O que a NR-17 pede da cadeira de teleatendimento",
       "blocks": [
         {
           "kind": "paragraph",
@@ -35,15 +37,6 @@
             "clm_24102364e5e1",
             "clm_7a77f71ba816",
             "clm_4f2607815f3b"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "A ABNT NBR 13962 exige que cadeiras giratórias operacionais (as mais comuns) tenham assento com espuma de densidade mínima de 40 kg/m³ e estrutura que suporte carga estática de pelo menos 120 kg. Rodízios, braços e demais componentes são testados em laboratório quanto a durabilidade e resistência.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_0e998ebf8065",
-            "clm_438c016f8896"
           ]
         }
       ]
@@ -134,15 +127,6 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Para verificar se há menção a testes, procure no material do produto a indicação dos ensaios e do laboratório que os realizou.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_4588e6d3292e",
-            "clm_70c310be7789"
-          ]
-        },
-        {
-          "kind": "paragraph",
           "text": "A Flexform, por exemplo, submete suas cadeiras a ensaios no Laboratório Galileo, acreditado pela CGCRE (órgão que certifica laboratórios no Brasil). Esses testes avaliam resistência do assento e encosto a carga estática, durabilidade de rodízios, e conformidade com as dimensões e requisitos de segurança da ABNT NBR 13962.",
           "basis": "evidence",
           "claim_ids": [
@@ -209,22 +193,13 @@
             "clm_c92d9a709e25",
             "clm_b03b9545e8a9"
           ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Testes: a Flexform informa ensaios no Laboratório Galileo, acreditado pela CGCRE, conforme os parâmetros mínimos da NR-17 e a ABNT NBR 13962 em toda a linha.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_4588e6d3292e",
-            "clm_64e4a5ecc3ac"
-          ]
         }
       ]
     }
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261125T132302_como-escolher-cadeira-de-escritorio-enrich_8778+editor:20261127T153457_como-escolher-cadeira-de-escritorio-editor_31d8+editor:20261210T083337_como-escolher-cadeira-de-escritorio-ajuste_ab1a",
+    "run_id": "20261125T132302_como-escolher-cadeira-de-escritorio-enrich_8778+editor:20261127T153457_como-escolher-cadeira-de-escritorio-editor_31d8+editor:20261210T083337_como-escolher-cadeira-de-escritorio-ajuste_ab1a+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",

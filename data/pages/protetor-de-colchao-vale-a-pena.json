@@ -2,12 +2,12 @@
   "slug": "protetor-de-colchao-vale-a-pena",
   "page_type": "decision_compare",
   "status": "approved",
-  "title": "Protetor de colchão vale a pena: como escolher",
+  "title": "Protetor de colchão vale a pena? Como escolher o certo",
   "description": "Protetor impermeável evita que líquidos penetrem no colchão. Escolha pelo tamanho e altura do seu colchão, e confira se pode lavar à máquina.",
   "primary_query": "protetor de colchão vale a pena",
-  "updated_at": "2026-11-25",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Protetor vale a pena se você quer evitar que líquidos e sujeiras penetrem no colchão, segundo fabricantes como Altenburg, Theva e Ortobom. Escolha um modelo cuja ficha declare impermeabilidade e confira se a altura suportada cobre seu colchão. Se quiser lavar com praticidade, procure por modelos que informem se podem ir à máquina.",
+    "text": "Vale a pena se você quer evitar que líquidos e sujeira entrem no colchão: é o que faz o protetor impermeável, segundo a Altenburg. Confira se a altura dele cobre a do seu colchão: a Ortobom tem modelo de 30 cm, e a Altenburg, de até 50 cm. Se você pretende lavar com frequência, escolha um que possa ir à máquina, como o de bambu da Altenburg.",
     "basis": "reasoning",
     "claim_ids": [
       "clm_1659d8f7cd13",
@@ -33,23 +33,12 @@
             "clm_759843b4e533",
             "clm_f041334f2e42"
           ]
-        },
-        {
-          "kind": "callout",
-          "tone": "info",
-          "text": "A Altenburg e a Ortobom informam alturas específicas, como 30 cm, 35 cm e 50 cm. Confira se a altura do protetor cobre a do seu colchão.",
-          "basis": "reasoning",
-          "claim_ids": [
-            "clm_1fc590661dd1",
-            "clm_3ae7ec6f7f3e",
-            "clm_886974a01297"
-          ]
         }
       ]
     },
     {
       "id": "material-e-funcoes",
-      "heading": "O que a ficha técnica informa sobre material",
+      "heading": "De que é feito o protetor impermeável",
       "blocks": [
         {
           "kind": "paragraph",
@@ -76,7 +65,7 @@
     },
     {
       "id": "lavagem-e-cuidados",
-      "heading": "Instruções de lavagem: como manter a função do protetor",
+      "heading": "Como lavar o protetor",
       "blocks": [
         {
           "kind": "paragraph",
@@ -100,30 +89,8 @@
       ]
     },
     {
-      "id": "regulacao-e-certificacao",
-      "heading": "O que o Inmetro regulamenta: colchões, não protetores",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "O Inmetro regulamenta colchões e colchonetes de espuma flexível de poliuretano e colchões de molas por meio de dois programas distintos de avaliação da conformidade, segundo documento do órgão.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_169ebeb22fb8"
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Os requisitos do Inmetro citados aqui valem para colchões e colchonetes de espuma flexível de poliuretano.",
-          "basis": "evidence",
-          "claim_ids": [
-            "clm_1cd728ad6274"
-          ]
-        }
-      ]
-    },
-    {
       "id": "garantia-do-colchao",
-      "heading": "Garantia: o que a Luuna declara",
+      "heading": "Garantia do protetor",
       "blocks": [
         {
           "kind": "paragraph",
@@ -215,13 +182,14 @@
         },
         {
           "kind": "paragraph",
-          "text": "Meça a altura (profundidade) do seu colchão e escolha apenas um modelo cuja ficha técnica cubra essa medida, segundo a Altenburg e a Ortobom. Se a altura do colchão exceder o limite informado, o protetor não vai vesti-lo corretamente.",
+          "text": "Meça a altura do colchão, incluindo o pillow top se houver, e compre um protetor que cubra essa medida. Se o colchão passar do limite informado, escolha um protetor mais alto.",
           "basis": "reasoning",
           "claim_ids": [
             "clm_1fc590661dd1",
             "clm_3ae7ec6f7f3e",
             "clm_886974a01297",
-            "clm_f041334f2e42"
+            "clm_f041334f2e42",
+            "clm_1ad5d6ee4a23"
           ]
         }
       ]
@@ -229,7 +197,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261027T130918_autopilot_0250+editor:20261027T134216_protetor-de-colchao-vale-a-pena-ajuste_4b6a+editor:20261027T140432_protetor-de-colchao-vale-a-pena-ajuste_8077+editor:20261027T141948_protetor-de-colchao-vale-a-pena-ajuste_0f47+reaudit:20261027T190318_autopilot_104f+editor:20261125T135130_protetor-de-colchao-vale-a-pena-editor_5b5b",
+    "run_id": "20261027T130918_autopilot_0250+editor:20261027T134216_protetor-de-colchao-vale-a-pena-ajuste_4b6a+editor:20261027T140432_protetor-de-colchao-vale-a-pena-ajuste_8077+editor:20261027T141948_protetor-de-colchao-vale-a-pena-ajuste_0f47+reaudit:20261027T190318_autopilot_104f+editor:20261125T135130_protetor-de-colchao-vale-a-pena-editor_5b5b+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
