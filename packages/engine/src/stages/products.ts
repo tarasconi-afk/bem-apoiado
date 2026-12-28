@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { z } from 'zod';
-import { Claim, checkClaim, checkProduct, firstForbidden, hasListingItem, normalizeForMatch, Product, referencedClaimIds, type Source } from '@bem-apoiado/core';
+import { Claim, checkClaim, checkProduct, conflitoDeFicha, firstForbidden, hasListingItem, linhaDeOutraTensao, motivoInadequado, normalizeForMatch, semMarkdown, textoDoProduto, tiposParaProduto, Product, referencedClaimIds, type Source } from '@bem-apoiado/core';
 import { jevDecide, type Decider } from '../jev.ts';
 import { callJson, creditsSpent, type FetchLike } from '../llm.ts';
 import { loadNiche } from '../niche.ts';
@@ -10,7 +10,7 @@ import { webExtract, webSearch } from '../search.ts';
 import { SEARCH_INDEX_NOTE, snapshot, snapshotFromSearch } from '../snapshot.ts';
 import { avisoSemOferta, ESTOQUE_PREFIX, semEstoque } from '../listing-stock.ts';
 const sourceNote = (s: Source) => s.note;
-import { buildIndex, CLAIMS_DIR, DATA, loadPages, loadProducts, PRODUCTS_DIR, sourceText, writeJson } from '../store.ts';
+import { buildIndex, CLAIMS_DIR, DATA, loadAdequacao, loadPages, loadProducts, PRODUCTS_DIR, sourceText, writeJson } from '../store.ts';
 import { claimIdFor, loadTopic } from './research.ts';
 import { loadRegistry } from './discover.ts';
 import { inCatalog, saveCitedModels } from './cited.ts';
@@ -214,7 +214,7 @@ async function confirmAndRegister(
   a: { brand: string; model: string; kind: string; specClaims: Claim[]; asin: string; listing: Source; runId: string },
   idx: ReturnType<typeof buildIndex>,
   decide: Decider,
-): Promise<{ ok: true; product: Product } | { ok: false; reason: string }> {
+): Promise<{ ok: true; product: Product } | { ok: false; reason: string; outraFicha?: boolean }> {
   const ltext = sourceText(a.listing.id) ?? '';
   const stock = semEstoque(ltext, a.listing);
   if (stock) return { ok: false, reason: stock };
@@ -230,6 +230,16 @@ async function confirmAndRegister(
   if (conflict) return { ok: false, reason: `nome indica outro tipo ("${conflict}")` };
   const excluded = kindExcluded(`${a.brand} ${a.model}`, a.kind);
   if (excluded) return { ok: false, reason: `subtipo de outro propósito ("${excluded}")` };
+  const line = ltext.split('\n').find((l) => loose(l).includes(loose(a.model)) && l.length >= 15 && l.length <= 400);
+  if (!line) return { ok: false, reason: 'título do anúncio não localizado' };
+  // 28/12: ficha de outro modelo da mesma linha (30.000 BTU com a ficha do de 12.000; DWS716 com a da DWS715) passava na
+  // triagem. Código, potência, tecido e altura têm de bater; a linha de outra tensão sai sozinha.
+  const titulo = semMarkdown(line);
+  const ficha = idx.sources.get(a.specClaims[0]?.source_id ?? '');
+  const troca = ficha && conflitoDeFicha(titulo, `${a.brand} ${a.model}`, { url: ficha.final_url, titulo: ficha.title, textos: a.specClaims.map((c) => c.quote) }, { colchao: /espuma|molas|misto|colch/.test(a.kind) });
+  if (troca) return { ok: false, reason: `ficha de outro modelo: ${troca}`, outraFicha: true };
+  a = { ...a, specClaims: a.specClaims.filter((c) => !linhaDeOutraTensao(c.quote, titulo)) };
+  if (!a.specClaims.length) return { ok: false, reason: 'ficha só traz a tensão de outra versão', outraFicha: true };
   const same = await decide(`FICHA: ${a.brand} ${a.model}\n${a.specClaims.map((c) => c.quote).join(' | ')}\n\nANÚNCIO:\n${ltext.slice(0, 4000)}`, {
     mesmo: {
       type: 'choice',
@@ -238,8 +248,6 @@ async function confirmAndRegister(
     },
   });
   if ((same.mesmo?.probabilities?.sim ?? 0) < 0.8) return { ok: false, reason: 'triagem não confirmou que é o mesmo produto' };
-  const line = ltext.split('\n').find((l) => loose(l).includes(loose(a.model)) && l.length >= 15 && l.length <= 400);
-  if (!line) return { ok: false, reason: 'título do anúncio não localizado' };
   const avail = Claim.parse({
     id: claimIdFor(a.listing.id, line), source_id: a.listing.id, quote: line.trim(), claim_type: 'availability',
     statement: `Anúncio de ${a.brand} ${a.model} na Amazon.com.br na data da captura.`, captured_at: new Date().toISOString(), question_ids: [], run_id: a.runId,
@@ -305,7 +313,9 @@ export async function findProductsFromAmazon(
 ): Promise<ProductsReport> {
   const topic = loadTopic(slug);
   const niche = loadNiche();
-  const kinds = topic.product_kinds.length ? topic.product_kinds : niche.product_kinds.map((k) => k.id);
+  const adq = loadAdequacao();
+  const daPauta = tiposParaProduto(adq, slug, topic.product_kinds);
+  const kinds = daPauta.length ? daPauta : niche.product_kinds.map((k) => k.id);
   const labels = new Map(niche.product_kinds.map((k) => [k.id, k.label]));
   const accessory = new Set(niche.product_kinds.filter((k) => k.accessory).map((k) => k.id));
   const sets = new Set(niche.product_kinds.filter((k) => k.sold_as_set).map((k) => k.id));
@@ -318,8 +328,9 @@ export async function findProductsFromAmazon(
   // Página de um tipo só: 2, de marcas diferentes. Os que a página já herda de outras contam.
   // Com item específico (pillow top), só conta o produto que a página mostra: o que tem o item no nome (23/10: os
   // colchões comuns do catálogo davam a página por "cheia" e a busca nem rodava).
-  const lt = topic.listing_terms.map(loose);
-  const existing = loadProducts().filter((p) => kinds.includes(p.kind) && hasListingItem(p.label, labels.get(p.kind), lt));
+  // Com curadoria (`exige`), os termos dela valem no lugar dos da pauta: olham também o título do anúncio, não só o nome.
+  const lt = adq.paginas[slug]?.exige.length ? [] : topic.listing_terms.map(loose);
+  const existing = loadProducts().filter((p) => kinds.includes(p.kind) && hasListingItem(p.label, labels.get(p.kind), lt) && !motivoInadequado(adq, slug, { asin: p.asin, texto: textoDoProduto(p, idx) }));
   const target = opts.target ?? (kinds.length > 1 ? Math.min(3, kinds.length) : 2);
   let need = Math.max(0, target - existing.length);
   const perKind = opts.maxPerKind ?? (kinds.length > 1 ? 1 : need);
@@ -329,7 +340,22 @@ export async function findProductsFromAmazon(
   const cited = new Set<string>();
   if (page) for (const id of referencedClaimIds(page)) { const c = idx.claims.get(id); const s = c && idx.sources.get(c.source_id); if (s?.source_class === 'manufacturer') cited.add(loose(s.publisher)); }
 
-  const ctx: ListingCtx = { runId, kinds, labels, accessory, sets, idx, known, makers, report, usedBrands, decide, fetchImpl };
+  const ctx: ListingCtx = { runId, kinds, labels, accessory, sets, idx, known, makers, report, usedBrands, decide, fetchImpl, inadequado: (asin, texto) => motivoInadequado(adq, slug, { asin, texto }) };
+  // Consultas da curadoria da página primeiro (28/12): "lençol de cetim", "travesseiro de corpo". A busca pelo nome do tipo
+  // trazia o tipo comum, que não serve a essas páginas.
+  const curadas = adq.paginas[slug]?.buscar ?? [];
+  if (curadas.length) need = Math.max(need, Math.min(3, curadas.length));
+  const tentados = new Set<string>();
+  for (const b of curadas) {
+    if (need <= 0) break;
+    const all = await webSearch(b.q, { maxResults: 10, includeDomains: ['amazon.com.br'] });
+    const hits = all.filter((h) => { const a = ASIN_RE.exec(h.url)?.[1]; return !!a && !known.has(a) && !tentados.has(a) && !ctx.inadequado?.(a, h.title); });
+    (report.queries ??= []).push({ q: b.q, results: all.length, fresh: hits.length });
+    for (const h of hits.slice(0, 4)) {
+      tentados.add(ASIN_RE.exec(h.url)![1]!);
+      if (await tryListing(ctx, h, b.tipo)) { need--; break; }
+    }
+  }
   for (const kind of kinds) {
     if (need <= 0) break;
     let added = 0;
@@ -396,6 +422,8 @@ interface ListingCtx {
   usedBrands: Set<string>;
   decide: Decider;
   fetchImpl?: FetchLike;
+  // Curadoria da página (data/adequacao.json): por que o anúncio não serve a ela; null quando serve.
+  inadequado?: (asin: string, texto: string) => string | null;
 }
 
 // Um anúncio achado na busca: captura, marca e modelo, travas (produto único, do tipo, marca plausível) e cadastro
@@ -408,6 +436,8 @@ async function tryListing(c: ListingCtx, h: { url: string; title: string; conten
   const asin = ASIN_RE.exec(url)![1]!;
   if (c.known.has(asin)) return false;
   c.report.candidates++;
+  const fora = !want && c.inadequado?.(asin, h.title);
+  if (fora) { c.report.skipped.push({ url, reason: `não serve a esta página: ${fora}` }); return false; }
   const skip = (reason: string, u = url) => { c.report.skipped.push({ url: u, reason }); return false; };
   let listing: Source | string = await captureListing(asin);
   if (typeof listing === 'string') {
@@ -493,6 +523,8 @@ async function tryListing(c: ListingCtx, h: { url: string; title: string; conten
         continue;
       }
       const r = await confirmAndRegister({ brand: l.data.brand, model: l.data.model, kind: spec.kind, specClaims: spec.specClaims, asin, listing, runId: c.runId }, c.idx, c.decide);
+      // Ficha de outro modelo: tenta a próxima; sem nenhuma certa, o produto entra só com o anúncio, sem especificação.
+      if (!r.ok && r.outraFicha) { c.report.skipped.push({ url: sh.url, reason: r.reason }); continue; }
       if (!r.ok) return skip(r.reason);
       return added(r.product.label, r.product.kind);
     }
@@ -597,7 +629,7 @@ export async function registerListingOnly(
   const ltext = sourceText(a.listing.id) ?? '';
   const stock = semEstoque(ltext, a.listing);
   if (stock) return { ok: false, reason: stock };
-  const words = normalizeForMatch(kindLabel).split(/\s+/).filter((w) => w.length >= 5).map((w) => w.slice(0, -1));
+  const words = normalizeForMatch(kindLabel).replace(/-/g, ' ').split(/\s+/).filter((w) => w.length >= 5).map((w) => w.slice(0, -1));
   const forbidden = loadNiche().forbidden_terms;
   const nameWords = [a.brand, ...a.model.split(/[\s-]+/)].map(loose).filter((w) => w.length >= 3);
   // Trecho = PREFIXO literal de uma linha de texto (nunca imagem/link), cortado antes do primeiro termo

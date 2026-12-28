@@ -1,0 +1,905 @@
+{
+ "_leia": "Curadoria de produto por página (28/12/2026, auditoria página a página). Ver packages/core/src/adequacao.ts. Apagar uma entrada devolve a regra antiga, só por tipo.",
+ "so_em": [],
+ "paginas": {
+  "algodao-egipcio-vale-a-pena": {
+   "exige": [
+    "egípcio"
+   ],
+   "buscar": [
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de cama algodão egípcio 400 fios casal"
+    },
+    {
+     "tipo": "jogo_de_cama",
+     "q": "lençol algodão egípcio queen"
+    }
+   ]
+  },
+  "ar-condicionado-12000-ou-18000-btus-qual-escolher": {
+   "exige": [
+    "12.000",
+    "12000",
+    "18.000",
+    "18000"
+   ],
+   "buscar": [
+    {
+     "tipo": "ar_condicionado",
+     "q": "ar-condicionado split inverter 12000 btus"
+    },
+    {
+     "tipo": "ar_condicionado",
+     "q": "ar-condicionado split inverter 18000 btus"
+    }
+   ]
+  },
+  "ar-condicionado-de-janela-ou-split-qual-escolher": {
+   "nunca": [
+    "30.000",
+    "30000"
+   ],
+   "buscar": [
+    {
+     "tipo": "ar_condicionado",
+     "q": "ar-condicionado de janela 7500 btus"
+    },
+    {
+     "tipo": "ar_condicionado",
+     "q": "ar-condicionado split 12000 btus"
+    }
+   ]
+  },
+  "ar-condicionado-inverter-vale-a-pena": {
+   "exige": [
+    "inverter"
+   ],
+   "nunca": [
+    "30.000",
+    "30000"
+   ],
+   "buscar": [
+    {
+     "tipo": "ar_condicionado",
+     "q": "ar-condicionado split inverter 12000 btus"
+    }
+   ]
+  },
+  "ar-condicionado-para-quarto-9000-ou-12000-btus": {
+   "exige": [
+    "9.000",
+    "9000",
+    "12.000",
+    "12000"
+   ],
+   "buscar": [
+    {
+     "tipo": "ar_condicionado",
+     "q": "ar-condicionado split inverter 9000 btus"
+    },
+    {
+     "tipo": "ar_condicionado",
+     "q": "ar-condicionado split inverter 12000 btus"
+    }
+   ]
+  },
+  "ar-condicionado-portatil-vale-a-pena": {
+   "exige": [
+    "portátil"
+   ],
+   "buscar": [
+    {
+     "tipo": "ar_condicionado",
+     "q": "ar-condicionado portátil 12000 btus"
+    },
+    {
+     "tipo": "ar_condicionado",
+     "q": "ar-condicionado portátil 9000 btus"
+    }
+   ]
+  },
+  "ar-condicionado-quente-e-frio-vale-a-pena": {
+   "exige": [
+    "quente"
+   ],
+   "buscar": [
+    {
+     "tipo": "ar_condicionado",
+     "q": "ar-condicionado split inverter quente e frio 12000 btus"
+    }
+   ]
+  },
+  "cadeira-flexform-dot-e-boa": {
+   "exige": [
+    "flexform",
+    "dot"
+   ],
+   "buscar": [
+    {
+     "tipo": "cadeira",
+     "q": "cadeira Flexform Dot"
+    }
+   ]
+  },
+  "cadeira-para-home-office-como-escolher": {
+   "buscar": [
+    {
+     "tipo": "cadeira",
+     "q": "cadeira de escritório ergonômica apoio lombar"
+    }
+   ]
+  },
+  "cadeira-para-penteadeira-qual-escolher": {
+   "exige": [
+    "penteadeira"
+   ],
+   "buscar": [
+    {
+     "tipo": "cadeira",
+     "q": "cadeira para penteadeira estofada"
+    }
+   ]
+  },
+  "climatizador-ou-ar-condicionado-qual-escolher": {
+   "nunca": [
+    "30.000",
+    "30000"
+   ]
+  },
+  "cobertor-buddemeyer-aspen-ii-e-bom": {
+   "exige": [
+    "aspen"
+   ]
+  },
+  "cobertor-de-vison-e-bom": {
+   "exige": [
+    "vison",
+    "raschel"
+   ]
+  },
+  "cobertor-mais-quente-como-escolher": {
+   "buscar": [
+    {
+     "tipo": "cobertor",
+     "q": "cobertor 600 g/m² queen"
+    },
+    {
+     "tipo": "cobertor",
+     "q": "cobertor raschel queen"
+    }
+   ]
+  },
+  "cobertor-tamanho-king-ou-queen-qual-e-maior": {
+   "exige": [
+    "king",
+    "queen"
+   ],
+   "buscar": [
+    {
+     "tipo": "cobertor",
+     "q": "cobertor king microfibra"
+    },
+    {
+     "tipo": "cobertor",
+     "q": "cobertor queen microfibra"
+    }
+   ]
+  },
+  "colchao-casca-de-ovo-vale-a-pena": {
+   "exige": [
+    "casca de ovo",
+    "pillow top"
+   ],
+   "buscar": [
+    {
+     "tipo": "pillow_top",
+     "q": "colchão casca de ovo caixa de ovo espuma"
+    }
+   ]
+  },
+  "colchao-castor-d45-black-e-white-e-bom": {
+   "exige": [
+    "black e white"
+   ]
+  },
+  "colchao-castor-vitagel-max-anatomic-e-bom": {
+   "tipos": [
+    "molas_ensacadas"
+   ],
+   "exige": [
+    "vitagel"
+   ]
+  },
+  "colchao-d28-ou-d33": {
+   "exige": [
+    "d28",
+    "d33"
+   ],
+   "buscar": [
+    {
+     "tipo": "espuma",
+     "q": "colchão espuma D33 casal"
+    },
+    {
+     "tipo": "espuma",
+     "q": "colchão espuma D28 solteiro"
+    }
+   ]
+  },
+  "colchao-d33-ou-d45": {
+   "exige": [
+    "d33",
+    "d45"
+   ],
+   "buscar": [
+    {
+     "tipo": "espuma",
+     "q": "colchão espuma D33 casal"
+    },
+    {
+     "tipo": "espuma",
+     "q": "colchão espuma D45 casal"
+    }
+   ]
+  },
+  "colchao-d33-suporta-quantos-kg": {
+   "exige": [
+    "d33"
+   ],
+   "buscar": [
+    {
+     "tipo": "espuma",
+     "q": "colchão espuma D33 casal"
+    },
+    {
+     "tipo": "espuma",
+     "q": "colchão D33 solteiro selo Inmetro"
+    }
+   ]
+  },
+  "colchao-d45-e-muito-duro": {
+   "exige": [
+    "d45"
+   ],
+   "buscar": [
+    {
+     "tipo": "espuma",
+     "q": "colchão espuma D45 casal pillow top"
+    },
+    {
+     "tipo": "espuma",
+     "q": "colchão D45 queen"
+    }
+   ]
+  },
+  "colchao-de-espuma-para-acampamento-qual-escolher": {
+   "exige": [
+    "camping",
+    "acampamento",
+    "colchonete"
+   ],
+   "buscar": [
+    {
+     "tipo": "espuma",
+     "q": "colchonete camping acampamento espuma"
+    }
+   ]
+  },
+  "colchao-de-molas-ensacadas-ou-bonnel": {
+   "buscar": [
+    {
+     "tipo": "molas_interligadas",
+     "q": "colchão molas bonnel casal"
+    },
+    {
+     "tipo": "molas_interligadas",
+     "q": "colchão bonnel queen"
+    }
+   ]
+  },
+  "colchao-misto-ou-de-espuma-diferenca": {
+   "buscar": [
+    {
+     "tipo": "misto",
+     "q": "colchão misto molas e espuma casal"
+    },
+    {
+     "tipo": "misto",
+     "q": "colchão misto D33 molas"
+    }
+   ]
+  },
+  "colchao-ou-colchonete-diferenca": {
+   "tipos": [
+    "espuma"
+   ],
+   "buscar": [
+    {
+     "tipo": "espuma",
+     "q": "colchonete solteiro D28 dobrável"
+    }
+   ]
+  },
+  "colchao-para-obeso-qual-escolher": {
+   "exige": [
+    "d45",
+    "150kg",
+    "150 kg",
+    "200 kg"
+   ],
+   "buscar": [
+    {
+     "tipo": "molas_ensacadas",
+     "q": "colchão molas ensacadas suporta 200 kg por pessoa"
+    },
+    {
+     "tipo": "espuma",
+     "q": "colchão D45 até 150 kg por pessoa"
+    }
+   ]
+  },
+  "colchao-solteirao-ou-viuva": {
+   "exige": [
+    "viúva",
+    "solteirão",
+    "solteiro king"
+   ],
+   "buscar": [
+    {
+     "tipo": "espuma",
+     "q": "colchão solteirão 96x203"
+    },
+    {
+     "tipo": "espuma",
+     "q": "colchão viúva 128x188 D33"
+    }
+   ]
+  },
+  "como-escolher-cadeira-de-escritorio": {
+   "buscar": [
+    {
+     "tipo": "cadeira",
+     "q": "cadeira de escritório ergonômica apoio lombar"
+    },
+    {
+     "tipo": "cadeira",
+     "q": "cadeira escritório tela mesh"
+    }
+   ]
+  },
+  "como-escolher-cobertor-para-o-calor": {
+   "exige": [
+    "manta",
+    "algodão",
+    "microfibra",
+    "blanket"
+   ],
+   "buscar": [
+    {
+     "tipo": "cobertor",
+     "q": "manta algodão casal"
+    },
+    {
+     "tipo": "cobertor",
+     "q": "manta microfibra leve queen"
+    }
+   ]
+  },
+  "como-escolher-colchao-de-solteiro": {
+   "exige": [
+    "solteiro"
+   ],
+   "buscar": [
+    {
+     "tipo": "espuma",
+     "q": "colchão solteiro D33 88x188"
+    }
+   ]
+  },
+  "como-escolher-edredom": {
+   "exige": [
+    "edredom"
+   ]
+  },
+  "como-escolher-edredom-para-o-frio": {
+   "nunca": [
+    "summer"
+   ],
+   "buscar": [
+    {
+     "tipo": "edredom",
+     "q": "edredom inverno grosso queen"
+    }
+   ]
+  },
+  "como-escolher-lencol": {
+   "exige": [
+    "jogo",
+    "lençol"
+   ]
+  },
+  "edredom-altenburg-blend-elegance-e-bom": {
+   "exige": [
+    "blend elegance"
+   ]
+  },
+  "edredom-de-algodao-ou-microfibra-qual-escolher": {
+   "exige": [
+    "algodão",
+    "microfibra"
+   ],
+   "buscar": [
+    {
+     "tipo": "edredom",
+     "q": "edredom microfibra casal"
+    }
+   ]
+  },
+  "edredom-mais-quente-como-escolher": {
+   "exige": [
+    "edredom"
+   ],
+   "nunca": [
+    "summer"
+   ],
+   "buscar": [
+    {
+     "tipo": "edredom",
+     "q": "edredom inverno grosso queen"
+    },
+    {
+     "tipo": "edredom",
+     "q": "edredom plumas king"
+    }
+   ]
+  },
+  "edredom-plumasul-summer-soft-touch-e-bom": {
+   "exige": [
+    "summer soft touch"
+   ]
+  },
+  "enchimento-de-edredom-pluma-pena-ou-fibra": {
+   "exige": [
+    "pluma",
+    "pena",
+    "fibra",
+    "poliéster",
+    "silicon"
+   ],
+   "buscar": [
+    {
+     "tipo": "edredom",
+     "q": "edredom pluma de ganso"
+    },
+    {
+     "tipo": "edredom",
+     "q": "edredom enchimento fibra siliconizada"
+    }
+   ]
+  },
+  "fio-penteado-ou-cardado-diferenca-na-toalha": {
+   "exige": [
+    "penteado",
+    "cardado",
+    "provence",
+    "grace"
+   ]
+  },
+  "guia-de-densidades-de-colchao": {
+   "tipos": [
+    "espuma"
+   ],
+   "buscar": [
+    {
+     "tipo": "espuma",
+     "q": "colchão espuma D33 casal"
+    }
+   ]
+  },
+  "jogo-de-cama-altenburg-algodao-lux-200-fios-e-bom": {
+   "exige": [
+    "lux 200"
+   ]
+  },
+  "jogo-de-cama-buddemeyer-gran-percalle-200-fios-e-bom": {
+   "exige": [
+    "gran percalle"
+   ]
+  },
+  "jogo-de-cama-ou-jogo-de-lencol-diferenca": {
+   "exige": [
+    "jogo"
+   ],
+   "nunca": [
+    "avulso"
+   ],
+   "buscar": [
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de cama casal 4 peças percal"
+    },
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de lençol queen 200 fios"
+    }
+   ]
+  },
+  "lencol-200-ou-400-fios-diferenca": {
+   "exige": [
+    "200 fios",
+    "400 fios"
+   ],
+   "buscar": [
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de cama percal 400 fios casal"
+    },
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de cama percal 200 fios casal"
+    }
+   ]
+  },
+  "lencol-com-elastico-como-escolher-o-tamanho": {
+   "exige": [
+    "elástico"
+   ]
+  },
+  "lencol-de-cetim-ou-percal-diferenca": {
+   "exige": [
+    "cetim",
+    "percal",
+    "200 fios"
+   ],
+   "buscar": [
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de cama cetim casal"
+    },
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de cama percal 200 fios"
+    }
+   ]
+  },
+  "lencol-de-malha-altenburg-in-cotton-e-bom": {
+   "exige": [
+    "in cotton"
+   ]
+  },
+  "lencol-de-malha-ou-de-algodao": {
+   "exige": [
+    "malha",
+    "percal",
+    "200 fios"
+   ]
+  },
+  "lencol-de-microfibra-ou-de-algodao-qual-escolher": {
+   "exige": [
+    "microfibra",
+    "algodão"
+   ],
+   "buscar": [
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de cama microfibra casal"
+    },
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de cama 100% algodão casal"
+    }
+   ]
+  },
+  "lencol-de-percal-ou-algodao-diferenca": {
+   "exige": [
+    "percal",
+    "200 fios"
+   ],
+   "nunca": [
+    "malha"
+   ],
+   "buscar": [
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de cama percal 200 fios casal"
+    }
+   ]
+  },
+  "lencol-para-o-calor-qual-tecido-escolher": {
+   "exige": [
+    "percal",
+    "200 fios"
+   ],
+   "buscar": [
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de cama percal 200 fios casal"
+    }
+   ]
+  },
+  "lencol-que-nao-faz-bolinha-como-escolher": {
+   "exige": [
+    "percal",
+    "200 fios",
+    "penteado",
+    "antipilling",
+    "egípcio"
+   ],
+   "buscar": [
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de cama percal antipilling karsten"
+    },
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de cama percal 200 fios fio penteado"
+    }
+   ]
+  },
+  "lencol-solteirao-qual-a-medida": {
+   "exige": [
+    "solteirão",
+    "solteiro king"
+   ],
+   "buscar": [
+    {
+     "tipo": "jogo_de_cama",
+     "q": "lençol solteirão com elástico"
+    },
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de cama solteiro king"
+    }
+   ]
+  },
+  "pillow-top-o-que-e-e-vale-a-pena": {
+   "exige": [
+    "pillow top"
+   ]
+  },
+  "protetor-de-travesseiro-vale-a-pena-como-escolher": {
+   "tipos": [
+    "protetor"
+   ],
+   "exige": [
+    "protetor de travesseiro",
+    "capa de travesseiro",
+    "capa para travesseiro"
+   ]
+  },
+  "qual-densidade-de-colchao-de-espuma-escolher": {
+   "buscar": [
+    {
+     "tipo": "espuma",
+     "q": "colchão espuma D33 casal"
+    }
+   ]
+  },
+  "roupao-atoalhado-ou-microfibra": {
+   "buscar": [
+    {
+     "tipo": "roupao",
+     "q": "roupão microfibra feminino"
+    },
+    {
+     "tipo": "roupao",
+     "q": "roupão atoalhado algodão"
+    }
+   ]
+  },
+  "roupao-teka-venus-e-bom": {
+   "exige": [
+    "vênus"
+   ]
+  },
+  "suporte-para-notebook-com-cooler-qual-escolher": {
+   "exige": [
+    "cooler",
+    "ventoinha",
+    "ventilador"
+   ],
+   "buscar": [
+    {
+     "tipo": "suporte_notebook",
+     "q": "suporte notebook com cooler"
+    },
+    {
+     "tipo": "suporte_notebook",
+     "q": "base cooler para notebook"
+    }
+   ]
+  },
+  "tamanho-de-edredom-como-escolher": {
+   "exige": [
+    "edredom"
+   ],
+   "buscar": [
+    {
+     "tipo": "edredom",
+     "q": "edredom queen dupla face"
+    },
+    {
+     "tipo": "edredom",
+     "q": "edredom king"
+    }
+   ]
+  },
+  "tamanhos-de-jogo-de-cama": {
+   "exige": [
+    "jogo"
+   ],
+   "buscar": [
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de cama queen 4 peças"
+    },
+    {
+     "tipo": "jogo_de_cama",
+     "q": "jogo de cama king 4 peças"
+    }
+   ]
+  },
+  "toalha-de-praia-ou-de-piscina-qual-a-diferenca": {
+   "exige": [
+    "praia",
+    "piscina"
+   ],
+   "buscar": [
+    {
+     "tipo": "toalha",
+     "q": "toalha de praia algodão"
+    }
+   ]
+  },
+  "toalha-karsten-grace-e-boa": {
+   "exige": [
+    "grace"
+   ]
+  },
+  "toalha-karsten-provence-e-boa": {
+   "exige": [
+    "provence"
+   ]
+  },
+  "travesseiro-de-altura-ajustavel-vale-a-pena": {
+   "exige": [
+    "ajustável",
+    "camadas",
+    "regulável"
+   ],
+   "buscar": [
+    {
+     "tipo": "travesseiro",
+     "q": "travesseiro altura ajustável camadas"
+    }
+   ]
+  },
+  "travesseiro-de-corpo-vale-a-pena": {
+   "exige": [
+    "corpo"
+   ],
+   "buscar": [
+    {
+     "tipo": "travesseiro",
+     "q": "travesseiro de corpo"
+    },
+    {
+     "tipo": "travesseiro",
+     "q": "travesseiro de corpo gestante 1,40m"
+    }
+   ]
+  },
+  "travesseiro-de-espuma-ou-de-fibra": {
+   "buscar": [
+    {
+     "tipo": "travesseiro",
+     "q": "travesseiro fibra siliconizada 50x70"
+    }
+   ]
+  },
+  "travesseiro-de-latex-ou-viscoelastico": {
+   "exige": [
+    "látex",
+    "nasa",
+    "viscoelástico"
+   ]
+  },
+  "travesseiro-de-pena-de-ganso-ou-de-fibra": {
+   "exige": [
+    "pena",
+    "pluma",
+    "fibra",
+    "silicon"
+   ],
+   "buscar": [
+    {
+     "tipo": "travesseiro",
+     "q": "travesseiro pena de ganso"
+    },
+    {
+     "tipo": "travesseiro",
+     "q": "travesseiro fibra siliconizada 50x70"
+    }
+   ]
+  },
+  "travesseiro-duoflex-natural-latex-e-bom": {
+   "exige": [
+    "látex"
+   ]
+  },
+  "travesseiro-luuna-grid-tech-e-bom": {
+   "exige": [
+    "grid tech"
+   ]
+  },
+  "travesseiro-nasa-vale-a-pena": {
+   "exige": [
+    "nasa",
+    "viscoelástico"
+   ]
+  },
+  "travesseiro-para-o-calor-como-escolher": {
+   "exige": [
+    "látex",
+    "gel",
+    "bambu"
+   ],
+   "buscar": [
+    {
+     "tipo": "travesseiro",
+     "q": "travesseiro gel refrescante"
+    },
+    {
+     "tipo": "travesseiro",
+     "q": "travesseiro capa bambu"
+    }
+   ]
+  },
+  "travesseiro-para-quem-dorme-de-brucos-qual-escolher": {
+   "exige": [
+    "baixo",
+    "fino",
+    "slim",
+    "ajustável"
+   ],
+   "buscar": [
+    {
+     "tipo": "travesseiro",
+     "q": "travesseiro baixo fino dormir de bruços"
+    },
+    {
+     "tipo": "travesseiro",
+     "q": "travesseiro slim 8 cm"
+    }
+   ]
+  },
+  "travesseiro-para-quem-dorme-de-costas": {
+   "nunca": [
+    "alto",
+    "extra alto"
+   ],
+   "fora": [
+    "B07BPCFKRH"
+   ],
+   "nota": "a página recomenda altura baixa ou média; este tem 18 cm",
+   "buscar": [
+    {
+     "tipo": "travesseiro",
+     "q": "travesseiro altura média 12 cm viscoelástico"
+    }
+   ]
+  },
+  "travesseiro-toque-de-pluma-vale-a-pena": {
+   "exige": [
+    "toque de pluma"
+   ],
+   "buscar": [
+    {
+     "tipo": "travesseiro",
+     "q": "travesseiro toque de pluma 50x70"
+    }
+   ]
+  }
+ }
+}

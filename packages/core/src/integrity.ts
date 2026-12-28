@@ -127,7 +127,8 @@ export function checkProduct(p: Product, idx: EvidenceIndex, now = new Date(), k
   // Nível listing: o trecho do anúncio tem de conter literalmente as palavras do tipo (ex.: "molas ensacadas").
   if (p.evidence === 'listing' && kindLabel) {
     const quote = normalizeForMatch(idx.claims.get(p.availability_claim_id ?? '')?.quote ?? '').replace(/-/g, ' ');
-    const words = normalizeForMatch(kindLabel).split(/\s+/).filter((w) => w.length >= 5);
+    // "Ar-condicionado" é "Ar Condicionado" no anúncio (28/12): o hífen impedia o tipo inteiro de existir no nível anúncio.
+    const words = normalizeForMatch(kindLabel).replace(/-/g, ' ').split(/\s+/).filter((w) => w.length >= 5);
     const miss = words.filter((w) => !quote.includes(w.slice(0, -1)));
     if (miss.length) out.push({ code: 'PRODUCT_KIND_NOT_IN_LISTING', where, detail: miss.join(',') });
   }

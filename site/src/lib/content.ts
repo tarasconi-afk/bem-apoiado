@@ -1,8 +1,8 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { affiliateUrl, amazonSearchUrl, checkProduct, citacaoSemAlegacao, hasListingItem, DEFAULT_THEME, placeLinks, Theme, referencedClaimIds, type Claim, type PageSpec, type Product, type Source } from '@bem-apoiado/core';
+import { affiliateUrl, amazonSearchUrl, checkProduct, citacaoSemAlegacao, hasListingItem, motivoInadequado, textoDoProduto, tiposParaProduto, DEFAULT_THEME, placeLinks, Theme, referencedClaimIds, type Claim, type PageSpec, type Product, type Source } from '@bem-apoiado/core';
 import * as motor from '@bem-apoiado/engine';
-import { citedSearchLinks, loadImageRegistry, loadNiche, ROOT, SEARCH_INDEX_NOTE } from '@bem-apoiado/engine';
+import { citedSearchLinks, loadAdequacao, loadImageRegistry, loadNiche, ROOT, SEARCH_INDEX_NOTE } from '@bem-apoiado/engine';
 
 // 28/12: cada página relia do disco todas as evidências, pautas e páginas, dezenas de vezes (9 a 17 s por página, ~15 min
 // de publicação). Os dados não mudam durante a montagem, então cada leitura acontece uma vez. No modo dev, lê sempre.
@@ -115,8 +115,11 @@ export function productsFor(page: PageSpec): ProductCard[] {
   const cites = (brand: string) => text.includes(brand.toLowerCase());
   // Dúvida sobre um item (pillow top, baú): só anúncio que tem o item serve; sem nenhum, a seção não aparece.
   const norm = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const terms = (topic.listing_terms ?? []).map(norm);
-  const doTipo = produtosValidos().filter((p) => topic.product_kinds.includes(p.kind));
+  const terms = loadAdequacao().paginas[page.slug]?.exige.length ? [] : (topic.listing_terms ?? []).map(norm);
+  // 28/12: curadoria por página (data/adequacao.json). Sem produto que sirva, a página fica só com as buscas.
+  const adq = loadAdequacao();
+  const tipos = tiposParaProduto(adq, page.slug, topic.product_kinds);
+  const doTipo = produtosValidos().filter((p) => tipos.includes(p.kind) && !motivoInadequado(adq, page.slug, { asin: p.asin, texto: textoDoProduto(p, idx) }));
   // 12/11 (auditoria): 10 páginas no ar sem nenhum exemplo porque o filtro pelo item da pauta ("tela/estofada",
   // "queen/king", "malha/algodão") zerava um catálogo que tinha o tipo. Sem nenhum produto que case o item, entram os
   // do tipo (o leitor vê exemplos do tipo e os botões de busca, em vez de nada).
@@ -124,7 +127,7 @@ export function productsFor(page: PageSpec): ProductCard[] {
   return (comItem.length || !terms.length ? comItem : doTipo)
     // Com ficha oficial antes de "só anúncio" e da escolha do editor.
     .sort((a, b) => (a.evidence === b.evidence ? 0 : a.evidence === 'manufacturer' ? -1 : b.evidence === 'manufacturer' ? 1 : 0))
-    .sort((a, b) => topic.product_kinds.indexOf(a.kind) - topic.product_kinds.indexOf(b.kind) || a.label.localeCompare(b.label))
+    .sort((a, b) => tipos.indexOf(a.kind) - tipos.indexOf(b.kind) || a.label.localeCompare(b.label))
     // Marca que o texto da página cita vem primeiro: o leitor acha à venda o modelo que acabou de comparar.
     .sort((a, b) => Number(cites(b.brand)) - Number(cites(a.brand)))
     // E, antes de todos, o próprio modelo que o texto cita pelo nome (26/10: a página falava do Firmpedic e o card

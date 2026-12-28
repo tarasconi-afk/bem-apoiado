@@ -1,6 +1,6 @@
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
-import { Claim, PageSpec, Product, Source, TopicBrief, type EvidenceIndex } from '@bem-apoiado/core';
+import { Adequacao, ADEQUACAO_VAZIA, Claim, PageSpec, Product, Source, TopicBrief, type EvidenceIndex } from '@bem-apoiado/core';
 
 // Raiz achada subindo a partir do cwd: import.meta.url não serve quando o Astro empacota este módulo.
 function findRoot(start: string): string {
@@ -27,6 +27,15 @@ export function writeState(name: string, value: unknown): void {
   writeFileSync(join(STATE_DIR, name), JSON.stringify(value, null, 2));
 }
 export const DATA = join(ROOT, 'data');
+// Curadoria de produto por página (28/12): ver packages/core/src/adequacao.ts. Sem o arquivo, vale só o tipo da pauta.
+let adequacaoLida: { chave: string; valor: Adequacao } | null = null;
+export function loadAdequacao(): Adequacao {
+  const f = join(DATA, 'adequacao.json');
+  if (!existsSync(f)) return ADEQUACAO_VAZIA;
+  const chave = `${f}|${statSync(f).mtimeMs}`;
+  if (adequacaoLida?.chave !== chave) adequacaoLida = { chave, valor: Adequacao.parse(JSON.parse(readFileSync(f, 'utf8'))) };
+  return adequacaoLida.valor;
+}
 export const SOURCES_DIR = join(DATA, 'sources');
 export const CLAIMS_DIR = join(DATA, 'claims');
 export const PAGES_DIR = join(DATA, 'pages');

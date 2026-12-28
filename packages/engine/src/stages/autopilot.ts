@@ -6,7 +6,7 @@ import { ensureSearchLinks } from './search-links.ts';
 import { sameIntent, discoverIdeas, promoteIdeas } from './ideas.ts';
 import { live, newRunId, writeStage } from '../runs.ts';
 import { fetchSnapshot, hasKey, homeOrder, HOME_ORDER_FILE, latestSnapshot, opportunities } from '../gsc.ts';
-import { firstForbidden } from '@bem-apoiado/core';
+import { firstForbidden, motivoInadequado, textoDoProduto, tiposParaProduto } from '@bem-apoiado/core';
 import { nextReaudit, reauditPage } from './reaudit.ts';
 import { MODELS } from '../models.ts';
 import { BRIEF_SYSTEM, BriefOut, ensureImages } from '../images.ts';
@@ -18,7 +18,7 @@ import { z } from 'zod';
 import { callJson, creditsLeft, creditsSpent, LlmError } from '../llm.ts';
 import { loadNiche } from '../niche.ts';
 import { creditsThisMonth, SearchError } from '../search.ts';
-import { DATA, loadPages, loadProducts, loadTopics, readState, ROOT, STATE_DIR, writeJson, writeState } from '../store.ts';
+import { buildIndex as indiceDeEvidencias, DATA, loadAdequacao, loadPages, loadProducts, loadTopics, readState, ROOT, STATE_DIR, writeJson, writeState } from '../store.ts';
 import { TopicBrief, type PageSpec, type Product } from '@bem-apoiado/core';
 import { findProductsFromAmazon } from './products.ts';
 import { REFRESH_AFTER_DAYS, refreshProducts } from './refresh.ts';
@@ -367,14 +367,14 @@ const impressoesGsc = async (): Promise<Map<string, number>> => {
   return new Map([...pageStats(snap)].map(([slug, st]) => [slug, st.impressions] as [string, number]));
 };
 
-export function pagesNeedingProducts(pages: PageSpec[], topics: TopicBrief[], products: Product[], attempts: Record<string, string>, now = new Date(), impressoes?: Map<string, number>): string[] {
-  const kindsOf = new Map(topics.map((t) => [t.slug, t.product_kinds]));
+export function pagesNeedingProducts(pages: PageSpec[], topics: TopicBrief[], products: Product[], attempts: Record<string, string>, now = new Date(), impressoes?: Map<string, number>, serve: (slug: string, x: Product) => boolean = () => true, tipos: (slug: string, daPauta: string[]) => string[] = (_s, k) => k): string[] {
+  const kindsOf = new Map(topics.map((t) => [t.slug, tipos(t.slug, t.product_kinds)]));
   return pages
     .filter((p) => p.status !== 'draft')
     .filter((p) => {
       const kinds = kindsOf.get(p.slug) ?? [];
       // Meta: PRODUCTS_PER_PAGE exemplos por página (os de tipo compartilhado com outras páginas contam).
-      if (kinds.length === 0 || products.filter((x) => kinds.includes(x.kind)).length >= PRODUCTS_PER_PAGE) return false;
+      if (kinds.length === 0 || products.filter((x) => kinds.includes(x.kind) && serve(p.slug, x)).length >= PRODUCTS_PER_PAGE) return false;
       const last = attempts[p.slug];
       return !last || now.getTime() - new Date(last).getTime() >= PRODUCTS_RETRY_DAYS * 86_400_000;
     })
@@ -756,7 +756,10 @@ async function maintainProducts(runId: string, steps: string[], only?: string): 
     }
   }
   const attempts = readState<Record<string, string>>('products-attempts.json', {});
-  const needy = pagesNeedingProducts(loadPages(), loadTopics(), loadProducts(), attempts, new Date(), await impressoesGsc().catch(() => undefined)).filter((s) => !only || s === only);
+  // Só conta o produto que serve à página (28/12): seis travesseiros comuns davam a de travesseiro de corpo por "cheia".
+  const adq = loadAdequacao(), evid = indiceDeEvidencias();
+  const serve = (s: string, x: Product) => !motivoInadequado(adq, s, { asin: x.asin, texto: textoDoProduto(x, evid) });
+  const needy = pagesNeedingProducts(loadPages(), loadTopics(), loadProducts(), attempts, new Date(), await impressoesGsc().catch(() => undefined), serve, (s, k) => tiposParaProduto(adq, s, k)).filter((s) => !only || s === only);
   for (const slug of needy.slice(0, modoManutencao ? 3 : 1)) {
     if (creditsLeft() < PRODUCTS_MIN_CREDITS) {
       steps.push(`produtos para ${slug}: adiado (orçamento do ciclo)`);

@@ -6,3 +6,5 @@ export * from './links.ts';
 export * from './editorial.ts';
 export * from './search-links.ts';
 export * from './cartao.ts';
+export * from './ficha.ts';
+export * from './adequacao.ts';
