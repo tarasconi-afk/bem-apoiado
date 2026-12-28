@@ -1,0 +1,42 @@
+{
+  "slug": "cama-box-conjugada-ou-bipartida-diferenca",
+  "status": "PASS",
+  "rounds": 3,
+  "usage": {
+    "input_tokens": 127274,
+    "output_tokens": 21511,
+    "calls": 31
+  },
+  "credits": 7.894849680000001,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [
+      "como-decidir#3"
+    ],
+    "decision_criteria": [
+      "Para colchões casal ou menores, escolher uma base de um módulo e conferir se a ficha informa “um volume” ou “inteiriça”.",
+      "Para colchões Queen, King ou Superking nas linhas Bellona, Orion e Orthotel Boutique, considerar a base bipartida quando a largura estiver entre 158 cm e 193 cm.",
+      "Escolher a base bipartida quando a facilidade de transporte e instalação for importante, pois ela é dividida em dois volumes.",
+      "Na base bipartida, conferir no manual ou na ficha se os módulos são unidos por chapa de fixação e parafusos.",
+      "Conferir as medidas declaradas da base antes da compra: casal inteira de 138 × 188 × 26 cm, queen bipartida de 158 × 198 × 26 cm e king bipartida de 193 × 203 × 26 cm.",
+      "Verificar a capacidade informada pelo fabricante; a base King da Probel suporta 150 kg por pessoa quando há um colchão sobre ela.",
+      "Considerar o peso elevado da base e verificar se o produto conseguirá ser levado até o quarto."
+    ],
+    "missing": [
+      "Tabela completa, por tamanho e modelo, com largura, comprimento e altura das bases inteiras e bipartidas.",
+      "Orientação do fabricante sobre as medidas máximas para passar por portas, corredores, escadas e elevadores, além das dimensões da embalagem.",
+      "Regra explícita sobre quando a divisão em dois volumes deve ser escolhida por causa do acesso ao quarto, e não apenas pelo tamanho do colchão.",
+      "Capacidade de peso declarada para os demais tamanhos e modelos, incluindo se o limite é por pessoa ou total.",
+      "Detalhamento da estrutura, dos pés e do travamento para cada modelo, não apenas a composição informada pela Probel."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: responde diretamente que bases casal ou menores tendem a ser inteiras, enquanto Queen, King e Superking podem usar bases bipartidas nas linhas Ortobom citadas, e explica o impacto prático no transporte e na montagem. Também oferece medidas, capacidade de peso e itens para conferir na ficha. Ainda faltam medidas completas por tamanho e uma orientação mais concreta sobre portas, escadas, corredores e elevadores, mas isso não impede a decisão principal.",
+    "filler_ratio": 0.07692307692307693,
+    "model_opinion": true
+  }
+}

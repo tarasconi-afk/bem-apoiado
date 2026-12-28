@@ -809,5 +809,45 @@
     "action": "allow",
     "source_class": "manufacturer",
     "publisher": "D'Inspiração Home"
+  },
+  {
+    "host": "fluxcomex.com.br",
+    "confidence": 0.95,
+    "reason": "Empresa de consultoria de importação e logística, não é fabricante, órgão regulador, órgão de normatização ou laboratório de testes independente. Atua como intermediária comercial e consultoria, não como fonte primária de informação técnica",
+    "at": "2026-12-28T01:04:26.910Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "shop2gether.com.br",
+    "confidence": 0.95,
+    "reason": "Marketplace/loja de varejo que revende produtos de múltiplas marcas (Trussardi, San Felice), não fabrica seus próprios produtos.",
+    "at": "2026-12-28T01:04:26.910Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "lepinenxovais.com.br",
+    "confidence": 0.95,
+    "reason": "Site de e-commerce/loja que revende produtos de múltiplas marcas (como 'By The Bed'), não fabrica os produtos listados. Mesmo com página inicial inacessível (HTTP 403), a URL de produto claramente identifica um marketplace/loja de varejo.",
+    "at": "2026-12-28T01:04:26.910Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "westwing.com.br",
+    "confidence": 0.95,
+    "reason": "Westwing é uma loja (marketplace) que revende produtos de decoração e home, não fabrica. Classificada como varejista/e-commerce, não como fabricante ou fonte primária autorizada.",
+    "at": "2026-12-28T01:04:26.910Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "bellartedreams.com.br",
+    "confidence": 0.95,
+    "reason": "Site de e-commerce/loja que revende produtos de cama e banho, não é fabricante oficial de marca. Características de marketplace/loja retail sem indicação de fabricação própria.",
+    "at": "2026-12-28T01:04:26.910Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
