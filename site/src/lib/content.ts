@@ -1,7 +1,23 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { affiliateUrl, amazonSearchUrl, checkProduct, citacaoSemAlegacao, hasListingItem, DEFAULT_THEME, placeLinks, Theme, referencedClaimIds, type Claim, type PageSpec, type Product, type Source } from '@bem-apoiado/core';
-import { buildIndex, citedSearchLinks, loadAnchors, loadClaims, loadSearchLinks, loadImageRegistry, loadNiche, loadPages, loadProducts, loadSources, loadTopics, ROOT, SEARCH_INDEX_NOTE } from '@bem-apoiado/engine';
+import * as motor from '@bem-apoiado/engine';
+import { citedSearchLinks, loadImageRegistry, loadNiche, ROOT, SEARCH_INDEX_NOTE } from '@bem-apoiado/engine';
+
+// 28/12: cada página relia do disco todas as evidências, pautas e páginas, dezenas de vezes (9 a 17 s por página, ~15 min
+// de publicação). Os dados não mudam durante a montagem, então cada leitura acontece uma vez. No modo dev, lê sempre.
+const umaVez = <T>(ler: () => T): (() => T) => {
+  let lido: { v: T } | undefined;
+  return () => (import.meta.env.PROD ? (lido ??= { v: ler() }).v : ler());
+};
+const buildIndex = umaVez(motor.buildIndex);
+const loadAnchors = umaVez(motor.loadAnchors);
+const loadClaims = umaVez(motor.loadClaims);
+const loadSearchLinks = umaVez(motor.loadSearchLinks);
+const loadPages = umaVez(motor.loadPages);
+const loadProducts = umaVez(motor.loadProducts);
+const loadSources = umaVez(motor.loadSources);
+export const loadTopics = umaVez(motor.loadTopics);
 
 // Indexação só é liberada com SITE_INDEXABLE=true explícito no ambiente de deploy.
 export const INDEXABLE = process.env.SITE_INDEXABLE === 'true';
@@ -60,6 +76,9 @@ export function readingMinutes(page: PageSpec): number {
 export const fmtDate = (iso: string) =>
   new Date(iso).toLocaleDateString('pt-BR', { timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric' });
 
+// 28/12: no cartão, a data curta (o texto longo ocupava duas linhas no celular).
+export const dataCurta = (iso: string) => new Date(iso).toLocaleDateString('pt-BR', { timeZone: 'UTC', day: '2-digit', month: '2-digit', year: 'numeric' });
+
 export const KIND_LABEL: Record<string, string> = Object.fromEntries(NICHE.product_kinds.map((k) => [k.id, k.label]));
 
 export interface ProductCard {
@@ -87,6 +106,7 @@ export function namesModel(p: { brand: string; label: string }, pageText: string
   return words.length > 0 && words.every((w) => t.includes(w));
 }
 
+const produtosValidos = umaVez(() => { const idx = buildIndex(); return loadProducts().filter((p) => checkProduct(p, idx, new Date(), KIND_LABEL[p.kind], NICHE.forbidden_terms).length === 0); });
 export function productsFor(page: PageSpec): ProductCard[] {
   const topic = loadTopics().find((t) => t.slug === page.slug);
   if (!topic || topic.product_kinds.length === 0) return [];
@@ -96,7 +116,7 @@ export function productsFor(page: PageSpec): ProductCard[] {
   // Dúvida sobre um item (pillow top, baú): só anúncio que tem o item serve; sem nenhum, a seção não aparece.
   const norm = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const terms = (topic.listing_terms ?? []).map(norm);
-  const doTipo = loadProducts().filter((p) => topic.product_kinds.includes(p.kind) && checkProduct(p, idx, new Date(), KIND_LABEL[p.kind], NICHE.forbidden_terms).length === 0);
+  const doTipo = produtosValidos().filter((p) => topic.product_kinds.includes(p.kind));
   // 12/11 (auditoria): 10 páginas no ar sem nenhum exemplo porque o filtro pelo item da pauta ("tela/estofada",
   // "queen/king", "malha/algodão") zerava um catálogo que tinha o tipo. Sem nenhum produto que case o item, entram os
   // do tipo (o leitor vê exemplos do tipo e os botões de busca, em vez de nada).

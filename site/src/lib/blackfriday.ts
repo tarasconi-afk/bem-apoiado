@@ -3,13 +3,14 @@
 // período da campanha da Amazon não é afirmado (as fontes divergem). A faixa sai no primeiro build depois de 30/11; a página
 // fica como guia de compra.
 import { amazonSearchUrl, type PageSpec } from '@bem-apoiado/core';
-import { loadTopics } from '@bem-apoiado/engine';
-import { KIND_LABEL, publicPages } from './content';
+import { KIND_LABEL, loadTopics, publicPages } from './content';
 
 export const BF_DIA = '27/11';
 const INICIO = Date.parse('2026-11-23T00:00:00-03:00');
 const FIM = Date.parse('2026-12-01T00:00:00-03:00');
 export const faixaAtiva = (agora = Date.now()) => agora >= INICIO && agora < FIM;
+// 28/12: a página dizia "A Black Friday é na sexta, 27/11" um mês depois. Passada a data, o texto vira guia de promoção.
+export const bfPassou = (agora = Date.now()) => agora >= FIM;
 
 // O que conferir no anúncio: só pontos que os guias do site explicam.
 export const GRUPOS: { id: string; rotulo: string; tipos: string[]; busca: string; conferir: string[] }[] = [
@@ -19,6 +20,7 @@ export const GRUPOS: { id: string; rotulo: string; tipos: string[]; busca: strin
   { id: 'roupa-de-cama', rotulo: 'Lençol, edredom e cobertor', tipos: ['jogo_de_cama', 'edredom', 'cobertor'], busca: 'jogo de cama', conferir: ['A medida para a sua cama (o lençol com elástico tem de cobrir a altura do colchão).', 'A composição na etiqueta (algodão, poliéster, percal, malha) e a gramatura do edredom.'] },
   { id: 'banho', rotulo: 'Toalha e roupão', tipos: ['toalha', 'roupao'], busca: 'toalha de banho', conferir: ['A gramatura e a composição (algodão, microfibra).', 'O tamanho: rosto, banho ou banhão.'] },
   { id: 'cadeira', rotulo: 'Cadeira de escritório', tipos: ['cadeira', 'mesa', 'suporte_notebook'], busca: 'cadeira de escritório', conferir: ['A altura mínima e máxima do assento e a capacidade de peso declarada.', 'O mecanismo de reclinação e os ajustes de braço e apoio lombar.'] },
+  { id: 'clima', rotulo: 'Ar-condicionado e climatizador', tipos: ['ar_condicionado', 'climatizador'], busca: 'ar condicionado', conferir: ['Se o anúncio é de ar-condicionado ou de climatizador: são aparelhos diferentes.', 'A capacidade em BTU/h, a tensão (110V ou 220V) e a classe na etiqueta de energia.'] },
 ];
 
 export interface GrupoBF { id: string; rotulo: string; conferir: string[]; guias: { slug: string; title: string }[]; ofertas: string }

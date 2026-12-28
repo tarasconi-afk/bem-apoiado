@@ -34,17 +34,6 @@ import FaixaBlackFriday from '../components/FaixaBlackFriday.astro';
     </div>
   </section>
 
-  <section class="how" aria-labelledby="como">
-    <div class="wrap">
-      <h2 id="como" class="sr-only">Como fazemos</h2>
-      <ol class="steps">
-        <li><span class="n">1</span><h3>Fontes primárias</h3><p>Lemos o que normas, reguladores e fabricantes publicam. Blog de opinião e ranking pago não entram.</p></li>
-        <li><span class="n">2</span><h3>Trecho exato</h3><p>Cada afirmação aponta para o trecho literal da fonte, guardado na data da consulta.</p></li>
-        <li><span class="n">3</span><h3>Você decide</h3><p>Em vez de "o melhor", mostramos o que conferir e em que situação cada tipo faz sentido.</p></li>
-      </ol>
-    </div>
-  </section>
-
   <section id="guias" class="guides" aria-labelledby="guias-t">
     <div class="wrap">
       <h2 id="guias-t" class="sr-only">Guias</h2>
@@ -67,12 +56,29 @@ import FaixaBlackFriday from '../components/FaixaBlackFriday.astro';
       ))}
     </div>
   </section>
+
+  {/* 28/12: vinha antes dos guias e empurrava o conteúdo uma tela para baixo no celular. */}
+  <section class="how" aria-labelledby="como">
+    <div class="wrap">
+      <h2 id="como" class="sr-only">Como fazemos</h2>
+      <ol class="steps">
+        <li><span class="n">1</span><h3>Fontes primárias</h3><p>Lemos o que normas, reguladores e fabricantes publicam. Blog de opinião e ranking pago não entram.</p></li>
+        <li><span class="n">2</span><h3>Trecho exato</h3><p>Cada afirmação aponta para o trecho literal da fonte, guardado na data da consulta.</p></li>
+        <li><span class="n">3</span><h3>Você decide</h3><p>Em vez de "o melhor", mostramos o que conferir e em que situação cada tipo faz sentido.</p></li>
+      </ol>
+    </div>
+  </section>
 </Base>
 <style>
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .hero { background: linear-gradient(180deg, var(--brand-soft) 0%, var(--bg) 100%); border-bottom: 1px solid var(--line); }
   .hero-grid { display: grid; gap: 2.5rem; align-items: center; padding-block: 3.5rem 3rem; }
   @media (min-width: 60rem) { .hero-grid { grid-template-columns: 1.05fr 1fr; padding-block: 5rem 4.5rem; } }
+  @media (max-width: 47.99rem) {
+    .hero-grid { gap: 1.4rem; padding-block: 1.6rem 1.4rem; }
+    .hero-copy .chip { display: none; }
+    .lede { font-size: 1.05rem; margin-bottom: 1.1rem; }
+  }
   .hero-copy h1 { max-width: 34rem; }
   .lede { color: var(--muted); font-size: 1.15rem; max-width: 34rem; margin-bottom: 1.6rem; }
   .hero-art { margin: 0; }

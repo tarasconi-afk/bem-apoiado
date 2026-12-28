@@ -3,15 +3,20 @@
 // desconto ou recomendação de produto. Fica no ar depois da data como guia de compra.
 import Base from '../layouts/Base.astro';
 import { BRAND, href } from '../lib/content';
-import { BF_DIA, gruposBF } from '../lib/blackfriday';
+import { BF_DIA, bfPassou, gruposBF } from '../lib/blackfriday';
 const grupos = gruposBF();
+const passou = bfPassou();
+const titulo = passou ? `Promoção de colchão e roupa de cama: o que conferir | ${BRAND}` : `Black Friday 2026: o que conferir antes de comprar colchão, travesseiro e roupa de cama | ${BRAND}`;
+const descricao = passou
+  ? 'Antes de aproveitar uma promoção de colchão, travesseiro, roupa de cama, toalha ou cadeira, confira estes pontos no anúncio, com o guia de cada um.'
+  : 'Antes de aproveitar uma oferta de colchão, travesseiro, roupa de cama, toalha ou cadeira na Black Friday, confira estes pontos no anúncio, com o guia de cada um.';
 ---
-<Base title={`Black Friday 2026: o que conferir antes de comprar colchão, travesseiro e roupa de cama | ${BRAND}`} description="Antes de aproveitar uma oferta de colchão, travesseiro, roupa de cama, toalha ou cadeira na Black Friday, confira estes pontos no anúncio, com o guia de cada um.">
+<Base title={titulo} description={descricao}>
   <header class="page-hero">
     <div class="wrap narrow">
-      <span class="chip">Black Friday 2026</span>
-      <h1>Black Friday: o que conferir antes de comprar</h1>
-      <p class="dek">A Black Friday é na sexta, {BF_DIA}. Oferta boa é a que serve para você: estes são os pontos do anúncio que mais confundem, com o guia que explica cada um.</p>
+      <span class="chip">{passou ? 'Promoções' : 'Black Friday 2026'}</span>
+      <h1>{passou ? 'Promoção: o que conferir antes de comprar' : 'Black Friday: o que conferir antes de comprar'}</h1>
+      <p class="dek">{!passou && `A Black Friday é na sexta, ${BF_DIA}. `}Oferta boa é a que serve para você: estes são os pontos do anúncio que mais confundem, com o guia que explica cada um.</p>
     </div>
   </header>
   <article class="wrap narrow page">
@@ -25,7 +30,7 @@ const grupos = gruposBF();
       </section>
     ))}
     <h2>Preço e estoque</h2>
-    <p>Não mostramos preço nem desconto: eles mudam a toda hora durante a Black Friday. Confira no anúncio o preço final, o frete e se a medida é a da sua cama.</p>
+    <p>Não mostramos preço nem desconto: eles mudam a toda hora, principalmente em época de promoção. Confira no anúncio o preço final, o frete e se a medida é a da sua cama.</p>
     <p><small>Links de afiliado: se você comprar por eles, o {BRAND} pode receber uma comissão da Amazon, sem custo extra para você. A comissão não muda o que os guias dizem.</small></p>
   </article>
 </Base>
