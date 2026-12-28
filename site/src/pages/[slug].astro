@@ -110,6 +110,9 @@ const jsonLd = [
         <p class="verdict-label"><span aria-hidden="true">●</span> {T.verdict_label}</p>
         <p>{page.verdict.text}<Cite nums={n(page.verdict.claim_ids)} /></p>
       </aside>
+      {/* 28/12: o primeiro link da Amazon vinha 380 a 430 palavras abaixo (duas telas no celular). O atalho só leva à
+          seção da própria página. */}
+      {examplesAfter >= 0 && (products.length > 0 || searches.length > 0 || citedLinks.length > 0) && <p class="atalho-exemplos"><a href="#exemplos">{products.length ? 'Ver exemplos à venda' : 'Ver opções na Amazon'} <span aria-hidden="true">↓</span></a></p>}
 
       <details class="toc-mobile">
         <summary>Nesta página</summary>
@@ -308,6 +311,9 @@ const jsonLd = [
   .verdict p { margin: 0; font-size: 1.1rem; line-height: 1.65; }
   .verdict .verdict-label { margin-bottom: 0.5rem; font: 700 0.76rem/1 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--warn); }
   .verdict-label span { color: var(--amber); }
+  .atalho-exemplos { margin: 0 0 1.2rem; }
+  .atalho-exemplos a { display: inline-block; padding: 0.65rem 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--ink); font-weight: 700; font-size: 0.95rem; text-decoration: none; }
+  .atalho-exemplos a:hover, .atalho-exemplos a:focus-visible { border-color: var(--brand); color: var(--brand); }
 
   .lead { color: var(--muted); font-size: 1.08rem; }
 
@@ -316,7 +322,7 @@ const jsonLd = [
   table { width: 100%; min-width: 0; border-collapse: collapse; font-size: 0.93rem; line-height: 1.5; }
   table.wide { min-width: 36rem; }
   th, td { padding: 0.8rem 0.9rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
-  @media (max-width: 47.99rem) { th, td { padding: 0.6rem 0.65rem; font-size: 0.9rem; overflow-wrap: anywhere; } thead th { font-size: 0.7rem; } }
+  @media (max-width: 47.99rem) { th, td { padding: 0.6rem 0.65rem; font-size: 0.9rem; overflow-wrap: break-word; } thead th { font-size: 0.7rem; } }
   thead th { background: var(--sand); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
   tbody th { font-weight: 650; background: #fdfcf9; }
   tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
