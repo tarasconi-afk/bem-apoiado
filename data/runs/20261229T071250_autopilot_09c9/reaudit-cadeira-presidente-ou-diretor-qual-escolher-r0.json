@@ -1,0 +1,71 @@
+{
+  "model": "gpt-5.6-luna",
+  "findings": [
+    {
+      "ref": "verdict",
+      "verdict": "OVERSTATED",
+      "problem": "Os trechos sustentam que a Funcional recomenda a cadeira presidente para pessoas acima de 1,80 m por causa do encosto mais alto e do apoio de cabeça, mas não sustentam a recomendação geral para qualquer pessoa que queira apoiar a cabeça. Além disso, a XT Racer apenas indica a X-Energy para usuários até 1,80 m; dizer que uma cadeira diretora pode bastar é uma conclusão prática aceitável, mas não uma afirmação expressa da fonte.",
+      "fix": "Se você tem mais de 1,80 m, considere a cadeira presidente, que a Funcional recomenda por ter encosto mais alto e apoio de cabeça adequado. Até 1,80 m, a X-Energy é indicada pela XT Racer; em geral, cadeiras diretoras têm encosto mais baixo e podem não chegar aos ombros, segundo a Frisokar. A X-Energy é uma cadeira diretora com apoio de cabeça."
+    },
+    {
+      "ref": "medidas-diretor#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ajustes-mecanismo#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "ajustes-mecanismo#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-peso-revestimento#0",
+      "verdict": "OVERSTATED",
+      "problem": "A evidência da Funcional descreve um modelo de cadeira presidente, mas o bloco transforma essa descrição em regra geral sobre toda cadeira presidente. Os demais dados estão atribuídos às marcas ou vinculados a modelos nomeados.",
+      "fix": "Se você pesa acima de 100 kg, considere o modelo de cadeira presidente descrito com base mais larga e estrutura e componentes mais resistentes, muito utilizado por pessoas acima desse peso, segundo a Funcional. Para uma cadeira diretor, a X-Energy suporta até 120 kg e tem revestimento em mesh, da XT Racer; a Diretor Dom tem encosto em tela de nylon, da Funcional. A Frisokar descreve a cadeira presidente como geralmente feita com materiais mais nobres, como couro e aço inoxidável."
+    },
+    {
+      "ref": "como-decidir#0.r0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#0.r2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "tipos-construcao#0",
+      "problem": "A seção “Como cada tipo é construído” começa falando apenas das densidades da espuma e não explica como esse tipo é construído.",
+      "fix": "Mudar o título da seção para algo que inclua características e construção, sem prometer explicar como cada tipo é construído."
+    }
+  ],
+  "usage": {
+    "input_tokens": 41032,
+    "output_tokens": 5886,
+    "calls": 3
+  }
+}
