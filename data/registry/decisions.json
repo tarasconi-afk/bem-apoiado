@@ -891,5 +891,48 @@
     "at": "2026-12-28T19:12:26.611Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "webarcondicionado.com.br",
+    "confidence": 0.95,
+    "reason": "Site de comparação de preços e agregador de ofertas de lojas, não é fabricante, regulador, órgão normalizador ou laboratório de testes independente.",
+    "at": "2026-12-29T01:05:52.541Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "acfclimatizadores.com.br",
+    "confidence": 0.75,
+    "reason": "Site parece ser de marca que fabrica climatizadores, produto incluído nos tipos do guia. Domínio dedicado à marca, página específica sobre climatizadores. Página inicial não respondeu, mas evidência de especialização em produto fabricado é ",
+    "at": "2026-12-29T01:05:52.541Z",
+    "by": "motor",
+    "action": "unsure",
+    "source_class": "manufacturer",
+    "publisher": "ACF"
+  },
+  {
+    "host": "novogerenciador.tjma.jus.br",
+    "confidence": 0.95,
+    "reason": "Site do Tribunal de Justiça do Maranhão (órgão do poder judiciário), não é fabricante, regulador, órgão normativo ou laboratório de testes independente dos produtos listados. É um sistema de gestão de conteúdo de tribunal.",
+    "at": "2026-12-29T01:05:52.541Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "engehall.com.br",
+    "confidence": 0.95,
+    "reason": "Site de educação e cursos online, não é fabricante, regulador, órgão normativo ou laboratório independente de testes de produtos.",
+    "at": "2026-12-29T01:05:52.541Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "leverosintegra.com.br",
+    "confidence": 0.75,
+    "reason": "Site com erro HTTP 500 na página inicial; único conteúdo identificado é um manual de produto (PDF de climatizador Britânia), que é material secundário/derivado, não fonte primária de testes ou informações técnicas independentes sobre produt",
+    "at": "2026-12-29T01:05:52.541Z",
+    "by": "motor",
+    "action": "unsure",
+    "publisher": "Leveros Integra"
   }
 ]

@@ -1,0 +1,68 @@
+{
+  "before": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha o climatizador se você quer apenas refrescar, mora em uma região seca e vai usá-lo em um ambiente pequeno.",
+      "Escolha o ar-condicionado se precisa realmente resfriar o quarto ou também aquecer o ambiente.",
+      "Para o ar-condicionado, use como referência 600 BTU por m², somando 600 BTU por pessoa adicional e por equipamento eletrônico; em ambiente com sol direto, use 800 BTU por m².",
+      "Para um quarto de casal padrão de 12 m², a Consul apresenta modelos de 9.000 ou 12.000 BTU; a Daikin indica 9.000 BTU para até 12 m².",
+      "Prefira o climatizador se quiser levar o aparelho entre cômodos sem instalação planejada.",
+      "O climatizador consome menos potência no exemplo comparado: 130 W contra 814 W de um ar-condicionado de 9.000 BTU, embora potência declarada não substitua a comparação de consumo na etiqueta.",
+      "Confira no anúncio a capacidade em BTU e a área indicada para o ar-condicionado, além da voltagem e dos requisitos de instalação.",
+      "Confira no climatizador o tamanho do reservatório, a existência de compartimento para gelo e as instruções de limpeza do filtro e da água."
+    ],
+    "missing": [
+      "Indicação do fabricante sobre a área em m² atendida pelo climatizador comparado.",
+      "Informações do fabricante sobre o desempenho do climatizador em ambientes de baixa umidade.",
+      "Indicação clara sobre a desumidificação realizada pelos modelos de ar-condicionado comparados.",
+      "Requisitos de instalação, saída de ar para o exterior, tipo de tomada e voltagem de cada aparelho.",
+      "Consumo anual e classificação de eficiência na etiqueta ENCE dos modelos comparados; a potência em watts apresentada não substitui esses dados.",
+      "Instruções do fabricante para troca e limpeza da água, do filtro e do reservatório do climatizador.",
+      "Comparação entre aparelhos equivalentes, já que os exemplos de potência são de modelos e capacidades diferentes."
+    ],
+    "publishable": true,
+    "summary": "A página responde diretamente à dúvida: climatizador serve para refrescar ambientes pequenos, especialmente em regiões secas, enquanto ar-condicionado é a escolha para resfriar de fato o quarto e pode também aquecer. Ela oferece critérios concretos de compra, como área e cálculo de BTU, portabilidade, reservatório e potência. Pode ser publicada, embora fique mais completa com a área indicada para o climatizador, dados de instalação, umidade e eficiência energética na ENCE.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  },
+  "after": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": false,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha o climatizador se quer apenas refrescar um ambiente pequeno em uma região seca, sem esperar refrigeração ou aquecimento reais.",
+      "Escolha o ar-condicionado se precisa resfriar o quarto de fato; há modelos que também aquecem.",
+      "Para o ar-condicionado, 9.000 BTUs atendem ambientes de até 12 m² segundo a Daikin; para 12 a 15 m², a Consul indica de 9.000 a 12.000 BTUs.",
+      "O climatizador pode ter consumo muito menor: o modelo citado usa 130 W, contra 814 W do ar-condicionado comparado.",
+      "No climatizador, confira o tamanho do reservatório e use gelo ou gel congelado para tentar deixar o ar mais frio, respeitando o limite de água.",
+      "Confira a voltagem do climatizador antes da compra; o modelo citado existe em 127 V e 220 V.",
+      "O climatizador pode ser levado entre cômodos sem instalação planejada; modelos de ar-condicionado precisam de instalação por técnico qualificado.",
+      "Confira a rotina de limpeza dos filtros e os cuidados indicados pelo fabricante."
+    ],
+    "missing": [
+      "Resposta curta que resolva sozinha a dúvida simples, em até 3 frases e sem jargão",
+      "Uma indicação do fabricante relacionando cada modelo de climatizador à área máxima atendida em m².",
+      "Uma tabela mais completa de capacidade do ar-condicionado por metragem, considerando fatores como insolação e número de pessoas.",
+      "O consumo de energia e a eficiência informados na etiqueta ENCE dos modelos comparados, inclusive dos climatizadores.",
+      "Informações do fabricante sobre o desempenho do climatizador em baixa umidade e sobre a função de desumidificação do ar-condicionado.",
+      "Requisitos completos de instalação, como saída de ar para o exterior, tipo de tomada e restrições de voltagem para cada aparelho.",
+      "Instruções específicas de limpeza, troca da água e higienização do reservatório dos climatizadores."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável porque dá uma regra clara de escolha: climatizador para apenas refrescar ambientes pequenos e secos, e ar-condicionado para resfriar de verdade. Também oferece critérios práticos de área, consumo, reservatório, voltagem e instalação. A resposta curta, porém, não traz uma medida concreta para definir o que é ambiente pequeno; faltam ainda dados de área dos climatizadores, etiqueta de energia, desempenho em baixa umidade e manutenção detalhada.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  },
+  "score_before": 4,
+  "score_after": 3
+}
