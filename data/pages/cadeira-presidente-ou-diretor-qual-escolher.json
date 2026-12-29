@@ -5,10 +5,10 @@
   "title": "Cadeira presidente ou diretor: qual escolher",
   "description": "Presidente ou diretor? Compare altura do encosto, apoio de cabeça, regulagens e peso suportado e veja qual combina com a sua altura.",
   "primary_query": "cadeira presidente ou diretor: qual escolher",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-28",
   "verdict": {
-    "text": "Se você tem mais de 1,80 m, considere a cadeira presidente, que a Funcional recomenda por ter encosto mais alto e apoio de cabeça adequado. Até 1,80 m, a X-Energy é indicada pela XT Racer; em geral, cadeiras diretoras têm encosto mais baixo e podem não chegar aos ombros, segundo a Frisokar. A X-Energy é uma cadeira diretora com apoio de cabeça.",
-    "basis": "reasoning",
+    "text": "Escolha a presidente se você tem mais de 1,80 m ou quer apoiar a cabeça: a Funcional a indica nesse caso, pelo encosto mais alto. Até 1,80 m, a diretor pode bastar: a XT Racer indica a X-Energy até essa altura, e o encosto mais baixo não chega aos ombros, segundo a Frisokar. Não decida só pelo nome: há diretor com apoio de cabeça, como a X-Energy.",
+    "basis": "evidence",
     "claim_ids": [
       "clm_0487182cc630",
       "clm_985a371cf417",
@@ -67,8 +67,8 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Se você pesa acima de 100 kg, considere um modelo de cadeira presidente com base mais larga e estrutura e componentes mais resistentes, muito utilizado por pessoas acima desse peso, segundo a Funcional. Para uma cadeira diretor, a X-Energy suporta até 120 kg e tem revestimento em mesh, da XT Racer; a Diretor Dom tem encosto em tela de nylon, da Funcional. A Frisokar descreve a cadeira presidente como geralmente feita com materiais mais nobres, como couro e aço inoxidável.",
-          "basis": "evidence",
+          "text": "A presidente tem base mais larga e estrutura mais resistente e é muito usada por quem pesa acima de 100 kg, segundo a Funcional. A Frisokar diz que ela geralmente usa materiais mais nobres, como couro e aço inoxidável. Entre as diretor, a X-Energy, da XT Racer, suporta até 120 kg e é revestida de mesh (tela), e a Diretor Dom, da Funcional, tem encosto em tela de nylon.",
+          "basis": "reasoning",
           "claim_ids": [
             "clm_5130c2ddb492",
             "clm_eb8ea88c403b",
@@ -191,7 +191,7 @@
   ],
   "products": [],
   "provenance": {
-    "run_id": "20261224T190849_autopilot_d4cf+editor:20261224T191604_cadeira-presidente-ou-diretor-qual-escolher-autocorrecao_4f84+editor:20261225T165043_cadeira-presidente-ou-diretor-qual-escolher-editor_89df+editor:pm-auditoria-profunda-20261228+reaudit:20261229T071250_autopilot_09c9",
+    "run_id": "20261224T190849_autopilot_d4cf+editor:20261224T191604_cadeira-presidente-ou-diretor-qual-escolher-autocorrecao_4f84+editor:20261225T165043_cadeira-presidente-ou-diretor-qual-escolher-editor_89df+editor:pm-auditoria-profunda-20261228",
     "writer_model": "claude-haiku-4.5",
     "auditor_model": "gpt-5.6-luna",
     "audit_verdict": "pass",
