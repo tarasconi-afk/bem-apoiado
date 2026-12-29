@@ -896,15 +896,15 @@
     "host": "webarcondicionado.com.br",
     "confidence": 0.95,
     "reason": "Site de comparação de preços e agregador de ofertas de lojas, não fabricante, regulador, órgão normalizador ou laboratório independente de testes.",
-    "at": "2026-12-29T07:15:34.858Z",
+    "at": "2026-12-29T13:06:47.515Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "acfclimatizadores.com.br",
     "confidence": 0.75,
-    "reason": "Domínio dedicado a climatizadores com marca ACF, sugerindo fabricante do produto; página inicial não respondeu, mas URL e conteúdo indicam site oficial de marca que produz climatizadores, um dos tipos de produto aceitos.",
-    "at": "2026-12-29T07:15:34.858Z",
+    "reason": "Site dedicado especificamente a climatizadores com domínio corporativo .com.br; URL path '/climatizadores' e branding 'ACF Climatizadores' indicam fabricante, embora página inicial não tenha respondido para confirmação completa.",
+    "at": "2026-12-29T13:06:47.515Z",
     "by": "motor",
     "action": "unsure",
     "source_class": "manufacturer",
@@ -913,26 +913,26 @@
   {
     "host": "novogerenciador.tjma.jus.br",
     "confidence": 0.95,
-    "reason": "Domínio do Tribunal de Justiça do Maranhão (tjma.jus.br) é órgão público que não fabrica, testa ou publica normas técnicas de produtos de sono/cama/climatização. O documento acessível é um manual interno de instalação e fiscalização de ar-c",
-    "at": "2026-12-29T07:15:34.858Z",
+    "reason": "Domínio do Tribunal de Justiça do Maranhão (tjma.jus.br) é órgão público, mas não é regulador de produtos de sono/climatização; documento é manual interno de fiscalização para próprio uso institucional, não fonte primária sobre produtos.",
+    "at": "2026-12-29T13:06:47.515Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "engehall.com.br",
     "confidence": 0.95,
-    "reason": "Site de educação e cursos online, não é fabricante, regulador, órgão normalizador ou laboratório de testes de produtos de sono, cama, banho e home office.",
-    "at": "2026-12-29T07:15:34.858Z",
+    "reason": "Site de cursos online e educação técnica, não é fabricante de produtos, nem órgão regulador, nem laboratório de testes independentes. A página sobre tomada para ar-condicionado é conteúdo educativo, não fonte primária de dados técnicos de p",
+    "at": "2026-12-29T13:06:47.515Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "leverosintegra.com.br",
     "confidence": 0.75,
-    "reason": "Site com erro HTTP 500 na página inicial; único conteúdo identificado é um manual de produto (PDF de climatizador), que não caracteriza fonte primária editorial ou técnica adequada para guia de compras.",
-    "at": "2026-12-29T07:15:34.858Z",
+    "reason": "Site apresenta erro HTTP 500 na página inicial; único conteúdo identificado é um manual de produto (PDF), que é documento secundário/terciário, não fonte primária de fabricante ou órgão regulador.",
+    "at": "2026-12-29T13:06:47.515Z",
     "by": "motor",
     "action": "unsure",
-    "publisher": "Leverós Integra"
+    "publisher": "Leveros Integra"
   }
 ]
