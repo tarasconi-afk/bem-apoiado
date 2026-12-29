@@ -934,5 +934,47 @@
     "by": "motor",
     "action": "unsure",
     "publisher": "Leveros Integra"
+  },
+  {
+    "host": "alal.com.br",
+    "confidence": 0.95,
+    "reason": "Site de hospedagem de páginas (HostGator), não fabricante, regulador, órgão normalizador ou laboratório independente de testes. Artigo sobre instalação de ar-condicionado é conteúdo genérico, não fonte primária qualificada.",
+    "at": "2026-12-29T19:13:18.945Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "conforpes.com.br",
+    "confidence": 0.95,
+    "reason": "Conforpés fabrica próteses ortopédicas, não produtos de sono, cama, banho, clima ou home office. Embora tenha laboratório próprio, não é fabricante dos tipos de produto do site de guias de compra.",
+    "at": "2026-12-29T19:13:18.945Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "achadinhoemoferta.com.br",
+    "confidence": 0.95,
+    "reason": "Site de marketplace/e-commerce que revende produtos de múltiplas marcas e categorias (tecnologia, casa, moda, auto), não é fabricante. Pauta sobre produto específico de marca terceira (Luvinco) caracteriza conteúdo comparativo de compras, n",
+    "at": "2026-12-29T19:13:18.945Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "fortflex.com.br",
+    "confidence": 0.92,
+    "reason": "Site oficial de fabricante de cadeiras desde 1970, com página de produto específico mostrando cadeira própria da marca (Cadeira Fixa Stiff SBR), indicando produção e comercialização direta de produtos do tipo aceito pelo guia.",
+    "at": "2026-12-29T19:13:18.945Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "FortFlex"
+  },
+  {
+    "host": "guiadacadeira.com.br",
+    "confidence": 0.95,
+    "reason": "Site de guia de compra com título 'As Melhores Opções' que classifica e recomenda produtos, típico de blog/ranking de consumidor, não sendo fonte primária (fabricante, regulador, órgão normativo ou laboratório independente testador).",
+    "at": "2026-12-29T19:13:18.945Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
