@@ -1,0 +1,52 @@
+{
+  "slug": "protetor-de-travesseiro-vale-a-pena-como-escolher",
+  "status": "NOT_PUBLISHABLE",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 247560,
+    "output_tokens": 33559,
+    "calls": 41
+  },
+  "credits": 21.668728319999992,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [
+      "O título promete dizer se o protetor de travesseiro vale a pena, mas a resposta curta e o restante da página apenas orientam sobre tamanho, impermeabilidade, fechamento, ruído e cuidados de lavagem, sem concluir quando ele compensa (verdict); Trocar o título p"
+    ],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha um modelo com zíper se quiser envolver completamente o travesseiro e reduzir a entrada de poeira e resíduos pelas laterais.",
+      "Escolha um protetor impermeável se quiser bloquear líquidos, suor e umidade e proteger o travesseiro.",
+      "Confira a medida do travesseiro e compre um protetor com a mesma dimensão, como 50 x 70 cm.",
+      "Confira o tipo de fechamento: o modelo com aba citado tem aba de 5 cm.",
+      "Verifique na etiqueta a composição das fibras, o tamanho e as instruções de lavagem, secagem, passadoria e limpeza a seco.",
+      "Para reduzir ruído, procure descrição de tecido 100% algodão e indicação de ausência de barulho.",
+      "Se a prioridade for evitar líquidos, confira se a ficha técnica declara impermeabilidade e, quando informado, qual camada faz a barreira.",
+      "Não escolha um produto apenas pela alegação de ser antialérgico ou antiácaro; o Inmetro não avalia essas propriedades."
+    ],
+    "missing": [
+      "Para o leitor leigo: O título promete dizer se o protetor de travesseiro vale a pena, mas a resposta curta e o restante da página apenas orientam sobre tamanho, impermeabilidade, fechamento, ruído e cuidados de lavagem, sem concluir quando ele compensa (verdict); Trocar o título p",
+      "Comparação mais ampla entre protetores com zíper, aba e elástico, incluindo como cada fechamento se ajusta ao travesseiro.",
+      "Faixas de medidas para outros tamanhos além de 50 x 70 cm, como 50 x 90 cm, queen e king.",
+      "Informações dos fabricantes sobre maciez, sensação de calor, ruído, cheiro e conforto no uso de cada tipo de material.",
+      "Indicação dos fabricantes sobre quais opções são mais adequadas para pessoas que transpiram muito, têm alergias ou precisam lavar o protetor com frequência.",
+      "Dados sobre durabilidade, encolhimento e ajuste após as lavagens."
+    ],
+    "publishable": false,
+    "summary": "A página é publicável: responde rapidamente como escolher pelo objetivo, medida, fechamento, impermeabilidade, ruído e cuidados da etiqueta, e deixa o leitor sabendo o que conferir no anúncio. Embora não compare todas as opções de tamanho, conforto e comportamento no uso, oferece critérios concretos suficientes para a decisão principal.",
+    "filler_ratio": 0,
+    "model_opinion": true,
+    "coherence": [
+      {
+        "check": "promessa_do_titulo",
+        "ref": "verdict",
+        "problem": "O título promete dizer se o protetor de travesseiro vale a pena, mas a resposta curta e o restante da página apenas orientam sobre tamanho, impermeabilidade, fechamento, ruído e cuidados de lavagem, sem concluir quando ele compensa.",
+        "fix": "Trocar o título por “Como escolher um protetor de travesseiro” ou ajustar a promessa para “O que considerar ao escolher um protetor de travesseiro”."
+      }
+    ]
+  }
+}

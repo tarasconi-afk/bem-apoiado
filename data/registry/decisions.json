@@ -976,5 +976,49 @@
     "at": "2026-12-29T19:13:18.945Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "planoprojetos.com",
+    "confidence": 0.95,
+    "reason": "Site de loja/comércio que revende móveis de escritório (cadeiras, mesas), não é fabricante. Apenas menciona normas em página de marketing, sem ser órgão regulador ou criador de padrões técnicos.",
+    "at": "2026-12-30T07:16:48.138Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "klips.com.br",
+    "confidence": 0.95,
+    "reason": "Site é uma loja/showroom que revende cadeiras Cavaletti, não fabricante. Página sobre norma ABNT é conteúdo informativo para venda, não publicação de norma técnica.",
+    "at": "2026-12-30T07:16:48.138Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "acesso.mte.gov.br",
+    "confidence": 0.95,
+    "reason": "Domínio oficial do MTE (acesso.mte.gov.br) que publica norma técnica NR 17 (ergonomia), regulamentação que cria e fiscaliza regras técnicas para produtos como cadeiras e mesas de trabalho.",
+    "at": "2026-12-30T07:16:48.138Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "regulator",
+    "publisher": "Ministério do Trabalho e Emprego"
+  },
+  {
+    "host": "redimaq.com.br",
+    "confidence": 0.75,
+    "reason": "Site oficial de empresa que fabrica e vende móveis para escritório (cadeiras, mesas), com conteúdo técnico próprio sobre produtos que oferece. Embora não haja confirmação explícita de fabricação versus revenda, o domínio brandizado e a prod",
+    "at": "2026-12-30T07:16:48.138Z",
+    "by": "motor",
+    "action": "unsure",
+    "source_class": "manufacturer",
+    "publisher": "Redimaq"
+  },
+  {
+    "host": "passeidireto.com",
+    "confidence": 0.95,
+    "reason": "Plataforma de compartilhamento de materiais de estudo e conteúdo gerado por usuários, não fonte primária de informações técnicas sobre produtos.",
+    "at": "2026-12-30T07:16:48.138Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
