@@ -976,5 +976,47 @@
     "at": "2026-12-29T19:13:18.945Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "planoprojetos.com",
+    "confidence": 0.95,
+    "reason": "Site de loja/comércio que revende móveis para escritório, não fabricante. Apenas menciona normas em conteúdo informativo, não as publica nem as cria.",
+    "at": "2026-12-31T13:13:39.290Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "klips.com.br",
+    "confidence": 0.95,
+    "reason": "Site é uma loja/showroom que revende cadeiras Cavaletti, não fabricante. Página sobre norma ABNT é conteúdo informativo para venda, não publicação de norma técnica nem teste independente.",
+    "at": "2026-12-31T13:13:39.290Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "acesso.mte.gov.br",
+    "confidence": 0.95,
+    "reason": "Órgão público que cria e fiscaliza regras técnicas trabalhistas, incluindo NR 17 sobre ergonomia que se aplica a móveis de trabalho (cadeira, mesa).",
+    "at": "2026-12-31T13:13:39.290Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "regulator",
+    "publisher": "Ministério do Trabalho e Emprego"
+  },
+  {
+    "host": "redimaq.com.br",
+    "confidence": 0.95,
+    "reason": "Site é loja/varejista que revende móveis para escritório, não fabricante. Publicação de guia de compra em blog de loja não qualifica como fonte primária para o guia de compras.",
+    "at": "2026-12-31T13:13:39.290Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "passeidireto.com",
+    "confidence": 0.95,
+    "reason": "Plataforma de compartilhamento de materiais de estudo e conteúdo acadêmico gerado por usuários, não é fabricante, regulador, órgão normalizador nem laboratório de testes independentes.",
+    "at": "2026-12-31T13:13:39.290Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
