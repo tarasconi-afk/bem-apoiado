@@ -976,5 +976,49 @@
     "at": "2026-12-29T19:13:18.945Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "planoprojetos.com",
+    "confidence": 0.95,
+    "reason": "Site de loja/comércio que revende móveis para escritório, não fabricante. Menciona normas mas é apenas fornecedor de produtos, não criador de regras técnicas nem laboratório de testes independente.",
+    "at": "2026-12-31T07:15:38.984Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "klips.com.br",
+    "confidence": 0.95,
+    "reason": "Klips é uma loja/showroom que revende cadeiras Cavaletti e móveis de escritório, não fabrica produtos. Apesar de publicar conteúdo sobre normas técnicas (ABNT NBR 13962), é claramente um varejista, não uma fonte primária autorizada para gui",
+    "at": "2026-12-31T07:15:38.984Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "acesso.mte.gov.br",
+    "confidence": 0.95,
+    "reason": "Órgão público federal que cria e fiscaliza normas técnicas de segurança do trabalho, incluindo NR 17 sobre ergonomia que se aplica a móveis de trabalho como cadeiras e mesas.",
+    "at": "2026-12-31T07:15:38.984Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "regulator",
+    "publisher": "Ministério do Trabalho e Emprego"
+  },
+  {
+    "host": "redimaq.com.br",
+    "confidence": 0.72,
+    "reason": "Site oficial que fabrica e vende móveis para escritório (cadeiras, mesas), com conteúdo técnico sobre seus produtos; porém, não há confirmação explícita de fabricação própria versus revenda, reduzindo a confiança.",
+    "at": "2026-12-31T07:15:38.984Z",
+    "by": "motor",
+    "action": "unsure",
+    "source_class": "manufacturer",
+    "publisher": "Redimaq"
+  },
+  {
+    "host": "passeidireto.com",
+    "confidence": 0.95,
+    "reason": "Plataforma de compartilhamento de materiais de estudo e conteúdo educacional (similar a repositório/marketplace), não é fabricante, regulador, órgão normativo ou laboratório independente de testes de produtos.",
+    "at": "2026-12-31T07:15:38.984Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
