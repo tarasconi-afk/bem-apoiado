@@ -1,0 +1,292 @@
+{
+  "mode": "patch",
+  "patches": [
+    {
+      "ref": "verdict",
+      "action": "replace",
+      "text": "Se você quer fechar o travesseiro inteiro, escolha um modelo com zíper; para bloquear umidade, escolha um impermeável. Confira se a medida é 50 x 70 cm e, segundo a Appel, a impermeabilidade pode aumentar a vida útil do travesseiro.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_16ba99873be3",
+        "clm_c7e52f3798e1",
+        "clm_32955f9912db"
+      ]
+    },
+    {
+      "ref": "tipos-de-fechamento#0",
+      "action": "replace",
+      "text": "No Protetor de Travesseiro O Silencioso, o fechamento em zíper envolve completamente o travesseiro e, segundo a Fibrasca, evita a entrada de poeira e resíduos pelas laterais.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_707c97036056"
+      ]
+    },
+    {
+      "ref": "tipos-de-fechamento#1",
+      "action": "replace",
+      "text": "No Kit Porta Travesseiro Appel Home com aba, a peça mede 50 x 70 cm e tem aba de 5 cm que cobre a ponta quando a cama está arrumada, segundo a Appel.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_fb71f529d313"
+      ]
+    },
+    {
+      "ref": "composicao-etiqueta#0",
+      "action": "replace",
+      "text": "A etiqueta deve informar a composição das fibras em percentual de massa. Quando as informações obrigatórias do produto não puderem ser vistas pela embalagem transparente, ela também deve informar país de origem, composição e tamanho. A identificação deve ter altura mínima de 2 mm e ficar em local de fácil visualização, segundo o Inmetro.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_52a635e97b39",
+        "clm_19b6ac289cc0",
+        "clm_014ad425f567"
+      ]
+    },
+    {
+      "ref": "lavagem-secagem#0",
+      "action": "replace",
+      "text": "No Protetor de Travesseiro Impermeável Appel Home 50 x 70, lave em máquina a até 40 °C, sem alvejante; seque no varal, à sombra, e não use secadora nem sol forte, pois podem atacar a camada de poliuretano. Não passe ferro nem use vapor, segundo a Appel.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_14543cf52980"
+      ]
+    },
+    {
+      "ref": "lavagem-secagem#1",
+      "action": "replace",
+      "text": "Siga os cuidados adequados de lavagem: a peça pode sofrer encolhimento, desbotamento e deformação quando lavada incorretamente, alerta o Inmetro.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_44ae9dba854c"
+      ]
+    },
+    {
+      "ref": "como-decidir#0",
+      "action": "replace",
+      "text": "Confira as dimensões do travesseiro e procure um protetor com a mesma medida; há opções de 50 x 70 cm da Appel e da Plumasul.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_a9af8c250529",
+        "clm_9cdeff7a52b9"
+      ]
+    },
+    {
+      "ref": "como-decidir#2",
+      "action": "replace",
+      "text": "Compare os fechamentos: o zíper envolve completamente o travesseiro e ajuda a evitar a entrada de poeira e resíduos pelas laterais, segundo a Fibrasca. Na opção com aba, a aba de 5 cm cobre a ponta quando a cama está arrumada, segundo a Appel.",
+      "basis": "evidence",
+      "claim_ids": [
+        "clm_707c97036056",
+        "clm_fb71f529d313"
+      ]
+    }
+  ],
+  "draft": {
+    "title": "Protetor de travesseiro vale a pena: como escolher",
+    "description": "Descubra se um protetor de travesseiro compensa para você, qual tamanho escolher, que tipo de fechamento oferece proteção e como lavar sem danificar.",
+    "verdict": {
+      "text": "Se você quer fechar o travesseiro inteiro, escolha um modelo com zíper; para bloquear umidade, escolha um impermeável, segundo a Appel. Confira se a medida é 50 x 70 cm e, segundo a Appel, a impermeabilidade pode aumentar a vida útil do travesseiro.",
+      "basis": "reasoning",
+      "claim_ids": [
+        "clm_16ba99873be3",
+        "clm_c7e52f3798e1",
+        "clm_32955f9912db"
+      ]
+    },
+    "sections": [
+      {
+        "id": "tipos-de-fechamento",
+        "heading": "Tipos de fechamento e como funcionam",
+        "blocks": [
+          {
+            "text": "No Protetor de Travesseiro O Silencioso, o fechamento em zíper envolve completamente o travesseiro e, segundo a Fibrasca, evita a entrada de poeira e resíduos pelas laterais.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_707c97036056"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "No Kit Porta Travesseiro Appel Home com aba, a peça mede 50 x 70 cm e tem aba de 5 cm que cobre a ponta quando a cama está arrumada, segundo a Appel.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_fb71f529d313"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "composicao-etiqueta",
+        "heading": "O que a etiqueta deve informar",
+        "blocks": [
+          {
+            "text": "A etiqueta deve informar a composição das fibras em percentual de massa. Quando as informações obrigatórias do produto não puderem ser vistas pela embalagem transparente, ela também deve informar país de origem, composição e tamanho. A identificação deve ter altura mínima de 2 mm e ficar em local de fácil visualização, segundo o Inmetro.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_52a635e97b39",
+              "clm_19b6ac289cc0",
+              "clm_014ad425f567"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "A etiqueta também deve trazer instruções de cuidados de conservação: lavagem, secagem, passadoria e limpeza a seco. Podem ser apresentadas em símbolos e/ou textos, conforme a norma ISO.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_1ed51f1b07b3",
+              "clm_d0e930280b39"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "O Inmetro não avalia propriedades como antialérgico ou antiácaro declaradas pelos fabricantes. Se esse aspecto pesa na sua decisão, consulte um profissional de saúde.",
+            "basis": "framing",
+            "claim_ids": [],
+            "kind": "callout",
+            "tone": "info"
+          }
+        ]
+      },
+      {
+        "id": "lavagem-secagem",
+        "heading": "Instruções de lavagem e secagem",
+        "blocks": [
+          {
+            "text": "No Protetor de Travesseiro Impermeável Appel Home 50 x 70, lave em máquina a até 40 °C, sem alvejante; seque no varal, à sombra, e não use secadora nem sol forte, pois podem atacar a camada de poliuretano. Não passe ferro nem use vapor, segundo a Appel.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_14543cf52980"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Siga os cuidados adequados de lavagem: a peça pode sofrer encolhimento, desbotamento e deformação quando lavada incorretamente, alerta o Inmetro.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_44ae9dba854c"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "barreira-liquidos",
+        "heading": "Proteção contra líquidos e impermeabilidade",
+        "blocks": [
+          {
+            "text": "Um protetor impermeável cria uma barreira que impede a passagem de líquidos para o travesseiro, segundo a Appel. No Protetor de Travesseiro Impermeável Appel Home 50 x 70, o fabricante declara que a impermeabilidade garante proteção contra umidade e aumenta a vida útil do travesseiro. A barreira fica na camada de baixo, em um laminado de 85% poliéster e 15% poliuretano, sendo o poliuretano responsável por bloquear a passagem de líquido, conforme a Appel.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_32955f9912db",
+              "clm_c7e52f3798e1",
+              "clm_fe0606ed2a0a"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Outros fabricantes também oferecem essa função, segundo fabricantes como Fibrasca, Plumasul e Karsten. O Protetor de Travesseiro O Silencioso da Fibrasca é totalmente impermeável e cria uma barreira eficiente contra líquidos, suor, umidade e sujeiras. Fabricantes como Plumasul e Karsten declaram que seus protetores impermeáveis impedem que líquidos e sujeiras cheguem até o travesseiro.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_67f41ac99897",
+              "clm_abd174b231ce",
+              "clm_bbcc20c0fb8a",
+              "clm_cb3cf57d4dd8",
+              "clm_94e14a77edaa"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      },
+      {
+        "id": "como-decidir",
+        "heading": "Como decidir",
+        "blocks": [
+          {
+            "text": "Confira as dimensões do travesseiro e procure um protetor com a mesma medida; há opções de 50 x 70 cm da Appel e da Plumasul.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_a9af8c250529",
+              "clm_9cdeff7a52b9"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se sua prioridade é evitar que umidade ou líquidos cheguem ao travesseiro, escolha um protetor impermeável, segundo fabricantes como Appel, Plumasul e Karsten. No Protetor de Travesseiro Impermeável Appel Home 50 x 70, a barreira fica na camada inferior e o fabricante declara proteção contra umidade. Fabricantes como Plumasul e Karsten também oferecem modelos com essa função.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_c7e52f3798e1",
+              "clm_32955f9912db",
+              "clm_bbcc20c0fb8a",
+              "clm_cb3cf57d4dd8"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Compare os fechamentos: o zíper envolve completamente o travesseiro e ajuda a evitar a entrada de poeira e resíduos pelas laterais, segundo a Fibrasca. Na opção com aba, a aba de 5 cm cobre a ponta quando a cama está arrumada, segundo a Appel.",
+            "basis": "evidence",
+            "claim_ids": [
+              "clm_707c97036056",
+              "clm_fb71f529d313"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se quer reduzir ruído durante o uso, confira a descrição do tecido, segundo a Appel. No Protetor Travesseiro 50 x 70 da Appel, o fabricante declara tecido superior 100% algodão e ausência de barulho.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_e73d669f2880"
+            ],
+            "kind": "paragraph"
+          },
+          {
+            "text": "Se você quer lavar o protetor na máquina, escolha um modelo cuja ficha permita esse cuidado e confira os limites, segundo a Appel. No Protetor de Travesseiro Appel Home 50 x 70, o fabricante informa lavagem em máquina a até 40 °C, sem alvejante, e secagem no varal à sombra.",
+            "basis": "reasoning",
+            "claim_ids": [
+              "clm_3c08db9a4e40",
+              "clm_14543cf52980"
+            ],
+            "kind": "paragraph"
+          }
+        ]
+      }
+    ]
+  },
+  "issues_in": [
+    {
+      "ref": "verdict",
+      "msg": "OVERSTATED. Os trechos não sustentam que o protetor permita trocar a capa com menos frequência, que 50 x 70 cm seja o padrão, nem que a aba ofereça ajuste visual. Eles mostram apenas as medidas e a aba de um modelo, que o zíper fecha o travesseiro inteiro e que o produto impermeável é apresentado como barreira contra umidade e aumento da vida útil do travesseiro. Versão sustentável: Se você quer fechar o travesseiro inteiro, escolha um modelo com zíper; para bloquear umidade, escolha um impermeável. Confira se a medida é 50 x 70 cm e, segundo a Appel, a impermeabilidade pode aumentar a vida útil do travesseiro."
+    },
+    {
+      "ref": "tipos-de-fechamento#0",
+      "msg": "OVERSTATED. O trecho sustenta a afirmação sobre o modelo O Silencioso, mas não estabelece que todo zíper envolva completamente qualquer travesseiro. Além disso, “garantindo proteção total” e “evitando a entrada” são alegações da Fibrasca sobre esse produto. Versão sustentável: No Protetor de Travesseiro O Silencioso, o fechamento em zíper envolve completamente o travesseiro e, segundo a Fibrasca, evita a entrada de poeira e resíduos pelas laterais."
+    },
+    {
+      "ref": "tipos-de-fechamento#1",
+      "msg": "UNSUPPORTED. Os trechos informam que a aba tem 5 cm e cobre a ponta quando a cama está arrumada, mas não dizem que ela é um tipo de fechamento parcial nem que fica visível na cama. Versão sustentável: No Kit Porta Travesseiro Appel Home com aba, a peça mede 50 x 70 cm e tem aba de 5 cm que cobre a ponta quando a cama está arrumada, segundo a Appel."
+    },
+    {
+      "ref": "composicao-etiqueta#0",
+      "msg": "OVERSTATED. Os trechos sustentam a composição em percentual de massa e a exigência de 2 mm em local de fácil visualização. Já país de origem e tamanho aparecem como informações que devem constar na embalagem quando não puderem ser vistos através de sua transparência, não como exigência geral para toda etiqueta. Versão sustentável: A etiqueta deve informar a composição das fibras em percentual de massa. Quando as informações obrigatórias do produto não puderem ser vistas pela embalagem transparente, ela também deve informar país de origem, composição e tamanho. A identificação deve ter altura mínima de 2 mm e ficar em local de fácil visualização, segundo o Inmetro."
+    },
+    {
+      "ref": "lavagem-secagem#0",
+      "msg": "MISATTRIBUTED. O trecho da Appel informa cuidados específicos para o produto, mas não diz que o fabricante ou a etiqueta do Inmetro deve informar essas instruções. A afirmação de que isso é uma obrigação, especialmente atribuída ao Inmetro, não é sustentada. Versão sustentável: No Protetor de Travesseiro Impermeável Appel Home 50 x 70, lave em máquina a até 40 °C, sem alvejante; seque no varal, à sombra, e não use secadora nem sol forte, pois podem atacar a camada de poliuretano. Não passe ferro nem use vapor, segundo a Appel."
+    },
+    {
+      "ref": "lavagem-secagem#1",
+      "msg": "OVERSTATED. O Inmetro fala genericamente em danos à peça por lavagem incorreta, mas o bloco transforma essa afirmação em uma regra específica para protetores e acrescenta que os cuidados são os indicados na etiqueta, algo que o trecho citado não especifica. Versão sustentável: Siga os cuidados adequados de lavagem: a peça pode sofrer encolhimento, desbotamento e deformação quando lavada incorretamente, alerta o Inmetro."
+    },
+    {
+      "ref": "como-decidir#0",
+      "msg": "UNSUPPORTED. Os trechos sustentam que há produtos de 50 x 70 cm da Appel e da Plumasul, mas não dizem que o protetor deve cobrir exatamente o travesseiro para funcionar como barreira. Também há generalização ao falar nos modelos da Appel no plural, embora só um modelo seja citado. Versão sustentável: Confira as dimensões do travesseiro e procure um protetor com a mesma medida; há opções de 50 x 70 cm da Appel e da Plumasul."
+    },
+    {
+      "ref": "como-decidir#2",
+      "msg": "UNSUPPORTED. Os trechos sustentam que o zíper envolve completamente o travesseiro e evita a entrada de poeira e resíduos pelas laterais, além de mostrarem que a aba da Appel cobre a ponta quando a cama está arrumada. Eles não dizem que a aba ocupa menos espaço na cama nem que permite ajuste visual sem remover o protetor. Versão sustentável: Compare os fechamentos: o zíper envolve completamente o travesseiro e ajuda a evitar a entrada de poeira e resíduos pelas laterais, segundo a Fibrasca. Na opção com aba, a aba de 5 cm cobre a ponta quando a cama está arrumada, segundo a Appel."
+    }
+  ],
+  "usage": {
+    "input_tokens": 20023,
+    "output_tokens": 1122
+  }
+}

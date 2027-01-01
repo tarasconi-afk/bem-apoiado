@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "check": "dado_de_produto_vira_regra",
+      "ref": "verdict",
+      "problem": "O leitor pode entender que 50 x 70 cm é a medida que todo travesseiro deve ter, embora os trechos só comprovem essa medida para produtos específicos.",
+      "fix": "Reescrever para: \"Confira a medida do seu travesseiro e escolha um protetor com a mesma dimensão; há modelos de 50 x 70 cm, como os da Appel.\""
+    },
+    {
+      "check": "promessa_do_titulo",
+      "ref": "verdict",
+      "problem": "O título promete dizer se o protetor vale a pena, mas a resposta curta e as seções apenas mostram características e critérios de escolha, sem concluir para quem ele compensa.",
+      "fix": "Ajustar a promessa para algo como: \"Protetor de travesseiro: como escolher pelo tamanho, fechamento, impermeabilidade e cuidados de lavagem\"."
+    }
+  ],
+  "usage": {
+    "input_tokens": 16704,
+    "output_tokens": 3413,
+    "calls": 3
+  }
+}
