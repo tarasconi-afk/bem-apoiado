@@ -980,42 +980,42 @@
   {
     "host": "planoprojetos.com",
     "confidence": 0.95,
-    "reason": "Site de loja/comércio que revende móveis para escritório, não fabricante. Apenas menciona normas em conteúdo informativo, sem ser órgão regulador ou criador de padrões técnicos.",
-    "at": "2026-12-30T13:01:42.775Z",
+    "reason": "Site de loja/comércio que revende móveis para escritório, não fabricante. Apenas menciona normas em página de marketing, não publica nem cria normas técnicas.",
+    "at": "2026-12-30T19:09:30.951Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "klips.com.br",
     "confidence": 0.95,
-    "reason": "Klips é uma loja/showroom varejista que revende cadeiras e móveis para escritório, não fabricante. A página sobre ABNT NBR 13962 é conteúdo informativo de um varejista, não fonte primária de testes, regulação ou padronização.",
-    "at": "2026-12-30T13:01:42.775Z",
+    "reason": "Klips é uma loja/showroom varejista que revende cadeiras Cavaletti e produtos de escritório, não um fabricante. O conteúdo sobre ABNT NBR 13962 é material educativo para venda, não fonte primária de pesquisa técnica.",
+    "at": "2026-12-30T19:09:30.951Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "acesso.mte.gov.br",
     "confidence": 0.95,
-    "reason": "Órgão público federal que cria e fiscaliza normas técnicas de segurança do trabalho, incluindo NR 17 sobre ergonomia que se aplica a móveis de trabalho como cadeiras e mesas.",
-    "at": "2026-12-30T13:01:42.775Z",
+    "reason": "Domínio oficial do Ministério do Trabalho e Emprego (mte.gov.br), que é órgão público responsável por criar e fiscalizar normas técnicas de segurança do trabalho, incluindo a NR 17 sobre ergonomia que se aplica a móveis de escritório como c",
+    "at": "2026-12-30T19:09:30.951Z",
     "by": "motor",
     "action": "allow",
     "source_class": "regulator",
-    "publisher": "Ministério do Trabalho e Emprego"
+    "publisher": "MTE"
   },
   {
     "host": "redimaq.com.br",
     "confidence": 0.95,
-    "reason": "Site de loja/e-commerce que revende móveis para escritório de várias marcas, não fabrica produtos. Apesar de ter conteúdo educativo sobre cadeiras, é um varejista, não uma fonte primária de manufatura ou expertise independente.",
-    "at": "2026-12-30T13:01:42.775Z",
+    "reason": "Site de loja/e-commerce que revende móveis para escritório de várias marcas, não é fabricante. Embora publique conteúdo educativo (blog), sua função principal é venda, caracterizando-o como marketplace/loja, não como fonte primária de manuf",
+    "at": "2026-12-30T19:09:30.951Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "passeidireto.com",
     "confidence": 0.95,
-    "reason": "Plataforma de compartilhamento de materiais de estudo e resumos por usuários, não é fonte primária de produtos ou regulação técnica; apenas hospeda documentos de terceiros.",
-    "at": "2026-12-30T13:01:42.775Z",
+    "reason": "Plataforma de compartilhamento de materiais de estudo e conteúdo gerado por usuários, não fonte primária autorizada. Não fabrica, regula, padroniza nem testa produtos; apenas hospeda documentos de terceiros.",
+    "at": "2026-12-30T19:09:30.951Z",
     "by": "motor",
     "action": "block"
   }
