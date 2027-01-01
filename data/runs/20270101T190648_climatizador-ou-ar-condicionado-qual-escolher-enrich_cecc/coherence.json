@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "check": "secao_nao_entrega",
+      "ref": "capacidade-e-area#0",
+      "problem": "O título promete informações sobre capacidade de refrigeração e área de cobertura, mas o bloco traz apenas a área indicada de um modelo e capacidades de reservatório.",
+      "fix": "Mudar o título para algo como \"Área de cobertura e capacidade do reservatório\", sem prometer informações sobre capacidade de refrigeração."
+    }
+  ],
+  "usage": {
+    "input_tokens": 13518,
+    "output_tokens": 2885,
+    "calls": 3
+  }
+}
