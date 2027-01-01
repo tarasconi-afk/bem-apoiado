@@ -976,5 +976,47 @@
     "at": "2026-12-29T19:13:18.945Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "planoprojetos.com",
+    "confidence": 0.95,
+    "reason": "Loja de móveis para escritório que revende produtos (cadeiras, mesas), não fabricante. Embora mencione normas técnicas (NR-17, ISO), apenas as referencia como informação; não é órgão regulador nem laboratório de testes independentes.",
+    "at": "2026-12-30T01:08:56.393Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "klips.com.br",
+    "confidence": 0.95,
+    "reason": "Klips é uma loja/showroom que revende cadeiras Cavaletti e móveis para escritório, não um fabricante. O conteúdo sobre ABNT NBR 13962 é material educativo de um varejista, não fonte primária de criação de norma ou teste independente.",
+    "at": "2026-12-30T01:08:56.393Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "acesso.mte.gov.br",
+    "confidence": 0.95,
+    "reason": "Órgão público federal (MTE) que cria e fiscaliza normas técnicas de segurança e saúde no trabalho, incluindo NR 17 sobre ergonomia que se aplica a móveis de trabalho como cadeiras e mesas.",
+    "at": "2026-12-30T01:08:56.393Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "regulator",
+    "publisher": "Ministério do Trabalho e Emprego"
+  },
+  {
+    "host": "redimaq.com.br",
+    "confidence": 0.95,
+    "reason": "Redimaq é uma loja que revende móveis para escritório, não fabricante. Publica conteúdo educativo (blog) sobre produtos que comercializa, o que é típico de varejista, não de fonte primária de fabricante.",
+    "at": "2026-12-30T01:08:56.393Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "passeidireto.com",
+    "confidence": 0.95,
+    "reason": "Plataforma de compartilhamento de materiais de estudo e conteúdo gerado por usuários, não é fonte primária de produtos ou normas técnicas; apenas hospeda documentos de terceiros.",
+    "at": "2026-12-30T01:08:56.393Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
