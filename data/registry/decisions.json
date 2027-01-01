@@ -976,5 +976,47 @@
     "at": "2026-12-29T19:13:18.945Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "planoprojetos.com",
+    "confidence": 0.95,
+    "reason": "Site de loja física que revende móveis para escritório, não fabricante. Apenas menciona normas (NR-17, ISO) como referência de conformidade, mas não as publica nem cria regras técnicas.",
+    "at": "2027-01-01T07:12:17.044Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "klips.com.br",
+    "confidence": 0.95,
+    "reason": "Klips é uma loja/showroom varejista que revende cadeiras Cavaletti e móveis de escritório, não é fabricante. A página sobre ABNT NBR 13962 é conteúdo informativo de uma loja, não uma fonte primária de testes ou regulação.",
+    "at": "2027-01-01T07:12:17.044Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "acesso.mte.gov.br",
+    "confidence": 0.95,
+    "reason": "Órgão público federal que cria e fiscaliza regras técnicas trabalhistas, incluindo NR 17 sobre ergonomia que se aplica a móveis e equipamentos de trabalho como cadeiras e mesas.",
+    "at": "2027-01-01T07:12:17.044Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "regulator",
+    "publisher": "Ministério do Trabalho e Emprego"
+  },
+  {
+    "host": "redimaq.com.br",
+    "confidence": 0.95,
+    "reason": "Site de loja/e-commerce que revende móveis para escritório de várias marcas, não é fabricante. Apesar de publicar conteúdo educativo sobre cadeiras, é um varejista (marketplace/loja), não uma fonte primária de produtos.",
+    "at": "2027-01-01T07:12:17.044Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "passeidireto.com",
+    "confidence": 0.95,
+    "reason": "Plataforma de compartilhamento de materiais de estudo e documentos de usuários, não é fonte primária de produtos ou regulação técnica; funciona como repositório comunitário similar a um marketplace de conteúdo.",
+    "at": "2027-01-01T07:12:17.044Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
