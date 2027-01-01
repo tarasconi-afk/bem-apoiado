@@ -1,0 +1,41 @@
+{
+  "slug": "climatizador-ou-ar-condicionado-qual-escolher",
+  "status": "PASS",
+  "rounds": 4,
+  "usage": {
+    "input_tokens": 199353,
+    "output_tokens": 31554,
+    "calls": 51
+  },
+  "credits": 11.209195679999997,
+  "review": {
+    "answers_primary_query": "yes",
+    "concrete_guidance": true,
+    "reader_fit": true,
+    "quick_answer": true,
+    "purchase_path": true,
+    "reader_problems": [],
+    "filler_refs": [],
+    "decision_criteria": [
+      "Escolha um climatizador se você quer apenas refrescar levemente o ambiente, sem refrigerá-lo ou aquecê-lo.",
+      "Prefira o climatizador em ambientes pequenos e regiões secas, onde a evaporação da água funciona melhor.",
+      "Escolha um ar-condicionado se precisa realmente refrigerar ou aquecer o ambiente.",
+      "Para o ar-condicionado, confira a área do cômodo, a incidência de sol, o número de pessoas e os eletrônicos para definir a capacidade: até 15 m², 9.000 BTUs; de 15 a 20 m², 12.000 BTUs; de 20 a 30 m², 18.000 BTUs; de 30 a 40 m², 24.000 BTUs.",
+      "Escolha um climatizador portátil se pretende levar o aparelho entre cômodos e não quer fazer uma instalação planejada.",
+      "Confira na ficha do climatizador a área indicada e o volume do reservatório; há modelo indicado para 20 m² a 60 m² e modelos com tanque de 4,5 litros.",
+      "No ar-condicionado portátil, verifique se é possível deixar o aparelho perto de uma janela para a saída do ar quente.",
+      "Antes da compra, confira a voltagem, a tomada e a compatibilidade da fiação com o aparelho.",
+      "Considere a rotina de manutenção: filtros de ar-condicionado podem exigir limpeza a cada 15 dias, enquanto o reservatório do climatizador deve ser abastecido sem ultrapassar o nível máximo."
+    ],
+    "missing": [
+      "Uma comparação de consumo de energia declarado na ENCE entre modelos específicos de ar-condicionado.",
+      "Dados de desumidificação informados pelos fabricantes dos aparelhos de ar-condicionado comparados.",
+      "Indicações de área e volume do reservatório para mais modelos de climatizador, para permitir uma comparação de compra mais ampla.",
+      "Uma explicação mais direta sobre quando a umidade do ambiente torna o climatizador menos adequado."
+    ],
+    "publishable": true,
+    "summary": "A página é publicável: apresenta uma regra clara — climatizador para refrescar levemente, especialmente em ambiente seco, e ar-condicionado para refrigerar ou aquecer — e acrescenta critérios práticos de área, BTUs, portabilidade, instalação, voltagem e manutenção. A resposta curta resolve a dúvida principal, embora a comparação pudesse ficar mais completa com consumo, desumidificação e dados de mais modelos.",
+    "filler_ratio": 0,
+    "model_opinion": true
+  }
+}

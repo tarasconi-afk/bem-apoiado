@@ -1,0 +1,86 @@
+{
+  "findings": [
+    {
+      "ref": "como-decidir#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#2",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "como-decidir#3",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "verdict",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "capacidade-e-area#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A frase “segundo a Ventisol e a Philco” sugere que as duas marcas informam a área indicada, mas o trecho da Philco citado fala apenas da capacidade do reservatório; a área é informada pela Ventisol.",
+      "fix": "Para escolher, confira a área indicada na ficha: o climatizador CLI45 PRO é indicado para 20 m² a 60 m², segundo a Ventisol. A Philco informa reservatório de 4,5 litros."
+    },
+    {
+      "ref": "etiqueta-ence-ar-condicionado#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "instalacao-e-voltagem#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "instalacao-e-voltagem#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao-climatizador#0",
+      "verdict": "MISATTRIBUTED",
+      "problem": "A orientação de não ultrapassar o nível máximo é atribuída a Cadence, Philco e Midea, mas o trecho citado só a atribui à Cadence. Além disso, o trecho da Philco não identifica o modelo PCL1F; ele apenas informa a capacidade e os indicadores do reservatório.",
+      "fix": "Ao abastecer, não ultrapasse o nível máximo indicado no reservatório, segundo a Cadence. No material da Philco, o reservatório tem capacidade para 4,5 litros e indicadores de mínimo e máximo. Em modelos Midea, o tanque removível comporta até 4,5 litros e facilita o abastecimento e a limpeza."
+    },
+    {
+      "ref": "manutencao-ar-condicionado#0",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    },
+    {
+      "ref": "manutencao-ar-condicionado#1",
+      "verdict": "SUPPORTED",
+      "problem": "",
+      "fix": ""
+    }
+  ],
+  "open_issues": [
+    {
+      "ref": "capacidade-e-area#0",
+      "msg": "MISATTRIBUTED. A frase “segundo a Ventisol e a Philco” sugere que as duas marcas informam a área indicada, mas o trecho da Philco citado fala apenas da capacidade do reservatório; a área é informada pela Ventisol. Versão sustentável: Para escolher, confira a área indicada na ficha: o climatizador CLI45 PRO é indicado para 20 m² a 60 m², segundo a Ventisol. A Philco informa reservatório de 4,5 litros."
+    },
+    {
+      "ref": "manutencao-climatizador#0",
+      "msg": "MISATTRIBUTED. A orientação de não ultrapassar o nível máximo é atribuída a Cadence, Philco e Midea, mas o trecho citado só a atribui à Cadence. Além disso, o trecho da Philco não identifica o modelo PCL1F; ele apenas informa a capacidade e os indicadores do reservatório. Versão sustentável: Ao abastecer, não ultrapasse o nível máximo indicado no reservatório, segundo a Cadence. No material da Philco, o reservatório tem capacidade para 4,5 litros e indicadores de mínimo e máximo. Em modelos Midea, o tanque removível comporta até 4,5 litros e facilita o abastecimento e a limpeza."
+    }
+  ]
+}
