@@ -1018,5 +1018,47 @@
     "at": "2027-01-01T07:12:17.044Z",
     "by": "motor",
     "action": "block"
+  },
+  {
+    "host": "executivamoveis.com.br",
+    "confidence": 0.95,
+    "reason": "É uma loja varejista que revende móveis (marca Cavaletti e Kixiki), não um fabricante. Embora tenha conteúdo guia, funciona como loja comercial, não como fonte primária de fabricação ou pesquisa independente.",
+    "at": "2027-01-01T13:04:21.728Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "cmqv.org",
+    "confidence": 0.9,
+    "reason": "Site de consultoria sobre saúde e normas técnicas, não é fabricante, regulador, órgão de normalização ou laboratório de testes independente. Conteúdo aborda conciliação entre normas (NBR 13962 e NR17) para saúde, caracterizando consultoria ",
+    "at": "2027-01-01T13:04:21.728Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "efdeportes.com",
+    "confidence": 0.95,
+    "reason": "É uma revista digital de educação física e esportes, não uma fonte primária de dados técnicos ou testes de produtos de sono, cama, banho e home office. O artigo encontrado sobre cadeiras giratórias é de natureza acadêmica/editorial, não rep",
+    "at": "2027-01-01T13:04:21.728Z",
+    "by": "motor",
+    "action": "block"
+  },
+  {
+    "host": "eroflex.com.br",
+    "confidence": 0.92,
+    "reason": "Site oficial de fabricante de cadeiras ergonômicas e mobiliário corporativo com histórico desde 1995, mais de 200 mil cadeiras vendidas e showroom próprio. Publica conteúdo técnico sobre normas aplicáveis aos seus produtos.",
+    "at": "2027-01-01T13:04:21.728Z",
+    "by": "motor",
+    "action": "allow",
+    "source_class": "manufacturer",
+    "publisher": "Eroflex"
+  },
+  {
+    "host": "marfilinea.com.br",
+    "confidence": 0.92,
+    "reason": "Site de conteúdo/blog sobre ergonomia e móveis de escritório, não é fabricante (não há indicação de produção própria), regulador, órgão de normas técnicas, nem laboratório de testes independentes.",
+    "at": "2027-01-01T13:04:21.728Z",
+    "by": "motor",
+    "action": "block"
   }
 ]
