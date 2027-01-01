@@ -980,24 +980,24 @@
   {
     "host": "planoprojetos.com",
     "confidence": 0.95,
-    "reason": "Loja de móveis para escritório que revende produtos (não fabrica), apesar de mencionar normas técnicas em conteúdo educativo.",
-    "at": "2026-12-31T01:11:51.705Z",
+    "reason": "Site de loja/comércio que revende móveis para escritório, não fabricante. Menciona normas mas é apenas fornecedor de produtos, não criador de regras técnicas nem laboratório de testes independente.",
+    "at": "2026-12-31T07:15:38.984Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "klips.com.br",
     "confidence": 0.95,
-    "reason": "Site é uma loja de varejo (showroom) que revende cadeiras Cavaletti, não fabricante. A página sobre ABNT NBR 13962 é conteúdo educativo para vender, não fonte primária de norma técnica ou pesquisa independente.",
-    "at": "2026-12-31T01:11:51.705Z",
+    "reason": "Klips é uma loja/showroom que revende cadeiras Cavaletti e móveis de escritório, não fabrica produtos. Apesar de publicar conteúdo sobre normas técnicas (ABNT NBR 13962), é claramente um varejista, não uma fonte primária autorizada para gui",
+    "at": "2026-12-31T07:15:38.984Z",
     "by": "motor",
     "action": "block"
   },
   {
     "host": "acesso.mte.gov.br",
     "confidence": 0.95,
-    "reason": "Domínio oficial do MTE (mte.gov.br) que publica manual de aplicação da NR 17 (Norma Regulamentadora sobre ergonomia), norma técnica que rege requisitos para móveis de trabalho e ambientes.",
-    "at": "2026-12-31T01:11:51.705Z",
+    "reason": "Órgão público federal que cria e fiscaliza normas técnicas de segurança do trabalho, incluindo NR 17 sobre ergonomia que se aplica a móveis de trabalho como cadeiras e mesas.",
+    "at": "2026-12-31T07:15:38.984Z",
     "by": "motor",
     "action": "allow",
     "source_class": "regulator",
@@ -1005,17 +1005,19 @@
   },
   {
     "host": "redimaq.com.br",
-    "confidence": 0.95,
-    "reason": "Redimaq é uma loja que revende móveis para escritório, não fabricante. Seu blog é conteúdo marketing de um varejista, não fonte primária de testes, normas ou regulação.",
-    "at": "2026-12-31T01:11:51.705Z",
+    "confidence": 0.72,
+    "reason": "Site oficial que fabrica e vende móveis para escritório (cadeiras, mesas), com conteúdo técnico sobre seus produtos; porém, não há confirmação explícita de fabricação própria versus revenda, reduzindo a confiança.",
+    "at": "2026-12-31T07:15:38.984Z",
     "by": "motor",
-    "action": "block"
+    "action": "unsure",
+    "source_class": "manufacturer",
+    "publisher": "Redimaq"
   },
   {
     "host": "passeidireto.com",
     "confidence": 0.95,
-    "reason": "Plataforma de compartilhamento de materiais de estudo e conteúdo acadêmico, não é fonte primária de produtos ou informações técnicas originais sobre os tipos de produtos do guia.",
-    "at": "2026-12-31T01:11:51.705Z",
+    "reason": "Plataforma de compartilhamento de materiais de estudo e conteúdo educacional (similar a repositório/marketplace), não é fabricante, regulador, órgão normativo ou laboratório independente de testes de produtos.",
+    "at": "2026-12-31T07:15:38.984Z",
     "by": "motor",
     "action": "block"
   }
